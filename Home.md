@@ -1,4 +1,4 @@
 Welcome to the astropy wiki!
 
-* [Developers](Developers)
-* [Distribution](Distribution)
+* [Developers](wiki/Developers)
+* [Distribution](wiki/Distribution)
