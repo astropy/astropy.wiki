@@ -55,7 +55,7 @@ The sections are not in any order (no indication of priority, and some of these 
 
 ## Basic Data reductions
 
-* Steve Crawford (PySALT)
+* Steve Crawford ([PySALT](http://pysalt.salt.ac.za/))
 * Erik Tollerud (astropysics.pipeline)
 * Marcel Haas (synthetic data)
 * Nicolas Gruel
@@ -96,7 +96,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Éric Depagne (mostly echelle)
 * Miguel de Val-Borro (sub-mm spectroscopy)
 * Yannick Copin (IFU)
-* Steve Crawford (1d spectra, PySpectrograph)
+* Steve Crawford (1d spectra,[PySpectrograph](http://code.google.com/p/pyspectrograph/))
 * Brian Refsdal (Sherpa)
 * Erik Tollerud (astropysics.spec)
 * Marcel Haas (synthetic from cosmological simulations)
@@ -163,15 +163,15 @@ Other visualization (e.g. data cubes)
 * Eli Bressert
 * Johann Cohen-Tanugi (on an as-needed basis)
 * Prasanth Nair
-* Andrej Prsa (to PHOEBE)
+* Andrej Prsa (to [PHOEBE](http://phoebe.fiz.uni-lj.si/))
 * Nicolas Gruel
-* Jose Enrique Ruiz (GIPSY)
-* Eric Barron (NOVAS, as plugin package)
-* Paul Barrett (NOVAS, with Eric Barron)
+* Jose Enrique Ruiz ([GIPSY](http://amiga.iaa.es/p/163-gipsy-upgrade-survey.htm))
+* Eric Barron ([NOVAS](http://aa.usno.navy.mil/software/novas/novas_info.php), as plugin package)
+* Paul Barrett ([NOVAS](http://aa.usno.navy.mil/software/novas/novas_info.php), with Eric Barron)
 
 ## Algorithms (Astronomy specific)
 
-* Transit light curves -- Ian Crossfield
+* Transit light curves -- [Ian Crossfield](http://astro.ucla.edu/~ianc/python/transit.html)
 * Eclipsing binary light/RV curves - Andrej Prsa
 * wave optics, wavefront sensing and control - Marshall Perrin
 * Polarimetry - Marshall Perrin
@@ -192,8 +192,9 @@ Other visualization (e.g. data cubes)
 * Chris Beaumont (optimization, MCMC, Numerical Recipes)
 
 ## Cosmology
-Neil Crighton (maybe this is a good starting point: http://roban.github.com/CosmoloPy/?)
-Cosmological distances, Luminosity/Mass functions, basic perturbation theory (extended Press-Schechter) -- Roban Kramer (yes, starting from CosmoloPy)
+* Erik Tollerud (basic/standard cosmology calculations: astropysics.constants)
+* Neil Crighton (maybe this is a good starting point: http://roban.github.com/CosmoloPy/ ?)
+*Cosmological distances, Luminosity/Mass functions, basic perturbation theory (extended Press-Schechter) -- Roban Kramer (yes, starting from CosmoloPy)
 
 ## General Interest, potential responsibilities without clearly identified topics, etc...
 
