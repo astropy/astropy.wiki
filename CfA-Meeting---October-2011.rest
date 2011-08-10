@@ -1,5 +1,5 @@
-AstroPy Coordination Meeting - October 2011
-===========================================
+AstroPy Coordination Meeting 2011
+=================================
 
 Overview
 --------
