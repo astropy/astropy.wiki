@@ -1,0 +1,29 @@
+AstroPy Coordination Meeting - October 2011
+===========================================
+
+Overview
+--------
+
+This meeting will be held on 12-14th October 2011 at the [[Harvard-Smithsonian Center for Astrophysics | https://www.cfa.harvard.edu/]]. The main meeting will be on the 12-13th, with an optional coding sprint on the 14th for anyone interested in staying on.
+
+Participants
+------------
+
+Feel free to add or remove your name. You will need a GitHub account to make edits to the page.
+
+* Thomas Robitaille
+* Mathieu Servillat
+* Erik Tollerud
+* Wolfgang Kerzendorf
+* Tom Aldcroft
+* Chris Beaumont
+* Adrian Price-Whelan
+* Perry Greenfield
+* Matt Davis
+* Paul Barrett
+* Steve Crawford
+* Brian Refsdal
+* L.W.
+* Vicki Laidler
+* Mubdi Rahman
+* David Grumm
