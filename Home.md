@@ -2,3 +2,4 @@ Welcome to the astropy wiki!
 
 * [Developers](wiki/Developers)
 * [Distribution](wiki/Distribution)
+* [[Meetings | Meetings]]
