@@ -30,3 +30,4 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Erik Bray
 * Megan Sosey
 * Nadia Dencheva
+* Michael Droettboom
