@@ -28,7 +28,6 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Mubdi Rahman
 * David Grumm
 * Erik Bray
-* Megan Sosey
 * Nadia Dencheva
 * Michael Droettboom
 * Francesco Pierfederici
