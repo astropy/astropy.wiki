@@ -25,7 +25,6 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Brian Refsdal
 * L.W.
 * Vicki Laidler
-* Mubdi Rahman
 * David Grumm
 * Erik Bray
 * Nadia Dencheva
