@@ -4,12 +4,14 @@ AstroPy Coordination Meeting 2011
 Overview
 --------
 
-This meeting will be held on 12-14th October 2011 at the [[Harvard-Smithsonian Center for Astrophysics | https://www.cfa.harvard.edu/]]. The main meeting will be on the 12-13th, with an optional coding sprint on the 14th for anyone interested in staying on.
+This meeting will be held on 12-14th October 2011 at the [[Harvard-Smithsonian Center for Astrophysics | https://www.cfa.harvard.edu/]] (60 Garden St, Cambridge MA). The main meeting will be on the 12-13th, with an optional coding sprint on the 14th for anyone interested in staying on.
+
+The local organizing committee is Tom Robitaille (trobitaille@cfa.harvard.edu, handling meeting content) and Tom Aldcroft (taldcroft@cfa.harvard.edu, handling logistics).
 
 Participants
 ------------
 
-Feel free to add or remove your name. You will need a GitHub account to make edits to the page.
+Feel free to add or remove your name. You will need a GitHub account to make edits to the page (or send email to taldcroft@cfa.harvard.edu).
 
 * Thomas Robitaille
 * Mathieu Servillat
@@ -30,3 +32,27 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Nadia Dencheva
 * Michael Droettboom
 * Francesco Pierfederici
+
+Lodging
+-------
+
+A list of lodging in the area is available at [[http://hea-www.harvard.edu/~aldcroft/astropy/lodging.html]].
+
+At this time rates for mid-October are rather high (for instance Boston Marriott is showing over $500 / night!).  Often CfA visitors stay at one of several nearby Bed and Breakfast Inns which are more in the $200 / night range.  Some ones which are known to be good are:
+
+* Mary Prentiss Inn
+* Irving House
+* Friendly Inn
+
+One more hotel that is on the cheaper end ($209/night) is [[Homewood Suites | http://homewoodsuites1.hilton.com/en_US/hw/hotel/BOSARHW-Homewood-Suites-by-Hilton-Cambridge-Arlington-Massachusetts/index.do]] (at the Cambridge-Arlington border, 1 Massachusetts Avenue, Arlington, Tel: 1-781-643-7258).  This would require driving or taking a bus, but could be more economical in the end, particularly with a shared rental car.
+
+Meeting amenities
+-----------------
+
+We plan to provide lunch on both days (12th and 13th) from a local deli.  Details are TDB and we'll coordinate any special requirements.  There will also be light refreshments and coffee (e.g. Dunkin' Donuts).  Following the example of a recent CfA mini-workshop, we will be asking for cash payment (somewhere in the neighborhood of $40) to cover costs.  
+
+On Wednesday evening (12th) we'll have an organized dinner at a local restaurant within walking distance.
+
+If people stay around for the coding sprint on the 14th (Friday) we'll likely go out as a group to a nearby cafe for our snack / caffeine / food needs.
+
+
