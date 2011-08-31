@@ -6,6 +6,8 @@ Overview
 
 This meeting will be held on 12-14th October 2011 at the [[Harvard-Smithsonian Center for Astrophysics | https://www.cfa.harvard.edu/]] (60 Garden St, Cambridge MA). The main meeting will be on the 12-13th, with an optional coding sprint on the 14th for anyone interested in staying on.
 
+The goal is to coordinate implementation of the [[AstroPy vision | http://astropy.wikispaces.com/vision]].
+
 The local organizing committee is Tom Robitaille (trobitaille@cfa.harvard.edu, handling meeting content) and Tom Aldcroft (taldcroft@cfa.harvard.edu, handling logistics).
 
 Participants
@@ -45,6 +47,8 @@ At this time rates for mid-October are rather high (for instance Boston Marriott
 * Friendly Inn
 
 One more hotel that is on the cheaper end ($209/night) is [[Homewood Suites | http://homewoodsuites1.hilton.com/en_US/hw/hotel/BOSARHW-Homewood-Suites-by-Hilton-Cambridge-Arlington-Massachusetts/index.do]] (at the Cambridge-Arlington border, 1 Massachusetts Avenue, Arlington, Tel: 1-781-643-7258).  This would require driving or taking a bus, but could be more economical in the end, particularly with a shared rental car.
+
+The Bettina Network based in Cambridge (800-347-9166 or 617-497-9166) is also a resource that is used within CfA to find Bed & Breakfast accommodations.  They are a bit old-fashioned and you'll have to use the phone and actually speak to somebody.
 
 Meeting amenities
 -----------------
