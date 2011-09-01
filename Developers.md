@@ -66,7 +66,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Kathleen Labrie
 * Dave Grumm
 * Megan Sosey
-
+* Jonathan Ruel (multi-object spectroscopy reduction)
 
 ## Photometry (synthetic and real)
 
@@ -111,6 +111,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Adam Ginsburg (1d & 3d spectra; pyspeckit.bitbucket.org)
 * Neil Crighton (QSO spectra and IGM-related)
 * Dave Grumm
+* Jonathan Ruel
 
 ## Image Plotting
 
@@ -155,6 +156,7 @@ Other visualization (e.g. data cubes)
 * Geert Barentsen
 * Cesar Husillos Rodriguez
 * Megan Sosey
+* Jonathan Ruel
 
 ## Wrappers (to existing astronomy software)
 
@@ -190,6 +192,7 @@ Other visualization (e.g. data cubes)
 * Marcel Haas
 * Dave Grumm
 * Chris Beaumont (optimization, MCMC, Numerical Recipes)
+* Jonathan Ruel (robust statistics)
 
 ## Cosmology
 * Erik Tollerud (basic/standard cosmology calculations: astropysics.constants)
@@ -228,6 +231,7 @@ Other visualization (e.g. data cubes)
 * Kathleen Labrie
 * Megan Sosey
 * Chris Beaumont
+* Jonathan Ruel
 
 ## Deployment and Packaging
 * Tom Aldcroft
