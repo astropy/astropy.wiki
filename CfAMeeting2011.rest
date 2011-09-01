@@ -36,6 +36,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Francesco Pierfederici
 * James Turner (tentative)
 * Roban Kramer (tentative)
+* Jonathan Ruel
 
 Lodging
 -------
