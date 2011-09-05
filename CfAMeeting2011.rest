@@ -34,7 +34,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Nadia Dencheva
 * Michael Droettboom
 * Francesco Pierfederici
-* James Turner (tentative)
+* [[James Turner | https://github.com/jehturner]] (tentative)
 * Roban Kramer (tentative)
 * Jonathan Ruel
 * [[Doug Burke | https://github.com/DougBurke]]
