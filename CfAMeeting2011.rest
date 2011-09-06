@@ -64,3 +64,9 @@ On Wednesday evening (12th) we'll have an organized dinner at a local restaurant
 If people stay around for the coding sprint on the 14th (Friday) we'll likely go out as a group to a nearby cafe for our snack / caffeine / food needs.
 
 
+Remote participation
+--------------------
+
+The meeting rooms (M-340 for 12-13th and M-240 for 14th) are equipped with Tandberg 6000 video conferencing units.  The connect IP addresses are 131.142.144.233 (M-340) and 131.142.144.160 (M-240).
+
+Further information is available at [[http://www.cfa.harvard.edu/cf/services/av/videoconferencing.html]] (please let me know if this site is blocked, some CfA help sites are only available internally).
