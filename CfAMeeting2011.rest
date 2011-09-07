@@ -39,6 +39,38 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Jonathan Ruel
 * [[Doug Burke | https://github.com/DougBurke]]
 
+Schedule 
+---------
+Here is the tentative schedule.  More agenda details to follow.
+
+**Wednesday**
+
+======= =============================
+10:30am Coffee / snacks / video setup
+11am    Start the meeting
+1:30pm  Lunch
+4pm     Afternoon break
+7pm     Finish
+8pm     Dinner at a local restaurant
+======= =============================
+
+**Thursday**
+
+======= =============================
+9:30am  Coffee / snacks / video setup
+10am    Start meeting
+12:30pm Lunch
+3pm     Afternoon break
+6pm     Finish
+======= =============================
+
+**Friday**
+
+======= =====================================
+9:30am  Start coding (bring your own coffee)
+======= =====================================
+
+
 Lodging
 -------
 
