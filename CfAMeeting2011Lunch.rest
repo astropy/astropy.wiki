@@ -16,6 +16,7 @@ Erik Bray           Brown bag lunch: Cucumber, Tomato & Hummus on sourdough
 Matt Davis          Brown bag lunch: Turkey & Swiss with Dijon
 Michael Droettboom  Brown bag lunch: Goat Cheese & Roasted Pepper
 Brian Refsdal       Brown bag lunch: Smoked Turkey & Dill Spread
+Erik Tollerud       Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
 =================== ======================================================================================
 
 
@@ -30,4 +31,5 @@ Erik Bray           Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
 Matt Davis          Brown bag lunch: Cucumber, Tomato & Hummus
 Michael Droettboom  Brown bag lunch: Smoked Turkey & Dill Spread
 Brian Refsdal       Brown bag lunch: Turkey & Swiss with Dijon
+Erik Tollerud       Brown bag lunch: Salami & Provolone with Dijon
 =================== ======================================================================================
