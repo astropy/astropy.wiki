@@ -15,6 +15,7 @@ Tom Aldcroft        Brown bag lunch: Goat Cheese & Roasted Pepper
 Erik Bray           Brown bag lunch: Cucumber, Tomato & Hummus on sourdough
 Matt Davis          Brown bag lunch: Turkey & Swiss with Dijon
 Michael Droettboom  Brown bag lunch: Goat Cheese & Roasted Pepper
+Brian Refsdal       Brown bag lunch: Smoked Turkey & Dill Spread
 =================== ======================================================================================
 
 
@@ -28,4 +29,5 @@ Tom Aldcroft        Brown bag lunch: Mozzarella, Tomato & Basil
 Erik Bray           Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
 Matt Davis          Brown bag lunch: Cucumber, Tomato & Hummus
 Michael Droettboom  Brown bag lunch: Smoked Turkey & Dill Spread
+Brian Refsdal       Brown bag lunch: Turkey & Swiss with Dijon
 =================== ======================================================================================
