@@ -12,6 +12,7 @@ Wednesday
 Name                Order
 =================== ======================================================================================
 Tom Aldcroft        Brown bag lunch: Goat Cheese & Roasted Pepper
+Matt Davis          Brown bag lunch: Turkey & Swiss with Dijon
 =================== ======================================================================================
 
 
@@ -22,4 +23,5 @@ Thursday
 Name                Order
 =================== ======================================================================================
 Tom Aldcroft        Brown bag lunch: Mozzarella, Tomato & Basil
+Matt Davis          Brown bag lunch: Cucumber, Tomato & Hummus
 =================== ======================================================================================
