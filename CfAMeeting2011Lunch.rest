@@ -8,30 +8,32 @@ Please look at the [[Salad and Sandwich menu | http://www.formaggiokitchen.com/c
 Wednesday
 -----------
 
-=================== ======================================================================================
-Name                Order
-=================== ======================================================================================
-Tom Aldcroft        Brown bag lunch: Goat Cheese & Roasted Pepper
-Erik Bray           Brown bag lunch: Cucumber, Tomato & Hummus on sourdough
-Matt Davis          Brown bag lunch: Turkey & Swiss with Dijon
-Michael Droettboom  Brown bag lunch: Goat Cheese & Roasted Pepper
-Brian Refsdal       Brown bag lunch: Smoked Turkey & Dill Spread
-Erik Tollerud       Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
-Thomas Robitaille   Brown bag lunch: Bacon Lettuce & Tomato
-=================== ======================================================================================
+======================== ======================================================================================
+Name                     Order
+======================== ======================================================================================
+Tom Aldcroft             Brown bag lunch: Goat Cheese & Roasted Pepper
+Erik Bray                Brown bag lunch: Cucumber, Tomato & Hummus on sourdough
+Matt Davis               Brown bag lunch: Turkey & Swiss with Dijon
+Michael Droettboom       Brown bag lunch: Goat Cheese & Roasted Pepper
+Brian Refsdal            Brown bag lunch: Smoked Turkey & Dill Spread
+Erik Tollerud            Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
+Thomas Robitaille        Brown bag lunch: Bacon Lettuce & Tomato
+Francesco Pierfederici   Brown bag lunch: Goat Cheese & Roasted Pepper
+======================== ======================================================================================
 
 
 Thursday
 -----------
 
-=================== ======================================================================================
-Name                Order
-=================== ======================================================================================
-Tom Aldcroft        Brown bag lunch: Mozzarella, Tomato & Basil
-Erik Bray           Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
-Matt Davis          Brown bag lunch: Cucumber, Tomato & Hummus
-Michael Droettboom  Brown bag lunch: Smoked Turkey & Dill Spread
-Brian Refsdal       Brown bag lunch: Turkey & Swiss with Dijon
-Erik Tollerud       Brown bag lunch: Salami & Provolone with Dijon
-Thomas Robitaille   Brown bag lunch: Jambon Beurre
-=================== ======================================================================================
+======================== ======================================================================================
+Name                     Order
+======================== ======================================================================================
+Tom Aldcroft             Brown bag lunch: Mozzarella, Tomato & Basil
+Erik Bray                Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
+Matt Davis               Brown bag lunch: Cucumber, Tomato & Hummus
+Michael Droettboom       Brown bag lunch: Smoked Turkey & Dill Spread
+Brian Refsdal            Brown bag lunch: Turkey & Swiss with Dijon
+Erik Tollerud            Brown bag lunch: Salami & Provolone with Dijon
+Thomas Robitaille        Brown bag lunch: Jambon Beurre
+Francesco Pierfederici   Brown bag lunch: Mozzarella, Tomato & Basil
+======================== ======================================================================================
