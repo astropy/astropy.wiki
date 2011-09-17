@@ -220,6 +220,7 @@ Other visualization (e.g. data cubes)
 * Neil Crighton
 * Dave Grumm
 * Megan Sosey
+* Kacper Kowalik
 
 ## Tutorials and Documentation
 * Jessica Lu
@@ -245,6 +246,7 @@ Other visualization (e.g. data cubes)
 * James Turner
 * Eric Barron
 * Mubdi Rahman
+* Kacper Kowalik
 
 ## Testing
 * Vicki Laidler
