@@ -90,7 +90,7 @@ The Bettina Network based in Cambridge (800-347-9166 or 617-497-9166) is also a 
 Meeting amenities
 -----------------
 
-We plan to provide lunch on both days (12th and 13th) from a local deli.  Details are TDB and we'll coordinate any special requirements.  There will also be light refreshments and coffee (e.g. Dunkin' Donuts).  Following the example of a recent CfA mini-workshop, we will be asking for cash payment (somewhere in the neighborhood of $40) to cover costs.  
+We plan to provide lunch on both days (12th and 13th) from a local deli.  Details are TDB and we'll coordinate any special requirements.  There will also be light refreshments and coffee (box of coffee from Starbucks).  Following the example of a recent CfA mini-workshop, we will be asking for cash payment (somewhere in the neighborhood of $50) to cover costs.  
 
 On Wednesday evening (12th) we'll have an organized dinner at a local restaurant within walking distance.
 
@@ -100,6 +100,21 @@ If people stay around for the coding sprint on the 14th (Friday) we'll likely go
 Remote participation
 --------------------
 
-The meeting rooms (M-340 for 12-13th and M-240 for 14th) are equipped with Tandberg 6000 video conferencing units.  The connect IP addresses are 131.142.144.233 (M-340) and 131.142.144.160 (M-240).
+The meeting rooms (M-340 for 12-13th and M-240 for 14th) are equipped with Tandberg 6000 video conferencing units:
 
-Further information is available at [[http://www.cfa.harvard.edu/cf/services/av/videoconferencing.html]] (please let me know if this site is blocked, some CfA help sites are only available internally).
+=====   ==============================  ==============
+Room    Name (IP address)               Phone in room
+=====   ==============================  ==============
+M-240	CFAVTC-M240 (131.142.144.160)	617-496-7900
+M-340	CFAVTC-M340 (131.142.144.233)	617-496-7735
+=====   ==============================  ==============
+
+Uses IP for connection: H.320 and H.323 for bandwidth, H.261, H.263, H.263+, H.263++ for video.
+
+Multi-site connectivity
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This feature lets the conference connect to up to four different remote sites, and display each remote party in a separate window on the VTC display screen. This feature is automatically engaged by initiating a second (or subsequent) connection while existing connections remain open.
+remote control
+
+http://www.tandberg-conferencing.com/TANDBERG-Profile-6000-MXP_3132.htm 
