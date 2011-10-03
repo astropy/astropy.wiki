@@ -30,7 +30,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * L.W.
 * Vicki Laidler
 * David Grumm
-* Erik Bray
+* [[Erik Bray | https://github.com/iguananaut]]
 * Nadia Dencheva
 * Michael Droettboom
 * Francesco Pierfederici
