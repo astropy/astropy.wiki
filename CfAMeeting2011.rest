@@ -20,7 +20,6 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * [[Erik Tollerud | https://github.com/eteq ]]
 * Wolfgang Kerzendorf
 * [[Tom Aldcroft | https://github.com/taldcroft ]]
-* Chris Beaumont
 * Adrian Price-Whelan (Thursday and Friday)
 * Perry Greenfield
 * Matt Davis
