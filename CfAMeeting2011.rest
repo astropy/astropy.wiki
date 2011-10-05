@@ -34,7 +34,6 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Michael Droettboom
 * Francesco Pierfederici
 * [[James Turner | https://github.com/jehturner]] (remote)
-* Jonathan Ruel
 * [[Doug Burke | https://github.com/DougBurke]]
 * [[Adam Ginsburg | https://github.com/keflavich]] (remote - observing!)
 * Kathleen Labrie (remote)
