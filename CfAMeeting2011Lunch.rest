@@ -23,6 +23,7 @@ Mathieu Servillat        Brown bag lunch: Chicken Salad
 Steve Crawford           Brown bag lunch: Smoked Turkey & Dill Spread
 Perry Greenfield         Brown bag lunch: Mozzarella, Tomato & Basil on sourdough
 Nadia Dencheva           Brown bag lunch: Goat Cheese & Roasted Pepper
+Wolfgang Kerzendorf      Brown bag lunch: Turkey & Swiss with Dijon
 ======================== ======================================================================================
 
 
@@ -45,4 +46,5 @@ Adrian Price-Whelan      Brown bag lunch: Cucumber, Tomato & Hummus on sourdough
 Steve Crawford           Brown bag lunch: Tuna Salad
 Perry Greenfield         Brown bag lunch: Turkey & Swiss with Dijon
 Nadia Dencheva           Brown bag lunch: Mozzarella, Tomato & Basil
+Wolfgang Kerzendorf      Brown bag lunch: Salami & Provolone with Dijon
 ======================== ======================================================================================
