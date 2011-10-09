@@ -8,7 +8,7 @@ This meeting will be held on 12-14th October 2011 at the [[Harvard-Smithsonian C
 
 The goal is to coordinate implementation of the [[AstroPy vision | http://astropy.wikispaces.com/vision]].
 
-The local organizing committee is Tom Robitaille (trobitaille@cfa.harvard.edu, handling meeting content) and Tom Aldcroft (taldcroft@cfa.harvard.edu, handling logistics).
+The local organizing committee is Tom Robitaille (trobitaille@cfa.harvard.edu, handling meeting content), Tom Aldcroft (taldcroft@cfa.harvard.edu, handling logistics), and Mathieu Servillat (mservillat@cfa.harvard.edu, supplies).
 
 Participants
 ------------
