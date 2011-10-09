@@ -18,7 +18,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * [[Thomas Robitaille | https://github.com/astrofrog ]]
 * Mathieu Servillat
 * [[Erik Tollerud | https://github.com/eteq ]]
-* Wolfgang Kerzendorf
+* [[Wolfgang Kerzendorf | https://github.com/wkerzendorf]]
 * [[Tom Aldcroft | https://github.com/taldcroft ]]
 * Adrian Price-Whelan (Thursday and Friday)
 * Perry Greenfield
