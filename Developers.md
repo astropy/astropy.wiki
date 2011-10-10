@@ -31,12 +31,14 @@ The sections are not in any order (no indication of priority, and some of these 
 * Mubdi Rahman
 * Eric Barron
 * Megan Sosey
+* Michael Droettboom
 
 ## FITS
 
 * Perry Greenfield
 * Erik Bray
 * Nadia Dencheva
+* Michael Droettboom
 
 ## WCS
 
@@ -44,6 +46,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Perry Greenfield
 * Nadia Dencheva
 * Paul Barrett
+* Michael Droettboom
 
 ## Coordinates
 
