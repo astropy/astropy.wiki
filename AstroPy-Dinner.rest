@@ -7,4 +7,5 @@ Name                   Can drive *N* others
 ===================== =====================
 Tom Aldcroft            4
 Thomas Robitaille       0
+Erik Tollerud           0
 ===================== =====================
