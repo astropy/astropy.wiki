@@ -6,4 +6,5 @@ It's about a 25-30 minute walk from CfA so we'll want to arrange rides to the re
 Name                   Can drive *N* others
 ===================== =====================
 Tom Aldcroft            4
+Thomas Robitaille       0
 ===================== =====================
