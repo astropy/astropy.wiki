@@ -131,6 +131,8 @@ develop AstroPy.
 
 3:45pm    **Lightning talks**
 
+          * Erik Bray - `virtualenvwrapper <http://pypi.python.org/pypi/virtualenvwrapper>`_
+
 4:00pm    Afternoon break
 
 4:30pm    **Long-term transition**
