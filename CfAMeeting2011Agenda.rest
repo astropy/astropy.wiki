@@ -68,7 +68,7 @@ develop AstroPy.
 
           * Vote on which license to use.
 
-1:15pm    Lightning talks
+1:15pm    **Lightning talks**
 
 1:30pm    Lunch
 
@@ -125,7 +125,11 @@ develop AstroPy.
 
           * If so, what is the scope of that list?
 
-3:45pm    Lightning talks
+3:45pm    **Lightning talks**
+
+          * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
+          * Erik Tollerud - astropysics/pymodelfit
+          * Wolfgang Kerzendorf - pyspec
 
 4:00pm    Afternoon break
 
@@ -159,7 +163,10 @@ develop AstroPy.
 
           * Decide whether any long-term (years) milestones are needed.
 
-6:45pm    Lightning talks
+6:45pm    **Lightning talks** (Online data access and sharing)
+
+          * Thomas Robitaille - `Online data access in ATpy <http://atpy.github.com/format_online.html>`_
+          * Brian Refsdal - PeerPlot
 
 7:00pm    Finish
 
@@ -237,7 +244,11 @@ lunch is planned for people to split into groups and implement these changes.
 
           * Request volunteers to update the template package layout
 
-12:15pm   Lightning talks
+12:15pm   Lightning talks (Packaging and Releasing)
+
+          * Erik Bray - `zest.releaser <http://pypi.python.org/pypi/zest.releaser>`_
+          * Mike Droettboom - `pkgsrc <http://www.netbsd.org/docs/software/packages.html>`_
+          * Brian Refsdal - EPD-like packaging
 
 12:30pm   Lunch
 
@@ -251,8 +262,6 @@ lunch is planned for people to split into groups and implement these changes.
           packages. Subsequent discussion and modifications if needed.
 
 5:30pm    Brief discussion on possibility of a logo/website design competition
-
-5:45pm    Lightning talks
 
 6:00pm    Finish
 =======   ====================================================================
