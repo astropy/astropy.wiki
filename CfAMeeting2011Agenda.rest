@@ -72,6 +72,8 @@ develop AstroPy.
 
           * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
           * Wolfgang Kerzendorf - `pyspec <https://github.com/wkerzendorf/pyspec>`_
+          * Erik Tollerud - `astropysics
+            <http://packages.python.org/Astropysics/>`_
 
 1:30pm    Lunch
 
