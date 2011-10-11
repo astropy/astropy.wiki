@@ -71,8 +71,9 @@ develop AstroPy.
 1:15pm    **Lightning talks**
 
           * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
-          * Erik Tollerud - `astropysics <http://packages.python.org/Astropysics/>`_
           * Wolfgang Kerzendorf - `pyspec <https://github.com/wkerzendorf/pyspec>`_
+          * Erik Tollerud - `astropysics
+            <http://packages.python.org/Astropysics/>`_
 
 1:30pm    Lunch
 
