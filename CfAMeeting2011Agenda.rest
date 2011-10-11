@@ -133,6 +133,7 @@ develop AstroPy.
 
           * Erik Bray - `virtualenvwrapper <http://pypi.python.org/pypi/virtualenvwrapper>`_
           * Erik Tollerud - `pymodelfit <http://packages.python.org/PyModelFit/>`_
+          * Steve Crawford - `PySALT <http://pysalt.salt.ac.za/>`_ and PySpectrograph
 
 4:00pm    Afternoon break
 
@@ -247,11 +248,12 @@ lunch is planned for people to split into groups and implement these changes.
 
           * Request volunteers to update the template package layout
 
-12:15pm   **Lightning talks** (Packaging and Releasing)
+12:10pm   **Lightning talks** (Packaging and Releasing)
 
           * Erik Bray - `zest.releaser <http://pypi.python.org/pypi/zest.releaser>`_
           * Mike Droettboom - `pkgsrc <http://www.netbsd.org/docs/software/packages.html>`_
           * Brian Refsdal - EPD-like packaging
+          * James Turner - the Gemini/STScI Unified Release
 
 12:30pm   Lunch
 
