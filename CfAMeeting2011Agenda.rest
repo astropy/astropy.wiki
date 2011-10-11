@@ -134,7 +134,8 @@ develop AstroPy.
 
           * Erik Bray - `virtualenvwrapper <http://pypi.python.org/pypi/virtualenvwrapper>`_
           * Erik Tollerud - `pymodelfit <http://packages.python.org/PyModelFit/>`_
-          * Steve Crawford - `PySALT <http://pysalt.salt.ac.za/>`_ and PySpectrograph
+          * Steve Crawford -
+            `PySALT <http://pysalt.salt.ac.za/>`_ and PySpectrograph
 
 4:00pm    Afternoon break
 
