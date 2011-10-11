@@ -244,7 +244,7 @@ lunch is planned for people to split into groups and implement these changes.
 
           * Request volunteers to update the template package layout
 
-12:15pm   Lightning talks (Packaging and Releasing)
+12:15pm   **Lightning talks** (Packaging and Releasing)
 
           * Erik Bray - `zest.releaser <http://pypi.python.org/pypi/zest.releaser>`_
           * Mike Droettboom - `pkgsrc <http://www.netbsd.org/docs/software/packages.html>`_
