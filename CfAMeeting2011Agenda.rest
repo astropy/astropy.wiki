@@ -70,6 +70,10 @@ develop AstroPy.
 
 1:15pm    **Lightning talks**
 
+          * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
+          * Erik Tollerud - astropysics/pymodelfit
+          * Wolfgang Kerzendorf - `pyspec <https://github.com/wkerzendorf/pyspec>`_
+
 1:30pm    Lunch
 
 2:15pm    **Initial areas of development**
@@ -126,10 +130,6 @@ develop AstroPy.
           * If so, what is the scope of that list?
 
 3:45pm    **Lightning talks**
-
-          * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
-          * Erik Tollerud - astropysics/pymodelfit
-          * Wolfgang Kerzendorf - pyspec
 
 4:00pm    Afternoon break
 
