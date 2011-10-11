@@ -71,7 +71,7 @@ develop AstroPy.
 1:15pm    **Lightning talks**
 
           * Adam Ginsburg - `PySpecKit <http://pyspeckit.bitbucket.org/>`_
-          * Erik Tollerud - astropysics/pymodelfit
+          * Erik Tollerud - `astropysics <http://packages.python.org/Astropysics/>`_
           * Wolfgang Kerzendorf - `pyspec <https://github.com/wkerzendorf/pyspec>`_
 
 1:30pm    Lunch
@@ -132,6 +132,7 @@ develop AstroPy.
 3:45pm    **Lightning talks**
 
           * Erik Bray - `virtualenvwrapper <http://pypi.python.org/pypi/virtualenvwrapper>`_
+          * Erik Tollerud - `pymodelfit <http://packages.python.org/PyModelFit/>`_
 
 4:00pm    Afternoon break
 
