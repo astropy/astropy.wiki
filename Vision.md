@@ -1,13 +1,10 @@
-Vision for a common Astronomy Python package
-============================================
+# Vision for a common Astronomy Python package
 
-Background
-----------
+## Background
 
 The coordination committee (Erik, Perry, Tom) proposed the following vision for how to coordinate efforts for a common Astronomy Python package. It was voted on using the poll located here. The poll closed on Friday 1st July at 9pm EST, with 79 "yes" votes, and 7 "no" votes. The "astropy" name was also approved 89-1.
 
-The vision
-----------
+## The vision
 
 The following document summarizes a vision for a common Astronomy Python package, and how we can best all work together to achieve this. In the following document, this common package will be referred to as the core package. This vision is not set in stone, and we are committed to adapting it to whatever process and guidelines work in practice.
 
@@ -15,8 +12,7 @@ The ultimate goal that we seek is a package that would contain much of the core 
 
 Such a common package should not preclude any other Astronomy package from existing, because there will always be more complex and/or specialized tools required. These tools will be able to rely on a single core library for many tasks, and thus reduce the number of dependencies, reduce duplication of functionality, and increase consistency of their interfaces.
 
-Procedure
-#########
+### Procedure
 
 With the help of the community, the coordination committee will start by identifying a few of key areas where initial development/consolidation will be needed (such as FITS, WCS, coordinates, tables, photometry, spectra, etc.) and will encourage teams to be formed to build standalone packages implementing this functionality. These packages will be referred to as affiliated packages (meaning that they are intended for future integration in the core package).
 
@@ -26,8 +22,7 @@ The affiliated packages will be developed outside the core package in independen
 
 To ensure uniformity across affiliated packages, and to facilitate integration with the core package, developers who wish to submit their affiliated packages for inclusion in the core will need to follow the layout of a ‘template’ package that will be provided before development starts.
 
-Dependencies
-############
+### Dependencies
 
 Affiliated packages should be able to be imported with only the following dependencies:
 
@@ -45,12 +40,10 @@ This system means that packages will be integrated into the core package in an o
 
 Initially, no dependency on GUI toolkits will be allowed in the core package. If the community reaches agrees on a single toolkit that could be used, then this toolkit will be allowed (but will only be imported as needed).
 
-Keeping track of affiliated packages
-####################################
+### Keeping track of affiliated packages
 
 Affiliated packages will be listed in a central location (in addition to PyPI) that will allow an easy installation of all the affiliated packages, for example with a script that will seamlessly download and install all the affiliated packages. The core package will also include mechanisms to facilitate this installation process.
 
-Existing Packages
-#################
+### Existing Packages
 
 Developers who already have existing packages will be encouraged to continue supporting them for the benefit of users until the core library is considered stable, contains this functionality, and is released to the community. Thereafter, developers should encourage users to transition to using the functionality in the core package, and eventually phase out their own packages, unless they provide added value over the core package.
