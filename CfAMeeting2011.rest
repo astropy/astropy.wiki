@@ -23,7 +23,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 * Adrian Price-Whelan (Thursday and Friday)
 * Perry Greenfield
 * [[Matt Davis | https://github.com/jiffyclub ]]
-* Paul Barrett
+* Paul Barrett (remote)
 * Steve Crawford
 * [[Brian Refsdal | https://github.com/brefsdal]]
 * L.W.
