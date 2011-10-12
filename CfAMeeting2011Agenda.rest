@@ -1,5 +1,5 @@
-Draft Schedule for AstroPy Meeting 2011
----------------------------------------
+Agenda for AstroPy Meeting 2011
+-------------------------------
 
 Please send any suggestions/requests to thomas.robitaille@gmail.com!
 
