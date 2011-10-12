@@ -1,4 +1,4 @@
-# Vision for a common Astronomy Python package
+# Vision for AstroPy
 
 The coordination committee (Erik, Perry, Tom) proposed the following vision for how to coordinate efforts for a common Astronomy Python package. It was voted on using the poll located here. The poll closed on Friday 1st July at 9pm EST, with 79 "yes" votes, and 7 "no" votes. The "astropy" name was also approved 89-1.
 
