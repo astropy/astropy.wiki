@@ -41,7 +41,7 @@ Feel free to add or remove your name. You will need a GitHub account to make edi
 
 Schedule 
 ---------
-Here is the tentative schedule.  A detailed agenda is available [[here | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]]
+Here is the tentative schedule.  The detailed agenda is available [[here | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]].
 
 **Wednesday**
 
