@@ -32,7 +32,7 @@ The following people were present remotly:
 
 The meeting started at 11am. The first discussion centered on the development workflow documented on the astropy website, and people were generally happy with the current workflow (but see later for some changes).
 
-The discussion moved to whether the individual components of astropy should be installable separately. The reason this point was raised is that in some cases one might not want to have to install scipy which is currently listed as a core requirement for astropy. However, it was decided that it would be too complex to allow components of astropy to be installable separately, but it seemed the main reason this was a concern was because of the scipy dependency. Therefore, the suggestion was put forward that maybe astropy should be installable and importable without scipy and without matplotlib, which would mean that only certain components of astropy get imported (those depending only on numpy). This was agreed on to be better than astropy not working at all. The suggestion was put forward to have all calls to scipy and matplotlib be::
+The discussion moved to whether the individual components of astropy should be installable separately (raised by Francesco). The reason this point was raised is that in some cases one might not want to have to install scipy which is currently listed as a core requirement for astropy. However, it was decided that it would be too complex to allow components of astropy to be installable separately, but it seemed the main reason this was a concern was because of the scipy dependency. Therefore, the suggestion was put forward that maybe astropy should be installable and importable without scipy and without matplotlib, which would mean that only certain components of astropy get imported (those depending only on numpy). This was agreed on to be better than astropy not working at all. The suggestion was put forward to have all calls to scipy and matplotlib be::
 
     import astropy.scipy
     import astropy.matplotlib
@@ -40,6 +40,8 @@ The discussion moved to whether the individual components of astropy should be i
 and have astropy.scipy attempt to import scipy. If this doesn't work, then certain common functions from scipy could be included in astropy.scipy instead so that some code depending on only those scipy functions would still work. This suggestion was approved.
 
 It was emphasized that this does not mean that use of scipy should be discouraged, but scipy should only be used if the functionality is not available in numpy.
+
+The idea that *all* changes should be done through pull requests was discussed. Mike pointed out that in the case of matplotlib, pull request often languish for reviews and that they decided some timeout mechanism was needed to force pulls on those if no one bothers to review them (it ends up going to the users to see if it causes problems). Otherwise there tends to be a backlog of pull requests. No one objected to this.
 
 There were further discussions in the day that do impact on the workflow (see discussion on affiliated packages).
 
@@ -51,7 +53,7 @@ The contenders being considered were the Apache License and the BSD and MIT lice
 
 **Lunch discussion**
 
-A spontaneous discussion over lunch lead to the conclusion that arbitrary metadata should be kept in dictionary-like objects, but that some classes (e.g. Spectrum) could have hard-coded attributes that may map to existing meta-data. What was perceived as dangerous is having attributes be 'dynamic' names, for example accessing any meta-data object through attribute notation, because in that case the attributes would need to be valid python names. So things that are standard in an object (Spetrum.wave or Spectrum.flux) can have attribute notation, while arbitrary data could be available with item notation (Table['B-V']), and arbitrary meta-data would be in some kind of metadata object (s.metadata['OBSERVER']).
+A spontaneous discussion over lunch lead to the conclusion that arbitrary metadata should be kept in dictionary-like objects, but that some classes (e.g. Spectrum) could have hard-coded attributes that may map to existing meta-data. What was perceived as dangerous is having attributes be 'dynamic' names, for example accessing any meta-data object through attribute notation, because in that case the attributes would need to be valid python names. So things that are standard in an object (Spetrum.wave or Spectrum.flux) can have attribute notation, while arbitrary data could be available with item notation (Table['B-V']), and arbitrary meta-data would be in some kind of metadata object (e.g. s.metadata['OBSERVER']).
 
 **Affiliated packages/Areas of development**
 
@@ -61,9 +63,9 @@ For example, for constants, the decision of what units to use was discussed, and
 
 For tables, the idea of a base Table class containing a structure array and meta-data was seen to be a good idea, and a registration system for read/write functions was also approved.
 
-For WCS, it was emphasized that we may want to have non-FITS WCS in future, so the current WCS implementation in pywcs should only be a part of astropy.wcs
+For WCS, Perry pointed out we may want to have non-FITS WCS in future, so the current WCS implementation in pywcs should only be a part of astropy.wcs
 
-Finally, a detailed discussion on Spectra, Image, and similar classes was carried out. The issues was that having something like CCDImage was thought to be maybe too specific initially, and it was not clear how to deal with n-dimensional datasets that aren't technically images. The decision was to have a base data class (with no good ideas and many bad ideas for names, e.g. NDIimage, NDThingy, etc...) which would contain an arbitrary n-dimensional Numpy array, a generalized WCS object, and meta-data. Then we would have a Spectrum and Image class which would inherit from these and would both define useful subsets. For example, Spectrum would be one-dimensional datasets with wavelength/frequency/energy on the one axis, and Image would need at least two spatial dimensions. Of course, there are other types of data (radio cubes, event lists, integral field spectrographs), which can have sub-classes defined in future too.
+Finally, a detailed discussion on Spectra, Image, and similar classes took place. The issues was that having something like CCDImage was thought to be maybe too specific initially, and it was not clear how to deal with n-dimensional datasets that aren't technically images. The decision was to have a base data class (with no good ideas and many bad ideas for names, e.g. NDIimage, NDThingy, etc...) which would contain an arbitrary n-dimensional Numpy array, a generalized WCS object, meta-data, and units. Then we would have a Spectrum and Image class which would inherit from these and would both define useful subsets. For example, Spectrum would be one-dimensional datasets with wavelength/frequency/energy on the one axis, and Image would need at least two spatial dimensions. Of course, there are other types of data (radio cubes, event lists, integral field spectrographs), which can have sub-classes defined in future too.
 
 In addition to deciding on areas of development, we designated one or more participants who after the meeting will try and coordinate development with all other people who have registered interest for those areas on the `developer list <https://github.com/astropy/astropy/wiki/Developers>`_. These are not meant to be long-term coordinators, but the aim is that leaving the workshop, we have at least on person in charge of coordinating things afterwards, or nominating another coordinator if necessary, so that we know things will get moving.
 
@@ -94,6 +96,8 @@ We briefly discussed the possibility of hiring a student or students via the Goo
 **Long-term transition**
 
 We discussed how people plan to maintain existing packages while merging part of their packages into astropy, and it seemed that a lot of people agreed that having to maintain two repositories is bad and should be kept to a minimum. For PyFITS, development could initially continue in the existing svn repository in the near future, with changes pushed from time to time to astropy, but ultimately, pyfits would be discontinued, and one could still consider creating a compatibility pyfits package which simply imports from astropy.io.fits.
+
+The transition to astropy was also seen as a good opportunity to break APIs if necessary, and to remove deprecated code, with the possibility for teams to provide 'compatibility packages', e.g. for pyfits, which would be a very small package whose only purpose is to map the old pyfits API to astropy.io.fits so that old scripts still work without having to replace 'import pyfits' by 'import astropy.io.fits' and changing APIs (if any changes exist).
 
 **Milestones**
 
