@@ -56,6 +56,10 @@ The sections are not in any order (no indication of priority, and some of these 
 * Eric Barron
 * Paul Barrett (includes astrometry)
 
+## Time Scales
+
+* Eric Barron
+
 ## Basic Data reductions
 
 * Steve Crawford ([PySALT](http://pysalt.salt.ac.za/))
