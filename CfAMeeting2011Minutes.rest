@@ -17,6 +17,7 @@ The following people were present locally:
 * Perry Greenfield
 * Matt Davis
 * Brian Refsdal
+* Doug Burke
 * Steve Crawford
 * Erik Bray
 
