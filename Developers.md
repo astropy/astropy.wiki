@@ -196,6 +196,7 @@ Other visualization (e.g. data cubes)
 * Dave Grumm
 * Chris Beaumont (optimization, MCMC, Numerical Recipes)
 * Jonathan Ruel (robust statistics)
+* Matt Davis
 
 ## Cosmology
 * Erik Tollerud (basic/standard cosmology calculations: astropysics.constants)
