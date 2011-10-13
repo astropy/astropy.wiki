@@ -33,8 +33,9 @@ The meeting started at 11am. The first discussion centered on the development wo
 
 The discussion moved to whether the individual components of astropy should be installable separately. The reason this point was raised is that in some cases one might not want to have to install scipy which is currently listed as a core requirement for astropy. However, it was decided that it would be too complex to allow components of astropy to be installable separately, but it seemed the main reason this was a concern was because of the scipy dependency. Therefore, the suggestion was put forward that maybe astropy should be installable and importable without scipy and without matplotlib, which would mean that only certain components of astropy get imported (those depending only on numpy). This was agreed on to be better than astropy not working at all. The suggestion was put forward to have all calls to scipy and matplotlib be:
 
-    import astropy.scipy
-    import astropy.matplotlib
+import astropy.scipy
+
+import astropy.matplotlib
     
 and have astropy.scipy attempt to import scipy. If this doesn't work, then certain common functions from scipy could be included in astropy.scipy instead so that some code depending on only those scipy functions would still work. This suggestion was approved.
 
