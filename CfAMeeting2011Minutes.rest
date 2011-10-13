@@ -1,0 +1,110 @@
+Minutes for AstroPy Meeting 2011
+================================
+
+Wednesday 12th October
+----------------------
+
+The following people were present locally:
+
+* Tom Aldcroft
+* Thomas Robitaille
+* Wolfgang Kerzendorf
+* Michael Droettboom
+* Nadia Dencheva
+* Mathieu Servillat
+* Erik Tollerud
+* Francesco Pierfederici
+* Perry Greenfield
+* Matt Davis
+* Brian Refsdal
+* Steve Crawford
+* Erik Bray
+
+The following people were present remotly:
+
+* James Turner
+* Kathleen Labrie
+* Adam Ginsburg 
+* Eric Barron
+
+**Development workflow**
+
+The meeting started at 11am. The first discussion centered on the development workflow documented on the astropy website, and people were generally happy with the current workflow (but see later for some changes).
+
+The discussion moved to whether the individual components of astropy should be installable separately. The reason this point was raised is that in some cases one might not want to have to install scipy which is currently listed as a core requirement for astropy. However, it was decided that it would be too complex to allow components of astropy to be installable separately, but it seemed the main reason this was a concern was because of the scipy dependency. Therefore, the suggestion was put forward that maybe astropy should be installable and importable without scipy and without matplotlib, which would mean that only certain components of astropy get imported (those depending only on numpy). This was agreed on to be better than astropy not working at all. The suggestion was put forward to have all calls to scipy and matplotlib be:
+
+    import astropy.scipy
+    import astropy.matplotlib
+    
+and have astropy.scipy attempt to import scipy. If this doesn't work, then certain common functions from scipy could be included in astropy.scipy instead so that some code depending on only those scipy functions would still work. This suggestion was approved.
+
+It was emphasized that this does not mean that use of scipy should be discouraged, but scipy should only be used if the functionality is not available in numpy.
+
+There were further discussions in the day that do impact on the workflow (see discussion on affiliated packages).
+
+**Licenses**
+
+We discussed what license we should use for astropy, and we talked about the usual issues of e.g. GPL virality, and acknowledged that using a non-GPL license means that we can't use any GPL code. Nevertheless, we decided that since we don't want to impose the GPL virality ourselves to packages using astropy, we would use a less restrictive license. The motion to vote down the GPL license was voted unanimously by all present.
+
+The contenders being considered were the Apache License and the BSD and MIT licenses. No one in the room was immediately familiar enough with these to know for sure which was better, but the Apache license is more detailed and leaves less room for interpretation, so might be safer to go with. A StackOverflow discussion is available on the three licenses (`here <http://stackoverflow.com/questions/40100/apache-licence-vs-bsd-vs-mit>`_). A vote was deferred to Thursday.
+
+**Lunch discussion**
+
+A spontaneous discussion over lunch lead to the conclusion that arbitrary metadata should be kept in dictionary-like objects, but that some classes (e.g. Spectrum) could have hard-coded attributes that may map to existing meta-data. What was perceived as dangerous is having attributes be 'dynamic' names, for example accessing any meta-data object through attribute notation, because in that case the attributes would need to be valid python names. So things that are standard in an object (Spetrum.wave or Spectrum.flux) can have attribute notation, while arbitrary data could be available with item notation (Table['B-V']), and arbitrary meta-data would be in some kind of metadata object (s.metadata['OBSERVER']).
+
+**Affiliated packages/Areas of development**
+
+We discussed what initial components of astropy we should focus on. There were detailed discussions for each component.
+
+For example, for constants, the decision of what units to use was discussed, and it was decided that since it would not be easy to attach units to the variables (except via the docs which the user may or may not read) the unit system would be made explicit by using submodules for each system in astropy.constants (e.g. astropy.constants.cgs). One of these would be the base one, e.g. cgs, and the others would modify the base value (e.g. the S.I. msun would be set to 0.01 times the c.g.s value).
+
+For tables, the idea of a base Table class containing a structure array and meta-data was seen to be a good idea, and a registration system for read/write functions was also approved.
+
+For WCS, it was emphasized that we may want to have non-FITS WCS in future, so the current WCS implementation in pywcs should only be a part of astropy.wcs
+
+Finally, a detailed discussion on Spectra, Image, and similar classes was carried out. The issues was that having something like CCDImage was thought to be maybe too specific initially, and it was not clear how to deal with n-dimensional datasets that aren't technically images. The decision was to have a base data class (with no good ideas and many bad ideas for names, e.g. NDIimage, NDThingy, etc...) which would contain an arbitrary n-dimensional Numpy array, a generalized WCS object, and meta-data. Then we would have a Spectrum and Image class which would inherit from these and would both define useful subsets. For example, Spectrum would be one-dimensional datasets with wavelength/frequency/energy on the one axis, and Image would need at least two spatial dimensions. Of course, there are other types of data (radio cubes, event lists, integral field spectrographs), which can have sub-classes defined in future too.
+
+In addition to deciding on areas of development, we designated one or more participants who after the meeting will try and coordinate development with all other people who have registered interest for those areas on the `developer list <https://github.com/astropy/astropy/wiki/Developers>`_. These are not meant to be long-term coordinators, but the aim is that leaving the workshop, we have at least on person in charge of coordinating things afterwards, or nominating another coordinator if necessary, so that we know things will get moving.
+
+The final list or areas of temporary coordinators is the following:
+
+* astropy.constants (with cgs and si sub-modules) [Erik T., Tom R.]
+* astropy.units - unit conversion routines [Perry G.]
+* astropy.io.fits - FITS file I/O [Erik B.]
+* astropy.io.vo - VO tables and communication (both technically I/O) [Mike D.]
+* astropy.table - a base class for tables (and registry facility for
+  read/write functions) [Tom A. and Tom R.]
+* astropy.wcs - WCS transformations [Mike D. and Nadia D.]
+* astropy.coords - coordinate transformations (ultimately including Alt/Az
+  type conversions that depend on time) [Erik T.]
+* astropy.time - handling of astronomical times (e.g. julian dates, etc.) [Wolfgang K. and Erik T.]
+* astropy.? - arbitrary n-dimensional datasets with WCS (name tbd) [Steve C.]
+* astropy.image - image-specific routines [Tom R.]
+* astropy.spectrum - spectrum-specific routines [Wolfgang K., Erik T., Adam G.]
+
+**Mailing list**
+
+Following this discussion, it was decided that discussions relating to development should be carried out on astropy-dev (voted unanimously). A suggestion was made to use google groups instead of scipy.org (because of the better search capabilities) - 2/3 of participants voted for this, 1/3 did not care, and no one voted against, so that motion was also passed. The list has been created `here <http://groups.google.com/group/astropy-dev>`_.
+
+**Google Summer of Code**
+
+We briefly discussed the possibility of hiring a student or students via the Google Summer of code. The consensus was that this might be easier if the student is known in advance, and is familiar with astronomy. Either way, the person hiring the student would probably need to invest a bit of time helping the student, so this is more an issue of whether someone is prepared to spend that time.
+
+**Long-term transition**
+
+We discussed how people plan to maintain existing packages while merging part of their packages into astropy, and it seemed that a lot of people agreed that having to maintain two repositories is bad and should be kept to a minimum. For PyFITS, development could initially continue in the existing svn repository in the near future, with changes pushed from time to time to astropy, but ultimately, pyfits would be discontinued, and one could still consider creating a compatibility pyfits package which simply imports from astropy.io.fits.
+
+**Milestones**
+
+We discussed milestones and a potential timeline for the project, and the consensus was that no exact deadlines should be set, but that milestones in terms of what is achieved by each release might be useful. For example, it would be nice to be able to have a pre-release to the mailing list with at least pyfits and pywcs already integrated into astropy. Several people raised the point that we don't want to go *too* public too soon - we need to slowly increase the user base, and only go fully public once many of the initial areas of development have been included in the core and extensively tested.
+
+**Workflow (continued)**
+
+The discussion returned to an earlier point about the development workflow. It seems that the distinction between affiliated packages that are meant to be included and ones which are not necessarily was causing some confusion, so it was decided that the term 'affiliated package' should maybe be used more to indicate packages that are not immediately being merged into the core (but may be some day), and those would use the template package provided. These would be installable as a group using an installation script.
+
+Things that are going to shortly be merged into the core can just be added to a fork of the core package, and submitted via pull requests. This includes e.g. pyfits, pywcs, which are already established standalone packages, and which don't really need to be converted to a different package format before being considered to be merged. Therefore, one modification compared to before is that people working on code to be shortly included in astropy can work directly on a fork of astropy without creating a whole new affiliated package.
+
+**Documentation**
+
+We discussed briefly things to do with the organization of the documentation, and we agreed with the idea of providing a scipy-like reference (or API doc), which can easily be done with autosummary in sphinx. This could live in e.g. docs/reference or docs/api.
+
