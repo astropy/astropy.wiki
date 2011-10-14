@@ -21,11 +21,11 @@ The following people were present locally:
 * Steve Crawford
 * Erik Bray
 
-The following people were present remotly:
+The following people were present remotely:
 
 * James Turner
 * Kathleen Labrie
-* Adam Ginsburg 
+* Adam Ginsburg
 * Eric Barron
 
 **Development workflow**
@@ -36,7 +36,7 @@ The discussion moved to whether the individual components of astropy should be i
 
     import astropy.scipy
     import astropy.matplotlib
-    
+
 and have astropy.scipy attempt to import scipy. If this doesn't work, then certain common functions from scipy could be included in astropy.scipy instead so that some code depending on only those scipy functions would still work. This suggestion was approved.
 
 It was emphasized that this does not mean that use of scipy should be discouraged, but scipy should only be used if the functionality is not available in numpy.
@@ -113,3 +113,204 @@ Things that are going to shortly be merged into the core can just be added to a 
 
 We discussed briefly things to do with the organization of the documentation, and we agreed with the idea of providing a scipy-like reference (or API doc), which can easily be done with autosummary in sphinx. This could live in e.g. docs/reference or docs/api.
 
+Thursday 13th October
+---------------------
+
+The following people were present locally:
+
+* Erik Bray
+* Brian Refsdal
+* Doug Burke
+* Matt Davis
+* Perry Greenfield
+* Erik Tollerud
+* Nadia Dencheva
+* Adrian Price-Whelan
+* Mike Droettboom
+* Thomas Robitaille
+* Tom Aldcroft
+* Matthieu Servillat
+* Steve Crawford
+
+The following people were present remotely:
+
+* James Turner
+* Kathleen Labrie
+* Adam Ginsburg
+* Eric Barron
+
+**Testing framework**
+
+The discussion on the mailing list regarding testing frameworks (unittest vs.
+nose vs. py.test) was never resolved, and so we discussed this further to
+reach an agreement. While unittest is no longer a contender, we discussed the
+pros/cons of nose and py.test:
+
+* py.test has a compatibility plugin for nose, but only for basic
+  functionality, so we should probably not rely on that too much.
+
+* py.test can create it's own standalone testing script that doesn't require
+  py.test, and this was perceived as being very useful, as it would allow all
+  users to easily run tests without installing an extra dependency.
+
+* py.test installation is easy, much like nose (py.test used to be harder to
+  install)
+
+* nose compares numpy arrays nicely, though some people mentioned that we can
+  make py.test behave that way too.
+
+* the py.test documentation for writing plugins is very good, and clearer than
+  nose.
+
+* py.test gives more information than nose when tests fail.
+
+Ultimately, because it was felt there was a small advantage to py.test, we
+settled with py.test, (except if exploring it more later in the day or on
+Friday, we discovered some major issues).
+
+Mike then raised the question of whether we should install the tests into the
+source tree, or whether they should be kept separate in a tests/ directory
+outside the astropy/ tree. In the first case, it would then be possible to run
+astropy.test() which would be invaluable for installations of astropy where
+the source directory is not preserved. We agreed that installing the tests in
+the source tree is a good plan as it keeps tests close to the code they are
+testing.
+
+On a side note, the default should probably not be to run *all* tests, but
+have an option to pass to astropy.test() to specify which subset of tests to
+run.
+
+**Test data**
+
+The discussion shifted to how we should include data needed for tests, since GitHub has size limits on repositories (300Mb). The following scheme was proposed:
+
+* Small data files would be included alongside the tests
+
+* Larger data files would be stored on a server, and would be retrieved by the
+  tests.
+
+Several issues needed addressing with the second type of file, the biggest of
+which was the fact that test data depend on the specific revision of the
+astropy repository. Therefore, a scheme was proposed whereby tests would
+retrieve files from a server via hashes, which would ensure that the correct
+version of the file would be returned. These files could be retrieved using
+the following type of URL::
+
+    http://www.astropy.org/test-data/94935ac31d585f68041c08f87d1a19d4
+
+Later in the day, we realized that since it would be easier to map sub-domains
+to different machines/clusters than the GitHub web repository, one could use
+instead::
+
+    http://data.astropy.org/94935ac31d585f68041c08f87d1a19d4
+
+The exact infrastructure to support this was left open-ended. Several options
+were discussed, including:
+
+* A server at STScI
+* Amazon S3 (http://aws.amazon.com/s3/)
+* SDSC (http://www.sdsc.edu/services/StorageBackup.html)
+
+But this is not urgent, since while the URLs should be permanent, the
+infrastructure to support it can be changed at any time.
+
+During this discussion, Mike noted that in some specific case, large data
+files can be generated by the testing scripts (but this only covers some test
+cases).
+
+**Testing guidelines**
+
+It was agreed that it is unrealistic to expect 100% test coverage of public
+functions/methods with unit tests, and that even 100% coverage did not
+guarantee all functionality was being tested, so a strict coverage requirement
+does not really make sense, but that projects with no testing at all would
+clearly need to implement some tests before being considered for merging.
+
+The use of regression tests was mentioned, and it was agreed that when bugs
+are fixed in astropy, at least one regression test should be included to
+ensure that the bug is not re-introduced in future, and the URL of the ticket
+should be included in the regression test for the record.
+
+Some tests may compare results to results from external libraries/programs.
+
+**Core package layout**
+
+It was agreed that ``cextern/`` is for C code only, and that initially at
+least, no Fortran extensions will be allowed in astropy (since installation
+can be tricky).
+
+Mike suggested we remove plot_directive from our version of numpydoc and use
+the matplotlib one directly instead if needed.
+
+Kathleen asked whether we should include the Sphinx _build/html directory in
+the git repository, but the general consensus was that this should not be the
+case, because this build is already in the astropy/astropy.github.com
+repository so we should not duplicate storing the documentation build.
+
+The discussion then centered around the question of what version of the
+documentation should be provided for users. The final decision was that the
+default documentation should be the latest stable version, while both the
+latest developer version and stable release versions (including old ones)
+should be available, but not the default. How this is achieved, and whether we
+would use automated build scripts, was left to be decided at a later time.
+
+Information such as a reference list for functions/methods should be kept
+alongside the rest of the documentation, not in a separate api/ or reference/
+directory.
+
+Tom A. raised the issue that matplotlib functions are not really searchable
+from Google - the first few results often just link to the front page of the
+website.
+
+Mike asked whether we might want to consider a more modular layout for
+astropy, so that individual components can easily extracted from the rest of
+the package. However, it seemed the general opinion was to just go with the
+current style of layout, but that by putting the tests inside each sub-module,
+we could help make things more modular. In the specific case of pywcs, it was
+agreed that since only certain source files from the wcslib library are
+included with pywcs, this could be included in ``astropy/wcs`` rather than
+``cextern``.
+
+Erik B. raised the point that astropy should be importable without building
+(useful if e.g. setup.py needs to use helper functions from the astropy tree).
+After a little discussion, this was agreed on.
+
+Mike raised the issue that wrapping C code with Cython is a pain, but works
+fine with ctypes. Since ctypes is in the python standard library, this doesn't
+require any additional packages. While the use of Cython should be encouraged
+for people who want to speed up Python code, we should allow the use of ctypes
+from experienced developers.
+
+We discussed whether generated Cython code should be included in the git
+repository, and the decision was that it should not be included in the master
+branch, but could potentially be included in 'release' branches. It was
+decided to add ``*.c`` to the .gitignore file so that generated C code is not
+accidentally committed.
+
+Regarding testing, we agreed that ``astropy/modulename/tests/`` or
+``astropy/modulename/test.py`` can contain specific unit and regression tests
+for ``modulename``, and that ``astropy/tests/`` would contain interoperability
+tests using multiple modules.
+
+Regarding coding styles, it was agreed that one could relax slightly the line
+length requirement in PEP8 in some cases where breaking the line would make
+the code less readable.
+
+**License**
+
+The discussion from Wednesday regarding discussions was continued, with two
+main options emerging - either the same license as scipy (modified BSD), or
+the Apache license, where basically adds clauses relating to patenting (which
+a number of participants felt was more appropriate for large companies such as
+Google). A number of people felt that since the scipy community, and enthought
+(a software company), seem to be happy with a modified BSD license for scipy,
+the modified BSD license would be fine.
+
+A vote was carried out, with all but one in favor of modified BSD, and one in
+favor of the Apache license, so the modified BSD license was adopted.
+
+**Afternoon splinter sessions**
+
+In the afternoon, participants split up into multiple groups to discuss
+various topics, and start implementing decisions from the morning. The minutes
+will follow.
