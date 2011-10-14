@@ -27,7 +27,6 @@ The following people were present remotely:
 * Kathleen Labrie
 * Adam Ginsburg
 * Eric Barron
-* Paul Barrett
 
 **Development workflow**
 
@@ -258,6 +257,7 @@ The following people were present remotely:
 * Kathleen Labrie
 * Adam Ginsburg
 * Eric Barron
+* Paul Barrett
 
 **Testing framework**
 
