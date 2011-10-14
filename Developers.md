@@ -55,6 +55,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Vicki Laidler
 * Eric Barron
 * Paul Barrett (includes astrometry)
+* Adrian Price-Whelan
 
 ## Time Scales
 
@@ -119,6 +120,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Neil Crighton (QSO spectra and IGM-related)
 * Dave Grumm
 * Jonathan Ruel
+* Adrian Price-Whelan
 
 ## Image Plotting
 
@@ -164,6 +166,7 @@ Other visualization (e.g. data cubes)
 * Cesar Husillos Rodriguez
 * Megan Sosey
 * Jonathan Ruel
+* Adrian Price-Whelan (Databases)
 
 ## Wrappers (to existing astronomy software)
 
