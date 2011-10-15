@@ -127,3 +127,8 @@ The official [[CfA directions | http://www.cfa.harvard.edu/events/directions.htm
 
 The entrance for getting into the building is seen as the maroon awning in 
 [[this photo | https://picasaweb.google.com/113102151109844964699/AstroPy#5661581025450783634]] taken from the corner of Manassis Ave and Concord Ave looking southwest.  From there enter the building and get into the elevator that is on the right side on the hall.  Go to floor 3, exit, and turn right, where you will see [[two doors | https://picasaweb.google.com/113102151109844964699/AstroPy#5661579894955960178]].  The one on the right is a copy room and the one on the left leads to the conference room after a short hallway.
+
+Minutes
+-------
+
+The meeting minutes are available [[here | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
