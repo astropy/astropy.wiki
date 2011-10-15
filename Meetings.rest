@@ -1,1 +1,1 @@
-* [[CfA Meeting - October 2011 | CfAMeeting2011]]
+* [[CfA Meeting - October 2011 | CfAMeeting2011]] - [[Agenda | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]] - [[Minutes | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
