@@ -434,5 +434,75 @@ favor of the Apache license, so the modified BSD license was adopted.
 **Afternoon splinter sessions**
 
 In the afternoon, participants split up into multiple groups to discuss
-various topics, and start implementing decisions from the morning. The minutes
-will follow.
+various topics, and start implementing decisions from the morning. The
+following sections include results/decisions from each group.
+
+**Data/Spectral class**
+
+One group of participants (Wolfgang K., Erik T., Steve C., Perry G., Nadia D.,
+and others) focused on the low-level API for generalized data objects, as well
+as for spectra and images. The NDThingy class was renamed to NDData following
+a vote (!). A Spectral class would inherit from NDData, to represent any data
+with a dispersion dimension, then Spectrum1D and Spectrum2D, which are common
+types of spectra, would inherit from Spectral.
+
+The attributes for NDData would be:
+
+* ``.data`` - a numpy ND-array
+* ``.wcs`` - callable object
+* ``.meta`` - dict-like (subclass of mapping)
+* ``.units`` - of the values in the matrix, e.g. counts, axis description in
+  WCS
+* ``.error`` - agnostic for now -> maybe error module.
+* ``.mask`` - agnostic for now, linked slightly to masked array
+
+Spectral would be a subclass of NDData with one and only one spectral
+dimension.
+
+The additional attributes for Spectrum1D  would be:
+
+* ``.disp`` (instead of .wave?)
+* ``.flux``
+* ``.error``
+* ``.disp_unit`` - alias for wcs.unit?
+* ``.flux_unit`` - alias for units (TBD)
+
+**Testing guidelines**
+
+Tom R. and Matt D. worked on writing the testing guidelines, which give
+examples for py.test, and some preliminary ideas on how to access remote data
+were included. The guidelines will appear on the http://www.astropy.org
+website in the coming week once these details are ironed out.
+
+**OrderedDict**
+
+Tom A. has worked on back-porting the built-in ordered dictionary class from
+Python 2.7 to Python 2.6 (the minimum Python version we require) and gave an
+update on this, including backporting the tests for this.
+
+**Next Meeting**
+
+A brief discussion was carried out regarding the location/timing of the next
+meeting. Everyone agreed a meeting in the spring will be good, although no
+decision was reached regarding location. Tom R. pointed out that at the time
+of the CfA vs STScI poll, we mentioned that the winner of the poll would hold
+a meeting in the fall (which was this meeting) and the other could hold a
+meeting in the spring, so it might make sense to have a spring meeting at
+STScI, and consider other locations (e.g. on the West Coast) for a subsequent
+meeting. No decision was reached.
+
+**Logo/Website competition**
+
+A logo/website design competition will be announced on the mailing list, with
+a prize TBD.
+
+Friday 14th October
+-------------------
+
+Significant progress was made on coding and API design on Friday. Progress can
+be tracked through the pull request page at
+https://github.com/astropy/astropy/pulls (click on 'Closed' to see all the
+pull requests that have already been merged in).
+
+
+
