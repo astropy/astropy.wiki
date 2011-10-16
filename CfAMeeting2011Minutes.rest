@@ -252,7 +252,7 @@ The following people were present locally:
 * Mike Droettboom
 * Thomas Robitaille
 * Tom Aldcroft
-* Matthieu Servillat
+* Mathieu Servillat
 * Steve Crawford
 
 The following people were present remotely:
