@@ -171,7 +171,6 @@ Other visualization (e.g. data cubes)
 ## Wrappers (to existing astronomy software)
 
 * Thomas Robitaille
-* James Turner (on an as-needed basis)
 * Eli Bressert
 * Johann Cohen-Tanugi (on an as-needed basis)
 * Prasanth Nair
