@@ -15,6 +15,8 @@ There are multiple suggestions for this that offer different advantages. Most of
   * very high precision - not a numpy object maybe computationally more expensive.
 
 There could be a compromise:
+
 Inside the AstroTime class store time with very high precision and larger memory footprint (int64+float64, python long, float128, ...). But generally advocate the use of storing time as MJD in a float64. The MJD-float64 variant can be easily used in arrays, can be written to databases very easily and should be more than accurate enough for most use cases. For conversion to other systems the AstroTime class can be used. 
 
-## Existing implementations of time 
+#First draft example framework
+``
