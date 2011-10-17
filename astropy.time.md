@@ -1,4 +1,4 @@
-### Astropy.time discussion
+# Astropy.time discussion
 
 
 ##Storage of time in a common date format:
