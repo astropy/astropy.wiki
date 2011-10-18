@@ -159,7 +159,7 @@ The final list or areas of temporary coordinators is the following:
   type conversions that depend on time) [Erik T.]
 * astropy.time - handling of astronomical times (e.g. julian dates, etc.)
   [Wolfgang K. and Erik T.]
-* astropy.? - arbitrary n-dimensional datasets with WCS (name tbd) [Steve C.]
+* astropy.nddata - arbitrary n-dimensional datasets with WCS [Steve C.]
 * astropy.image - image-specific routines [Thomas R.]
 * astropy.spectrum - spectrum-specific routines [Wolfgang K., Erik T., Adam
   G.]
