@@ -86,6 +86,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Jaime Perea (photometry calibration, image processing)
 * Vicki Laidler (pysynphot)
 * Megan Sosey
+* Kyle Barbary
 
 ## Timing, Time series analysis
 
