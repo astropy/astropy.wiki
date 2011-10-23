@@ -539,8 +539,20 @@ Miscellaneous (Non-Astronomy) Procedures
 * POLREC Convert from polar to rectangular coordinates (in /jhuapl)
 * QGET_STRING() Read a string (eg. password) from the keyboard without echoing it
 * RDFLOAT Quickly read an ASCII file with columns of data into IDL vectors
+
+  * `numpy.loadtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.loadtxt.html>`_
+  * `numpy.genfromtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.genfromtxt.html>`_ - can handle missing data
+
 * READCOL Read a file of free-format ASCII data into IDL vectors
+
+  * `numpy.loadtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.loadtxt.html>`_
+  * `numpy.genfromtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.genfromtxt.html>`_ - can handle missing data
+
 * READFMT Quickly read a file of fixed-format ASCII data into IDL vectors
+
+  * `numpy.loadtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.loadtxt.html>`_
+  * `numpy.genfromtxt <http://docs.scipy.org/doc/numpy/reference/generated/numpy.genfromtxt.html>`_ - can handle missing data
+
 * READ_KEY() Like GET_KBRD but returns a code for escape sequences.
 * RECPOL Convert from rectangular to polar coordinates (in /jhuapl)
 * REMCHAR Remove all appearances of a character from a string.
