@@ -1,6 +1,8 @@
 Python guide for IDL astrolib switchers
 =======================================
 
+This page documents methods for replacing `IDL astrolib <http://idlastro.gsfc.nasa.gov/contents.html>`_ functionality using NumPy, SciPy, and Astropy.  See also the `Python Equivalents for IDL Commands <http://www.astrobetter.com/wiki/tiki-index.php?page=Python+Switchers+Guide>`_ available on `astrobetter.com <http://astrobetter.com>`_.
+
 Astronomical Utilities
 ----------------------
 
