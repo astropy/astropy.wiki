@@ -364,7 +364,13 @@ Math and Statistics
 * GAUSSIAN() Evaluate a 1-d Gaussian and optionally its derivative
 * HERMITE() Interpolate a tabulated function using a Hermite spline
 * KSONE Compute the one-sided Kolmogorov-Smirnov statistic
+
+  * `scipy.stats.kstest <http://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kstest.html>`_
+
 * KSTWO Compute the two-sided Kolmogorov-Smirnov statistic
+
+  * `scipy.stats.kstest <http://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kstest.html>`_
+
 * KUIPERONE Compute the one-sided Kuiper statistic
 * KUIPERTWO Compute the two-sided Kuiper statistic
 * LINMIX_ERR Bayesian approach to linear regression with errors in both X and Y.
