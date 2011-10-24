@@ -389,13 +389,13 @@ Math and Statistics
 * POLY_SMOOTH() Apply a least-squares (Savitzky-Golay) polynomial smoothing filter
 * PROB_KS Return the significance of a Kolmogorov-Smirnov statistic
 * PROB_KUIPER Return the significance of a Kuiper statistic
-* QSIMP Integrate using Simpson's rule to specified accuracy
+* QSIMP Integrate using Simpson's rule to specified accuracy::
 
     >>> from scipy.integrate import simps
     >>> simps([3,2,3], x=[1,2,3])
     4.6666666666666661
 
-* QTRAP Integrate using trapezoidal rule to specified accuracy.
+* QTRAP Integrate using trapezoidal rule to specified accuracy::
 
     >>> from scipy.integrate import trapz
     >>> trapz([3,2,3], x=[1,2,3])
@@ -529,7 +529,7 @@ Miscellaneous (Non-Astronomy) Procedures
 * BSORT() Like the IDL SORT function but subscript order is maintained when value are equal -- like a bubble sort.
 * CHECKSUM32 Compute the 32bit checksum of an array (ones-complement arithmetic)
 * CIRRANGE Force an angle to be in the range 0 to 360 (or 0 to 2*!PI).
-* CONCAT_DIR concatenate directory and file name for current OS
+* CONCAT_DIR concatenate directory and file name for current OS::
 
     >>> import os
     >>> os.path.join('/tmp', '1rj51Iq3')
@@ -586,35 +586,35 @@ Miscellaneous (Non-Astronomy) Procedures
 
 * READ_KEY() Like GET_KBRD but returns a code for escape sequences.
 * RECPOL Convert from rectangular to polar coordinates (in /jhuapl)
-* REMCHAR Remove all appearances of a character from a string.
+* REMCHAR Remove all appearances of a character from a string::
 
-        >>> a = 'hello world'
-        >>> a.replace('l', '')
-        'heo word'
+    >>> a = 'hello world'
+    >>> a.replace('l', '')
+    'heo word'
 
 * REM_DUP() Remove duplicate values from a vector.
 
-    * For Python lists:
+  * For Python lists::
         
-        >>> a = [1,2,3,4,3,2,2,3]
-        >>> list(set(a))
-        [1, 2, 3, 4]
+      >>> a = [1,2,3,4,3,2,2,3]
+      >>> list(set(a))
+      [1, 2, 3, 4]
 
-    * For Numpy arrays:
+  * For Numpy arrays::
 
-        >>> import numpy as np
-        >>> a = np.array([1,2,3,4,3,2,2,3])
-        >>> np.unique(a)
-        array([1, 2, 3, 4])
+      >>> import numpy as np
+      >>> a = np.array([1,2,3,4,3,2,2,3])
+      >>> np.unique(a)
+      array([1, 2, 3, 4])
 
 * REMOVE Contract a vector or up to 8 vectors by removing specified elements
-* REPCHR() Replace all occurrences of one character by another (in /jhuapl)
+* REPCHR() Replace all occurrences of one character by another (in /jhuapl)::
 
     >>> a = 'hello world'
     >>> a.replace('o', 'a')
     'hella warld'
 
-* REPSTR() Replace all occurrences of one substring in a string by another.
+* REPSTR() Replace all occurrences of one substring in a string by another::
 
     >>> a = 'hello world'
     >>> a.replace('hello', 'goodbye')
@@ -623,13 +623,13 @@ Miscellaneous (Non-Astronomy) Procedures
 * SELECT_W Allow user to interactively select from a list of strings
 * SPEC_DIR() Complete specification of a file name using default disk & directory
 * STORE_ARRAY Insert one array into another, adjusting dimensions if necessary
-* STRCOMPRESS2() Remove blanks around specified characters in a string
+* STRCOMPRESS2() Remove blanks around specified characters in a string::
 
     >>> a = '   hello world  '
     >>> a.strip()
     'hello world'
 
-* STRN() Convert a number to a string and remove padded blanks.
+* STRN() Convert a number to a string and remove padded blanks::
 
     >>> str(1.6652)
     '1.6652'
@@ -642,12 +642,12 @@ Miscellaneous (Non-Astronomy) Procedures
 * VECT() Display a set of numbers to a string with delimiters
 * WHERENAN() Find points equal to big-endian IEEE NaN (not a number) values
 
-  * `numpy.isnan <http://docs.scipy.org/doc/numpy/reference/generated/numpy.isnan.html>`_
+  * `numpy.isnan <http://docs.scipy.org/doc/numpy/reference/generated/numpy.isnan.html>`_::
 
-        >>> import numpy as np
-        >>> a = np.array([1,2,np.nan,np.nan,6])
-        >>> np.isnan(a)
-        array([False, False,  True,  True, False], dtype=bool)
+      >>> import numpy as np
+      >>> a = np.array([1,2,np.nan,np.nan,6])
+      >>> np.isnan(a)
+      array([False, False,  True,  True, False], dtype=bool)
 
 * XDISPSTR Widget display of a string array with a simple search facility
 * ZPARCHECK Check the type and size of a parameter
