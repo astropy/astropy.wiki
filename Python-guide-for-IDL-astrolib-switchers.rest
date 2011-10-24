@@ -341,17 +341,21 @@ Image Manipulation
 Math and Statistics
 -------------------
  
-* AVG() Return the average value of an array or 1 dimension of an array:
+* AVG() Return the average value of an array or 1 dimension of an array
 
-
-    >>> import numpy as np
-    >>> np.mean([1,2,3,4])  # works on Python lists
-    2.5
-    >>> a = np.array([1,2,3,4])  # and on Numpy arrays
-    >>> np.mean(a)
-    2.5
+  * `numpy.mean <http://docs.scipy.org/doc/numpy/reference/generated/numpy.mean.html>`_::
+      
+      >>> import numpy as np
+      >>> np.mean([1,2,3,4])  # works on Python lists
+      2.5
+      >>> a = np.array([1,2,3,4])  # and on Numpy arrays
+      >>> np.mean(a)
+      2.5
 
 * ASINH() Return the inverse hyperbolic sine of its argument.
+
+  * `numpy.arcsinh <http://docs.scipy.org/doc/numpy/reference/generated/numpy.arcsinh.html>`_
+
 * CIC Cloud In Cell interpolation of irregularly gridded data
 * CSPLINE() Interpolate using the Numerical Recipes natural cubic spline
 * FACTOR Find the prime factors of a given number (in /jhuapl)
@@ -365,6 +369,9 @@ Math and Statistics
 * KUIPERTWO Compute the two-sided Kuiper statistic
 * LINMIX_ERR Bayesian approach to linear regression with errors in both X and Y.
 * LINTERP Linearly interpolate X,Y vectors onto a new X grid
+
+ * `numpy.interp <http://docs.scipy.org/doc/numpy/reference/generated/numpy.interp.html>`_
+
 * MEANCLIP Compute an iteratively sigma-clipped mean on a data set
 * MINF_BRACKET Find 3 points which bracket the minimum of a function
 * MINF_PARABOLIC Minimize a function using Brent's method with parabolic interpolation
