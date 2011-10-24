@@ -390,11 +390,30 @@ Math and Statistics
 * PROB_KS Return the significance of a Kolmogorov-Smirnov statistic
 * PROB_KUIPER Return the significance of a Kuiper statistic
 * QSIMP Integrate using Simpson's rule to specified accuracy
+
+    >>> from scipy.integrate import simps
+    >>> simps([3,2,3], x=[1,2,3])
+    4.6666666666666661
+
 * QTRAP Integrate using trapezoidal rule to specified accuracy.
+
+    >>> from scipy.integrate import trapz
+    >>> trapz([3,2,3], x=[1,2,3])
+    5.0
+
 * QUADTERP Quadratic interpolation of X,Y vectors onto a new X grid
 * RANDOMCHI Generate random numbers from a chi-square density
+ 
+  * `numpy.random.chisquare <http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.chisquare.html>`_
+
 * RANDOMDIR Generate random vectors from a Dirichlet density.
+
+  * `numpy.random.dirichlet <http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.mtrand.dirichlet.html>`_
+
 * RANDOMGAM Generate random numbers from a gamma distribution.
+
+  * `numpy.random.gamma <http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.gamma.html>`_
+
 * RANDOMP Create a vector of random numbers distributed as a power-law
 * RANDOMWISH Draw random matrices from a Wishart distribution
 * SIXLIN Compute linear regression by 6 different methods.
