@@ -402,6 +402,9 @@ Math and Statistics
     5.0
 
 * QUADTERP Quadratic interpolation of X,Y vectors onto a new X grid
+
+  * `scipy.interpolate.interp1d <http://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.interp1d.html>`_
+
 * RANDOMCHI Generate random numbers from a chi-square density
  
   * `numpy.random.chisquare <http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.chisquare.html>`_
