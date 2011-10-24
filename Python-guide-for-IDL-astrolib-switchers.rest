@@ -511,6 +511,11 @@ Miscellaneous (Non-Astronomy) Procedures
 * CHECKSUM32 Compute the 32bit checksum of an array (ones-complement arithmetic)
 * CIRRANGE Force an angle to be in the range 0 to 360 (or 0 to 2*!PI).
 * CONCAT_DIR concatenate directory and file name for current OS
+
+    >>> import os
+    >>> os.path.join('/tmp', '1rj51Iq3')
+    '/tmp/1rj51Iq3'
+
 * DELVARX Delete an IDL variable; like DELVAR but works at any calling level
 * DETABIFY() Replace tabs in a character string by equivalent number of spaces
 * EXPAND_TILDE() Expand tilde in UNIX directory names
@@ -600,7 +605,16 @@ Miscellaneous (Non-Astronomy) Procedures
 * SPEC_DIR() Complete specification of a file name using default disk & directory
 * STORE_ARRAY Insert one array into another, adjusting dimensions if necessary
 * STRCOMPRESS2() Remove blanks around specified characters in a string
+
+    >>> a = '   hello world  '
+    >>> a.strip()
+    'hello world'
+
 * STRN() Convert a number to a string and remove padded blanks.
+
+    >>> str(1.6652)
+    '1.6652'
+
 * STRNUMBER() Determine whether a string is a valid numeric value.
 * TEXTOPEN Open a file for text output as specified by TEXTOUT keyword
 * TEXTCLOSE Close a file that had been opened by TEXTOPEN.
@@ -608,5 +622,13 @@ Miscellaneous (Non-Astronomy) Procedures
 * VALID_NUM() Determine if a string is a valid number (cf. STRNUMBER)
 * VECT() Display a set of numbers to a string with delimiters
 * WHERENAN() Find points equal to big-endian IEEE NaN (not a number) values
+
+  * `numpy.isnan <http://docs.scipy.org/doc/numpy/reference/generated/numpy.isnan.html>`_
+
+        >>> import numpy as np
+        >>> a = np.array([1,2,np.nan,np.nan,6])
+        >>> np.isnan(a)
+        array([False, False,  True,  True, False], dtype=bool)
+
 * XDISPSTR Widget display of a string array with a simple search facility
 * ZPARCHECK Check the type and size of a parameter
