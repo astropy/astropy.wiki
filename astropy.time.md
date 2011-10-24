@@ -7,12 +7,14 @@ There are multiple suggestions for this that offer different advantages. Most of
 
 * Storing time with int64 as days since Julian day and fraction of the day in float64
   * high precision, large range - more memory footprint
+  * A variant of this is DJ Bernstein's TAI format (http://cr.yp.to/libtai.html) using two int64s. The fixed-point format makes inadvertently losing precision through "carrying over" the int into the float impossible.
 * Storing time with float64 as seconds since 1998.0
   * easy to use, low memory footprint - not as accurate and lower range
 * Storing time with float128 as seconds?
   * high precision - float128 maybe not available on all platforms?
 * Storing time as a python long in nanoseconds relative to some date (julian day). 
   * very high precision - not a numpy object maybe computationally more expensive.
+
 
 There could be a compromise:
 
