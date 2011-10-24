@@ -563,10 +563,39 @@ Miscellaneous (Non-Astronomy) Procedures
 * READ_KEY() Like GET_KBRD but returns a code for escape sequences.
 * RECPOL Convert from rectangular to polar coordinates (in /jhuapl)
 * REMCHAR Remove all appearances of a character from a string.
+
+        >>> a = 'hello world'
+        >>> a.replace('l', '')
+        'heo word'
+
 * REM_DUP() Remove duplicate values from a vector.
+
+    * For Python lists:
+        
+        >>> a = [1,2,3,4,3,2,2,3]
+        >>> list(set(a))
+        [1, 2, 3, 4]
+
+    * For Numpy arrays:
+
+        >>> import numpy as np
+        >>> a = np.array([1,2,3,4,3,2,2,3])
+        >>> np.unique(a)
+        array([1, 2, 3, 4])
+
 * REMOVE Contract a vector or up to 8 vectors by removing specified elements
 * REPCHR() Replace all occurrences of one character by another (in /jhuapl)
+
+    >>> a = 'hello world'
+    >>> a.replace('o', 'a')
+    'hella warld'
+
 * REPSTR() Replace all occurrences of one substring in a string by another.
+
+    >>> a = 'hello world'
+    >>> a.replace('hello', 'goodbye')
+    'goodbye world'
+
 * SELECT_W Allow user to interactively select from a list of strings
 * SPEC_DIR() Complete specification of a file name using default disk & directory
 * STORE_ARRAY Insert one array into another, adjusting dimensions if necessary
