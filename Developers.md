@@ -265,3 +265,6 @@ Other visualization (e.g. data cubes)
 * Matt Davis
 * Chris Beaumont
 * Erik Tollerud
+
+## pyidlastro
+* Tom Aldcroft
