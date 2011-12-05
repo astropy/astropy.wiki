@@ -1,4 +1,3 @@
-
 Item access definition by example
 =================================
 
@@ -38,7 +37,7 @@ do ``Table(tc[2:5])`` to make a new table with columns 2:5, and the
 ``Table`` object now supports selecting multiple columns to create
 a new table.
 
-If there is no real table coupling then calling the class ``ColumnList`` make more sense, except that is implemented as an ``OrderedDict`` and so implying it behaves like a list would be confusing.  I'm not tied to using OrderedDict, this was inherited from ATPy.  In my head the columns in a table are really a list-like entity which you should be able to access by matching an item to the column name (or names in the case of VO).  I always want to do ``for col in self.columns`` and have ``col`` be a Column, not the name of a Column.  So maybe move to a plain list as the basis for ColumnList?
+If there is no real table coupling then calling the class ``ColumnList`` makes more sense, except that is implemented as an ``OrderedDict`` and so implying it behaves like a list would be confusing.  I'm not tied to using OrderedDict, this was inherited from ATPy.  In my head the columns in a table are really a list-like entity which you should be able to access by matching an item to the column name (or names in the case of VO).  I always want to do ``for col in table.columns`` and have ``col`` be a Column, not the name of a Column.  So maybe move to a plain list as the basis for ColumnList?
 
 **Access table column by name** : returns one ``Column``
 ::
