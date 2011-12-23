@@ -1,0 +1,37 @@
+**The competition described below is not yet open - please wait until the guidelines are finalized before proceeding to create a design!**
+
+About
+-----
+
+We are holding a design competition for the http://www.astropy.org homepage and an Astropy logo. The deadline for the competition will be March 31st 2012, and the prize will be TBD. We reserve the right to extend the deadline further if none of the submissions are adequate. The winning design will be designated by the coordinating committee (Erik, Tom, and Perry), who will not be allowed to submit any design. Teams are allowed, but team members will need to split the prize. The requirements for the design are listed below.
+
+Homepage
+--------
+
+The homepage should contain:
+
+* a brief description of the Astropy project (placeholder text is acceptable)
+* a news/announcements section (initially blank or with placeholder text) that we can update easily
+* a link to the development documentation
+* a link to the latest stable documentation (can be broken for now)
+* a link to the downloads on github (https://github.com/astropy/astropy/downloads)
+* a link to github development page (https://github.com/astropy/astropy)
+* a link to github developemnt wiki (https://github.com/astropy/astropy/wiki)
+* a link to mailing list (http://groups.google.com/group/astropy-dev)
+* instructions for reporting bugs (with link to https://github.com/astropy/astropy/issues)
+* a link to information about affiliated packages (temporarily pointing to https://github.com/astropy/astropy/wiki/Affiliated-packages)
+
+In addition, the HTML code should have a straightforward way to add additional sections in the future if we want to.
+
+Logo
+----
+
+The logo should:
+
+* be provided as a high-resolution PNG file. If the main version is wide (for example if it includes text) a second version should be provided that is close to square - this would be used as the icon for the GitHub organization and the Sphinx documentation.
+* have a version that can be scaled down reasonably to a .ico file (32x32 or 48x48) for use as a favicon.
+
+Sphinx Documentation
+--------------------
+
+If desired, a custom sphinx style can be created if the default style at astropy.readthedocs.org does not go well with the homepage and logos (but this is optional).
