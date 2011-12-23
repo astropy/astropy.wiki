@@ -15,7 +15,7 @@ The homepage should contain:
 
 * a brief description of the Astropy project (placeholder text is acceptable)
 * a news/announcements section (initially blank or with placeholder text) that we can update easily
-* a link to the development documentation
+* a link to the development documentation (http://astropy.readthedocs.org/en/latest/index.html)
 * a link to the latest stable documentation (can be broken for now)
 * a link to the downloads on github (https://github.com/astropy/astropy/downloads)
 * a link to github development page (https://github.com/astropy/astropy)
