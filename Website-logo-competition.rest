@@ -37,4 +37,4 @@ The logo should:
 Sphinx Documentation
 --------------------
 
-If desired, a custom sphinx style can be created if the default style at http://astropy.readthedocs.org does not go well with the homepage and logos (but this is optional).
+If desired, a custom sphinx style can be created if the default style at http://astropy.readthedocs.org does not go well with the homepage and the new logo (but this is optional).
