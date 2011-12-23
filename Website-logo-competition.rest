@@ -24,7 +24,7 @@ The homepage should contain:
 * instructions for reporting bugs (with link to https://github.com/astropy/astropy/issues)
 * a link to information about affiliated packages (temporarily pointing to https://github.com/astropy/astropy/wiki/Affiliated-packages)
 
-In addition, the HTML code should have a straightforward way to add additional sections in the future if we want to.
+In addition, the HTML code should have a straightforward way to add additional sections in the future if we want to. More generally, the HTML code should be clean and easy to edit by hand.
 
 Logo
 ----
