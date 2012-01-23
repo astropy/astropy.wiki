@@ -4,6 +4,6 @@ If you are developing an affiliated package, please list it in the following tab
   Package name       Maintainer name                         URL
 ================ ======================= ======================================================
     specutils                             https://github.com/astropy/specutils
-   pyidlastro          T. Aldcroft        https://github.com/astropy/pyidlastro
-    photutils          R. Breton          https://github.com/astropy/photutils
+   pyidlastro          Tom Aldcroft       https://github.com/astropy/pyidlastro
+    photutils          Rene Breton        https://github.com/astropy/photutils
 ================ ======================= ======================================================
