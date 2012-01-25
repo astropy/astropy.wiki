@@ -6,7 +6,9 @@ Website/logo competition
 About
 -----
 
-We are holding a design competition for the http://www.astropy.org homepage and an Astropy logo. The deadline for the competition will be March 31st 2012, and the prize for the winner will be a $50 (or equivalent) Amazon Voucher. We reserve the right to extend the deadline further if none of the submissions are adequate. The winning design will be designated by the coordinating committee (Erik, Tom, and Perry), who will not be allowed to submit any design. Teams are allowed, but team members will need to split the prize. The requirements for the design are listed below.
+We are holding a design competition for the http://www.astropy.org homepage and an Astropy logo. The deadline for the competition will be March 31st 2012, and the prize for the winner will be a $50 (or equivalent) Amazon Voucher. We reserve the right to extend the deadline further if none of the submissions are adequate. The winning design will be designated by the coordinating committee (Erik, Tom, and Perry), who will not be allowed to submit any design. Teams are allowed, but team members will need to split the prize. We also reserve the right to split the prize between multiple entries if we decide to use different elements from different entries (e.g. the logo from one and the website from the other).
+
+The requirements for the design are listed below.
 
 Submission Overview
 -------------------
