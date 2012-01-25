@@ -10,7 +10,7 @@ We are holding a design competition for the http://www.astropy.org homepage and 
 
 Submission Overview
 -------------------
-The main components of competition submissions should include a homepage, a logo, and (optionally) a sphinx documentation theme.  The winning homepage will be used for http://www.astropy.org.  If a sphinx theme is provided, the astropy project documentation will be set to that theme, otherwise, the readthedocs theme will be used.  The logo will be used both in the documentation and in the github project.
+The main components of competition submissions should include a homepage, a logo, and (optionally) a sphinx documentation theme.  The winning homepage will be used for http://www.astropy.org.  If a sphinx theme is provided, the astropy project documentation will be set to that theme, otherwise, the current http://astropy.readthedocs.org theme will be used.  The logo will be used both in the documentation and in the github project.
 
 Submissions should be sent to astropy.team@gmail.com attached as a .zip or .tar.gz archive file.
 
