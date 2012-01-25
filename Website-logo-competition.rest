@@ -40,7 +40,7 @@ Logo
 ----
 
 * The logo should be included in the submission as an SVG if generated with vector graphics - this is preferred, as it will scale better with resolution.  A high-resolution PNG file should also be provided, and if SVG is not suitable, a PNG on its own is acceptable.
-* The logo should fit well with the color scheme of the homepage and the sphinx documentation.
+* The logo should fit well with the color scheme of the homepage and the sphinx documentation. It is acceptable to have different versions of the logo for the homepage and the sphinx docs (e.g. color and grayscale).
 * If the main version is wide (for example if it includes text) a second version should be provided that is close to square - this would be used as the icon for the GitHub organization and in parts of the Sphinx documentation.
 * The logo should scale down reasonably to a .ico file (16x16, 32x32, and 48x48) for use as a favicon. A custom version can be provided in the submission either as an .ico file or as small PNGs, otherwise the square version will be resized for this purpose.
 
