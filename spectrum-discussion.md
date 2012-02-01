@@ -1,9 +1,9 @@
-### Spectrum 1D brainstorm
+# Spectrum 1D brainstorm
 
-# Hierarchy: 
+## Hierarchy: 
 inherits from NDData? SPectral super class?
 
-# API
+## API
 
 
-# WCS
+## WCS
