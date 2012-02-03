@@ -6,4 +6,5 @@ If you are developing an affiliated package, please list it in the following tab
     specutils                             https://github.com/astropy/specutils
    pyidlastro          Tom Aldcroft       https://github.com/astropy/pyidlastro
     photutils          Rene Breton        https://github.com/astropy/photutils
+   Astropysics        Erik Tollerud       http://packages.python.org/Astropysics/
 ================ ======================= ======================================================
