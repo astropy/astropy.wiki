@@ -4,3 +4,4 @@ Welcome to the astropy wiki!
 * [Distribution](wiki/Distribution)
 * [[Meetings | Meetings]]
 * [Continuous Integration](wiki/Continuous Integration)
+* [Affiliated packages](wiki/Affiliated-packages)
