@@ -29,7 +29,7 @@ The homepage should include the following items:
 * a link to the latest stable documentation (can be broken for now)
 * a link to the downloads on github (https://github.com/astropy/astropy/downloads)
 * a link to github development page (https://github.com/astropy/astropy)
-* a link to github developemnt wiki (https://github.com/astropy/astropy/wiki)
+* a link to github development wiki (https://github.com/astropy/astropy/wiki)
 * a link to mailing list (http://groups.google.com/group/astropy-dev)
 * instructions for reporting bugs (with link to https://github.com/astropy/astropy/issues)
 * a link to information about affiliated packages (temporarily pointing to https://github.com/astropy/astropy/wiki/Affiliated-packages)
