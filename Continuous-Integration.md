@@ -15,6 +15,6 @@ Shining Panda itself is testing for Debian Squeeze with the following combinatio
    - py3.1/numpy1.6
    - py3.2/numpy1.6, py3.2/numpy-git-master
 
-@astrofrog is running a Jenkins instance on Mac OS-X (though is unable to publish to Shining Panda due to the requirement of  using a web proxy at his installation).
+@astrofrog is running a Jenkins instance on Mac OS 10.7 (though is unable to publish to Shining Panda due to the requirement of  using a web proxy at his installation). The Jenkins instance is set up to send out email notifications to people that break the build of the master branch.
 
 @iguananaut has Windows XP builds that are published to Shining Panda
