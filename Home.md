@@ -5,3 +5,4 @@ Welcome to the astropy wiki!
 * [[Meetings | Meetings]]
 * [Continuous Integration](wiki/Continuous Integration)
 * [Affiliated packages](wiki/Affiliated-packages)
+* [Git(hub) tips](wiki/git-hub-tips)
