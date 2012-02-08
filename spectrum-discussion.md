@@ -2,21 +2,19 @@
 
 
 
+## Spectrum Class
 
 
-
-## Hierarchy: 
+### Hierarchy: 
 inherits from NDData? SPectral super class?
 
-## API
+### API
 
 __call__ to interpolate?
 
 Wavelength slicing?
 
-
-
-
 ## WCS
+
 
 ## Utils
