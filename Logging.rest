@@ -6,7 +6,7 @@ The purpose of this page is to keep track of the requirements for such a system:
 
 * It should be straightforward to filter levels by importance and customize the threshold level, both via a function/method and via the Astropy configuration file.
 
-* It should be possible to capture logs/messages. One nice way to do this would be via a context manager, e.g.:
+* It should be possible to capture logs/messages. One nice way to do this would be via a context manager, e.g.::
 
     with catch_logs():
         ...
