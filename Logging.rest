@@ -15,13 +15,13 @@ The purpose of this page is to keep track of the requirements for such a system:
 
  * It should capture warnings and include them in the log. (@eteq: This is preliminary, as it is an "answer" to one of the questions below - it might be we simply say "don't use the warning system" instead.)
 
- * If an unhandled exception is thrown, it should appear as an entry in the log with the relevant traceback info. (@eteq: also an answer to a question below)
+ * If an unhandled exception is thrown, it should appear as an entry in the log with the relevant traceback info. This can be done by replacing `sys.excepthook` (@eteq : also an answer to a question below)
 
 Open questions:
 
-* How would warnings integrate with the standard warnings module? (@eteq: It should either integrate with it - e.g. warnings get translated into log entries, probably via `logging.capture_warnings`, or warnings should not be used, and instead the warning log should be caught to respond to warnings as appropriate.)
+* How would warnings integrate with the standard warnings module? (@eteq : It should either integrate with it - e.g. warnings get translated into log entries, probably via `logging.capture_warnings`, or warnings should not be used, and instead the warning log should be caught to respond to warnings as appropriate.)
 
-* Do we want this to somehow catch exceptions? (@eteq: yes - see the requirement I added above)
+* Do we want this to somehow catch exceptions? (@eteq : yes - see the requirement I added above)
 
 * Do we want to be able to change the settings for filtering on a per-subpackage basis?
 
