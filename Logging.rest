@@ -13,9 +13,9 @@ The purpose of this page is to keep track of the requirements for such a system:
 
   Furthermore, it would be nice to be able to do this based on the origin or importance of the message.
 
- * It should capture warnings and include them in the log. (@eteq: This is preliminary, as it is an "answer" to one of the questions below - it might be we simply say "don't use the warning system" instead.)
+* It should capture warnings and include them in the log. (@eteq: This is preliminary, as it is an "answer" to one of the questions below - it might be we simply say "don't use the warning system" instead.)
 
- * If an unhandled exception is thrown, it should appear as an entry in the log with the relevant traceback info. This can be done by replacing `sys.excepthook` (@eteq : also an answer to a question below)
+* If an unhandled exception is thrown, it should appear as an entry in the log with the relevant traceback info. This can be done by replacing `sys.excepthook` (@eteq : also an answer to a question below)
 
 Open questions:
 
