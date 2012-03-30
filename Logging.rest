@@ -23,7 +23,7 @@ Open questions:
 
 * Do we want this to somehow catch exceptions? (@eteq : yes - see the requirement I added above)
 
-* Do we want to be able to change the settings for filtering on a per-subpackage basis?
+* Do we want to be able to change the settings for filtering on a per-subpackage basis? (@eteq : those would be nice, so perhaps leave this option open in the future, but not include it in an initial implementation)
 
 
 At the moment, #93 and #183 both contain example implementations, but should just be considered prototypes, as they are both still inadequate.
