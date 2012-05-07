@@ -6,6 +6,10 @@ This server also produces built documentation here:
 
 [Latest Astropy Documentation](https://jenkins.shiningpanda.com/astropy/job/astropy-doc/lastSuccessfulBuild/artifact/docs/_build/html/index.html)
 
+Code coverage reports are produced with each revision here:
+
+[Latest code coverage report](https://jenkins.shiningpanda.com/astropy/job/astropy-coverage/coveragepy/?)
+
 @mdboom and @astrofrog have accounts on Shining Panda.
 
 Configurations
