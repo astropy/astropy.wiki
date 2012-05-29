@@ -28,9 +28,11 @@ Shining Panda itself is testing for Debian Squeeze with the following combinatio
 MacOS X
 -------
 
-@astrofrog is running a Jenkins instance on MacOS 10.7, and the builds are being pushed to the Shining Panda Jenkins instance. Astropy is being tested against Python 2.6, 2.7, 3.1, and 3.1 with Numpy 1.4.1 through 1.6.1 The Jenkins instance should also be set up to send out email notifications to people that break builds. It is possible to filter just the MacOS 10.7 builds with this view:
+@astrofrog is running a Jenkins instance on MacOS 10.7, and the builds are being pushed to the Shining Panda Jenkins instance. Astropy is being tested against Python 2.6, 2.7, 3.1, and 3.1 with Numpy 1.4.1 through 1.6.2 The Jenkins instance should also be set up to send out email notifications to people that break builds. It is possible to filter just the MacOS 10.7 builds with this view:
 
 https://jenkins.shiningpanda.com/astropy/view/MacOS%20X/
+
+Note: Builds take ~30 minutes to complete and publish.
 
 Windows XP
 ----------
@@ -46,4 +48,4 @@ In addition to building the upstream master, the Jenkins instances are also test
 
 where `local_branch` is the name of your branch. At the moment, the Jenkins instances are only set up to tests the staging branches for @astrofrog, @eteq, @iguananaut, @mdboom, and @taldcroft, but we can add more users as needed.
 
-The MacOS 10.7 builds are set to check for updates in the staging branches every 10 minutes, so users should expect a ~20 minute delay between pushing to the staging branch, and seeing the published test results. For Debian, the builds have to be initiated manually at this time. If you push to a staging branch, and want to run the tests on Debian, ask @astrofrog or @mdboom.
+The MacOS 10.7 builds are set to check for updates in the staging branches every 10 minutes, so users should expect a ~30 minute delay between pushing to the staging branch, and seeing the published test results. For Debian, the builds have to be initiated manually at this time. If you push to a staging branch, and want to run the tests on Debian, ask @astrofrog or @mdboom.
