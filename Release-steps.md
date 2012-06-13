@@ -9,7 +9,7 @@ Releasing
 
 * Create a tag (signed or annotated, *not* lightweight) in the git repo with the appropriate version number ("v0.1")
 
-* Create a new branch for bugfixes (e.g. "0.1 maintenance")
+* Create a new branch for bugfixes (e.g. "0.1.x")
 
 * Update the version string to the next bugfix version (e.g., "0.1.1.dev"), and commit.
 
