@@ -1,0 +1,1 @@
+This page documents the steps to releasing a stable version of Astropy
