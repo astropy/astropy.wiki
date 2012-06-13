@@ -5,7 +5,13 @@ This page documents the steps to releasing a stable version of Astropy
 Releasing
 =========
 
-* Make a tar file (and ensure that it compiles in an environment without Cython)
+* Make a tar file
+ 
+  - Using `python setup.py sdist` should ensure that no extraneous files are included
+
+* Ensure that it compiles in an environment without Cython
+
+  - This is done on with each revision by the ShiningPanda `astropy-sdist` test.
 
 * Upload tar file to GitHub
 
