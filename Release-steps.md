@@ -5,7 +5,7 @@ This page documents the steps to releasing a stable version of Astropy
 Releasing
 =========
 
-* Update the version string ``setup.py`` for the appropriate release and commit to the git repo.
+* Update the version string ``setup.py`` for the appropriate release (e.g., "0.1") and commit to the git repo.
 
 * Create a tag (signed or annotated, *not* lightweight) in the git repo with the appropriate version number ("v0.1")
 
