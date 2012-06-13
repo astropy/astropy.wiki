@@ -5,6 +5,14 @@ This page documents the steps to releasing a stable version of Astropy
 Releasing
 =========
 
+* Update the version string ``setup.py`` for the appropriate release and commit to the git repo.
+
+* Create a tag (signed or annotated, *not* lightweight) in the git repo with the appropriate version number ("v0.1")
+
+* Update the version string to the next version's 'x.x.dev' and commit to the git repo.
+
+* checkout the tag for the release version, and do all further operations with that checkout.
+
 * Make a tar file
  
   - Using `python setup.py sdist` should ensure that no extraneous files are included
@@ -13,24 +21,34 @@ Releasing
 
   - This is done on with each revision by the ShiningPanda `astropy-sdist` test.
 
+  - Does this require changes to the setup script?
+
 * Upload tar file to GitHub
+
+* Add/update package on PyPI (I think we should have the tar file hosted on GitHub so that we can keep track of download statistics). Here's an example of a package where the tar file is on GitHub: http://pypi.python.org/pypi/APLpy/0.9.8
 
 * Ensure that website and front page of docs are updated to reflect the fact there is now a stable release
 
-* Add package to PyPI (I think we should have the tar file hosted on GitHub so that we can keep track of download statistics). Here's an example of a package where the tar file is on GitHub: http://pypi.python.org/pypi/APLpy/0.9.8
+* Update Readthedocs so that it builds docs for the corresponding github tag, and set the default page to the new release.
+
+* (For releases *after* 0.1) Move the documentation link for the previous version to the documentation archive page on the web site.
+
 
 Advertising
 ===========
 
 We shouldn't necessarily advertise on all these channels for very first release:
 
-* astropy and astropy-dev mailing lists
+* astropy and astropy-dev mailing lists - (all releases)
 
-* Twitter (@astropy)
+* Twitter (@astropy) - (all releases)
 
-* Facebook
+* astrobetter - (all releases?)
 
-* Institutional python mailing lists (CfA, MPIA, etc.)
+* Facebook - (v0.2 and later?)
 
+* Institutional python mailing lists (CfA, MPIA, etc.) - (v0.2 and later?)
+
+* Conference talks - (major versions, possibly v0.2, then v1.0, v2.0, etc.)
 
 
