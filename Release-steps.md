@@ -9,9 +9,13 @@ Releasing
 
 * Create a tag (signed or annotated, *not* lightweight) in the git repo with the appropriate version number ("v0.1")
 
-* Update the version string to the next version's 'x.x.dev' and commit to the git repo.
+* Create a new branch for bugfixes (e.g. "0.1 maintenance")
 
-* checkout the tag for the release version, and do all further operations with that checkout.
+* Update the version string to the next bugfix version (e.g., "0.1.1.dev"), and commit.
+
+* Switch back to the master branch, update the version string to the next version's (e.g. '0.2.dev') and commit.
+
+* checkout the tag for the release version ("v0.1"), and do all further operations with that checkout.
 
 * Make a tar file
  
