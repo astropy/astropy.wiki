@@ -1,1 +1,3 @@
 * [[CfA Meeting, 12-14 October 2011 | CfAMeeting2011]] - [[Agenda | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]] - [[Minutes | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
+
+* [[STScI Meeting, 9-10 October 2012 | STScIMeeting2012]]
