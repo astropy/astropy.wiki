@@ -6,3 +6,4 @@ Welcome to the astropy wiki!
 * [Continuous Integration](wiki/Continuous Integration)
 * [Affiliated packages](wiki/Affiliated-packages)
 * [Git(hub) tips](wiki/git-hub-tips)
+* [Astropy code examples/HOWTOs](wiki/code-examples)
