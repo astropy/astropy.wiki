@@ -1,5 +1,5 @@
-Present
--------
+Participants
+------------
 
 Technical issues meant that some people were not present all the time, but the
 full list of participants is:
