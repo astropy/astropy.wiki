@@ -138,3 +138,9 @@ Future
 
 Erik T. pointed out that discussing a general WCS framework (beyond FITS-WCS
 would be an ideal topic for the face-to-face meeting at STScI).
+
+Action points
+-------------
+
+* Tom R. will prepare a pull request implementing the above decisions
+* Wolfgang will then finalize the SDError or StandardDeviationError class once the main pull request is merged in
