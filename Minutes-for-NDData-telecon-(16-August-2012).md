@@ -127,8 +127,8 @@ matching WCS.
 
 Steve suggested that in order to allow operations with datasets that had
 errors that could not be combined, we could have a 'propagate_errors' option
-in the operators that if set to False, would result in the error attribute
-simply getting set to None after an operation.
+in the operators that if set to False, any action would only be performed 
+on the NDData array and not propagated to the error array.
 
 We also agreed that the error classes should have matching methods for
 operations that would get called by the NDData methods.
