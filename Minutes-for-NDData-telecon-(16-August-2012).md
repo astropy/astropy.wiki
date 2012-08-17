@@ -144,3 +144,8 @@ Action points
 
 * Tom R. will prepare a pull request implementing the above decisions
 * Wolfgang will then finalize the SDError or StandardDeviationError class once the main pull request is merged in
+
+Result
+------
+
+Pull request: https://github.com/astropy/astropy/pull/348
