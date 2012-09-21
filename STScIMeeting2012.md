@@ -17,6 +17,8 @@ Topics
   * How can we improve the interoperability of sub-packages?
   * What major new components do we want to see in Astropy over the next year? Which affiliated packages should be aimed at inclusion? (and who will coordinate these)
     * Generalized WCS?
+    * Photometry?
+    * Any form of plotting? (e.g. WCS grids, etc.)
   * What existing third-party packages should we target for making affiliated packages? What offer will they not be able to refuse?
 * Advocacy and communication to the community
 
