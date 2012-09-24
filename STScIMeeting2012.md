@@ -7,7 +7,7 @@ Overview
 Topics
 ------
 
-Please feel free to add/remove from this - the agenda will be defined by whatever people want to talk about!
+Please feel free to add/remove from this list!
 
 * The current state of the Astropy core package:
   * Overview of current sub-packages
