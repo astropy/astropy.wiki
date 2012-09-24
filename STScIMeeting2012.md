@@ -7,6 +7,8 @@ Overview
 Topics
 ------
 
+Please feel free to add/remove from this - the agenda will be defined by whatever people want to talk about!
+
 * The current state of the Astropy core package:
   * Overview of current sub-packages
   * What sub-packages need to be improved?
@@ -21,6 +23,10 @@ Topics
     * Any form of plotting? (e.g. WCS grids, etc.)
   * What existing third-party packages should we target for making affiliated packages? What offer will they not be able to refuse?
 * Advocacy and communication to the community
+  * Full public advertising for 0.2?
+  * Are the website and docs clear enough for beginners? Should we solicit feedback and advertise the Edit on GitHub feature? Maybe we should have a 1 min video showing how to edit the docs for beginners?
+  * Update online workshops? (python4astronomers and related forks)
+  * Astrobetter? Facebook? Twitter?
 
 Participants
 ------------
