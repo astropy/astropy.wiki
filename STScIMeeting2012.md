@@ -23,6 +23,7 @@ Please feel free to add/remove from this list!
     * Spectroscopy?
     * Generalized WCS?
     * Any form of plotting? (e.g. WCS grids, etc.)
+  * Are there any new affiliated packages we should aim to create?
   * What existing third-party packages should we target for making affiliated packages? What offer will they not be able to refuse?
 * Advocacy and communication with the community
   * Astropy "project" vs. "package" and wider community-building
