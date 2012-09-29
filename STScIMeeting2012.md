@@ -15,6 +15,7 @@ Please feel free to add/remove from this list!
   * How should we phase out stand-alone versions?
   * Do we want to change the current layout? (e.g. ``astropy.io.vo`` -> ``astropy.vo``, etc.)
   * Plan for of 0.2 release
+    * Release date?
     * Full public Advertising?
 * Future roadmap
   * How can we improve the interoperability of sub-packages?
