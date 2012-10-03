@@ -17,6 +17,7 @@ Please feel free to add to this list!
   * Plan for of 0.2 release
     * Release date?
     * Full public Advertising?
+    * How to increase visibility of affiliated packages?
 * Future roadmap
   * How can we improve the interoperability of sub-packages?
   * What major new components do we want to see in Astropy over the next year? Which affiliated packages should be aimed at inclusion? (and who will coordinate these)
