@@ -57,7 +57,7 @@ Tuesday
 * 945a-1045a: "Tour of astropy" as it stands right now: go over all the packages and describe what they do. Package maintainers summarize their own packages, as well as places where they need work.
 * break
 * 11a-noon: Discuss questions in the first bullet point on the wiki (e.g. reorganization of packages, 0.2 release date, etc.)
-* noon-130p: lunch
+* noon-130p: lunch @ STScI cafeteria
 * 130-3p: Discussion of  Advocacy/communication issues, publicity of affiliated package concept
 * 3p on: Breakout groups or mini-sprints focused on documentation/web site and exploring astropy code. Topcis:
 
@@ -75,7 +75,8 @@ Wednesday
 * 9am-945am: Discussion of "large-scale" future roadmap questions: e.g., what new packages do we need, what are the best advertising channels, who do we need to get more involved in the project, etc.
 * 945-1045am: Breakout sessions to discuss large-scale questions
 * break
-* 11-noon: share with everyone results of breakout sessions
+* 11-noon: share with whole meeting the results of breakout sessions
+* noon-130p: lunch @ STScI cafeteria
 * 130-230p: Discussion of specific tasks that need getting done and decisions that need to be made, and who will do them.
 * 230p and on: Sprint and/or breakout sessions for decision-making. Topics:
 
