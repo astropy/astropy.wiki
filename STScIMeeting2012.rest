@@ -54,7 +54,7 @@ Tuesday
 
 * 8-9a: Registration/breakfast
 * 9-945a: Introductions and overview of Astropy project and core package current status (Perry, Tom, and Erik).
-* 945-1045a: "Tour of astropy" as it stands right now: go over all the packages and describe what they do. Package maintainers summarize their own packages, as well as places where they need work.
+* 945-1045a: "Tour of astropy" as it stands right now.  Package maintainers summarize their own packages, as well as places where they need work. Includes group questions/discussion where appropriate.
 * break
 * 11a-noon: Discuss questions in the first bullet point on the wiki (e.g. reorganization of packages, 0.2 release date, etc.)
 * noon-130p: lunch @ STScI cafeteria
