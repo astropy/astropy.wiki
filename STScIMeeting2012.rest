@@ -58,7 +58,7 @@ Tuesday
 * break
 * 11a-noon: Discuss questions in the first bullet point on the wiki (e.g. reorganization of packages, 0.2 release date, etc.)
 * noon-130p: lunch @ STScI cafeteria
-* 130-3p: Discussion of  Advocacy/communication issues, publicity of affiliated package concept
+* 130-3p: Discussion of advertising Astropy, other advocacy/communication issues, and publicity of affiliated package concept.
 * 3-6p: Breakout groups or mini-sprints focused on documentation/web site and exploring astropy code. Topcis:
 
   * git/github tutorial and improving the dev part of the documentation
