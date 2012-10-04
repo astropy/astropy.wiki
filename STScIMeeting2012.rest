@@ -51,44 +51,87 @@ Schedule
 
 **This is a draft schedule and is subject to change**
 
-Tuesday, Oct 9
-^^^^^^^^^^^^^^
+**Tuesday, Oct 9**
 
-* 8-9a: Registration/light breakfast
-* 9-945a: Introductions and overview of Astropy project and core package current status (Perry, Tom, and Erik).
-* 945-1045a: "Tour of astropy" as it stands right now.  Package maintainers summarize their own packages, as well as places where they need work. Includes group questions/discussion where appropriate.
-* break
-* 11a-noon: Discuss questions in the first bullet point on the wiki (e.g. reorganization of packages, 0.2 release date, etc.)
-* noon-130p: lunch @ STScI cafeteria
-* 130-3p: Discussion of advertising Astropy, other advocacy/communication issues, and publicity of affiliated package concept.
-* 3-6p: Breakout groups or mini-sprints focused on documentation/web site and exploring astropy code. Topcis:
+This day will be dedicated to the current state of Astropy, and discussing final steps to improving the code and documentation for the 0.2 release
 
-  * git/github tutorial and improving the dev part of the documentation
-  * astropy.org review
-  * documentation organization/enhancement
-  * <feel free to add more>
+=======   ====================================================================
 
-* 6p: Group dinner (location TBD)
+ 8:00am   Registration/light breakfast
 
-Wednesday, Oct 10
-^^^^^^^^^^^^^^^^^
+ 9:00am   Introductions and overview of Astropy project and core package
+          current status (Perry, Tom, and Erik)
 
-* 8-9a: Light breakfast
-* 9-945a: Discussion of "large-scale" future roadmap questions: e.g., what new packages do we need, what are the best advertising channels, who do we need to get more involved in the project, etc.
-* 945-1045a: Breakout sessions to discuss large-scale questions
-* break
-* 11-noon: share with whole meeting the results of breakout sessions
-* noon-130p: lunch @ STScI cafeteria
-* 130-230p: Discussion of specific tasks that need getting done and decisions that need to be made, and who will do them.
-* 230p and on: Sprint and/or breakout sessions for decision-making. Topics:
+ 9:45am   "Tour of astropy" as it stands right now.  Package maintainers
+           summarize their own packages, as well as places where they need
+           work. Includes group questions/discussion where appropriate.
 
-  * "Generalized" WCS
-  * <add further items here>
+10:45am    Break
 
+11:00am   Discuss questions in the first bullet point on the wiki
+          (e.g. reorganization of packages, 0.2 release date, etc.)
 
+12:00pm   Lunch @ STScI cafeteria
 
-Thursday, Oct 11
-^^^^^^^^^^^^^^^^
+ 1:30pm   Discussion of advertising Astropy, other advocacy/communication
+          issues, and publicity of affiliated package concept.
 
-* 9a: Meet to discuss what anyone wants to sprint on
-* 930a - whenever you have to leave: code.
+ 3:00pm   Breakout groups or mini-sprints focused on documentation/web site
+          and exploring astropy code. Topcis:
+
+             * git/github tutorial and improving the dev part of the
+               documentation
+
+             * astropy.org review
+
+             * documentation organization/enhancement
+
+             * <feel free to add more>
+
+ 6:00pm   Group dinner (location TBD)
+
+=======   ====================================================================
+
+**Wednesday, Oct 10**
+
+This day will be dedicated to discussing the roadmap of Astropy and affiliated packages after the 0.2 release
+
+=======   ====================================================================
+
+ 8:00am   Light breakfast
+
+ 9:00am   Discussion of "large-scale" future roadmap questions: e.g., what new
+          packages do we need, what are the best advertising channels, who do
+          we need to get more involved in the project, etc.
+
+ 9:45am   Breakout sessions to discuss large-scale questions
+
+10:45am   Break
+
+11:00am   Share with whole meeting the results of breakout sessions
+
+12:00pm   Lunch @ STScI cafeteria
+
+ 1:30pm   Discussion of specific tasks that need getting done and decisions
+          that need to be made, and who will do them.
+
+ 2:30pm   Sprint and/or breakout sessions for decision-making. Topics:
+
+              * "Generalized" WCS
+
+              * <add further items here>
+
+=======   ====================================================================
+
+**Thursday, Oct 11**
+
+This is sprint day!
+
+=======   ====================================================================
+
+ 9:00am   Meet to discuss what anyone wants to sprint on
+
+ 9:30am   Code! (until you have to leave)
+
+=======   ====================================================================
+ 
