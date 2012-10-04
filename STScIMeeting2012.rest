@@ -79,14 +79,14 @@ This day will be dedicated to the current state of Astropy, and discussing final
  3:00pm   Breakout groups or mini-sprints focused on documentation/web site
           and exploring astropy code. Topcis:
 
-             * git/github tutorial and improving the dev part of the
-               documentation
+          * git/github tutorial and improving the dev part of the
+            documentation
 
-             * astropy.org review
+          * astropy.org review
 
-             * documentation organization/enhancement
+          * documentation organization/enhancement
 
-             * <feel free to add more>
+          * <feel free to add more>
 
  6:00pm   Group dinner (location TBD)
 
@@ -117,9 +117,9 @@ This day will be dedicated to discussing the roadmap of Astropy and affiliated p
 
  2:30pm   Sprint and/or breakout sessions for decision-making. Topics:
 
-              * "Generalized" WCS
+          * "Generalized" WCS
 
-              * <add further items here>
+          * <add further items here>
 
 =======   ====================================================================
 
