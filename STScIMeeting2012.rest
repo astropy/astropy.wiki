@@ -47,6 +47,8 @@ See http://www.stsci.edu/institute/conference/astropy/participantList
 Schedule
 --------
 
+**This is a draft schedule and is subject to change**
+
 Tuesday
 ^^^^^^^
 
