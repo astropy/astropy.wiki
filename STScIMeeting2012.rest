@@ -66,11 +66,11 @@ This day will be dedicated to the current state of Astropy, and discussing final
 
  9:45am   **Tour of Astropy**
 
-           A 'Tour of astropy' as it stands right now.  Package maintainers
-           summarize their own packages, as well as places where they need
-           work. Includes group questions/discussion where appropriate.
+          A 'Tour of astropy' as it stands right now.  Package maintainers
+          summarize their own packages, as well as places where they need
+          work. Includes group questions/discussion where appropriate.
 
-10:45am    Break
+10:45am   Break
 
 11:00am   **Discussion**
 
