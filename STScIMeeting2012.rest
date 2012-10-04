@@ -82,5 +82,5 @@ Wednesday
 Thursday
 ^^^^^^^^
 
-10am: Meet to discuss what anyone wants to sprint on
-1015 - whenever you have to leave: code.
+* 9a: Meet to discuss what anyone wants to sprint on
+* 930a - whenever you have to leave: code.
