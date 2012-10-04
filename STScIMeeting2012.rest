@@ -49,8 +49,8 @@ Schedule
 
 **This is a draft schedule and is subject to change**
 
-Tuesday
-^^^^^^^
+Tuesday, Oct 9
+^^^^^^^^^^^^^^
 
 * 8-9a: Registration/breakfast
 * 9-945a: Introductions and overview of Astropy project and core package current status (Perry, Tom, and Erik).
@@ -68,8 +68,8 @@ Tuesday
 
 * 6p: Group dinner (location TBD)
 
-Wednesday
-^^^^^^^^^
+Wednesday, Oct 10
+^^^^^^^^^^^^^^^^^
 
 * 830-9a: breakfast
 * 9-945a: Discussion of "large-scale" future roadmap questions: e.g., what new packages do we need, what are the best advertising channels, who do we need to get more involved in the project, etc.
@@ -85,8 +85,8 @@ Wednesday
 
 
 
-Thursday
-^^^^^^^^
+Thursday, Oct 11
+^^^^^^^^^^^^^^^^
 
 * 9a: Meet to discuss what anyone wants to sprint on
 * 930a - whenever you have to leave: code.
