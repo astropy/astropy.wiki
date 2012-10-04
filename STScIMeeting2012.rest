@@ -59,25 +59,65 @@ This day will be dedicated to the current state of Astropy, and discussing final
 
  8:00am   Registration/light breakfast
 
- 9:00am   Introductions and overview of Astropy project and core package
+ 9:00am   **Introduction**
+
+          Introductions and overview of Astropy project and core package
           current status (Perry, Tom, and Erik)
 
- 9:45am   "Tour of astropy" as it stands right now.  Package maintainers
+ 9:45am   **Tour of Astropy**
+
+           A 'Tour of astropy' as it stands right now.  Package maintainers
            summarize their own packages, as well as places where they need
            work. Includes group questions/discussion where appropriate.
 
 10:45am    Break
 
-11:00am   Discuss questions in the first bullet point on the wiki
-          (e.g. reorganization of packages, 0.2 release date, etc.)
+11:00am   **Discussion**
+
+          We will discuss the current state of Astropy and the 0.2 release
+
+          **Detailed agenda**
+
+          * Overview of current sub-packages
+
+          * What sub-packages need to be improved?
+
+          * How should we phase out stand-alone versions?
+
+          * Do we want to change the current layout? (e.g. ``astropy.io.vo`` -> ``astropy.vo``, etc.)
+
+          * Plan for of 0.2 release
+
+              * Release date?
+
+              * Full public Advertising?
+
+              * How to increase visibility of affiliated packages?
 
 12:00pm   Lunch @ STScI cafeteria
 
- 1:30pm   Discussion of advertising Astropy, other advocacy/communication
+ 1:30pm   **Advertising/Advocacy**
+
+          Discussion of advertising Astropy, other advocacy/communication
           issues, and publicity of affiliated package concept.
 
- 3:00pm   Breakout groups or mini-sprints focused on documentation/web site
-          and exploring astropy code. Topcis:
+          **Detailed agenda**
+
+          * Astropy "project" vs. "package" and wider community-building
+
+          * Are the website and docs clear enough for beginners? Should we
+            solicit feedback and advertise the Edit on GitHub feature? Maybe
+            we should have a 1 min video showing how to edit the docs for
+            beginners?
+
+          * Updating online workshops (python4astronomers and related forks)
+
+          * Astrobetter? Facebook? Twitter?
+
+ 3:00pm   **Breakouts/sprints**
+
+          Breakout groups or mini-sprints focused on documentation/web site
+          and exploring astropy code. Possible topics include:
 
           * git/github tutorial and improving the dev part of the
             documentation
@@ -100,11 +140,15 @@ This day will be dedicated to discussing the roadmap of Astropy and affiliated p
 
  8:00am   Light breakfast
 
- 9:00am   Discussion of "large-scale" future roadmap questions: e.g., what new
+ 9:00am   **Future roadmap**
+
+          Discussion of "large-scale" future roadmap questions: e.g., what new
           packages do we need, what are the best advertising channels, who do
           we need to get more involved in the project, etc.
 
- 9:45am   Breakout sessions to discuss large-scale questions
+ 9:45am   **Breakouts**
+
+          Breakout sessions to discuss large-scale questions
 
 10:45am   Break
 
@@ -112,10 +156,14 @@ This day will be dedicated to discussing the roadmap of Astropy and affiliated p
 
 12:00pm   Lunch @ STScI cafeteria
 
- 1:30pm   Discussion of specific tasks that need getting done and decisions
+ 1:30pm   **Action items**
+
+          Discussion of specific tasks that need getting done and decisions
           that need to be made, and who will do them.
 
- 2:30pm   Sprint and/or breakout sessions for decision-making. Topics:
+ 2:30pm   **Breakouts/sprints**
+
+          Sprint and/or breakout sessions for decision-making. Topics:
 
           * "Generalized" WCS
 
