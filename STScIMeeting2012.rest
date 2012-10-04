@@ -1,0 +1,86 @@
+AstroPy Coordination Meeting 2012
+=================================
+
+Overview
+--------
+
+Topics
+------
+
+Please feel free to add to this list!
+
+* The current state of the Astropy core package:
+
+  * Overview of current sub-packages
+  * What sub-packages need to be improved?
+  * How should we phase out stand-alone versions?
+  * Do we want to change the current layout? (e.g. ``astropy.io.vo`` -> ``astropy.vo``, etc.)
+  * Plan for of 0.2 release
+
+    * Release date?
+    * Full public Advertising?
+    * How to increase visibility of affiliated packages?
+
+* Future roadmap
+
+  * How can we improve the interoperability of sub-packages?
+  * What major new components do we want to see in Astropy over the next year? Which affiliated packages should be aimed at inclusion? (and who will coordinate these)
+    * Photometry?
+    * Spectroscopy?
+    * Generalized WCS?
+    * Any form of plotting? (e.g. WCS grids, etc.)
+  * Are there any new affiliated packages we should aim to create?
+  * What existing third-party packages should we target for making affiliated packages? What offer will they not be able to refuse?
+
+* Advocacy and communication with the community
+
+  * Astropy "project" vs. "package" and wider community-building
+  * Are the website and docs clear enough for beginners? Should we solicit feedback and advertise the Edit on GitHub feature? Maybe we should have a 1 min video showing how to edit the docs for beginners?
+  * Update online workshops! (python4astronomers and related forks)
+  * Astrobetter? Facebook? Twitter?
+
+Participants
+------------
+
+See http://www.stsci.edu/institute/conference/astropy/participantList
+
+Schedule
+--------
+
+Tuesday
+^^^^^^^
+
+* 8-9a: Registration/breakfast
+* 9a-945a: Introductions and overview of Astropy project and core package current status (Perry, Tom, and Erik).
+* 945a-1045a: "Tour of astropy" as it stands right now: go over all the packages and describe what they do. Package maintainers summarize their own packages, as well as places where they need work.
+* break
+* 11a-noon: Discuss questions in the first bullet point on the wiki (e.g. reorganization of packages, 0.2 release date, etc.)
+* noon-130p: lunch
+* 130-3p: Discussion of  Advocacy/communication issues, publicity of affiliated package concept
+* 3p on: Breakout groups or mini-sprints focused on documentation/web site and exploring astropy code. Topcis:
+
+  * git/github tutorial
+  * astropy.org review
+  * documentation organization
+  * <feel free to add more>
+
+* 6pm: Group dinner
+
+Wednesday
+^^^^^^^^^
+
+* 830-9a: breakfast
+* 9am-945am: Discussion of "large-scale" future roadmap questions: e.g., what new packages do we need, what are the best advertising channels, who do we need to get more involved in the project, etc.
+* 945-1045am: Breakout sessions to discuss large-scale questions
+* break
+* 11-noon: share with everyone results of breakout sessions
+* 130-230p: Discussion of specific tasks that need getting done and decisions that need to be made, and who will do them.
+* 230p and on: Sprint and/or breakout sessions for decision-making
+
+
+
+Thursday
+^^^^^^^^
+
+10am: Meet to discuss what anyone wants to sprint on
+1015 - whenever you have to leave: code.
