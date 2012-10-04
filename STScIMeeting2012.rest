@@ -61,9 +61,9 @@ Tuesday
 * 130-3p: Discussion of  Advocacy/communication issues, publicity of affiliated package concept
 * 3p on: Breakout groups or mini-sprints focused on documentation/web site and exploring astropy code. Topcis:
 
-  * git/github tutorial
+  * git/github tutorial and improving the dev part of the documentation
   * astropy.org review
-  * documentation organization
+  * documentation organization/enhancement
   * <feel free to add more>
 
 * 6pm: Group dinner (location TBD)
@@ -79,7 +79,7 @@ Wednesday
 * 130-230p: Discussion of specific tasks that need getting done and decisions that need to be made, and who will do them.
 * 230p and on: Sprint and/or breakout sessions for decision-making. Topics:
 
-  * <feel free to add topics here>
+  * Dependencies management and affiliated package installer
 
 
 
