@@ -79,7 +79,8 @@ Wednesday
 * 130-230p: Discussion of specific tasks that need getting done and decisions that need to be made, and who will do them.
 * 230p and on: Sprint and/or breakout sessions for decision-making. Topics:
 
-  * Dependencies management and affiliated package installer
+  * "Generalized" WCS
+  * <add further items here>
 
 
 
