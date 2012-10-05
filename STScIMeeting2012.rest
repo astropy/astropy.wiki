@@ -110,11 +110,11 @@ This day will be dedicated to the current state of Astropy, and discussing final
           Breakout groups or mini-sprints focused on documentation/web site
           and exploring astropy code. Possible topics include:
 
-          * git/github tutorial and improving the dev part of the
+          * Git/github tutorial and improving the dev part of the
             documentation
-          * astropy.org review
-          * documentation organization/enhancement
-          * <feel free to add more>
+          * Astropy.org review
+          * Documentation organization/enhancement
+          * <Further suggestions are welcome before or during the meeting>
 
  6:00pm   Group dinner (location TBD)
 
@@ -154,8 +154,7 @@ This day will be dedicated to discussing the roadmap of Astropy and affiliated p
           Sprint and/or breakout sessions for decision-making. Topics:
 
           * "Generalized" WCS
-
-          * <add further items here>
+          * <Further suggestions are welcome before or during the meeting>
 
 =======   ====================================================================
 
