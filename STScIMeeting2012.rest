@@ -9,7 +9,7 @@ Topics
 
 Please feel free to add to this list!
 
-* The current state of the Astropy core package:
+* The current state of the Astropy core package
 
   * Overview of current sub-packages
   * What sub-packages need to be improved?
@@ -79,20 +79,14 @@ This day will be dedicated to the current state of Astropy, and discussing final
           **Detailed agenda**
 
           * Overview of current sub-packages
-
           * What sub-packages need to be improved?
-
           * How should we phase out stand-alone versions?
-
           * Do we want to change the current layout? (e.g. ``astropy.io.vo`` -> ``astropy.vo``, etc.)
-
           * Plan for of 0.2 release
 
-              * Release date?
-
-              * Full public Advertising?
-
-              * How to increase visibility of affiliated packages?
+            * Release date?
+            * Full public Advertising?
+            * How to increase visibility of affiliated packages?
 
 12:00pm   Lunch @ STScI cafeteria
 
@@ -104,14 +98,11 @@ This day will be dedicated to the current state of Astropy, and discussing final
           **Detailed agenda**
 
           * Astropy "project" vs. "package" and wider community-building
-
           * Are the website and docs clear enough for beginners? Should we
             solicit feedback and advertise the Edit on GitHub feature? Maybe
             we should have a 1 min video showing how to edit the docs for
             beginners?
-
           * Updating online workshops (python4astronomers and related forks)
-
           * Astrobetter? Facebook? Twitter?
 
  3:00pm   **Breakouts/sprints**
@@ -121,11 +112,8 @@ This day will be dedicated to the current state of Astropy, and discussing final
 
           * git/github tutorial and improving the dev part of the
             documentation
-
           * astropy.org review
-
           * documentation organization/enhancement
-
           * <feel free to add more>
 
  6:00pm   Group dinner (location TBD)
