@@ -40,6 +40,10 @@ Please feel free to add to this list!
   * Are the website and docs clear enough for beginners? Should we solicit feedback and advertise the Edit on GitHub feature? Maybe we should have a 1 min video showing how to edit the docs for beginners?
   * Update online workshops! (python4astronomers and related forks)
   * Astrobetter? Facebook? Twitter?
+* Additional miscellaneous topics
+  * Missing value support
+  * Hooks for external packages to convert to astropy objects (e.g. __astropy__nddata__, etc.)
+
 
 Participants
 ------------
