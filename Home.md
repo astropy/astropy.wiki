@@ -7,4 +7,3 @@ Welcome to the astropy wiki!
 * [Affiliated packages](wiki/Affiliated-packages)
 * [Git(hub) tips](wiki/git-hub-tips)
 * [Astropy code examples/HOWTOs](wiki/code-examples)
-* [Things to replace in IDL](wiki/Things-to-replace-in-IDL)
