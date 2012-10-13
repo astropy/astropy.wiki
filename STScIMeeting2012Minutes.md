@@ -1,14 +1,7 @@
-Minutes for AstroPy Meeting 2011
+Minutes for AstroPy Meeting 2012
 ================================
 
 **THIS IS STILL A DRAFT!**
-
-The following minutes were taken by [[Thomas Robitaille |
-https://github.com/astrofrog]]. Please report any issues/mistakes to
-thomas.robitaille@gmail.com.
-
-Minutes for AstroPy Meeting 2011
-================================
 
 The following minutes were taken by [[Thomas Robitaille |
 https://github.com/astrofrog]]. Please report any issues/mistakes to
