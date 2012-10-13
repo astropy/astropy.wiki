@@ -358,22 +358,22 @@ for user consumption.
 Breakout sessions
 #################
 
-- Pey Lian Lim, Tom R, and Demitri M. discussed how the survey querying will
+* Pey Lian Lim, Tom R, and Demitri M. discussed how the survey querying will
   work, and a preliminary API. Demitri will create an API proposal document,
   and Tom R. will start looking into some of the coding aspects.
 
-- WCS: the WCS classes will be re-organized as soon as possible to avoid
+* WCS: the WCS classes will be re-organized as soon as possible to avoid
   breaking backward compatibility in future. The basic API for WCS objects
-  should be:
+  should be::
 
-    wcs = WCS
-    out = wcs(in)  # data to world transformation
-    in = wcs.invert(out)  # optional world to data
+      wcs = WCS
+      out = wcs(in)  # data to world transformation
+      in = wcs.invert(out)  # optional world to data
     
-- Erik B. worked on triaging of issues and updating the changelog for the 0.2
+* Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
 
-- <please add details of your breakout session here>
+* <please add details of your breakout session here>
 
 Thursday 11th October - Sprint day!
 -----------------------------------
