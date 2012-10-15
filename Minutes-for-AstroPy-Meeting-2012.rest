@@ -413,3 +413,8 @@ More
 ####
 
 Add details of your sprint here!
+
+Suggestions for the next meeting
+--------------------------------
+
+* Do a 3-day meeting with a sprint day in the middle so that there can be more actual sprinting!
