@@ -10,6 +10,7 @@ thomas.robitaille@gmail.com.
 The following people were present locally:
 
 * Tom Aldcroft
+* Erik Bray
 * Matt Davis
 * Nadia Dencheva
 * Michael Droettboom
@@ -29,6 +30,13 @@ The following people were present remotely:
 
 * Andy Casey
 * Steve Crawford
+
+These local (STScI) attended part of the meeting:
+
+* Howard Bushouse
+* Dave Grumm
+* Phil Hodge
+* Megan Sosey
 
 Tuesday 9th October
 -------------------
