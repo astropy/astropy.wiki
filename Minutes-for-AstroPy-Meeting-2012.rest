@@ -387,8 +387,7 @@ Breakout sessions
     out = wcs(in)  # data to world transformation
     in = wcs.invert(out)  # optional world to data
 
-  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. Part of the existing software developed by Nadia is a set of model/fitting classes 
-that decouple model and fitting engine from each other making it easier to add new models or fitting engines without having to make modifications to the other. It was agreed that this sort of facility is of general use beyond WCS and should be separated out for astropy (discussed further below)
+  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. Part of the existing software developed by Nadia is a set of model/fitting classes that decouple model and fitting engine from each other making it easier to add new models or fitting engines without having to make modifications to the other. It was agreed that this sort of facility is of general use beyond WCS and should be separated out for astropy (discussed further below)
   
 * Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
