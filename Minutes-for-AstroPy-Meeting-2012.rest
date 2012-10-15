@@ -388,6 +388,8 @@ Breakout sessions
     in = wcs.invert(out)  # optional world to data
 
   There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. Part of the existing software developed by Nadia is a set of model/fitting classes that decouple model and fitting engine from each other making it easier to add new models or fitting engines without having to make modifications to the other. It was agreed that this sort of facility is of general use beyond WCS and should be separated out for astropy (discussed further below)
+
+  Much of the discussion centered around contrasting this approach with that used by AST (Tim J. being the expert on AST). The main difference in capabilities is that AST doesn't provide any integrated fitting functionality. It does allow specifying world coordinates for the input to the WCS as well as the output (the alternative being that implicitly the input is in pixels). There was much discussion as to whether the WCS package should support this capability. In the end, it was decided to defer this decision by only supporting pixels as input for now, and leaving out any attributes that specify the units of the input, or the coordinate system it refers to (under the general principle that it is easier to add to than take away from the api).
   
 * Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
