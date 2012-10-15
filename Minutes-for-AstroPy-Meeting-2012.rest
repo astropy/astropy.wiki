@@ -362,15 +362,15 @@ Breakout sessions
   work, and a preliminary API. Demitri will create an API proposal document,
   and Tom R. will start looking into some of the coding aspects.
 
-* WCS: the WCS classes will be re-organized as soon as possible to avoid
-  breaking backward compatibility in future. The basic API for WCS objects
-  should be:
+* "Generalized" WCS: the WCS classes will be re-organized as soon as possible to avoid
+  breaking backward compatibility in future. The basic API for (to-be-renamed) WCS objects
+  should be::
  
-  ```
-  wcs = WCS
-  out = wcs(in)  # data to world transformation
-  in = wcs.invert(out)  # optional world to data
-  ```
+    wcs = WCS
+    out = wcs(in)  # data to world transformation
+    in = wcs.invert(out)  # optional world to data
+
+  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. 
   
 * Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
@@ -394,6 +394,11 @@ Tom A. and Tom R. implemented support for masking in Table objects. The code
 is mostly functional, although small additions need be done, and tests and
 documentation still need to be written, but this will be ready for a pull
 request reasonably soon now that the hard work is done.
+
+Model Framework
+###############
+
+Erik T. and Nadia D. worked on separating out the model-fitting framework used in Nadia's WCS work, with the intent that it be eventually included as an `astropy.models` subpackage.
 
 More
 ####
