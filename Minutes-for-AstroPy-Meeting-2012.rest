@@ -177,7 +177,10 @@ switch, we made it clear that we would have to be careful with the wording.
 For example, for PyFITS, Erik B. agreed to adding a note saying something
 along the lines of 'If you already use Astropy, you do not need to install
 PyFITS', which is different from saying 'you should definitely switch to
-astropy.io.fits'.
+astropy.io.fits'. STScI will start noting in future releases of pyfits that
+it will migrate to astropy, and that all users of pyfits should make plans
+to do so eventually as at some point, pyfits as a standalone package will
+become unsupported.
 
 Online tutorials
 ################
@@ -260,7 +263,12 @@ the astrolib functionality is in astropy (which would hopefully be the case by
 Credit
 ######
 
-We discussed the issue of how to get credit for the work we've been doing on
+Perry mentioned that Greg Wilson was asking again about publishing an article
+in Computers in Science and Engineering. The consensus was to wait until 0.2
+was out before starting such an effort.
+
+This lead to discussion of the issue of how to 
+get credit for the work we've been doing on
 Astropy. Tom R. brought up the idea of publishing an Astropy paper in a
 *refereed journal* and proposed that we should aim for as high profile an
 astronomy journal as possible. It was pointed out that A&A and MNRAS both
@@ -379,7 +387,8 @@ Breakout sessions
     out = wcs(in)  # data to world transformation
     in = wcs.invert(out)  # optional world to data
 
-  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. 
+  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. Part of the existing software developed by Nadia is a set of model/fitting classes 
+that decouple model and fitting engine from each other making it easier to add new models or fitting engines without having to make modifications to the other. It was agreed that this sort of facility is of general use beyond WCS and should be separated out for astropy (discussed further below)
   
 * Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
@@ -392,9 +401,9 @@ Thursday 11th October - Sprint day!
 Interactive Matplotlib in the browser
 #####################################
 
-Following a suggestion on Wednesday that interactive manipulation of plots in
-the browser would be a worthwhile long-term capability (not specific to
-Astropy), Mike D. produced a working example!
+In responding to question about matplotlib having interactive manipulation of 
+plots in the browser, Mike D. stated that it appeared very unlikely 
+given the technical challenges. Then the next day he produced a working example!
 
 Masked Tables
 #############
