@@ -78,12 +78,13 @@ which provides automated documentation builds.
 We use two continuous integration systems (systems that run the Astropy tests
 continuously).
 
-- Jenkins, which includes builds for many python/numpy configurations, for
+- [[Jenkins | https://jenkins.shiningpanda.com/astropy/]], which includes
+  builds for many python/numpy configurations, for
   Linux, MacOS X, and Windows. This includes staging branches that core
   developers can push to to ensure that tests run on all
   platforms/environments before merging into master
 
-- Travis, which provides testing for a smaller subset of environments (only
+- [[Travis | https://travis-ci.org/]], which provides testing for a smaller subset of environments (only
   Linux), but will automatically test all pull requests, and determine whether
   these can be merged.
 
