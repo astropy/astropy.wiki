@@ -1,8 +1,6 @@
 Minutes for AstroPy Meeting 2012
 ================================
 
-**THIS IS STILL A DRAFT!**
-
 The following minutes were taken by [[Thomas Robitaille |
 https://github.com/astrofrog]]. Please report any issues/mistakes to
 thomas.robitaille@gmail.com.
@@ -10,6 +8,8 @@ thomas.robitaille@gmail.com.
 The following people were present locally:
 
 * Tom Aldcroft
+* Azalee Bostroem
+* Erik Bray
 * Matt Davis
 * Nadia Dencheva
 * Michael Droettboom
@@ -29,6 +29,13 @@ The following people were present remotely:
 
 * Andy Casey
 * Steve Crawford
+
+These local (STScI) attended part of the meeting:
+
+* Howard Bushouse
+* Dave Grumm
+* Phil Hodge
+* Megan Sosey
 
 Tuesday 9th October
 -------------------
@@ -71,12 +78,13 @@ which provides automated documentation builds.
 We use two continuous integration systems (systems that run the Astropy tests
 continuously).
 
-- Jenkins, which includes builds for many python/numpy configurations, for
+- [[Jenkins | https://jenkins.shiningpanda.com/astropy/]], which includes
+  builds for many python/numpy configurations, for
   Linux, MacOS X, and Windows. This includes staging branches that core
   developers can push to to ensure that tests run on all
   platforms/environments before merging into master
 
-- Travis, which provides testing for a smaller subset of environments (only
+- [[Travis | https://travis-ci.org/]], which provides testing for a smaller subset of environments (only
   Linux), but will automatically test all pull requests, and determine whether
   these can be merged.
 
@@ -168,7 +176,10 @@ switch, we made it clear that we would have to be careful with the wording.
 For example, for PyFITS, Erik B. agreed to adding a note saying something
 along the lines of 'If you already use Astropy, you do not need to install
 PyFITS', which is different from saying 'you should definitely switch to
-astropy.io.fits'.
+astropy.io.fits'. STScI will start noting in future releases of pyfits that
+it will migrate to astropy, and that all users of pyfits should make plans
+to do so eventually as at some point, pyfits as a standalone package will
+become unsupported.
 
 Online tutorials
 ################
@@ -190,7 +201,7 @@ do provide a similar kind of functionality, it made sense to group them into
 another sub-package. Other packages that are currently sub-packages could end
 up becoming groups of sub-packages (e.g. astropy.wcs might have
 astropy.wcs.fitswcs, astropy.nddata might have sub-packages, etc.). However,
-we did decide that it made sense to mvoe astropy.io.vo to astropy.io.votable
+we did decide that it made sense to move astropy.io.vo to astropy.io.votable
 and to add VO-querying functionality to astropy.vo (the former is only a file
 format, while the latter are actual online-querying tools).
 
@@ -251,7 +262,12 @@ the astrolib functionality is in astropy (which would hopefully be the case by
 Credit
 ######
 
-We discussed the issue of how to get credit for the work we've been doing on
+Perry mentioned that Greg Wilson was asking again about publishing an article
+in Computers in Science and Engineering. The consensus was to wait until 0.2
+was out before starting such an effort.
+
+This lead to discussion of the issue of how to 
+get credit for the work we've been doing on
 Astropy. Tom R. brought up the idea of publishing an Astropy paper in a
 *refereed journal* and proposed that we should aim for as high profile an
 astronomy journal as possible. It was pointed out that A&A and MNRAS both
@@ -274,16 +290,16 @@ count as a 'refereed' publication.
 Breakout sessions
 #################
 
-- A few participants familiarized themselves with git/github and the Astropy
+* A few participants familiarized themselves with git/github and the Astropy
   workflow, and took a set of notes on anything that was unclear to them, so
   as to be able to clarify our instructions.
 
-- Tom R. started triaging issues for 0.2, 0.3, etc.
+* Tom R. started triaging issues for 0.2, 0.3, etc.
 
-- Mike D., Wolfgang K., and Demitri M. worked on finalizing the discussion
+* Mike D., Wolfgang K., and Demitri M. worked on finalizing the discussion
   about Units and integration with various sub-packages.
   
-- <please add details of your breakout session here>
+* Adrian and Matt discussed plotting in AstroPy. Details can be seen here: https://github.com/astropy/astropy-api/pull/3.
 
 Wednesday 10th October
 ----------------------
@@ -362,14 +378,18 @@ Breakout sessions
   work, and a preliminary API. Demitri will create an API proposal document,
   and Tom R. will start looking into some of the coding aspects.
 
-* WCS: the WCS classes will be re-organized as soon as possible to avoid
-  breaking backward compatibility in future. The basic API for WCS objects
+* "Generalized" WCS: the WCS classes will be re-organized as soon as possible to avoid
+  breaking backward compatibility in future. The basic API for (to-be-renamed) WCS objects
   should be::
 
-      wcs = WCS
-      out = wcs(in)  # data to world transformation
-      in = wcs.invert(out)  # optional world to data
-    
+    wcs = WCS()
+    out = wcs(in)  # data to world transformation
+    in = wcs.invert(out)  # optional world to data
+
+  There was a lot of discussion on the best way to organize such a class and connect it to the rest of astropy.  Wolfgang K. (together with Nadia D.) agreed to write a base class formalizing the first parts of this class design.  Nadia D. has a system that has implemented most of the WCS transforms already. Hence, she agreed to integrate this into astropy once the base class is done, starting with a basic scale-and-offset class for use as a first experimental realization. Part of the existing software developed by Nadia is a set of model/fitting classes that decouple model and fitting engine from each other making it easier to add new models or fitting engines without having to make modifications to the other. It was agreed that this sort of facility is of general use beyond WCS and should be separated out for astropy (discussed further below)
+
+  Much of the discussion centered around contrasting this approach with that used by AST (Tim J. being the expert on AST). In the end, it it was decided to take an approach very similar to AST - although simplified in the first instance (e.g. input coordinate system always refers to pixels, unitless transforms). Some of these features might appear after a first draft of the generalized WCS is done. Fitting of WCS-systems is (as in the AST package) not part of the actual WCS-core but will be done via the `Model`-framework developed by Nadia D. 
+
 * Erik B. worked on triaging of issues and updating the changelog for the 0.2
   release.
 
@@ -381,9 +401,9 @@ Thursday 11th October - Sprint day!
 Interactive Matplotlib in the browser
 #####################################
 
-Following a suggestion on Wednesday that interactive manipulation of plots in
-the browser would be a worthwhile long-term capability (not specific to
-Astropy), Mike D. produced a working example!
+In responding to question about matplotlib having interactive manipulation of 
+plots in the browser, Mike D. stated that it appeared very unlikely 
+given the technical challenges. Then the next day he produced a working example!
 
 Masked Tables
 #############
@@ -393,7 +413,24 @@ is mostly functional, although small additions need be done, and tests and
 documentation still need to be written, but this will be ready for a pull
 request reasonably soon now that the hard work is done.
 
+Model Framework
+###############
+
+Erik T. and Nadia D. worked on separating out the model-fitting framework used in Nadia's WCS work, with the intent that it be eventually included as an `astropy.models` subpackage.
+
+Specutils (discussion)
+######################
+
+The `specutils`-package is currently an affiliated package in which utilities for spectra are being developed. It was agreed upon that some of the mature code will eventually make it into the astropy core. In the `specutils` breakout session we (Astropy developers Erik T., Tim, Wolfgang K. joined by the COS+STIS Team Azalee, Justin,  Phil Hodge and Charles Proffitt) mainly discussed the implementation of 1D spectrum objects. In the first instance, it was realized that we also need a framework to store analytical spectrum like object (in the simplest case a Blackbody). This can be done with a subclass of the `Model`-framework being developed by Nadia D. 
+
+The next item that was discussed, is the API for a `Spectrum1D` class. It seems to be a useful idea to first develop much more specialized classes (e.g. COSSpectrum1D) and then see what these have in common to come up with a Spectrum1D class that these can inherit from. We also discussed how metadata in array form  is often needed (apart from any `uncertainty` classes). One example are exposure time arrays (needed when adding spectra that do not overlap on the entire wavelength) that need to do arithmetic in a sensible way. There seem to be two approaches: Using the `wcs` class to store more information in the `NDData.data` array or storing some of this information in a `flags`-class. Both of these approaches might be important for different problems. We ended the discussion by agreeing that the COS+STIS team would make a quick example API for what they need and go from there. 
+
 More
 ####
 
 Add details of your sprint here!
+
+Suggestions for the next meeting
+--------------------------------
+
+* Do a 3-day meeting with a sprint day in the middle so that there can be more actual sprinting!
