@@ -300,7 +300,7 @@ Breakout sessions
 * Mike D., Wolfgang K., and Demitri M. worked on finalizing the discussion
   about Units and integration with various sub-packages.
   
-* <please add details of your breakout session here>
+* Adrian and Matt discussed plotting in AstroPy. Details can be seen here: https://github.com/astropy/astropy-api/pull/3.
 
 Wednesday 10th October
 ----------------------
