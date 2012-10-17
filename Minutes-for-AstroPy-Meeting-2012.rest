@@ -201,7 +201,7 @@ do provide a similar kind of functionality, it made sense to group them into
 another sub-package. Other packages that are currently sub-packages could end
 up becoming groups of sub-packages (e.g. astropy.wcs might have
 astropy.wcs.fitswcs, astropy.nddata might have sub-packages, etc.). However,
-we did decide that it made sense to mvoe astropy.io.vo to astropy.io.votable
+we did decide that it made sense to move astropy.io.vo to astropy.io.votable
 and to add VO-querying functionality to astropy.vo (the former is only a file
 format, while the latter are actual online-querying tools).
 
