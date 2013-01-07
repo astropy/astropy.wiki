@@ -17,3 +17,7 @@ API and implementation details will be the next step we discuss, for now please 
  * Functions to compute excess, excess error, significance, sensitiviy, likelihood, ... for the case of known background (one counts in a source region) and unknown background (two counts in a source and background region)
  * Li & Ma, Rolke, Feldman-Cousins
  * cstats, cash, various chi2 approximations
+* Robust Statistics 
+ * MAD, bi-weight, etc (Beers, Flynn, & Gehardt 1990)
+* Confidence Intervals
+ * Small number statistics (Gerhels 1986) 
