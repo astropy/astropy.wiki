@@ -14,8 +14,8 @@ API and implementation details will be the next step we discuss, for now please 
 # Whishlist
 
 * Poisson count statistics (see links / discussion in https://github.com/astropy/astropy/issues/611)
- * Functions to compute excess, excess error, significance, sensitiviy, likelihood, ... for the case of known background (one counts in a source region) and unknown background (two counts in a source and background region)
- * Likelihood and chi2 statistics: cstats, cash, various chi2 approximations ([CIAO Sherpa stats])(http://cxc.cfa.harvard.edu/sherpa/statistics/)
+ * Functions to compute excess, excess error, significance, sensitiviy, likelihood, ... for the case of known background (one counts measurement in a source region) and unknown background (two counts measurements in a source and background region)
+ * Likelihood and chi2 statistics: cstats, cash, various chi2 approximations ([CIAO Sherpa stats](http://cxc.cfa.harvard.edu/sherpa/statistics/))
  * Bayesian methods such as [this](http://hea-www.harvard.edu/AstroStat/HEAD2008/poster_vkashyap.pdf).
  * Significance & Confidence intervals: [Li & Ma 1983](http://adsabs.harvard.edu/abs/1983ApJ...272..317L), [Rolke 2005](http://adsabs.harvard.edu/abs/2005NIMPA.551..493R), [Feldman-Cousins](http://root.cern.ch/root/html/TFeldmanCousins.html)
  * Confidence intervals for small number statistics ([Gehrels 1986](http://adsabs.harvard.edu//abs/1986ApJ...303..336G))
