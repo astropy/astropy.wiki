@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Currently astropy.stats ([docs](http://docs.astropy.org/en/latest/stats/index.html), [code](https://github.com/astropy/astropy/tree/master/astropy/stats)) contains only one function:
 [sigmaclip](http://docs.astropy.org/en/latest/_generated/astropy.stats.funcs.sigma_clip.html).
@@ -11,9 +11,9 @@ Feel free to add to the whishlist below even if you don't have the time / expert
 
 API and implementation details will be the next step we discuss, for now please just list the methods you want with a links to webpages / papers / existing code that explain the basics.
 
-# Whishlist
+## Whishlist
 
-* Poisson count statistics (see links / discussion in https://github.com/astropy/astropy/issues/611)
+* Poisson count statistics (see links / discussion in [github issue 611](https://github.com/astropy/astropy/issues/611))
  * Functions to compute excess, excess error, significance, sensitiviy, likelihood, ... for the case of known background (one counts measurement in a source region) and unknown background (two counts measurements in a source and background region)
  * Likelihood and chi2 statistics: cstats, cash, various chi2 approximations ([CIAO Sherpa stats](http://cxc.cfa.harvard.edu/sherpa/statistics/))
  * Bayesian methods such as [this](http://hea-www.harvard.edu/AstroStat/HEAD2008/poster_vkashyap.pdf).
@@ -21,3 +21,8 @@ API and implementation details will be the next step we discuss, for now please 
  * Confidence intervals for small number statistics ([Gehrels 1986](http://adsabs.harvard.edu//abs/1986ApJ...303..336G))
 * Robust Statistics 
  * MAD, bi-weight, etc ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
+
+## Discussion
+
+* 2013-01-08, astropy-dev: ["What methods do we want in astropy.stats?"](https://groups.google.com/d/topic/astropy-dev/Zwgafam171E/discussion)
+* 2013-01-07, [github issue #611](https://github.com/astropy/astropy/issues/611): Add On / off Poisson stats methods
