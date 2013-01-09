@@ -21,6 +21,9 @@ API and implementation details will be the next step we discuss, for now please 
  * Confidence intervals for small number statistics ([Gehrels 1986](http://adsabs.harvard.edu//abs/1986ApJ...303..336G))
 * Robust Statistics 
  * MAD, bi-weight, etc ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
+ * (A fair amount of this is already coded in python at http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.biweight_midvariance and could probably be modified for Astropy without too much effort)
+* Principal Component Analysis
+ * e.g., http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.Pca
 
 ## Discussion
 
