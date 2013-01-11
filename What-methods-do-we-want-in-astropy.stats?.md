@@ -22,7 +22,7 @@ API and implementation details will be the next step we discuss, for now please 
 * Robust Statistics 
  * MAD, bi-weight, etc ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
    * A fair amount of this is already coded in python at http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.biweight_midvariance and could probably be modified for Astropy without too much effort)
-   *  Now see #621
+   *  Now see [github issue #621]
 * Principal Component Analysis
  * e.g., http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.Pca
  * Also available in scikit-learn
