@@ -24,6 +24,7 @@ API and implementation details will be the next step we discuss, for now please 
  * (A fair amount of this is already coded in python at http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.biweight_midvariance and could probably be modified for Astropy without too much effort)
 * Principal Component Analysis
  * e.g., http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.Pca
+ * Also available in scikit-learn
 
 ## Discussion
 
