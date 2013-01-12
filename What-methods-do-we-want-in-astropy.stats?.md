@@ -24,7 +24,7 @@ We will add something to `astropy.stats` if it is not available in numpy, scipy 
 
 We will consider adding (copying or re-implementing) methods that are available in other scientific Python packages if the existing package is a very heavy dependency (like ROOT) or the existing class / function is very different from the way astronomers use it, so that astronomers will have trouble understanding the parameter names and docstring.
 
-## Whishlist
+## Wishlist
 
 * Poisson count statistics (see [github issue #611](https://github.com/astropy/astropy/issues/611))
  * Functions to compute excess, excess error, significance, sensitiviy, likelihood, ... for the case of known background (one counts measurement in a source region) and unknown background (two counts measurements in a source and background region)
