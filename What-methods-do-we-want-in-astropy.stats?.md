@@ -29,7 +29,7 @@ API and implementation details will be the next step we discuss, for now please 
 * Statistical Tests
  * Many are available in scipy.stats already
 * Commonly used fitting functions
- * Schecter function
+ * Schechter function
 
 ## Discussion
 
