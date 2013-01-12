@@ -48,5 +48,6 @@ We will consider adding (copying or re-implementing) methods that are available 
 ## Links
 
 * 2013-01-08, astropy-dev: ["What methods do we want in astropy.stats?"](https://groups.google.com/d/topic/astropy-dev/Zwgafam171E/discussion)
-* 2013-01-07, [github issue #611](https://github.com/astropy/astropy/issues/611): Add On / off Poisson stats methods
+* 2013-01-07, [github issue #611](https://github.com/astropy/astropy/issues/611): Add On / off Poisson stats methods by @cdeil
+* 2013-01-12, [github pull request #621](https://github.com/astropy/astropy/pull/621): Robust statistics to stats package by @crawfordsm
 * [github pull request #439](https://github.com/astropy/astropy/pull/493) Models subpackage by @ndev, specifically [comment by @cdeil](https://github.com/astropy/astropy/pull/493#issuecomment-12176562) on whether fitting stats and optimizers and confidence interval calculators belongs in `astropy.stats` or `astropy.models` or somewhere else.
