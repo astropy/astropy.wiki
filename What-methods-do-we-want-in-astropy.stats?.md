@@ -11,19 +11,18 @@ Feel free to add to the whishlist below even if you don't have the time / expert
 
 API and implementation details will be the next step we discuss, for now please just list the methods you want with a links to webpages / papers / existing code that explain the basics.
 
-## What we will not include
+## Other packages; what to duplicate in `astropy.stats`
 
-In general, due to limited resources, we do not plan to include methods readily available in the scientific Python stack](http://scipy.github.com/stackspec.html):
-* Numpy and Scipy ([docs](http://docs.scipy.org/doc/)), specifically [scipy.stats](http://docs.scipy.org/doc/scipy/reference/tutorial/stats.html)
-* http://scikit-learn.org
-* http://scikit-image.org
-* http://statsmodels.sourceforge.net
-* http://pandas.pydata.org
-* http://sympy.org/en/index.html
+In general, due to limited resources, we do not plan to include methods readily available in the [scientific Python stack](http://scipy.github.com/stackspec.html): Numpy and Scipy ([docs](http://docs.scipy.org/doc/)), specifically [scipy.stats](http://docs.scipy.org/doc/scipy/reference/tutorial/stats.html) as well as [scikit-learn](http://scikit-learn.org), [scikit-image](http://scikit-image.org), [statsmodels](http://statsmodels.sourceforge.net), [Pandas](http://pandas.pydata.org) and [sympy](http://sympy.org/en/index.html).
+
+Of course there's many more useful stats-related Python packages, e.g. [PyMC](http://pymc-devs.github.com/pymc/), [pyBLoCXS](http://hea-www.harvard.edu/AstroStat/pyBLoCXS/), ...
+
+THE Physics package for data analysis in general is [ROOT](http://root.cern.ch) and for modelling / fitting [RooFit](http://root.cern.ch/drupal/content/roofit) and, what is relevant here, for statistics RooStats ([reference](http://root.cern.ch/root/html/ROOFIT_ROOSTATS_Index.html), 
+[wiki](https://twiki.cern.ch/twiki/bin/view/RooStats/WebHome), a [tutorial](https://twiki.cern.ch/twiki/bin/view/RooStats/RooStatsTutorialsAugust2012). It does come with a Python interface [PyROOT](http://root.cern.ch/drupal/content/pyroot), but ROOT and especially the upcoming [ROOT 6](http://root.cern.ch/drupal/content/way-root-6) are way too heavy dependencies to be considered for use in `astropy.stats`), plus most of it is GPL-licensed, so can't be used in the BSD-licensed `astropy`. We probably do want some of the methods in RooStats re-coded in `astropy.stats`, please do look through the list of classes in the [RooStats reference](http://root.cern.ch/root/html/ROOFIT_ROOSTATS_Index.html) and mention what you need for your astro analysis.
 
 We will add something to `astropy.stats` if it is not available in numpy, scipy or matplotlib but needed to implement something in the astropy core (see Dependencies at http://www.astropy.org/vision.html).
 
-We will consider adding (copying or re-implementing) methods that are available in other scientific Python packages if the existing package is a very heavy dependency (i.e. hard to install so that most astronomers won't bother, this is e.g. the case for the [RooStats](https://twiki.cern.ch/twiki/bin/view/RooStats/) and RooFit packages in the [ROOT](http://root.cern.ch/) physics analysis package that does have a Python interface) or the existing class / function is very different from the way astronomers use it, so that astronomers will have trouble understanding the parameter names and docstring.
+We will consider adding (copying or re-implementing) methods that are available in other scientific Python packages if the existing package is a very heavy dependency (like ROOT) or the existing class / function is very different from the way astronomers use it, so that astronomers will have trouble understanding the parameter names and docstring.
 
 ## Whishlist
 
