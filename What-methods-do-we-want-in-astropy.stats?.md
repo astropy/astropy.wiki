@@ -28,6 +28,8 @@ API and implementation details will be the next step we discuss, for now please 
  * Also available in scikit-learn
 * Statistical Tests
  * Many are available in scipy.stats already
+* Commonly used fitting functions
+ * Schecter function
 
 ## Discussion
 
