@@ -33,12 +33,17 @@ We will consider adding (copying or re-implementing) methods that are available 
  * Significance & Confidence intervals: [Li & Ma 1983](http://adsabs.harvard.edu/abs/1983ApJ...272..317L), [Rolke 2005](http://adsabs.harvard.edu/abs/2005NIMPA.551..493R), [Feldman-Cousins](http://root.cern.ch/root/html/TFeldmanCousins.html)
  * Confidence intervals for small number statistics ([Gehrels 1986](http://adsabs.harvard.edu//abs/1986ApJ...303..336G))
 * Robust Statistics (see [github pull request #621](https://github.com/astropy/astropy/pull/621))
- * MAD, bi-weight, etc ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
+ * MAD, 
+ * bi-weight ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
 * Principal Component Analysis
  * e.g., http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.Pca
  * Also available in scikit-learn
-* Statistical Tests [TODO: anything specific?]
- * Many are available in scipy.stats already
+* Statistical Tests 
+ * KS test (scipy.stats)
+ * pearson (scipy.stats)
+ * spearman (scipy.stats)
+ * chisq (scipy.stats) 
+ * What other tests are commonly used by astronomers?  Are they in [scipy.stats] (http://docs.scipy.org/doc/scipy/reference/stats.html) already
 * Sensitivity/SNR calculations relevant for CCDs that could be useful both in imaging and spectroscopy. [TODO: needs link to description or code]
 * Completeness calculations pertaining to redshift surveys [TODO: needs link to description or code]
 
