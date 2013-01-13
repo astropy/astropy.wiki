@@ -35,6 +35,8 @@ We will consider adding (copying or re-implementing) methods that are available 
 * Robust Statistics (see [github pull request #621](https://github.com/astropy/astropy/pull/621))
  * MAD, 
  * bi-weight ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
+ * Robust line fit (covered by model fitting?) 
+ * [resistent mean](http://idlastro.gsfc.nasa.gov/ftp/pro/robust/resistant_mean.pro)
 * Principal Component Analysis
  * e.g., http://packages.python.org/Astropysics/coremods/utils.html#astropysics.utils.stats.Pca
  * Also available in scikit-learn
