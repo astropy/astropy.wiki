@@ -33,7 +33,7 @@ We will consider adding (copying or re-implementing) methods that are available 
  * Significance & Confidence intervals: [Li & Ma 1983](http://adsabs.harvard.edu/abs/1983ApJ...272..317L), [Rolke 2005](http://adsabs.harvard.edu/abs/2005NIMPA.551..493R), [Feldman-Cousins](http://root.cern.ch/root/html/TFeldmanCousins.html)
  * Confidence intervals for small number statistics ([Gehrels 1986](http://adsabs.harvard.edu//abs/1986ApJ...303..336G))
 * Robust Statistics (see [github pull request #621](https://github.com/astropy/astropy/pull/621))
- * MAD, 
+ * MAD
  * bi-weight ([Beers, Flynn, & Gehardt 1990](http://adsabs.harvard.edu/abs/1990AJ....100...32B))
  * Robust line fit (covered by model fitting?) 
  * [resistent mean](http://idlastro.gsfc.nasa.gov/ftp/pro/robust/resistant_mean.pro)
