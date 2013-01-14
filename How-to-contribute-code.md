@@ -1,8 +1,6 @@
-# The first step is to fork the repository from which you can work. Clone the fork and start a new working repository.
+The first step is to fork the repository from which you can work. Clone the fork and start a new working repository.
 
-# It is generally better if you issue pull requests from a
-branch that is not your master branch.  So, the next step is to create branch.  It is best if the branch has a name related to the code.   For example,  assuming "origin" is your fork
-and "upstream" is the main astropy repo, then the branching process would look like:
+It is generally better if you issue pull requests from a branch that is not your master branch.  So, the next step is to create branch.  It is best if the branch has a name related to the code.   For example,  assuming "origin" is your fork and "upstream" is the main astropy repo, then the branching process would look like:
 
    git fetch upstream
    git branch robust-statistics upstream/master
