@@ -48,6 +48,9 @@ We will consider adding (copying or re-implementing) methods that are available 
  * What other tests are commonly used by astronomers?  Are they in [scipy.stats] (http://docs.scipy.org/doc/scipy/reference/stats.html) already
 * Sensitivity/SNR calculations relevant for CCDs that could be useful both in imaging and spectroscopy. [TODO: needs link to description or code]
 * Completeness calculations pertaining to redshift surveys [TODO: needs link to description or code]
+* Inverse distance weighting interpolation for scattered data
+ * http://en.wikipedia.org/wiki/Inverse_distance_weighting
+ * Also requested to be included in scipy: http://projects.scipy.org/scipy/ticket/1497
 
 ## Whishlist for numpy / scipy
 
