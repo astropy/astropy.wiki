@@ -57,5 +57,11 @@ We will consider adding (copying or re-implementing) methods that are available 
 * [github pull request #439](https://github.com/astropy/astropy/pull/493) Models subpackage by @ndev, specifically [comment by @cdeil](https://github.com/astropy/astropy/pull/493#issuecomment-12176562) on whether fitting stats and optimizers and confidence interval calculators belongs in `astropy.stats` or `astropy.models` or somewhere else.
 
 ## Resources
+
 * [Simple statistics with scipy](http://oneau.wordpress.com/2011/02/28/simple-statistics-with-scipy/) 
 * [Statistical Computing with Python] (http://www.astro.cornell.edu/staff/loredo/statpy/)
+* [Search on Amazon for "astronomy statistics"](http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=astronomy+statistics) gives 288 results as of Jan 2013, here are some that seem like good references to me from the title / table of content: 
+ * [Practical Statistics for Astronomers](http://amzn.com/0521732492) (Cambridge Observing Handbooks for Research Astronomers) by Wall & Jenkins, 2nd edition, 2012
+ * [Modern Statistical Methods for Astronomy: With R Applications](http://amzn.com/052176727X) by Eric D. Feigelson, 2012
+ * [Astronomical Image and Data Analysis](http://amzn.com/3540330240) (Astronomy and Astrophysics Library) by J.-L. Starck, 2006. (some statistics, but also image processing, ...)
+ * [Statistics, Data Mining, and Machine Learning in Astronomy](http://astroml.github.com) by Zeljko Ivezic, Andrew Connolly, Jacob VanderPlas, and Alex Gray, to be published in early 2013. (not published yet, but comes with BSD-licensed Python code)
