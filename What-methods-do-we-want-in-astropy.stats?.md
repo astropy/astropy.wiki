@@ -53,7 +53,7 @@ We will consider adding (copying or re-implementing) methods that are available 
 
 Here we collect features that really belong in numpy / scipy. Even if someone implements them it will take a year or two until it is released and the updated by the majority of users, so we might decide to implement these features in astropy for now.
 
-* [numpy issue #1811](https://github.com/numpy/numpy/issues/1811): "median in average O(n) time" from 2009-09-01
+* [numpy issue #1811](https://github.com/numpy/numpy/issues/1811): "median in average O(n) time" from 2009-09-01. There is a fast median in [bottleneck](http://pypi.python.org/pypi/Bottleneck), see speed comparison of numpy/scipy/bottleneck/pandas [here](http://nbviewer.ipython.org/4538014). I don't know if there is a plan to merge parts of bottleneck into numpy.
 * [numpy issue #2448](https://github.com/numpy/numpy/issues/2448), "Numerical-stable sum (similar to math.fsum)" from 2011-06-02
 
 ## Links
