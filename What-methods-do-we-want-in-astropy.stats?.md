@@ -49,6 +49,13 @@ We will consider adding (copying or re-implementing) methods that are available 
 * Sensitivity/SNR calculations relevant for CCDs that could be useful both in imaging and spectroscopy. [TODO: needs link to description or code]
 * Completeness calculations pertaining to redshift surveys [TODO: needs link to description or code]
 
+## Whishlist for numpy / scipy
+
+Here we collect features that really belong in numpy / scipy. Even if someone implements them it will take a year or two until it is released and the updated by the majority of users, so we might decide to implement these features in astropy for now.
+
+* [numpy issue #1811](https://github.com/numpy/numpy/issues/1811): "median in average O(n) time" from 2009-09-01
+* [numpy issue #2448](https://github.com/numpy/numpy/issues/2448), "Numerical-stable sum (similar to math.fsum)" from 2011-06-02
+
 ## Links
 
 * 2013-01-08, astropy-dev mailing list: ["What methods do we want in astropy.stats?"](https://groups.google.com/d/topic/astropy-dev/Zwgafam171E/discussion)
