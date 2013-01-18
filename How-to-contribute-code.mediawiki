@@ -1,3 +1,5 @@
+For more details please see the [Developer Documentation](http://docs.astropy.org/en/latest/index.html#developer-documentation)
+
 The first step is to fork the repository from which you can work. Clone the fork and start a new working repository.
 
 It is generally better if you issue pull requests from a branch that is not your master branch.  So, the next step is to create branch.  It is best if the branch has a name related to the code.   For example,  assuming "origin" is your fork and "upstream" is the main astropy repo, then the branching process would look like:
