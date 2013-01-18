@@ -1,4 +1,4 @@
-For more details please see the [Developer Documentation](http://docs.astropy.org/en/latest/index.html#developer-documentation)
+For more details please see the [(http://docs.astropy.org/en/latest/index.html#developer-documentation Developer Documentation]
 
 The first step is to fork the repository from which you can work. Clone the fork and start a new working repository.
 
