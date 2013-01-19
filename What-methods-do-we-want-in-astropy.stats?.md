@@ -70,6 +70,7 @@ Here we collect features that really belong in numpy / scipy. Even if someone im
 * 2013-01-07, [github issue #611](https://github.com/astropy/astropy/issues/611): Add On / off Poisson stats methods by @cdeil
 * 2013-01-12, [github pull request #621](https://github.com/astropy/astropy/pull/621): Robust statistics to stats package by @crawfordsm
 * [github pull request #439](https://github.com/astropy/astropy/pull/493) Models subpackage by @ndev, specifically [comment by @cdeil](https://github.com/astropy/astropy/pull/493#issuecomment-12176562) on whether fitting stats and optimizers and confidence interval calculators belongs in `astropy.stats` or `astropy.models` or somewhere else.
+* [astLib.aststats] (http://astlib.sourceforge.net/docs/astLib/astLib.astStats-module.html) has a bunch of routines.
 
 ## Resources
 
