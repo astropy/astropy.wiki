@@ -6,3 +6,4 @@ Astropy developers, please add your ideas here.
 * Plotting of sky images, i.e. functionality like [APLpy](http://aplpy.github.com) or [Kapteyn](http://www.astro.rug.nl/software/kapteyn/) provide, but integrated into Astropy.
 * Interfacing astropy images, spectra, ... with [ds9](http://hea-www.harvard.edu/RD/ds9/site/Home.html), [Aladin](http://aladin.u-strasbg.fr), [TOPCAT](http://www.star.bris.ac.uk/~mbt/topcat/) to make interactive data analysis more pleasant.
 * Crossmatching of astronomical catalogs like e.g. what is implemented in [STILS](http://www.star.bristol.ac.uk/~mbt/stilts/sun256/match.html) in Java.
+* Documentation! This isn't really a 'project,' but it would be great to get feedback on the documentation from students who are learning this stuff for the first time. Even better would be to have them *contribute* documentation where they think it is too vague or confusing as they come to understand the machinery. 
