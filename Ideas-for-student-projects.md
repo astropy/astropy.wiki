@@ -1,3 +1,5 @@
 This is a page to keep track of ideas of Astropy projects that could be done by students, and is for internal purposes only (it is not a list of officially offered projects).
 
 Astropy developers, please add your ideas here.
+
+* Performance benchmarks for astropy with [vbench](https://github.com/pydata/vbench). This is a project started by Wes McKinney and he uses it for [pandas](http://pandas.pydata.org/pandas-docs/vbench/). Then Vlad Niculae applied it to [scikit-learn](http://blog.vene.ro/2012/08/20/scikit-learn-speed-an-overview-on-the-final-day/) and improved it, e.g. he added memory profiling. There are tons of things in astropy (coordinates, convolution, fitting, ...) where speed matters to make astropy an option for large-scale data processing, and having a vbench suite would help make and keep astropy fast.
