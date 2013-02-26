@@ -51,10 +51,6 @@ We will consider adding (copying or re-implementing) methods that are available 
 * Inverse distance weighting interpolation for scattered data
  * http://en.wikipedia.org/wiki/Inverse_distance_weighting
  * Also requested to be included in scipy: http://projects.scipy.org/scipy/ticket/1497
-* Efficiency "histogram" (in each bin, an estimate of efficiency given k successes out of N trials), with meaningful efficiency confidence intervals, even for small k, N. I [kbarbary] was planning on submitting a PR for this, unless there's already a good implementation somewhere already?
- * http://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval
- * http://home.fnal.gov/~paterno/images/effic.pdf
-
 
 ## Whishlist for numpy / scipy
 
