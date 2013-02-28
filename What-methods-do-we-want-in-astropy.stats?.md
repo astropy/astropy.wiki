@@ -45,6 +45,7 @@ We will consider adding (copying or re-implementing) methods that are available 
  * pearson (scipy.stats)
  * spearman (scipy.stats)
  * chisq (scipy.stats) 
+ * Anderson-Darling (scipy.stats, but only implemented for one sample and four distributions)
  * What other tests are commonly used by astronomers?  Are they in [scipy.stats] (http://docs.scipy.org/doc/scipy/reference/stats.html) already
 * Sensitivity/SNR calculations relevant for CCDs that could be useful both in imaging and spectroscopy. [TODO: needs link to description or code]
 * Completeness calculations pertaining to redshift surveys [TODO: needs link to description or code]
