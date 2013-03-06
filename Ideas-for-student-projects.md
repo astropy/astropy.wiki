@@ -11,3 +11,4 @@ Astropy developers, please add your ideas here.
 
 * Documentation! This isn't really a 'project,' but it would be great to get feedback on the documentation from students who are learning this stuff for the first time. Even better would be to have them *contribute* documentation where they think it is too vague or confusing as they come to understand the machinery. 
 * Tools for simple image + WCS manipulation (e.g. rotation, cutting out subregions, matching image projections). There are already some powerful tools for this in Python (such as Montage) but nothing with the simplicity & ease of use of the IDL astronomy library's hastrom, hrotate, hextract etc command. 
+* Implement table merge/join operations (#262)
