@@ -1,6 +1,6 @@
-(please note: new ideas should be discussed with the co-ordination committee before being added to this page)
+(Astropy developers - please note: new ideas should be discussed with the co-ordination committee before being added to this page)
 
-Below are ideas of projects for students participating in the Google Summer of Code 2013. For any questions about the projects, please ask on our mailing list [astropy-dev](http://groups.google.com/group/astropy-dev).
+Astropy will be participating in the Google Summer of Code 2013 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2013). Below are ideas of projects for students participating in the Google Summer of Code 2013. For any questions about the projects, please ask on our mailing list [astropy-dev](http://groups.google.com/group/astropy-dev).
 
 * Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality.
 
