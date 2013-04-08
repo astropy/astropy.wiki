@@ -2,7 +2,7 @@
 
 Welcome to the project ideas page for the Astropy project! Astropy is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. The project was started in 2011, and we had our first core package public release in February this year. Because it is a young project, there are many opportunities to make a big impact on the package by developing new features that will be used in day-to-day work by professional Astronomers.
 
-Astropy will be participating in the Google Summer of Code 2013 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2013). See [here](http://wiki.python.org/moin/SummerOfCode/2013) for information about participating as part of the Python organization, in particular the guidelines for prospective students. In particular, please note the following requirements:
+Astropy is participating in the Google Summer of Code 2013 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2013). See [here](http://wiki.python.org/moin/SummerOfCode/2013) for information about participating as part of the Python organization, in particular the guidelines for prospective students. In particular, please note the following requirements:
 
 > All prospective students are required to have completed the following to pass final screening:
 >
