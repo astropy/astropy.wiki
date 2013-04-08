@@ -1,6 +1,18 @@
 (Astropy developers - please note: new ideas should be discussed with the co-ordination committee before being added to this page)
 
-Astropy will be participating in the Google Summer of Code 2013 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2013). Below are ideas of projects for students participating in the Google Summer of Code 2013. For any questions about the projects, please ask on our mailing list [astropy-dev](http://groups.google.com/group/astropy-dev).
+Welcome to the project ideas page for the Astropy project! Astropy is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. The project was started in 2011, and we had our first core package public release in February this year. Because it is a young project, there are many opportunities to make a big impact on the package by developing new features that will be used in day-to-day work by professional Astronomers.
+
+Astropy will be participating in the Google Summer of Code 2013 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2013). See [here](http://wiki.python.org/moin/SummerOfCode/2013) for information about participating as part of the Python organization, in particular the guidelines for prospective students. In particular, please note the following requirements:
+
+> All prospective students are required to have completed the following to pass final screening:
+>
+> * Demonstrate to your prospective mentor(s) that you are able to complete the project you've proposed
+> * Blog for their GSoC project. Free blogs are available at http://www.blogger.com/
+> * Contribute at least one patch to the project(s) you're applying to work with
+
+If you are interested in participating, please join our mailing list, [astropy-dev](http://groups.google.com/group/astropy-dev), and let us know of your interest, so that we can pair you up with a prospective mentor to prepare your application.
+
+Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list [astropy-dev](http://groups.google.com/group/astropy-dev). If you have ideas of other projects, please also feel free to suggest these!
 
 * Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality.
 
