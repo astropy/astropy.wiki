@@ -10,6 +10,8 @@ Astropy is participating in the Google Summer of Code 2013 under the [Python org
 > * Blog for their GSoC project. Free blogs are available at http://www.blogger.com/
 > * Contribute at least one patch to the project(s) you're applying to work with
 
+More information is available via the Python organization page on [expectations](http://wiki.python.org/moin/SummerOfCode/Expectations) from students, as well as the [application process](http://wiki.python.org/moin/SummerOfCode/Application).
+
 If you are interested in participating, please join our mailing list, [astropy-dev](http://groups.google.com/group/astropy-dev), and let us know of your interest, so that we can pair you up with a prospective mentor to help you prepare your application.
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list [astropy-dev](http://groups.google.com/group/astropy-dev). If you have ideas of other projects, please also feel free to suggest these!
