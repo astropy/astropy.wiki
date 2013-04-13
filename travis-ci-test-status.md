@@ -10,6 +10,7 @@ before filing a bug report.
 
 ### Astropy affiliated packages
 
+* [package-template](https://github.com/astropy/package-template/): [![Build Status](https://travis-ci.org/astropy/package-template.png)](https://travis-ci.org/astropy/package-template)
 * [specutils](https://github.com/astropy/specutils/): [![Build Status](https://travis-ci.org/astropy/specutils.png)](https://travis-ci.org/astropy/specutils)
 * [photutils](https://github.com/astropy/photutils/): [![Build Status](https://travis-ci.org/astropy/photutils.png)](https://travis-ci.org/astropy/photutils)
 * [kcorrect](https://github.com/astropy/kcorrect/): [![Build Status](https://travis-ci.org/astropy/kcorrect.png)](https://travis-ci.org/astropy/kcorrect)
