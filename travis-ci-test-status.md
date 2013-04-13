@@ -23,8 +23,14 @@ before filing a bug report.
 * [pydl](https://github.com/weaverba137/pydl/): [![Build Status](https://travis-ci.org/weaverba137/pydl.png)](https://travis-ci.org/weaverba137/pydl)
 * [specutils](https://github.com/astropy/specutils/): [![Build Status](https://travis-ci.org/astropy/specutils.png)](https://travis-ci.org/astropy/specutils)
 
+### Other astropy repositories
+
+* [coordinates-benchmark](https://github.com/astropy/coordinates-benchmark/): [![Build Status](https://travis-ci.org/astropy/coordinates-benchmark.png)](https://travis-ci.org/astropy/coordinates-benchmark)
+* [astropy-tutorials](https://github.com/astropy/astropy-tutorials/): [![Build Status](https://travis-ci.org/astropy/astropy-tutorials.png)](https://travis-ci.org/astropy/astropy-tutorials)
+
 ### Other astronomy packages
 
 * [APLpy](https://github.com/aplpy/aplpy/): [![Build Status](https://travis-ci.org/aplpy/aplpy.png)](https://travis-ci.org/aplpy/aplpy)
 * [ATpy](https://github.com/atpy/atpy/): [![Build Status](https://travis-ci.org/atpy/atpy.png)](https://travis-ci.org/atpy/atpy)
 * [pyregion](https://github.com/leejjoon/pyregion): [![Build Status](https://travis-ci.org/leejjoon/pyregion.png)](https://travis-ci.org/leejjoon/pyregion)
+* [pywcsgrid2](https://github.com/leejjoon/pywcsgrid2): [![Build Status](https://travis-ci.org/leejjoon/pywcsgrid2.png)](https://travis-ci.org/leejjoon/pywcsgrid2)
