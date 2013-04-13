@@ -12,9 +12,14 @@ before filing a bug report.
 
 * [specutils](https://github.com/astropy/specutils/): [![Build Status](https://travis-ci.org/astropy/specutils.png)](https://travis-ci.org/astropy/specutils)
 * [photutils](https://github.com/astropy/photutils/): [![Build Status](https://travis-ci.org/astropy/photutils.png)](https://travis-ci.org/astropy/photutils)
+* [kcorrect](https://github.com/astropy/kcorrect/): [![Build Status](https://travis-ci.org/astropy/kcorrect.png)](https://travis-ci.org/astropy/kcorrect)
+* [astropysics](https://github.com/eteq/astropysics/): [![Build Status](https://travis-ci.org/eteq/astropysics.png)](https://travis-ci.org/eteq/astropysics)
+* [ginga](https://github.com/ejeschke/ginga/): [![Build Status](https://travis-ci.org/ejeschke/ginga.png)](https://travis-ci.org/ejeschke/ginga)
+* [astroML](https://github.com/astroML/astroML/): [![Build Status](https://travis-ci.org/astroML/astroML.png)](https://travis-ci.org/astroML/astroML)
+* [montage-wrapper](https://github.com/astropy/montage-wrapper/): [![Build Status](https://travis-ci.org/astropy/montage-wrapper.png)](https://travis-ci.org/astropy/montage-wrapper)
+* [pydl](https://github.com/weaverba137/pydl/): [![Build Status](https://travis-ci.org/weaverba137/pydl.png)](https://travis-ci.org/weaverba137/pydl)
 
 ### Other astronomy packages
 
 * [APLpy](https://github.com/aplpy/aplpy/): [![Build Status](https://travis-ci.org/aplpy/aplpy.png)](https://travis-ci.org/aplpy/aplpy)
 * [ATpy](https://github.com/atpy/atpy/): [![Build Status](https://travis-ci.org/atpy/atpy.png)](https://travis-ci.org/atpy/atpy)
-
