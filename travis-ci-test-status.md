@@ -23,4 +23,4 @@ before filing a bug report.
 ### Other astronomy packages
 
 * [APLpy](https://github.com/aplpy/aplpy/): [![Build Status](https://travis-ci.org/aplpy/aplpy.png)](https://travis-ci.org/aplpy/aplpy)
-* [ATpy](https://github.com/atpy/atpy/): [![Build Status](https://travis-ci.org/atpy/atpy.png)](https://travis-ci.org/atpy/atpy)
+* [ATpy](https://github.com/atpy/atpy/): [![Build Status](https://travis-ci.org/atpy/atpy.png?branch=master)](https://travis-ci.org/atpy/atpy)
