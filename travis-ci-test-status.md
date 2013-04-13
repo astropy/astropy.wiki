@@ -32,5 +32,6 @@ before filing a bug report.
 
 * [APLpy](https://github.com/aplpy/aplpy/): [![Build Status](https://travis-ci.org/aplpy/aplpy.png)](https://travis-ci.org/aplpy/aplpy)
 * [ATpy](https://github.com/atpy/atpy/): [![Build Status](https://travis-ci.org/atpy/atpy.png)](https://travis-ci.org/atpy/atpy)
+* [pyephem](https://github.com/brandon-rhodes/pyephem): [![Build Status](https://travis-ci.org/brandon-rhodes/pyephem.png)](https://travis-ci.org/brandon-rhodes/pyephem)
 * [pyregion](https://github.com/leejjoon/pyregion): [![Build Status](https://travis-ci.org/leejjoon/pyregion.png)](https://travis-ci.org/leejjoon/pyregion)
 * [pywcsgrid2](https://github.com/leejjoon/pywcsgrid2): [![Build Status](https://travis-ci.org/leejjoon/pywcsgrid2.png)](https://travis-ci.org/leejjoon/pywcsgrid2)
