@@ -6,7 +6,7 @@ before filing a bug report.
 
 ### Astropy
 
-* [astropy](https://github.com/astropy/astropy/): Travis: [![Travis Build Status](https://travis-ci.org/astropy/astropy.png)](https://travis-ci.org/astropy/astropy) Shining Panda: [![Shining Panda Build Status](http://jenkins.shiningpanda-ci.com/astropy/job/astropy-master-debian-multiconfig/badge/icon)](https://jenkins.shiningpanda.com/astropy/)
+* [astropy](https://github.com/astropy/astropy/): Travis: [![Travis Build Status](https://travis-ci.org/astropy/astropy.png)](https://travis-ci.org/astropy/astropy) Shining Panda: [![Shining Panda Build Status](http://jenkins.shiningpanda-ci.com/astropy/job/astropy-master-debian-multiconfig/badge/icon?raw=true)](https://jenkins.shiningpanda.com/astropy/)
 
 ### Astropy affiliated packages
 
