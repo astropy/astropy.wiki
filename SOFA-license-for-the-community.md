@@ -26,7 +26,7 @@ implementation of these fundamental algorithms.
 _We feel that the IAU SOFA service_
 _can work under License terms that protect all their interests and copyrights while allowing_
 _the astronomy community to benefit from their work._  We are petitioning the SOFA board to
-engage our community in a discussion of how to adjust the SOFA License accordingly.
+engage our community in a constructive discussion of how to adjust the SOFA License accordingly.
 
 # Why the SOFA license is non-free
 
