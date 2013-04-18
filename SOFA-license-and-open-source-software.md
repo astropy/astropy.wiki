@@ -9,8 +9,7 @@ provide fundamental time and coordinate manipulation functions.  These projects
 include Astropy, PyAST, _**[PLEASE FILL IN HERE]**_.
 
 Prompted by the package managers for popular linux distributions Debian and Fedora,
-the SOFA Software License has come under scrutiny and been declared "Non-free".  The next
-section provides a detailed discussion of the rationale.  The impact is
+the [SOFA Software License](http://www.iausofa.org/tandc.html)  has come under scrutiny and been declared "Non-free".  The next section provides a detailed discussion of the rationale.  The impact is
 that projects which use SOFA at any level cannot be included in the standard
 package repository for these distributions.  This pathway for installing software
 is very common among astronomers _[link to survey?]_ and the projects represented in this
