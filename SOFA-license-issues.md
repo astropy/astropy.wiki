@@ -23,7 +23,9 @@ SOFA board and engage in a discussion concerning the SOFA license and how we mig
 forward to a solution that is compatible to all parties.  Unfortunately we have been
 unsuccessful and have not received any formal response from previous inquiries.
 
-If the license conflict cannot be resolved then there is little choice but abandon use
-of the SOFA library.  This is clearly not the intent of
+If the license conflict cannot be resolved then several projects will be forced to discontinue use of the SOFA library.  This entirely defeats the purpose of the IAU sanctioning a reference
+implementation of these fundamental algorithms.   _We feel that the IAU SOFA service_
+_can work under License terms that protect all their interests and copyrights while allowing_
+_the astronomy community to benefit from their work._
 
 # Technical license issues
