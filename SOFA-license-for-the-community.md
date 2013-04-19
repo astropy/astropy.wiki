@@ -6,7 +6,7 @@ C or FORTRAN libraries in their own works.
 
 A number of open-source projects have adopted the SOFA Software Collection to
 provide fundamental time and coordinate manipulation functions.  These projects
-include Astropy, PyAST, _**[PLEASE FILL IN HERE]**_.
+include Astropy, PyAST, Starlink, PAL, DS9 _**[PLEASE FILL IN HERE]**_.
 
 Prompted by the package managers for popular linux distributions Debian and Fedora,
 the [SOFA Software License](http://www.iausofa.org/tandc.html)  has come under scrutiny and been declared "Non-free".  The next section provides a detailed discussion of the rationale.  The impact is
