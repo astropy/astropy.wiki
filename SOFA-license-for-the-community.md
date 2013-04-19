@@ -29,6 +29,10 @@ _the astronomy community to benefit from their work._  We are petitioning the SO
 engage our community in a constructive discussion of how to adjust the SOFA License accordingly.
 
 # Why the SOFA license is non-free
+_**[SOME BACKGROUND in FREE SOFTWARE]**_.
+The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundattion and the Open Source Initiative being to of the most prominet, but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either in its original for or modified.
+
+Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" licenses. Copyleft licenses (being the GNU Public License the most prominet) enforce that derived works must be licensed under the same license of the original work. _**[MORE TO COME]**_.
 
 # Proposed changes or alternative licenses
 
