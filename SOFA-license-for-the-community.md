@@ -29,10 +29,18 @@ _the astronomy community to benefit from their work._  We are petitioning the SO
 engage our community in a constructive discussion of how to adjust the SOFA License accordingly.
 
 # Why the SOFA license is non-free
-_**[SOME BACKGROUND in FREE SOFTWARE]**_.
+_**[SOME BACKGROUND in FREE SOFTWARE LICENSES]**_.
 The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundattion and the Open Source Initiative being to of the most prominet, but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either modified or in its original form.
 
-Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" licenses. Copyleft licenses (being the GNU Public License the most prominet) enforce that derived works must be licensed under the same license of the original work. _**[MORE TO COME]**_.
+Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" licenses. Copyleft licenses (being the GNU Public License the most prominet) enforce that derived works must be licensed under the same license of the original work. Non-copyleft licenses allow redistributors to combine the licensed material with other licence terms, potentially adding further restrictions to a derived work. 
+
+Free software licenses may incompatible if, when combined together in a derived work, they contain contradictory conditions. In this context, A license is said to be "compatible with the GPL" if the software can be combined with software under the GPL. The derived software must be licensed under the GPL. Some examples of "GPL compatible" licensess are: MIT, X, BSD with 2 clauses and BSD with 3 clauses. In the other hand, the original BSD license (BSD with 4 clauses) is incompatible with the GPL.
+
+Compatibility with the GPL is important because the GPL (in its different versions) is the most used free software license.
+
+_**[MORE TO COME]**_
+
+
 
 # Proposed changes or alternative licenses
 
