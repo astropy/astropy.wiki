@@ -51,7 +51,7 @@ _**[MORE TO COME]**_
 _**[IDEAS]**_
   * _Do not write your own license_: Intellectual Property and Copyrigth laws are very complex. Unless you can afford a team of lawyers, it is easier to choose an existing license
   
-  * _Do choose an exisnting license_: Avoid unnecessary license proliferation
+  * _Do choose an existing license_: Avoid unnecessary license proliferation
 
   * _Choose a license compatible with packages currently using SOFA_: 
   
