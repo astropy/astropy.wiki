@@ -30,7 +30,7 @@ engage our community in a constructive discussion of how to adjust the SOFA Lice
 
 # Why the SOFA license is non-free
 _**[SOME BACKGROUND in FREE SOFTWARE LICENSES]**_.
-The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundattion and the Open Source Initiative being to of the most prominet, but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either modified or in its original form.
+The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundattion and the Open Source Initiative being two of the most prominet), but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either modified or in its original form.
 
 Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" licenses. Copyleft licenses (being the GNU Public License the most prominet) enforce that derived works must be licensed under the same license of the original work. Non-copyleft licenses allow redistributors to combine the licensed material with other licence terms, potentially adding further restrictions to a derived work. 
 
@@ -38,9 +38,21 @@ Free software licenses may incompatible if, when combined together in a derived 
 
 Compatibility with the GPL is important because the GPL (in its different versions) is the most used free software license.
 
+Fedora Linux distributes only Free Software. The SOFA License was reviewed in the ["Fedora Legal" mailing list](http://lists.fedoraproject.org/pipermail/legal/2012-November/002014.html). According to the review:
+
+  * Clause 3c forbids the redistribution of modified copies of SOFA unless the names of the routines are mofified. _This clause negates the freedom to redistribute SOFA in modified form._
+  
+  * Clause 4 forbids the use of SOFA to "bring misrepute" by "innappropriate use" or "innappropriate modification". Apart that the "innappropriate" term is not clearly defined, _this clause negates the_
+_freedom to use SOFA por any purpose_.
+   
 _**[MORE TO COME]**_
 
-
-
 # Proposed changes or alternative licenses
+_**[IDEAS]**_
+  * _Do not write your own license_: Intellectual Property and Copyrigth laws are very complex. Unless you can afford a team of lawyers, it is easier to choose an existing license
+  
+  * _Do choose an exisnting license_: Avoid unnecessary license proliferation
 
+  * _Choose a license compatible with packages currently using SOFA_: 
+  
+  * _Choose a license compatible with the GPL_: it is the most used license out there
