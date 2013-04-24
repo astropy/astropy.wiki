@@ -75,6 +75,7 @@ The sections are not in any order (no indication of priority, and some of these 
 * Dave Grumm
 * Megan Sosey
 * Jonathan Ruel (multi-object spectroscopy reduction)
+* Ole Streicher (ESO pipelines)
 
 ## Photometry (synthetic and real)
 
@@ -232,6 +233,7 @@ Other visualization (e.g. data cubes)
 * Dave Grumm
 * Megan Sosey
 * Kacper Kowalik
+* Ole Streicher
 
 ## Tutorials and Documentation
 * Jessica Lu
@@ -258,6 +260,7 @@ Other visualization (e.g. data cubes)
 * Eric Barron
 * Mubdi Rahman
 * Kacper Kowalik
+* Ole Streicher
 
 ## Testing
 * Vicki Laidler
