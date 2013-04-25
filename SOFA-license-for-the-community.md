@@ -6,7 +6,7 @@ C or FORTRAN libraries in their own works.
 
 A number of open-source projects have adopted the SOFA Software Collection to
 provide fundamental time and coordinate manipulation functions.  These projects
-include Astropy, PyAST, Starlink (AST, PAL), SaoImage DS9 _**[PLEASE FILL IN HERE]**_.
+include Astropy, PyAST, Starlink (AST, PAL), SAOImage DS9 _**[PLEASE FILL IN HERE]**_.
 
 Prompted by the package managers for popular linux distributions Debian and Fedora,
 the [SOFA Software License](http://www.iausofa.org/tandc.html)  has come under scrutiny and been declared "Non-free".  The next section provides a detailed discussion of the rationale.  The impact is
@@ -36,9 +36,9 @@ Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" l
 
 Free software licenses may incompatible if, when combined together in a derived work, they contain contradictory conditions. In this context, A license is said to be "compatible with the GPL" if the software can be combined with software under the GPL. The derived software must be licensed under the GPL. Some examples of "GPL compatible" licenses are: MIT, X, BSD with 2 clauses and BSD with 3 clauses. In the other hand, the original BSD license (BSD with 4 clauses) is incompatible with the GPL.
 
-Compatibility with the GPL is important because the GPL (in its different versions) is the most used free software license. One example here is [SAOImage DS9](http://hea-www.harvard.edu/RD/ds9/site/Home.html), which includes much software that is licensed under GPL. Therefore, a binary distribution of DS9 requires to release all its source code (including contained third party packages) under GPL. Since DS9 also incorporates SOFA and SOFA cannot be distributed under GPL, a binary distribution (as for example in [their download page](http://hea-www.harvard.edu/RD/ds9/site/Download.html)) is illegal.
+Compatibility with the GPL is important because the GPL (in its different versions) is the most used free software license. One example here is [SAOImage DS9](http://hea-www.harvard.edu/RD/ds9/site/Home.html), which includes much software that is licensed under GPL. Therefore, a binary distribution of DS9 requires to release all its source code (including used third party packages) under GPL. Since DS9 also incorporates SOFA and SOFA cannot be distributed under GPL, a binary distribution (like in [their download page](http://hea-www.harvard.edu/RD/ds9/site/Download.html)) is formally illegal.
 
-One specific point is the inclusion of SOFA in software distributions. Distributions are today a major way for the user to install the software. They exist for Linux (Fedora, Debian), but also for other operating systems (f.e. Fink for MacOS X). Many Distributions apply specific rules to the inclusion of software. Examples are the [Debian Free Software Guidelines](http://www.debian.org/social_contract) or the [Fedora Packaging Licensing Guidelines](https://fedoraproject.org/wiki/Packaging:LicensingGuidelines).
+One specific point is the inclusion of SOFA in software distributions. Distributions are today a major way for the user to install the software. They exist for Linux (Fedora, Debian), but also for other operating systems (f.e. MacPorts for MacOS X). Many Distributions apply specific rules to the inclusion of software. Examples are the [Debian Free Software Guidelines](http://www.debian.org/social_contract) or the [Fedora Packaging Licensing Guidelines](https://fedoraproject.org/wiki/Packaging:LicensingGuidelines).
 
 For Fedora, the SOFA License was reviewed in the ["Fedora Legal" mailing list](http://lists.fedoraproject.org/pipermail/legal/2012-November/002014.html). According to the review:
 
@@ -47,10 +47,12 @@ For Fedora, the SOFA License was reviewed in the ["Fedora Legal" mailing list](h
   * Clause 4 forbids the use of SOFA to "bring disrepute" by "inappropriate use" or "inappropriate modification". Apart that the "inappropriate" term is not clearly defined, _this clause negates the_
 _freedom to use SOFA for any purpose_.
 
-The review in the [Debian legal mailing list](http://lists.debian.org/debian-legal/2012/02/threads.html#00026) has a similar outcome. Although SOFA is now going to be part of the next Debian distribution, it is expected to get a major licensing ticket which leads to its removal from Debian if the license is not immediately changed according to the Debian rules.
+The review in the [debian-legal mailing list](http://lists.debian.org/debian-legal/2012/02/threads.html#00026) has a similar outcome. Although SOFA is now going to be part of the next Debian release, it is expected to get a major licensing ticket which may lead to its removal from Debian if the license is not immediately changed then according to the Debian rules.
+
+It should be noted that the current license problems may lead to a situation, where someone feels forced to write an independent replacement library, using the same function names (prefixes) as SOFA. This is legal, but could misdirect problems with the replacement library to the SOFA team. So, the current license will not prevent the IAU from inappropriate disrepute, but in opposition may enforce it.
 _**[MORE TO COME]**_
 
-# Proposed changes or alternative licenses
+# Proposed alternative licenses
 
 Although the critics on the current SOFA license concentrates on two major issues, we propose not to adjust the license, but use one of the existing licenses. Intellectual property and international copyright laws are very complex and contain a lot of pitfalls. A SOFA specific license also makes it harder to review its compatibility to a specific use.
 
