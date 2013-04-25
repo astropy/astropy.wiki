@@ -6,7 +6,7 @@ C or FORTRAN libraries in their own works.
 
 A number of open-source projects have adopted the SOFA Software Collection to
 provide fundamental time and coordinate manipulation functions.  These projects
-include Astropy, PyAST, Starlink, PAL, DS9 _**[PLEASE FILL IN HERE]**_.
+include Astropy, PyAST, Starlink (AST, PAL), SaoImage DS9 _**[PLEASE FILL IN HERE]**_.
 
 Prompted by the package managers for popular linux distributions Debian and Fedora,
 the [SOFA Software License](http://www.iausofa.org/tandc.html)  has come under scrutiny and been declared "Non-free".  The next section provides a detailed discussion of the rationale.  The impact is
@@ -30,7 +30,7 @@ engage our community in a constructive discussion of how to adjust the SOFA Lice
 
 # Why the SOFA license is non-free
 _**[SOME BACKGROUND in FREE SOFTWARE LICENSES]**_.
-The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundattion and the Open Source Initiative being two of the most prominet), but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either modified or in its original form.
+The exact definition of free software may change between the different groups that advocate its use (the Free Software Foundation and the Open Source Initiative being two of the most prominet), but all agree that free software allow users to run the program for any purpose, copy and modify the code and redistribute the program, either modified or in its original form.
 
 Free software licenses can be broadly grouped in "copyleft" and "non-copyleft" licenses. Copyleft licenses (being the GNU Public License the most prominent) enforce that derived works must be licensed under the same license of the original work. Non-copyleft licenses allow redistributors to combine the licensed material with other license terms, potentially adding further restrictions to a derived work. 
 
@@ -51,13 +51,12 @@ The review in the [Debian legal mailing list](http://lists.debian.org/debian-leg
 _**[MORE TO COME]**_
 
 # Proposed changes or alternative licenses
-_**[IDEAS]**_
-  * _Do not write your own license_: Intellectual Property and Copyrigth laws are very complex. Unless you can afford a team of lawyers, it is easier to choose an existing license
-  
-  * _Do choose an existing license_: Avoid unnecessary license proliferation
 
-  * _Choose a license compatible with packages currently using SOFA_: 
-  
-  * _Choose a license compatible with the GPL_: it is the most used license out there
-  
-  * _Do not use GPL_: This restricts its incorporation in non-GPL programs, like IDL applications.
+Although the critics on the current SOFA license concentrates on two major issues, we propose not to adjust the license, but use one of the existing licenses. Intellectual property and international copyright laws are very complex and contain a lot of pitfalls. A SOFA specific license also makes it harder to review its compatibility to a specific use.
+
+The software that uses SOFA is currently licensed under BSD (Astropy), LGPL (AST, PAL), or GPL (DS9).
+To allow an seamless integration of SOFA software in these packages, the license should be [compatible with the GPL](http://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses). Choosing a GPL compatible license will also allow the inclusion in free software distributions without hassle. We, however, do not recommend to choose GPL itself as the license for SOFA, since this forbids the use in software packages that cannot be GPL (f.e. precompiled IDL packages).
+
+Therefore, we propose to use [BSD (3 clause)](http://opensource.org/licenses/BSD-3-Clause) as the license. We think that this license protects the interests of the IAU, because _[insert reasons]_.
+
+An alternative license would be the [LGPL](http://www.gnu.org/copyleft/lesser.html).
