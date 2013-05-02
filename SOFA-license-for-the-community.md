@@ -16,9 +16,7 @@ is very common among astronomers _[link to survey?]_ and the projects represente
 letter consider it a requirement for their project.
 
 The current SOFA Software License therefore presents a problem in that we are unable to fully
-support our user community while including the SOFA Software Collection.  We have made several attempts to contact the SOFA board and engage in a discussion concerning the SOFA license and how we might move
-forward to a solution that is compatible to all parties.  Unfortunately we have been
-unsuccessful and have not received any formal response from previous inquiries.
+support our user community while including the SOFA Software Collection.
 
 If the license conflict cannot be resolved then several projects will be forced to discontinue use of the SOFA library.  This entirely defeats the purpose of the IAU sanctioning a reference
 implementation of these fundamental algorithms. 
