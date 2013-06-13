@@ -9,19 +9,18 @@ During the first month I will implement specific models in astropy.models As the
 
 Afterwards I plan to extend the <a href="http://docs.astropy.org/en/latest/nddata/convolution.html" target="_blank">convolution and filter module</a> of AstroPy. This especially includes creating an own kernel class with an interface to PSF and astropy.model classes. Additionally I propose to add a ring and a gaussian laplace kernels, which are useful e.g. background estimation and source detection.
 
-#### 1.Week (15. July):
+#### 1.Week (17. June):
 - Implement Lorentzian, Beta, Shell, Disk, Constant, Box in astropy.models 
 
-#### 2.Week (22. July):
+#### 2.Week (24. June):
 - Implement other requested models in astropy.models 
 
-#### 3.Week (29. July):
+#### 3.Week (1. July):
 - Create a new kernel class for the convolution module and restructure existing code 
 - Add ring kernel and gaussian laplace kernel
 
-#### 4.Week (5. August):
+#### 4.Week (8. July):
 - Work out the interface to PSF class and astropy.models
-- Implement use of PSFs as convolution kernel, which allows additionally fitting source extensions
 
 #### Optional:
 - Implement further standard astronomical models e.g. 
@@ -34,22 +33,22 @@ or
 ## PSF and aperture (2.Month):
 During the second month I will focus on the PSF classes, as proposed in the <a href="https://github.com/astropy/astropy-api/pull/5/files" target="_blank">photometry API</a>.
 
-#### 5.Week (17. June):
+#### 5.Week (15. July):
 - Familiarize myself with already implemented functions and modules, to assure compatibility to e.g astropy.models and astropy.photutils.aperture
 - Implement an abstract PSF base class
 - Implement the AnalyticalPSF class 
 
-#### 6.Week (24. June):
+#### 6.Week (22. July):
 - Implement GaussianPSF as a first usable PSF model
 - Implement psf_photometry (first with 'sequential' mode)
 - Write Tests and example use cases with GaussianPSF and psf_photometry
 
-#### 7.Week (1. July):
+#### 7.Week (29. July):
 - Add LorentzianPSF and MoffatPSF classes, which should not be too time-consuming
 - Implement DiscretePSF (This could be tricky due to binning issues)
+- Implement use of PSFs as convolution kernel, which allows additionally fitting source extensions
 
-
-#### 8.Week (8. July):
+#### 8.Week (5. August):
 - Implement create_psf to estimate PSF from image data
 - Complete documentation and write further tests for special models
 
