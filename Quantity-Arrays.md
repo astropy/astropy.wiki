@@ -1,5 +1,4 @@
-About
------
+## About
 
 This page summarizes different approaches that have been attempted in order to have proper support for arrays in the Quantity class. A set of 'ideal' requirements (which may not all be met) is:
 
@@ -7,8 +6,7 @@ This page summarizes different approaches that have been attempted in order to h
 * Numpy ufuncs should return the correct units
 * Warnings should be raised if the units are dropped
 
-What is wrong with the current implementation?
-----------------------------------------------
+## What is wrong with the current implementation?
 
 At this time, there is an issue with the current implementation in master ([#899](https://github.com/astropy/astropy/pull/899)):
 
@@ -24,8 +22,7 @@ The second main issue is that at the moment we can't use e.g. Numpy ufuncs and g
 
 What solutions exist?
 
-Remove __array__
-----------------
+##  Remove ``__array__``
 
 Simply removing the ``__array__`` method is one solution. If we do this, then we can still get ufuncs to work because it turns out that e.g. ``np.sin`` will look for a ``Quantity.sin`` method:
 
@@ -73,8 +70,7 @@ However, this is not a good solution either because internally, it's still creat
 
 Another caveat of this approach is that it is not possible to pass quantity arrays to any function that would normally take Numpy arrays for calculations, so it would then make sense to also disable implicit float conversion for scalars.
 
-Sub-classing ndarray
---------------------
+## Sub-classing ndarray
 
 Another solution is to have Quantity be a sub-class of ndarray ([#929](https://github.com/astropy/astropy/pull/929)) - this should allow us to define the correct behavior for ufuncs without the performance hit described above, but the downside is that it isn't possible to customize the behavior for any non-ufunc function that accepts arrays - the units will be silently dropped:
 
