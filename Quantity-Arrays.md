@@ -24,7 +24,7 @@ What solutions exist?
 
 ###  Remove ``__array__``
 
-Simply removing the ``__array__`` method is one solution. If we do this, then we can still get ufuncs to work because it turns out that e.g. ``np.sin`` will look for a ``Quantity.sin`` method:
+Simply removing the ``__array__`` method is one solution ([#1139](https://github.com/astropy/astropy/pull/1139)). If we do this, then we can still get ufuncs to work because it turns out that e.g. ``np.sin`` will look for a ``Quantity.sin`` method:
 
     In [6]: np.sin(q)
     ERROR: AttributeError: sin [IPython.core.interactiveshell]
