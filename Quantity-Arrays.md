@@ -18,7 +18,7 @@ At this time, there is an issue with the current implementation in master ([#899
 
 This would normally be fixed by adding the ``__array_priority__`` attribute for ``Quantity``, but this does not work due to the fact that ``__array_priority__`` gets ignored if ``__array__`` is defined ([numpy/numpy#3164](https://github.com/numpy/numpy/issues/3164)) - this is how things are defined in Numpy, and I don't think we can rely on this being fixed (even if it was fixed in 1.8, things wouldn't work well for most users). This is the only real *bug* with the current implementation.
 
-The second main issue is that at the moment we can't use e.g. Numpy ufuncs and get Quantities with the right units out. For example, we might want to compute ``np.sqrt(np.array([1,2,3]) * u.m**2) but at the moment the units will simply be dropped.
+The second main issue is that at the moment we can't use e.g. Numpy ufuncs and get Quantities with the right units out. For example, we might want to compute ``np.sqrt(np.array([1,2,3]) * u.m**2)`` but at the moment the units will simply be dropped.
 
 What solutions exist?
 
