@@ -74,6 +74,8 @@ Another caveat of this approach is that it is not possible to pass quantity arra
 
 **Cons**: bad performance for large arrays due to conversion to array of quantities
 
+Possible solutions: if ``Quantity.sin`` returned some kind of non-iterable Quantity object, then Numpy would not try and convert it to an array of Quantity objects. Seems a bit like a hack, but would work because in ``__array_wrap__`` we'd then convert it back to the right kind of ``Quantity`` object. The only downside is that users using the ``Quantity.sin()`` method directly get a non-iterable ``Quantity``.
+
 ### Sub-classing ndarray
 
 Another solution is to have Quantity be a sub-class of ndarray ([#929](https://github.com/astropy/astropy/pull/929)) - this should allow us to define the correct behavior for ufuncs without the performance hit described above, but the downside is that it isn't possible to customize the behavior for any non-ufunc function that accepts arrays - the units will be silently dropped:
