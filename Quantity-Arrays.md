@@ -35,7 +35,7 @@ Simply removing the ``__array__`` method is one solution ([#1139](https://github
 
     AttributeError: sin
 
-so implementing it:
+Implementing it:
 
     def sin(self):
         return Quantity(np.sin(self.value), unit=Unit(1))
@@ -47,12 +47,12 @@ gives:
     array([<Quantity 0.841470984808 >, <Quantity 0.909297426826 >,
            <Quantity 0.14112000806 >], dtype=object)
 
-which is not quite what we want, because we want an array of quantities. Why is it returning an array of Quantities when we asked for a Quantity with an array inside? The culprit is the presence of the ``__getitem__`` method. If we remove it, we get what we expect:
+which is not quite what we want, because we want an array of ``Quantity`` object. Why is it returning an array of ``Quantity`` objects when we asked for a ``Quantity`` with an array inside? Because it turns out that if the ``Quantity`` class defines both ``__len__`` and ``__getitem__``, then Numpy will first extract each element of the array (as a scalar quantity) using ``__getitem__``, then call ``Quantity.sin`` for each ``Quantity``, and will store the output in an object array. If we remove either ``__len__`` or ``__getitem__``, we get what we expect:
 
     In [3]: np.sin(np.array([1,2,3]) * u.degree)
     Out[3]: <Quantity [ 0.84147098  0.90929743  0.14112001] >
 
-Of course, we don't really want to get rid of ``__getitem__``, so we can instead define ``__array_wrap__``. It's going to be a mess and inefficient to try and convert an array of ``Quantity`` objects back to a ``Quantity`` containing an array, so it's easier to just re-compute it:
+Of course, we probably don't want to get rid of ``__len__`` or ``__getitem__``, so we can instead define ``__array_wrap__``. It's going to be a mess and inefficient to try and convert an array of ``Quantity`` objects back to a ``Quantity`` containing an array, so it's easier to just re-compute it:
 
     def __array_wrap__(self, out, context=None):
         if context:
@@ -66,7 +66,7 @@ which works as expected:
     In [3]: np.sin(np.array([1,2,3]) * u.degree)
     Out[3]: <Quantity [ 0.84147098  0.90929743  0.14112001] >
 
-However, this is not a good solution either because internally, it's still creating an array of ``Quantity`` objects, which will be very expensive once we are talking about e.g. millions of values. One could simply have ``sin`` return dummy content, but then since it's a public method, users would be confused if they called ``q.sin()`` directly. 
+However, this is not a good solution either because internally, it's still creating an array of ``Quantity`` objects, which will be very expensive once we are talking about e.g. millions of values.
 
 Another caveat of this approach is that it is not possible to pass quantity arrays to any function that would normally take Numpy arrays for calculations, so it would then make sense to also disable implicit float conversion for scalars.
 
@@ -74,7 +74,44 @@ Another caveat of this approach is that it is not possible to pass quantity arra
 
 **Cons**: bad performance for large arrays due to conversion to array of quantities
 
-Possible solutions: if ``Quantity.sin`` returned some kind of non-iterable Quantity object, then Numpy would not try and convert it to an array of Quantity objects. Seems a bit like a hack, but would work because in ``__array_wrap__`` we'd then convert it back to the right kind of ``Quantity`` object. The only downside is that users using the ``Quantity.sin()`` method directly get a non-iterable ``Quantity``.
+The following example demonstrates the issue with the automated conversion to an array of ``Quantity`` objects:
+
+    import numpy as np
+    from astropy import units as u
+
+    class Quantity(object):
+    
+        __array_priority__ = 1000.
+
+        def __init__(self, value, unit):
+            self.unit = unit
+            self.value = value
+
+        def __getitem__(self, key):
+            return Quantity(self.value[key], unit=self.unit)
+
+        def __len__(self):
+            return len(self.value)
+    
+        def sin(self):
+            return Quantity(np.sin(self.value), unit=u.dimensionless_unscaled)
+
+    q = Quantity(np.array([1,2,3]), u.degree)
+    print(np.sin(q))
+
+For which the output is:
+
+    [<__main__.Quantity object at 0x102e86a10>
+     <__main__.Quantity object at 0x102e86a50>
+     <__main__.Quantity object at 0x102e86a90>]
+
+Note that before deciding to split up the array into multiple ``Quantity`` objects, Numpy checks whether the following attributes exist:
+
+    __array_interface__
+    __array_struct__
+    __array__
+
+Is there a way to use ``__array_interface__`` or ``__array_struct__`` to get what we want?
 
 ### Sub-classing ndarray
 
