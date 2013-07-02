@@ -70,6 +70,10 @@ However, this is not a good solution either because internally, it's still creat
 
 Another caveat of this approach is that it is not possible to pass quantity arrays to any function that would normally take Numpy arrays for calculations, so it would then make sense to also disable implicit float conversion for scalars.
 
+**Pros**: never silently drop units
+
+**Cons**: bad performance for large arrays due to conversion to array of quantities
+
 ### Sub-classing ndarray
 
 Another solution is to have Quantity be a sub-class of ndarray ([#929](https://github.com/astropy/astropy/pull/929)) - this should allow us to define the correct behavior for ufuncs without the performance hit described above, but the downside is that it isn't possible to customize the behavior for any non-ufunc function that accepts arrays - the units will be silently dropped:
@@ -141,3 +145,7 @@ Another solution is to explicitly define the ufuncs as methods of the ``Quantity
             return value
         else:
             return Quantity(value, self.unit)
+
+**Pros**: high performance since Quantity *is* an array
+
+**Cons**: units might be silently dropped when passed to non-ufunc functions that support Numpy arrays.
