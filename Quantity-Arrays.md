@@ -115,6 +115,8 @@ Is there a way to use ``__array_interface__`` or ``__array_struct__`` to get wha
 
 Even simpler example/question on StackOverflow [here](http://stackoverflow.com/questions/17444657/how-to-prevent-numpy-from-splitting-up-an-array-like-object) - maybe someone will have an idea on there?
 
+If we want to have optimal performance, we can also consider simply removing ``__len__`` or ``__getitem__`` (if any, ``__len__`` would be a better one to remove).
+
 ### Sub-classing ndarray
 
 Another solution is to have Quantity be a sub-class of ndarray ([#929](https://github.com/astropy/astropy/pull/929)) - this should allow us to define the correct behavior for ufuncs without the performance hit described above, but the downside is that it isn't possible to customize the behavior for any non-ufunc function that accepts arrays - the units will be silently dropped:
