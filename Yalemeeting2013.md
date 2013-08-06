@@ -10,6 +10,7 @@ These people intend to be physically present for the meeting.
 * Erik Tollerud (Yale University)
 * Adam Ginsburg (ESO)
 * John Parejko (Yale University)
+* Adrian Price-Whelan (Columbia University)
 
 ### Planned Remote Attendees
 
