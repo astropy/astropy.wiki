@@ -6,4 +6,3 @@ This coordination meeting will be held October 7-8 at the [Leitner Family Observ
 ### Planned Attendees
 
 * Erik Tollerud (Yale University)
-* Andrew Wetzel (Caltech - Carnegie)
