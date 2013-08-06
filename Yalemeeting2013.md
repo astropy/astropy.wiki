@@ -3,6 +3,6 @@
 This coordination meeting will be held October 7-8 at the [Leitner Family Observatory and Planetarium](http://leitnerobservatory.org/), Yale University, New Haven, CT, USA 
 
 
-### Attendees
+### Planned Attendees
 
 * Erik Tollerud (Yale University)
