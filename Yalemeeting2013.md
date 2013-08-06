@@ -14,3 +14,4 @@ These people intend to be physically present for the meeting.
 These people would like to attend via videoconference.
 
 * Thomas Robitaille (MPIA)
+* Tim Jenness (Cornell)
