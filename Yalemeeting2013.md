@@ -8,6 +8,7 @@ This coordination meeting will be held October 7-8 at the [Leitner Family Observ
 These people intend to be physically present for the meeting.
 
 * Erik Tollerud (Yale University)
+* Adam Ginsburg (ESO)
 
 ### Planned Remote Attendees
 
