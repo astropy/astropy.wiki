@@ -5,8 +5,12 @@ This coordination meeting will be held October 7-8 at the [Leitner Family Observ
 
 ### Planned Attendees
 
+These people intend to be physically present for the meeting.
+
 * Erik Tollerud (Yale University)
 
 ### Planned Remote Attendees
+
+These people would like to attend via videoconference.
 
 * Thomas Robitaille (MPIA)
