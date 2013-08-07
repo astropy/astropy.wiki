@@ -12,6 +12,7 @@ These people intend to be physically present for the meeting.
 * John Parejko (Yale University)
 * Adrian Price-Whelan (Columbia University)
 * Michael Droettboom (STScI)
+* Jonathan Foster (Yale University)
 
 ### Planned Remote Attendees
 
