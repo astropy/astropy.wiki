@@ -11,6 +11,7 @@ These people intend to be physically present for the meeting.
 * Adam Ginsburg (ESO)
 * John Parejko (Yale University)
 * Adrian Price-Whelan (Columbia University)
+* Michael Droettboom (STScI)
 
 ### Planned Remote Attendees
 
