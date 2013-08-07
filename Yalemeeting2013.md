@@ -14,6 +14,7 @@ These people intend to be physically present for the meeting.
 * Michael Droettboom (STScI)
 * Jonathan Foster (Yale University)
 * Kelle Cruz (Hunter College, CUNY & AMNH)
+* Miguel de Val-Borro (Princeton University)
 
 ### Planned Remote Attendees
 
