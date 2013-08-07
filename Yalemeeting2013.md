@@ -13,6 +13,7 @@ These people intend to be physically present for the meeting.
 * Adrian Price-Whelan (Columbia University)
 * Michael Droettboom (STScI)
 * Jonathan Foster (Yale University)
+* Kelle Cruz (Hunter College, CUNY & AMNH)
 
 ### Planned Remote Attendees
 
