@@ -23,3 +23,4 @@ These people would like to attend via videoconference.
 * Thomas Robitaille (MPIA)
 * Tim Jenness (Cornell)
 * James Turner (Gemini)
+* Alex Hagen (Penn State)
