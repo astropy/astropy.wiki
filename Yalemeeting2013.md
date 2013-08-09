@@ -24,3 +24,4 @@ These people would like to attend via videoconference.
 * Tim Jenness (Cornell)
 * James Turner (Gemini)
 * Alex Hagen (Penn State)
+* Pey Lian Lim (STScI)
