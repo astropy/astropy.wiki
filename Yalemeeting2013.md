@@ -15,6 +15,7 @@ These people intend to be physically present for the meeting.
 * Jonathan Foster (Yale University)
 * Kelle Cruz (Hunter College, CUNY & AMNH)
 * Miguel de Val-Borro (Princeton University)
+* Dan Foreman-Mackey (NYU)
 
 ### Planned Remote Attendees
 
