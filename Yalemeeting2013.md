@@ -26,3 +26,4 @@ These people would like to attend via videoconference.
 * James Turner (Gemini)
 * Alex Hagen (Penn State)
 * Pey Lian Lim (STScI)
+* David Shupe (IPAC/Caltech)
