@@ -16,6 +16,7 @@ These people intend to be physically present for the meeting.
 * Kelle Cruz (Hunter College, CUNY & AMNH)
 * Miguel de Val-Borro (Princeton University)
 * Dan Foreman-Mackey (NYU)
+* Perry Greenfield (STScI)
 
 ### Planned Remote Attendees
 
