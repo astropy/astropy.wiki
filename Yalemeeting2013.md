@@ -19,6 +19,7 @@ These people intend to be physically present for the meeting.
 * Perry Greenfield (STScI)
 * Nadia Dencheva(STScI)
 * Demitri Muna (OSU)
+* Tom Aldcroft (SAO/CfA)
 
 ### Planned Remote Attendees
 
