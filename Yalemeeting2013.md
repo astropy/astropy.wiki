@@ -17,6 +17,7 @@ These people intend to be physically present for the meeting.
 * Miguel de Val-Borro (Princeton University)
 * Dan Foreman-Mackey (NYU)
 * Perry Greenfield (STScI)
+* Nadia Dencheva(STScI)
 
 ### Planned Remote Attendees
 
