@@ -31,3 +31,4 @@ These people would like to attend via videoconference.
 * Alex Hagen (Penn State)
 * Pey Lian Lim (STScI)
 * David Shupe (IPAC/Caltech)
+* Steve Crawford (SAAO)
