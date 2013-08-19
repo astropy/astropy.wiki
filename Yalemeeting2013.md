@@ -18,6 +18,7 @@ These people intend to be physically present for the meeting.
 * Dan Foreman-Mackey (NYU)
 * Perry Greenfield (STScI)
 * Nadia Dencheva(STScI)
+* Demitri Muna (OSU)
 
 ### Planned Remote Attendees
 
