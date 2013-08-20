@@ -20,6 +20,7 @@ These people intend to be physically present for the meeting.
 * Nadia Dencheva(STScI)
 * Demitri Muna (OSU)
 * Tom Aldcroft (SAO/CfA)
+* Benjamin Weaver (NYU)
 
 ### Planned Remote Attendees
 
