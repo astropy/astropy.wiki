@@ -21,6 +21,7 @@ These people intend to be physically present for the meeting.
 * Demitri Muna (OSU)
 * Tom Aldcroft (SAO/CfA)
 * Benjamin Weaver (NYU)
+* Moritz Günther (SAO/CfA)
 
 ### Planned Remote Attendees
 
