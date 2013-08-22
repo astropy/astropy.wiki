@@ -35,6 +35,21 @@ These people would like to attend via videoconference.
 * David Shupe (IPAC/Caltech)
 * Steve Crawford (SAAO)
 
-Lodging
--------
+## Lodging
 A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenhotel.com/), with booking details to follow soon.  There are also a wide range of other lodging options available in New Haven, so you are welcome to book as you prefer.  Note that there is a free [Yale Shuttle](http://to.yale.edu/shuttle) that you are welcome to use to get to campus from much of New Haven.
+
+## Rough Schedule
+
+### Oct 7: Discussion Day
+* 8-9a: Arrival/sign-in and breakfast
+* 9a-12p: Introductions, progress reports and topic overviews
+* 12-1p: Lunch
+* 1p-5p: Topic (sub-group) discussions, possibly w/coding
+* 6p on: Group dinner
+
+### Oct 8: Sprint Day
+* 8-9a: Arrival and coffee/breakfast
+* 9a-12p: Finish any lingering discussions or sprint
+* 12-1p: Lunch
+* 1p on: Sprint
+* 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
