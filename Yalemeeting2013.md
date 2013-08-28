@@ -18,6 +18,7 @@ These people intend to be physically present for the meeting.
 * Dan Foreman-Mackey (NYU)
 * Perry Greenfield (STScI)
 * Nadia Dencheva(STScI)
+* Pey Lian Lim (STScI)
 * Demitri Muna (OSU)
 * Tom Aldcroft (SAO/CfA)
 * Benjamin Weaver (NYU)
@@ -31,7 +32,6 @@ These people would like to attend via videoconference.
 * Tim Jenness (Cornell)
 * James Turner (Gemini)
 * Alex Hagen (Penn State)
-* Pey Lian Lim (STScI)
 * David Shupe (IPAC/Caltech)
 * Steve Crawford (SAAO)
 
