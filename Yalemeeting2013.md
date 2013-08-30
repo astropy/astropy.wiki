@@ -23,6 +23,7 @@ These people intend to be physically present for the meeting.
 * Tom Aldcroft (SAO/CfA)
 * Benjamin Weaver (NYU)
 * Moritz Günther (SAO/CfA)
+* Joanna Corby (UVa)
 
 ### Planned Remote Attendees
 
