@@ -24,6 +24,7 @@ These people intend to be physically present for the meeting.
 * Benjamin Weaver (NYU)
 * Moritz Günther (SAO/CfA)
 * Joanna Corby (UVa)
+* Russell Hewett (MIT)
 
 ### Planned Remote Attendees
 
