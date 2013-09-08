@@ -25,6 +25,7 @@ These people intend to be physically present for the meeting.
 * Moritz Günther (SAO/CfA)
 * Joanna Corby (UVa)
 * Russell Hewett (MIT)
+* Marten van Kerkwijk (Toronto)
 
 ### Planned Remote Attendees
 
