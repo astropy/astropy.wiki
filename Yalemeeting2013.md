@@ -45,9 +45,9 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 
 ### Oct 7: Discussion Day
 * 8-9a: Arrival/sign-in and breakfast
-* 9a-10:15p: Introductions, topic overview
+* 9a-10:15p: Introductions, topic overview (Erik T, Perry G.)
 * 10:15-10:45p: Coffee/informal discussions
-* 10:45a-12: Progress reports and related discussions
+* 10:45a-12: Progress reports and related discussions (Nadia D., Tom A.)
 * 12-1p: Lunch
 * 1-1:30p: Determine sub-group topics and goals
 * 1:30p-5p: Topic (sub-group) discussions/related coding
