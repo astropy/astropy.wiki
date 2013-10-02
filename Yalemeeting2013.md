@@ -73,3 +73,4 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * How do we move forward with the generalized WCS?
 * How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level.
 * @mdboom offers to give a "six" tutorial for writing portable code without 2to3 if there is interest.
+* Coordinating common data containers (NDData) with Sunpy (and other projects?)
