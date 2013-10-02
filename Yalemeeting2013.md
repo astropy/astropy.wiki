@@ -41,13 +41,17 @@ These people would like to attend via videoconference.
 ## Lodging
 A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenhotel.com/), with booking details to follow soon.  There are also a wide range of other lodging options available in New Haven, so you are welcome to book as you prefer.  Note that there is a free [Yale Shuttle](http://to.yale.edu/shuttle) that you are welcome to use to get to campus from much of New Haven.
 
-## Rough Schedule
+## Schedule
 
 ### Oct 7: Discussion Day
 * 8-9a: Arrival/sign-in and breakfast
-* 9a-12p: Introductions, progress reports and topic overviews
+* 9a-10:15p: Introductions, topic overview
+* 10:15-10:45p: Coffee/informal discussions
+* 10:45a-12: Progress reports and related discussions
 * 12-1p: Lunch
-* 1p-5p: Topic (sub-group) discussions, possibly w/coding
+* 1-1:30p: Determine sub-group topics and goals
+* 1:30p-5p: Topic (sub-group) discussions/related coding
+* 5-6p: Summary of sub-group discussions
 * 6p on: Group dinner
 
 ### Oct 8: Sprint Day
