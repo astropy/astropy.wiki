@@ -61,3 +61,11 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 12-1p: Lunch
 * 1p on: Sprint
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
+
+## Topic suggestions
+
+Below are some suggestions for specific topics to be addressed at the meeting.  This is not a definitive list, but will be seriously considered by those who attend the meeting (as they will determine what is *actually* discussed):
+
+* When should we have a 1.0 release/should we have a clear version numbering scheme?
+* How should we move forward with `nddata` (and dependent affiliated package) development?
+* Is the configuration system being used at all?  How might it be made more useful?
