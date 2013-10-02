@@ -66,12 +66,18 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 
 Below are some suggestions for specific topics to be addressed at the meeting.  This is not a definitive list, but will be seriously considered by those who attend the meeting (as they will determine what is *actually* discussed):
 
+* What should we aim to have in 1.0 release?
 * When should we have a 1.0 release/should we have a clear version numbering scheme?
 * How should we move forward with `nddata` (and dependent affiliated package) development?
 * Is the configuration system being used at all?  How might it be made more useful? (+1 @mdboom, @pllim)
 * What is the next main functionality that should go in the core? (i.e. what is 0.4 or 1.0, whichever comes next?)
 * How do we move forward with the generalized WCS?
-* How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level. (+1 @pllim)
+* How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level. (+1 @pllim, +1 @mhvk - a "big issue" tag?)
 * @mdboom offers to give a "six" tutorial for writing portable code without 2to3 if there is interest.
-* Coordinating common data containers (NDData) with Sunpy (and other projects?)
-* Plans to move STScI `pysynphot` to astropy (+1 @pllim)
+* Coordinating common data containers (NDData) with Sunpy (and other projects? Table with Pandas?)
+* Coordinating Units with other implementations (e.g., amuse); ability to cross-talk, use in matplotlib? (@mhvk)
+* Special dtype for quantities? Start implementing uncertainties? (@mhvk)
+* Plans to move STScI `pysynphot` to astropy (+1 @pllim, @mhvk)
+* Coordinates and Time for observatories/observations: proper geocentric XYZ coordinates, barycentering (ideally at VLBI/pulsar timing precision level, includes finalizing IERS, implementing JPL ephemerides; @mhvk)
+* Testing standards against reference/other implementations (@mhvk)
+* For which packages can we guarantee the API?
