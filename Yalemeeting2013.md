@@ -68,7 +68,8 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 
 * When should we have a 1.0 release/should we have a clear version numbering scheme?
 * How should we move forward with `nddata` (and dependent affiliated package) development?
-* Is the configuration system being used at all?  How might it be made more useful?
+* Is the configuration system being used at all?  How might it be made more useful? (+1 @mdboom)
 * What is the next main functionality that should go in the core? (i.e. what is 0.4 or 1.0, whichever comes next?)
 * How do we move forward with the generalized WCS?
 * How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level.
+* @mdboom offers to give a "six" tutorial for writing portable code without 2to3 if there is interest.
