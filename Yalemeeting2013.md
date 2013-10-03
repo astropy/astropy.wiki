@@ -38,6 +38,7 @@ These people would like to attend via videoconference.
 * Steve Crawford (SAAO)
 * Moritz Günther (SAO/CfA) [for part of the time]
 * Stuart Mumford (Sheffield University)
+* Kyle Barbary (Argonne) [part of the time]
 
 ## Lodging
 A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenhotel.com/), with booking details to follow soon.  There are also a wide range of other lodging options available in New Haven, so you are welcome to book as you prefer.  Note that there is a free [Yale Shuttle](http://to.yale.edu/shuttle) that you are welcome to use to get to campus from much of New Haven.
@@ -77,7 +78,7 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * Coordinating common data containers (NDData) with Sunpy (and other projects? Table with Pandas?)
 * Coordinating Units with other implementations (e.g., amuse); ability to cross-talk, use in matplotlib? (@mhvk)
 * Special dtype for quantities? Start implementing uncertainties? (@mhvk)
-* Plans to move STScI `pysynphot` to astropy (+1 @pllim, @mhvk)
+* Plans to move STScI `pysynphot` to astropy (+1 @pllim, @mhvk, @kbarbary). Related: coordination of pysynphot with specutils? (@kbarbary)
 * Coordinates and Time for observatories/observations: proper geocentric XYZ coordinates, barycentering (ideally at VLBI/pulsar timing precision level, includes finalizing IERS, implementing JPL ephemerides; @mhvk)
 * Testing standards against reference/other implementations (@mhvk)
 * For which packages can we guarantee the API?
