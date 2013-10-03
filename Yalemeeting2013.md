@@ -83,3 +83,5 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * For which packages can we guarantee the API?
 * How much do we want to worry about test coverage? Some sub-packages have e.g. 70% test coverage - is that ok, or should we aim for more? Don't want to require 100% for contributions as this probably sets the bar too high, but how about a sprint to increate testing coverage?
 * Is it time to think about having Astropy Enhancements Proposals (AEP - ok, not a great acronym) - i.e. a formalized way to propose large-ish changes and vote on them, but for things that aren't quite as detailed as API proposals?
+* How to continue with modeling (alternate API/design, future features and priorities)?
+* Spectral coordinate classes (this may be discussed with the generalized WCS)?
