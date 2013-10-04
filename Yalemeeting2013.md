@@ -46,22 +46,34 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 ## Schedule
 
 ### Oct 7: Discussion Day
-* 8-9a: Arrival/sign-in and breakfast
-* 9a-10:15p: Introductions, topic overview (Erik T, Perry G.)
-* 10:15-10:45p: Coffee/informal discussions
-* 10:45a-12: Progress reports and related discussions (Nadia D., Tom A.)
+* 8-9a: Arrival and breakfast (provided), set up Google Hangout
+* 9a-10:15p: Overviews and General News
+ * Erik T: Welcome and Overview
+ * Perry G: Astropy/STScI development news
+ * Tom R: Astropy paper and affiliated packages
+ * Kelle C.: Astropy community-building
+   * Plenary Discussion: How do we make sure the community-building happens?
+* 10:15-10:45p: Coffee Break
+* 10:45a-12: Progress reports and related discussions
+ * Nadia D.: `modeling` package progress
+ * Tom A.: `tables` and `time` packages
+ * Russell H. / Stuart M.: SunPy and Astropy
+ * Adam G.: `astroquery` progress and demo
 * 12-1p: Lunch
-* 1-1:30p: Determine sub-group topics and goals
-* 1:30p-5p: Topic (sub-group) discussions/related coding
-* 5-6p: Summary of sub-group discussions
+* 1-1:30p: Discuss breakout session topics and goals
+* 1:30p-2:20p: Breakout sessions I
+* 2:30p-3:20p: Breakout sessions II
+* 3:30p-4:20p: Breakout sessions III
+* 4:30-5p: Summary of breakout session discussions
+* 5-6p: Plenary Discussion: What are the development priorities for the next year? And who will do it? 
 * 6p on: Group dinner
 
-### Oct 8: Sprint Day
+### Oct 8: Coding Sprint Day
 * 8-9a: Arrival and coffee/breakfast
-* 9a-12p: Finish any lingering discussions or sprint
+* 9a-12p: Code/hack/discuss
 * 12-1p: Lunch
-* 1p on: Sprint
-* 5p: Summary of sprints/Closing remarks
+* 1p-5p: Code/hack/discuss
+* 5p: Summary of sprints and closing remarks
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
 
 ## Topic suggestions
