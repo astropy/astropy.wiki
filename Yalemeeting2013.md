@@ -47,14 +47,14 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 
 ### Oct 7: Discussion Day
 * 8-9a: Arrival and breakfast (provided), set up Google Hangout
-* 9a-10:15p: Overviews and General News
- * Erik T: Welcome and Overview
+* 9a-10:15p: Overviews and general news
+ * Erik T: Welcome and overview
  * Perry G: Astropy/STScI development news
  * Tom R: Astropy paper and affiliated packages
  * Kelle C.: Astropy community-building
    * Plenary Discussion: How do we make sure the community-building happens?
-* 10:15-10:45p: Coffee Break
-* 10:45a-12: Brief Progress reports and Plenary discussions
+* 10:15-10:45p: Coffee break
+* 10:45a-12: Brief progress reports and plenary discussions
  * Plenary Discussion (Erik T.): Do we want to change our rate and the meaning of releases?  (And change version numbering to match?)
  * Nadia D.: `modeling` package progress
  * Tom A.: `tables` and `time` packages
