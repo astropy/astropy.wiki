@@ -47,7 +47,7 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 
 ### Oct 7: Discussion Day
 * 8-9a: Arrival and coffee/breakfast (provided)
- * URLs for remote attendance (and Google hangout invites) will be posted during this time.
+ * URLs for remote attendance and shared google docs will be posted during this time.
  * Provide your lunch order ([menu](http://www.nicasmarket.com/wp-content/uploads/2012/03/Nicas-Market-lunch-Web-220121.pdf))
 * 9a-10:15p: Overviews and general news
  * Erik T: Welcome and overview
