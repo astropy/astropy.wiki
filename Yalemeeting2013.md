@@ -46,7 +46,9 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 ## Schedule
 
 ### Oct 7: Discussion Day
-* 8-9a: Arrival and breakfast (provided), set up Google Hangout
+* 8-9a: Arrival and coffee/breakfast (provided)
+ * URLs for remote attendance (and Google hangout invites) will be posted during this time.
+ * Provide your lunch order ([menu](http://www.nicasmarket.com/wp-content/uploads/2012/03/Nicas-Market-lunch-Web-220121.pdf))
 * 9a-10:15p: Overviews and general news
  * Erik T: Welcome and overview
  * Perry G: Astropy/STScI development news
@@ -63,8 +65,9 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
  * Adam G.: `astroquery` progress and demo
  * Other volunteers as time allows
  * Plenary Discussion (Tom R.): Plan for large-scale organizing of major projects/keeping us all honest.
-* 12-1p: Lunch
+* 12-1p: Lunch 
 * 1-1:30p: Discuss breakout session topics and goals
+ * Planned sessions will be posted on a google doc to facilitate remote participation
 * 1:30p-2:20p: Breakout sessions I
 * 2:30p-3:20p: Breakout sessions II
 * 3:30p-4:20p: Breakout sessions III
@@ -74,8 +77,10 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 
 ### Oct 8: Coding Sprint Day
 * 8-9a: Arrival and coffee/breakfast
+ * Please post your plans for the day on the google doc to facilitate remote participation
+ * Provide your lunch order ([menu](http://www.nicasmarket.com/wp-content/uploads/2012/03/Nicas-Market-lunch-Web-220121.pdf))
 * 9a-12p: Code/hack/discuss
-* 12-1p: Lunch
+* 12-1p: Lunch ([menu](http://www.nicasmarket.com/wp-content/uploads/2012/03/Nicas-Market-lunch-Web-220121.pdf))
 * 1p-5p: Code/hack/discuss
 * 5p: Summary of sprints and closing remarks
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
