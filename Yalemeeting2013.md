@@ -61,7 +61,7 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 9a-12p: Finish any lingering discussions or sprint
 * 12-1p: Lunch
 * 1p on: Sprint
-* 5p: Summary of sprints
+* 5p: Summary of sprints/Closing remarks
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
 
 ## Topic suggestions
