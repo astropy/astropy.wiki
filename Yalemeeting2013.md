@@ -54,11 +54,15 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
  * Kelle C.: Astropy community-building
    * Plenary Discussion: How do we make sure the community-building happens?
 * 10:15-10:45p: Coffee Break
-* 10:45a-12: Progress reports and related discussions
+* 10:45a-12: Brief Progress reports and Plenary discussions
+ * Plenary Discussion (Erik T.): Do we want to change our rate and the meaning of releases?  (And change version numbering to match?)
  * Nadia D.: `modeling` package progress
  * Tom A.: `tables` and `time` packages
+ * Plenary Discussion (Perry G.): Shall we start doing "Astropy Enhancement Proposals" for major changes?
  * Russell H. / Stuart M.: SunPy and Astropy
  * Adam G.: `astroquery` progress and demo
+ * Other volunteers as time allows
+ * Plenary Discussion (Tom R.): Plan for large-scale organizing of major projects/keeping us all honest.
 * 12-1p: Lunch
 * 1-1:30p: Discuss breakout session topics and goals
 * 1:30p-2:20p: Breakout sessions I
