@@ -99,6 +99,7 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * @mdboom offers to give a "six" tutorial for writing portable code without 2to3 if there is interest.
 * Coordinating common data containers (NDData) with Sunpy (and other projects? Table with Pandas?)
 * Coordinating Units with other implementations (e.g., amuse); ability to cross-talk, use in matplotlib? (@mhvk)
+* Further integration of quantities: e.g., should table columns with units start to return quantities?
 * Special dtype for quantities? Start implementing uncertainties? (@mhvk)
 * Plans to move STScI `pysynphot` to astropy (+1 @pllim, @mhvk, @kbarbary). Related: coordination of pysynphot with specutils? (@kbarbary)
 * Coordinates and Time for observatories/observations: proper geocentric XYZ coordinates, barycentering (ideally at VLBI/pulsar timing precision level, includes finalizing IERS, implementing JPL ephemerides; @mhvk)
