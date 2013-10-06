@@ -10,7 +10,7 @@ These people intend to be physically present for the meeting.
 * Erik Tollerud (Yale University)
 * Adam Ginsburg (ESO)
 * John Parejko (Yale University)
-* Adrian Price-Whelan (Columbia University)
+* Adrian Price-Whelan (Columbia University) (Tuesday only)
 * Michael Droettboom (STScI)
 * Jonathan Foster (Yale University)
 * Kelle Cruz (Hunter College, CUNY & AMNH)
