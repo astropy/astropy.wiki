@@ -110,3 +110,4 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * How to continue with modeling (alternate API/design, future features and priorities)?
 * Spectral coordinate classes (this may be discussed with the generalized WCS)?
 * What documentation (for users) is most needed? What format should this take?
+* Brainstorm on main website re-design?
