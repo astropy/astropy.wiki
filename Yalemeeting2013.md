@@ -95,7 +95,7 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * Is the configuration system being used at all?  How might it be made more useful? (+1 @mdboom, @pllim)
 * What is the next main functionality that should go in the core? (i.e. what is 0.4 or 1.0, whichever comes next?)
 * How do we move forward with the generalized WCS? (@nden)
-* How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level. [addendum - note that this is beyond just the core package, so maybe not appropriate as issues in the core package anyway?] (+1 @pllim, +1 @mhvk - a "big issue" tag?)
+* How do we faciliate getting people involved? We need a place where people can go and see what projects within Astropy are going on (similar to the GSoC list of projects), which ones are active, on hold, in need of a leader, in need of certain expertise, etc. The issue list is a little intimidating, and we need something higher level. (addendum - note that this is beyond just the core package, so maybe not appropriate as issues in the core package anyway?) (+1 @pllim, +1 @mhvk - a "big issue" tag?)
 * @mdboom offers to give a "six" tutorial for writing portable code without 2to3 if there is interest.
 * Coordinating common data containers (NDData) with Sunpy (and other projects? Table with Pandas?)
 * Coordinating Units with other implementations (e.g., amuse); ability to cross-talk, use in matplotlib? (@mhvk)
