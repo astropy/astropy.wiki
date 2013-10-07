@@ -39,7 +39,7 @@ These people would like to attend via videoconference.
 * Moritz Günther (SAO/CfA) [for part of the time]
 * Stuart Mumford (Sheffield University)
 * Kyle Barbary (Argonne) [part of the time]
-
+* Wolfgang Kerzendorf (UofT) [part of the time]
 ## Lodging
 A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenhotel.com/), with booking details to follow soon.  There are also a wide range of other lodging options available in New Haven, so you are welcome to book as you prefer.  Note that there is a free [Yale Shuttle](http://to.yale.edu/shuttle) that you are welcome to use to get to campus from much of New Haven.
 
