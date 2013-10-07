@@ -2,7 +2,7 @@
 
 This coordination meeting will be held October 7-8 at the [Leitner Family Observatory and Planetarium](http://leitnerobservatory.org/), Yale University, New Haven, CT, USA 
 
-If you want to follow along a bit, join #astropy on freenode (e.g., webchat.freenode.net)
+If you want to follow along a bit, join [#astropy on freenode](webchat.freenode.net)
 
 ### Planned Attendees
 
