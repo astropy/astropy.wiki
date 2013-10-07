@@ -102,12 +102,12 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * Further integration of quantities: e.g., should table columns with units start to return quantities?
 * Special dtype for quantities? Start implementing uncertainties? (@mhvk)
 * Plans to move STScI `pysynphot` to astropy (+1 @pllim, @mhvk, @kbarbary). Related: coordination of pysynphot with specutils? (@kbarbary)
-* Coordinates and Time for observatories/observations: proper geocentric XYZ coordinates, barycentering (ideally at VLBI/pulsar timing precision level, includes finalizing IERS, implementing JPL ephemerides; @mhvk)
+* Coordinates and Time for observatories/observations: proper geocentric XYZ coordinates, barycentering (ideally at VLBI/pulsar timing precision level, includes finalizing IERS, implementing JPL ephemerides; @mhvk)(+1 @keflavich)
 * Testing standards against reference/other implementations (@mhvk)
 * For which packages can we guarantee the API?
 * How much do we want to worry about test coverage? Some sub-packages have e.g. 70% test coverage - is that ok, or should we aim for more? Don't want to require 100% for contributions as this probably sets the bar too high, but how about a sprint to increate testing coverage?
-* Is it time to think about having Astropy Enhancements Proposals (AEP - ok, not a great acronym) - i.e. a formalized way to propose large-ish changes and vote on them, but for things that aren't quite as detailed as API proposals?
+* Is it time to think about having Astropy Enhancements Proposals (AEP - ok, not a great acronym) - i.e. a formalized way to propose large-ish changes and vote on them, but for things that aren't quite as detailed as API proposals? (+1 @keflavich)
 * How to continue with modeling (alternate API/design, future features and priorities)?(@nden)
-* Spectral coordinate classes (this may be discussed with the generalized WCS)?(@nden)
+* Spectral coordinate classes (this may be discussed with the generalized WCS)?(@nden) (+1 @keflavich)
 * What documentation (for users) is most needed? What format should this take?
 * Brainstorm on main website re-design?
