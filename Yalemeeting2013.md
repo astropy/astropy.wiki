@@ -61,13 +61,11 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 10:15-10:45p: Coffee break
 * 10:45a-12: Brief progress reports and plenary discussions
  * Plenary Discussion (Erik T.): Do we want to change our rate and the meaning of releases?  (And change version numbering to match?)
- * Nadia D.: `modeling` package progress
- * Tom A.: [`tables`, `time`, and `io.ascii` packages](https://docs.google.com/presentation/d/1yt9868elGebCrs6L4z4gagbhhBLOx-Mo3vteZbsFAyc/edit?usp=sharing)
- * Plenary Discussion (Perry G.): Shall we start doing "Astropy Enhancement Proposals" for major changes?
  * Russell H. / Stuart M.: SunPy and Astropy
+ * Nadia D.: `modeling` package progress
+ * Plenary Discussion (Perry G.): Shall we start doing "Astropy Enhancement Proposals" for major changes?
+ * Tom A.: [`tables`, `time`, and `io.ascii` packages](https://docs.google.com/presentation/d/1yt9868elGebCrs6L4z4gagbhhBLOx-Mo3vteZbsFAyc/edit?usp=sharing)
  * Adam G.: `astroquery` progress and demo (http://slideviewer.herokuapp.com/urls/github.com/keflavich/astroquery/raw/master/docs/demos/Astroquery_DotAstro_Demo.ipynb)
- * Other volunteers as time allows
- * Plenary Discussion (Tom R.): Plan for large-scale organizing of major projects/keeping us all honest.
 * 12-1p: Lunch 
 * 1-1:30p: Discuss breakout session topics and goals
  * Planned sessions will be posted on a google doc to facilitate remote participation
