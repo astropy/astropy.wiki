@@ -43,6 +43,7 @@ These people would like to attend via videoconference.
 ## Lodging
 A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenhotel.com/), with booking details to follow soon.  There are also a wide range of other lodging options available in New Haven, so you are welcome to book as you prefer.  Note that there is a free [Yale Shuttle](http://to.yale.edu/shuttle) that you are welcome to use to get to campus from much of New Haven.
 
+
 ## Schedule
 
 ### Oct 7: Discussion Day
@@ -84,6 +85,11 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 1p-5p: Code/hack/discuss
 * 5p: Summary of sprints and closing remarks
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
+
+## Important Links
+* [Crowd-sourced Meeting Notes](https://docs.google.com/document/d/1om6PZ-YYNTP0C5jdj7LfUc8nl3aSLTlbHJJyX4DSO2A/edit?usp=sharing)
+* [Breakout Sessions Sign-up/Suggestion sheet](https://docs.google.com/spreadsheet/ccc?key=0Ap40gE4B_9_mdDNfLUN0Tm1OWXpoZGlYeENjcHducVE&usp=sharing)
+* Broadcast of Google Hangout (will be added Monday morning)
 
 ## Topic suggestions
 
