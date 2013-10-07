@@ -59,7 +59,7 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 10:45a-12: Brief progress reports and plenary discussions
  * Plenary Discussion (Erik T.): Do we want to change our rate and the meaning of releases?  (And change version numbering to match?)
  * Nadia D.: `modeling` package progress
- * Tom A.: `tables` and `time` packages
+ * Tom A.: [`tables`, `time`, and `io.ascii` packages](https://docs.google.com/presentation/d/1yt9868elGebCrs6L4z4gagbhhBLOx-Mo3vteZbsFAyc/edit?usp=sharing)
  * Plenary Discussion (Perry G.): Shall we start doing "Astropy Enhancement Proposals" for major changes?
  * Russell H. / Stuart M.: SunPy and Astropy
  * Adam G.: `astroquery` progress and demo
