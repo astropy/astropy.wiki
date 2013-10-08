@@ -2,7 +2,7 @@ Welcome to the astropy wiki!
 
 * [Developers](wiki/Developers)
 * [Distribution](wiki/Distribution)
-* [Astropy Proposals for Enhancements](wiki/APE)
+* [Astropy Proposals for Enhancements](wiki/Astropy-Proposals-for-Enhancements-(APEs))
 * [[Meetings | Meetings]]
 * [Continuous Integration](wiki/Continuous Integration)
 * [Affiliated packages](wiki/Affiliated-packages)
