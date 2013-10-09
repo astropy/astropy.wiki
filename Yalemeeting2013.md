@@ -89,7 +89,8 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 ## Important Links
 * [Crowd-sourced Meeting Notes](https://docs.google.com/document/d/1om6PZ-YYNTP0C5jdj7LfUc8nl3aSLTlbHJJyX4DSO2A/edit?usp=sharing)
 * [Breakout Sessions Sign-up/Suggestion sheet](https://docs.google.com/spreadsheet/ccc?key=0Ap40gE4B_9_mdDNfLUN0Tm1OWXpoZGlYeENjcHducVE&usp=sharing)
-* [Broadcast of Google Hangout](http://youtu.be/O17hGUbw5SQ)
+* [Recording of Monday morning session](http://www.youtube.com/watch?v=tEOYxj7P2NQ)
+* [Recording of Tuesday morning session](http://www.youtube.com/watch?v=O17hGUbw5SQ)
 
 ## Topic suggestions
 
