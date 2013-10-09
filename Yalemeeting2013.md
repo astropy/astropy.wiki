@@ -1,8 +1,14 @@
 # Astropy Coordination Meeting 2013
 
-This coordination meeting will be held October 7-8 at the [Leitner Family Observatory and Planetarium](http://leitnerobservatory.org/), Yale University, New Haven, CT, USA 
 
-If you want to follow along a bit, join [#astropy on freenode](webchat.freenode.net)
+
+
+This coordination meeting was held October 7-8, 2013 at the [Leitner Family Observatory and Planetarium](http://leitnerobservatory.org/), Yale University, New Haven, CT, USA 
+
+## Important Links
+* [Crowd-sourced Meeting Notes](https://docs.google.com/document/d/1om6PZ-YYNTP0C5jdj7LfUc8nl3aSLTlbHJJyX4DSO2A/edit?usp=sharing)
+* [Recording of Monday morning session](http://www.youtube.com/watch?v=tEOYxj7P2NQ)
+* [Recording of Tuesday morning session](http://www.youtube.com/watch?v=O17hGUbw5SQ)
 
 ### Planned Attendees
 
@@ -86,12 +92,6 @@ A block of rooms will be reserved at the [New Haven Hotel](http://www.newhavenho
 * 5p: Summary of sprints and closing remarks
 * 7p: Public science talk and open viewing on Leitner Observatory telescopes (if weather cooperates)
 
-## Important Links
-* [Crowd-sourced Meeting Notes](https://docs.google.com/document/d/1om6PZ-YYNTP0C5jdj7LfUc8nl3aSLTlbHJJyX4DSO2A/edit?usp=sharing)
-* [Breakout Sessions Sign-up/Suggestion sheet](https://docs.google.com/spreadsheet/ccc?key=0Ap40gE4B_9_mdDNfLUN0Tm1OWXpoZGlYeENjcHducVE&usp=sharing)
-* [Recording of Monday morning session](http://www.youtube.com/watch?v=tEOYxj7P2NQ)
-* [Recording of Tuesday morning session](http://www.youtube.com/watch?v=O17hGUbw5SQ)
-
 ## Topic suggestions
 
 Below are some suggestions for specific topics to be addressed at the meeting.  This is not a definitive list, but will be seriously considered by those who attend the meeting (as they will determine what is *actually* discussed):
@@ -118,3 +118,5 @@ Below are some suggestions for specific topics to be addressed at the meeting.  
 * Spectral coordinate classes (this may be discussed with the generalized WCS)?(@nden) (+1 @keflavich)
 * What documentation (for users) is most needed? What format should this take?
 * Brainstorm on main website re-design?
+
+* [Breakout Sessions Sign-up/Suggestion sheet](https://docs.google.com/spreadsheet/ccc?key=0Ap40gE4B_9_mdDNfLUN0Tm1OWXpoZGlYeENjcHducVE&usp=sharing)
