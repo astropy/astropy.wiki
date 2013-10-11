@@ -4,16 +4,12 @@
 
 .. author:: Perry Greenfield
 
-.. date:: 2013 October 8
+.. date:: 2013 October 11
 
 .. type:: process
 
 .. status: Discussion
 
-Branches and Pull requests
---------------------------
-
-N/A
 
 Abstract
 --------
@@ -61,6 +57,12 @@ APE Review
 ..........
 
 Normally APEs are discussed on astropy-dev and perhaps in other forums. The final decision on any APE is made by the coordinating committee, though usually a consensus in the development is sufficient (but in unusual cases may be overridden by the coordinating committee). The decision may require changes to the APE and any implementation. Final acceptance is not done until the required changes are made to the APE and implementation.
+
+Branches and Pull requests
+--------------------------
+
+N/A
+
 
 Implementation
 --------------
