@@ -1,8 +1,12 @@
-contents: Table of Contents
+title: <descriptive title>
 
 author: Perry Greenfield
 
 date: 2013 October 11
+
+type: <one of three allowed types: Standards, Informational, Process
+
+status: <various allowed status values>
 
 This APE template is a guideline of the sections that a APE should contain.  Extra sections may be added if appropriate, and unnecessary sections may be noted as such.
 
