@@ -1,16 +1,16 @@
-title: <descriptive title>
+title: APE template
 
 author: Perry Greenfield
 
 date: 2013 October 11
 
-type: <one of three allowed types: Standards, Informational, Process
+type: *one of three allowed types: Standards, Informational, Process*
 
-status: <various allowed status values>
+status: *various allowed status values, see below*
 
 This APE template is a guideline of the sections that a APE should contain.  Extra sections may be added if appropriate, and unnecessary sections may be noted as such.
 
-(note: this template is a blatant copy of the Matplotlib MEPTemplate)
+(note: this template was derived from the Matplotlib MEPTemplate)
 
 # Status
 
