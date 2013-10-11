@@ -4,4 +4,4 @@ It is important to note is that there is not much point to making proposals unle
 
 New APEs should be created based on the [APETemplate](APETemplate)
 
-list of APEs to go here...
+* [APE1](APE1): APE Purpose and Guidelines
