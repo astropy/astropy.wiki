@@ -15,9 +15,11 @@ APEs go through a number of phases in their lifetime:
 
 - **Discussion**: The APE is being actively discussed on the mailing list and it is being improved by its author.  The mailing list discussion of the APE should include the APE number (APExxx) in the subject line so they can be easily related to the APE.
 
-- **Progress**: Consensus was reached on the mailing list and implementation work has begun.
+- **Provisionally Accepted/Implementation underway**: Consensus was reached on the mailing list and implementation work has begun.
 
 - **Completed**: The implementation has been merged into master.
+
+- **Rejected**: The decision was to reject the proposal.
 
 - **Superseded**: This APE has been abandoned in favor of another approach.
 
@@ -52,4 +54,9 @@ Alternatives
 ------------
 
 If there were any alternative solutions to solving the same problem, they should be discussed here, along with a justification for the chosen approach.
+
+Decision Rationale
+------------------
+
+The reasoning behind the decision, particularly important for a rejected APE. 
 
