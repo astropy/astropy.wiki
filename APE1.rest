@@ -1,15 +1,13 @@
-.. title:: What is an APE?
 
 .. contents:: Table of Contents
 
-.. author:: Perry Greenfield
+What is an APE?
+---------------
 
-.. date:: 2013 October 11
-
-.. type:: process
-
-.. status:: Discussion
-
+author: Perry Greenfield
+date: 2013 October 11
+type: process
+status: Discussion
 
 Abstract
 --------
