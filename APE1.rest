@@ -1,7 +1,7 @@
 .. contents:: Table of Contents
 
-What is an APE?
----------------
+APE Purpose and Process
+-----------------------
 
 author: Perry Greenfield
 
