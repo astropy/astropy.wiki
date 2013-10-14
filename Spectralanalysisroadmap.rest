@@ -18,10 +18,17 @@ At the recent Astropy Coordination meeting it was recognized that this is a good
 
 We would like to understand the important workflows in individual's or group's processing and get answers to questions like:
 
+* What kind of spectral data do you process
+* What form does that data initially take (if FITS files, how stored in FITS files? Table columns? Table cell arrays? Image arrays?)
+* If your priority is for spectral analysis tools:
+
+  * what dimensionality?
+  * how stored?
+
 * What are the steps that you need to do in your most important projects?
 * What do you use now to achieve that?
 * What different things would you do if the appropriate tool was available? E.g., what kinds of new capabilities would you seek in such tools.
 * What works least well right now in your workflow?
-* and related issues
+
 
 We will soon set up a contact person to collect these example workflows (and perhaps set-up a voting mechanism on the tools and capabilities). As appropriate, discussion should take place on the astropy mailing list (or astropy-dev if it involves issues of design and architecture).
