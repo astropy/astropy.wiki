@@ -1,4 +1,5 @@
 .. contents:: Table of Contents
+.. _APETemplate: https://github.com/astropy/astropy/wiki/APETemplate
 
 APE Purpose and Process
 -----------------------
@@ -49,7 +50,7 @@ Vetting an idea publicly before going as far as writing a APE is meant to save t
 
 Once the champion has asked the Astropy community as to whether an idea has any chance of acceptance, a draft APE should be presented to astropy-dev. This gives the author a chance to flesh out the draft APE to make properly formatted, of high quality, and to address initial concerns about the proposal.
 
-Following a discussion on astropy-dev, the proposal should added to the wiki page for APEs in the appropriate place by someone with the privileges to add it. The draft must use the [APETemplate](APETemplate). Assign an unused number to the APE title.
+Following a discussion on astropy-dev, the proposal should added to the wiki page for APEs in the appropriate place by someone with the privileges to add it. The draft must use the APETemplate_ . Assign an unused number to the APE title.
 
 As updates are necessary, the APE author can update the APE as needed (noting edit dates in the APE). 
 
