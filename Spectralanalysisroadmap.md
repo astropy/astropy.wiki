@@ -32,6 +32,6 @@ We would like to understand the important workflows in individual's or group's p
 * Are you willing to answer follow-up questions from developers?
 * Are you willing to provide data for use in testing new software (with expected results)?
 
-Please email Jonathan Eisenhammer (eisenham at stsci.edu) If there is sufficient response, we may set-up a voting mechanism on the tools and capabilities). As appropriate, discussion should take place on the astropy mailing list (or astropy-dev if it involves issues of design and architecture).
+Please email Jonathan Eisenhamer (astropy.spectra at gmail.com) If there is sufficient response, we may set-up a voting mechanism on the tools and capabilities). As appropriate, discussion should take place on the astropy mailing list (or astropy-dev if it involves issues of design and architecture).
 
 Regardless of the amount of feedback, we will still outline the roadmap and plans for development on these pages to keep the community informed and encourage continuing feedback. 
