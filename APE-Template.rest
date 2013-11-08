@@ -1,3 +1,5 @@
+**NOTE**: The authoritative template is now in the `astropy-APEs repository <https://github.com/astropy/astropy-APEs/blob/master/APEtemplate.rst>`_.
+
 .. contents:: Table of Contents
 
 .. author:: Perry Greenfield
@@ -50,4 +52,3 @@ Alternatives
 ------------
 
 If there were any alternative solutions to solving the same problem, they should be discussed here, along with a justification for the chosen approach.
-
