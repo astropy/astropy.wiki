@@ -1,4 +1,4 @@
-*NOTE*: The authoritative template is now in the `astropy-APEs repository <https://github.com/astropy/astropy-APEs/blob/master/APEtemplate.rst>`_.
+**NOTE**: The authoritative template is now in the `astropy-APEs repository <https://github.com/astropy/astropy-APEs/blob/master/APEtemplate.rst>`_.
 
 .. title:: APE template
 
