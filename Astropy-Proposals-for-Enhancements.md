@@ -2,6 +2,6 @@ APEs are used to address non-trivial enhancements that require much discussion a
 
 It is important to note is that there is not much point to making proposals unless someone or some group has signed up to implement it if it is accepted (normally this would involve the author or authors of the APE).  Just issuing an APE in order to spur others to do work is not generally going to be received well. Generally, an implementation is expected before an APE can be considered fully accepted. For proposals that require extensive work that few are willing to perform without some assurance it will be accepted, we can issue provisional acceptance. For serious consideration it is usually good to show that detailed technical aspects have been played with in real code rather (even if it isn't a complete implementation).
 
-New APEs should be created based on the [APETemplate](APETemplate)
+APEs are stored in the [astropy/astropy-APEs](https://github.com/astropy/astropy-APEs) repository. Those currently undergoing discussion are [pull requests in that repository](https://github.com/astropy/astropy-APEs/pulls).
 
-* [APE1](APE1): APE Purpose and Guidelines
+* [APE1](https://github.com/astropy/astropy-APEs/blob/master/APE1.rst): APE Purpose and Guidelines
