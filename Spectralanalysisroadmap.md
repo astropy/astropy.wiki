@@ -13,10 +13,6 @@ There has been some previous work (e.g., specutils), but much as awaited the dev
 
 At the recent Astropy Coordination meeting it was recognized that this is a good time to try to start significant coordination on this kind of work. As a first step we are trying to gather from the community what they believe the most important first steps are. At the meeting it was said by a few that the focus should be on analysis tools rather than data processing (e.g., calibration, extraction, etc.). Is this view also held by the wider community?
 
-To this end, a short survey has been developed that we are asking you, the spectral analysis community, to fill out. The survey can be found at:
+In November, 2013, STScI asked the community to take a survey in order to gain some measure on what the state-of-art is in software, processes currently used, and potential future needs. A [report summarizing the results](https://docs.google.com/document/d/1u3kkPkxjkKI5X6ApvNI23L-OxAX_luNncpHZynIgiL0/edit?usp=sharing) and the [detailed, anonymized, responses](https://docs.google.com/spreadsheet/ccc?key=0AgJsm5hNXo1edHFjZW5UMnYwZzRuTWJJTHFZRHZCWlE&usp=sharing) have been published.
 
->**Survey: [Spectral Data Processing and Analysis Roadmap](https://docs.google.com/forms/d/12oT0cAjh-B1yxOQ51zLQrD_cHCRNfrDw2PNS5nGmg7k/viewform)**
-
-Please take the time to let us know what is desired. If you have any questions, issues with the survey, or otherwise simply wish to send email, then contact Jonathan Eisenhamer using the address [astropy.spectra at gmail.com](mailto:astropy.spectra@gmail.com) If there is sufficient response, we may set-up a voting mechanism on the tools and capabilities). As appropriate, discussion should take place on the astropy mailing list (or astropy-dev if it involves issues of design and architecture).
-
-Regardless of the amount of feedback, we will still outline the roadmap and plans for development on these pages to keep the community informed and encourage continuing feedback. 
+STScI is going to discuss this a bit more and then probably propose an initial plan (at least for STScI and those that have expressed an interest in doing this initial work), post that plan, and solicit further comments on it. There may also be a follow up with specific questions for those that responded and were willing to provide more information.
