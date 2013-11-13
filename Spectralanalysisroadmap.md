@@ -16,3 +16,5 @@ At the recent Astropy Coordination meeting it was recognized that this is a good
 In November, 2013, STScI asked the community to take a survey in order to gain some measure on what the state-of-art is in software, processes currently used, and potential future needs. A [report summarizing the results](https://docs.google.com/document/d/1u3kkPkxjkKI5X6ApvNI23L-OxAX_luNncpHZynIgiL0/edit?usp=sharing) and the [detailed, anonymized, responses](https://docs.google.com/spreadsheet/ccc?key=0AgJsm5hNXo1edHFjZW5UMnYwZzRuTWJJTHFZRHZCWlE&usp=sharing) have been published.
 
 STScI is going to discuss this a bit more and then probably propose an initial plan (at least for STScI and those that have expressed an interest in doing this initial work), post that plan, and solicit further comments on it. There may also be a follow up with specific questions for those that responded and were willing to provide more information.
+
+STScI is interested in continuing to receive input on this subject. Please forward any comments, questions, ideas, grand plans, etc., to the address astropy-spectra at gmail.com
