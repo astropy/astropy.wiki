@@ -9,4 +9,5 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Develop tools to read in a variety of spectroscopic file types into specutils objects
 * Implement [new query tools within astroquery](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open)
 * Implement an affiliated package installer and improve the affiliated package infrastructure.
+* Automate the release process.
 * ...
