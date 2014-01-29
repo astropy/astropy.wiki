@@ -17,4 +17,4 @@ In November, 2013, STScI asked the community to take a survey in order to gain s
 
 STScI is going to discuss this a bit more and then probably propose an initial plan (at least for STScI and those that have expressed an interest in doing this initial work), post that plan, and solicit further comments on it. There may also be a follow up with specific questions for those that responded and were willing to provide more information.
 
-STScI is interested in continuing to receive input on this subject. Please forward any comments, questions, ideas, grand plans, etc., to the address astropy-spectra at gmail.com
+STScI is interested in continuing to receive input on this subject. Please forward any comments, questions, ideas, grand plans, etc., to the address astropy dot spectra at gmail.com
