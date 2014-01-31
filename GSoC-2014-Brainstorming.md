@@ -10,4 +10,5 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Implement [new query tools within astroquery](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open)
 * Implement an affiliated package installer and improve the affiliated package infrastructure.
 * Automate the release process.
+* Improve test coverage in all sub-packages.
 * ...
