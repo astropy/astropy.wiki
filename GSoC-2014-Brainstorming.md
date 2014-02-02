@@ -12,3 +12,6 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Automate the release process.
 * Improve test coverage in all sub-packages.
 * Develop fancy website for tutorials with tagging, search, etc.
+
+Mentors:
+
