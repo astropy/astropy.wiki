@@ -15,5 +15,5 @@ Indicate any ideas of projects for the core or affiliated packages:
 
 Mentors:
 
-*Thomas Robitaille
+* Thomas Robitaille, MPIA
 
