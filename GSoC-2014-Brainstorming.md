@@ -8,6 +8,7 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Work on simple FITS manipulation tools for header maintenance & reprojection (closely related to python-reprojection above, but FITS-specific; [FITS_tools](https://github.com/keflavich/FITS_tools/tree/master/FITS_tools))
 * Develop tools to read in a variety of spectroscopic file types into specutils objects
 * Implement [new query tools within astroquery](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open)
+* Implement a [TAP interface](https://github.com/astropy/astroquery/issues/243)
 * Implement an affiliated package installer and improve the affiliated package infrastructure.
 * Automate the release process.
 * Improve test coverage in all sub-packages.
@@ -17,4 +18,4 @@ Mentors:
 
 * Thomas Robitaille, MPIA
 * Adrian Price-Whelan, Columbia (especially for the tutorials project, but could help with photutils or specutils)
-
+* Adam Ginsburg, ESO (astroquery, specutils)
