@@ -16,4 +16,5 @@ Indicate any ideas of projects for the core or affiliated packages:
 Mentors:
 
 * Thomas Robitaille, MPIA
+* Adrian Price-Whelan, Columbia (especially for the tutorials project, but could help with photutils or specutils)
 
