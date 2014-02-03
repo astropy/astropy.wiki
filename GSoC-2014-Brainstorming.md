@@ -19,3 +19,4 @@ Mentors:
 * Thomas Robitaille, MPIA
 * Adrian Price-Whelan, Columbia (especially for the tutorials project, but could help with photutils or specutils)
 * Adam Ginsburg, ESO (astroquery, specutils)
+* Tom Aldcroft, CfA
