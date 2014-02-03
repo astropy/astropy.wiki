@@ -20,3 +20,4 @@ Mentors:
 * Adrian Price-Whelan, Columbia (especially for the tutorials project, but could help with photutils or specutils)
 * Adam Ginsburg, ESO (astroquery, specutils)
 * Tom Aldcroft, CfA
+* Neil Crighton, Swinburne (I'd prefer to help with tutorials or specutils, but anything is ok.)
