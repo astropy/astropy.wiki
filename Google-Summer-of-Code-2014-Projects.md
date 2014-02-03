@@ -10,7 +10,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 * Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) affiliated package. [@wkerzendorf]
 
-* Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package. [@keflavich]
+* Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package.  This project involves using python's requests packages to create web queries and provide command-line interfaces to services that don't currently have any.  There is a [list of open issues](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open) describing catalogs that need an interface.  No astronomy knowledge is required, though it is helpful to understand what the coordinate systems (RA/Dec) refer to. [@keflavich]
 
 * Implement an affiliated package installer and improve the affiliated package infrastructure. The Astropy project includes both the `astropy` core package and a variety of community-contributed tools called "affiliated packages."  These affiliated packages are registered online, and it would be useful to have an install tool that allows anyone with `astropy` to also install affiliated packages quickly and easily.  This project could also involve improving the affiliated package web site to better advertise quality affiliated packages. Hence, it is well-suited to a student that would like to do a mix of Python coding and web page work. [@eteq]
 
