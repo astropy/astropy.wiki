@@ -26,6 +26,8 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 * Develop an advanced web interface for browsing/viewing user- and developer-contributed tutorials. The current tutorial system is built around [IPython Notebooks](http://ipython.org/notebook.html): tutorial authors simply contribute a notebook file and the backend renders it into a static HTML page. The tutorials are then listed on a static HTML landing page. We would like to develop a more feature-rich interface for the tutorials to 1) make them searchable, 2) organize them, e.g., via tags, and 3) automatically link to the Astropy documentation. This project requires HTML5/CSS, some Python, and (potentially) some amount of design [@adrn]
 
+* Work on improving the unit test coverage. The test coverage for Astropy is shown [here](https://coveralls.io/r/astropy/astropy), and the project will be to identify modules which are under-tested, understand the functionality, and develop new unit tests. [@astrofrog]
+
 ## Available Mentors
 
 * [Thomas Robitaille](https://github.com/astrofrog), Max Planck Institute for Astronomy, Germany
