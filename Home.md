@@ -10,7 +10,6 @@ Welcome to the astropy wiki!
 
 ## For developers:
 
-* [Developers](wiki/Developers)
 * [Astropy Proposals for Enhancements](wiki/Astropy-Proposals-for-Enhancements)
 * [[Meetings | Meetings]]
 * [Continuous Integration](wiki/Continuous Integration)
@@ -18,4 +17,6 @@ Welcome to the astropy wiki!
 * [Git(hub) tips](wiki/git-hub-tips)
 * [Astropy code examples/HOWTOs](wiki/code-examples)
 
+## Archives
 
+* [Original Developer Sign-up](wiki/Original-developer-sign-up)
