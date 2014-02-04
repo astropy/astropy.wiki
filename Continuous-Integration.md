@@ -1,6 +1,6 @@
 We have a continuous integration server set up in a Jenkins instance hosted by Shining Panda.
 
-[Jenkins Dashboard](https://jenkins.shiningpanda.com/astropy/)
+[Jenkins Dashboard](https://jenkins.shiningpanda-ci.com/astropy/)
 
 We are also using Travis:
 
