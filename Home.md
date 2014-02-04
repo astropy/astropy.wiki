@@ -3,7 +3,6 @@ Welcome to the astropy wiki!
 ## For users:
 
 * [Spectral data processing and analysis needs and priorities](wiki/SpectralAnalysisRoadmap)
-* [Affiliated packages](wiki/Affiliated-packages)
 
 ## For GSoC students:
 
