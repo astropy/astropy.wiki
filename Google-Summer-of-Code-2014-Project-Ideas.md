@@ -30,8 +30,10 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ## Available Mentors
 
-* [Thomas Robitaille](https://github.com/astrofrog), Max Planck Institute for Astronomy, Germany
-* [Adrian Price-Whelan](https://github.com/adrn), Columbia University, USA
-* [Adam Ginsburg](https://github.com/keflavich), European Southern Observatory, Germany
 * [Tom Aldcroft](https://github.com/taldcroft), Harvard-Smithsonian Center for Astrophysics, USA
+* [Erik Bray](https://github.com/embray), Space Telescope Science Institute
 * [Neil Crighton](https://github.com/nhmc), Swinburne University of Technology, Australia
+* [Adam Ginsburg](https://github.com/keflavich), European Southern Observatory, Germany
+* [Adrian Price-Whelan](https://github.com/adrn), Columbia University, USA
+* [Thomas Robitaille](https://github.com/astrofrog), Max Planck Institute for Astronomy, Germany
+* [Erik Tollerud](https://github.com/eteq), Yale University
