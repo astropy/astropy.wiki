@@ -6,7 +6,7 @@ Welcome to the astropy wiki!
 
 ## For GSoC students:
 
-* [Google Summer of Code 2014 Project Ideas](wiki/Google-Summer-of-Code-2014---Project-Ideas)
+* [Google Summer of Code 2014 Project Ideas](wiki/Google-Summer-of-Code-2014-Project-Ideas)
 
 ## For developers:
 
