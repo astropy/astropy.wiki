@@ -12,7 +12,9 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 * Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality. In addition, this project could involve working on plotting functionality in the rest of Astropy. [@astrofrog]
 
-* Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) affiliated package. [@wkerzendorf]
+* Work on the [photutils](https://github.com/astropy/photutils) package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see [here](https://github.com/astropy/astropy-api/pull/5)). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package. [@astrofrog]
+
+* Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) package. [@wkerzendorf]
 
 * Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package.  This project involves using python's requests packages to create web queries and provide command-line interfaces to services that don't currently have any.  There is a [list of open issues](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open) describing catalogs that need an interface.  No astronomy knowledge is required, though it is helpful to understand what the coordinate systems (RA/Dec) refer to. [@keflavich]
 
@@ -23,3 +25,11 @@ Below are ideas of projects for students. For any questions about the projects, 
 * Work on improving performance across the board. Astropy was designed with functionality in mind, but performance is also important. The size of datasets that Astronomers are using is increasing rapidly, and typical datasets already include millions to billions of stars/galaxies. Typical datasets are now moving from the Gb to the Tb regime. This project would involve identifying parts of Astropy where performance can be improved, and speeding up the code while maintaining readability and functionality. This will include writing new performance tests using the [asv](https://github.com/spacetelescope/asv) performance monitoring tool.
 
 * Develop an advanced web interface for browsing/viewing user- and developer-contributed tutorials. The current tutorial system is built around [IPython Notebooks](http://ipython.org/notebook.html): tutorial authors simply contribute a notebook file and the backend renders it into a static HTML page. The tutorials are then listed on a static HTML landing page. We would like to develop a more feature-rich interface for the tutorials to 1) make them searchable, 2) organize them, e.g., via tags, and 3) automatically link to the Astropy documentation. This project requires HTML5/CSS, some Python, and (potentially) some amount of design [@adrn]
+
+## Available Mentors
+
+* [Thomas Robitaille](https://github.com/astrofrog), Max Planck Institute for Astronomy, Germany
+* [Adrian Price-Whelan](https://github.com/adrn), Columbia University, USA
+* [Adam Ginsburg](https://github.com/keflavich), European Southern Observatory, Germany
+* [Tom Aldcroft](https://github.com/taldcroft), Harvard-Smithsonian Center for Astrophysics, USA
+* [Neil Crighton](https://github.com/nhmc), Swinburne University of Technology, Australia
