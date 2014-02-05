@@ -35,6 +35,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 * [Neil Crighton](https://github.com/nhmc), Swinburne University of Technology, Australia
 * [Mike Droettboom](https://github.com/mdboom), Space Telescope Science Institute
 * [Adam Ginsburg](https://github.com/keflavich), European Southern Observatory, Germany
+* [Pey-Lian Lim](https://github.com/pllim), Space Telescope Science Institute
 * [Adrian Price-Whelan](https://github.com/adrn), Columbia University, USA
 * [Thomas Robitaille](https://github.com/astrofrog), Max Planck Institute for Astronomy, Germany
 * [Erik Tollerud](https://github.com/eteq), Yale University
