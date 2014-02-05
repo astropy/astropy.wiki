@@ -14,7 +14,7 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Improve test coverage in all sub-packages.
 * Develop fancy website for tutorials with tagging, search, etc.
 * Implement uncertainties for `astropy.units.Quantity`
-* `coordinates`: implement all or part of the IAU2000 ICRS<->AltAz stack of transformations
+* Implement all or part of the IAU2000 ICRS<->AltAz stack of transformations in `coordinates`
 
 Mentors:
 
