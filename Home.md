@@ -2,11 +2,11 @@ Welcome to the Astropy wiki!
 
 The Astropy Project is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. More information about Astropy is available from our [homepage](http://www.astropy.org), and you can find the documentation at [http://docs.astropy.org/](http://docs.astropy.org/).
 
-# For users:
+## For users:
 
 * [Survey on spectral data processing and analysis needs and priorities](wiki/SpectralAnalysisRoadmap)
 
-# For developers
+## For developers
 
 * [Astropy Proposals for Enhancements](wiki/Astropy-Proposals-for-Enhancements)
 * [[Meetings | Meetings]]
@@ -14,16 +14,16 @@ The Astropy Project is a community effort to develop a single core package for A
 * [Distribution](wiki/Distribution)
 * [Git(hub) tips](wiki/git-hub-tips)
 
-# Google Summer of Code
+## Google Summer of Code
 
-## GSoC 2014
+### GSoC 2014
 
 * [GSoC 2014 Project Ideas](wiki/Google-Summer-of-Code-2014-Project-Ideas)
 
-## GSoC 2013
+### GSoC 2013
 
 * [GSoC 2013 Project Ideas](wiki/Google-Summer-of-Code-2013-Project-Ideas)
 
-# Archives
+## Archives
 
 * [Original Developer Sign-up](wiki/Original-developer-sign-up)
