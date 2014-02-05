@@ -13,6 +13,8 @@ Indicate any ideas of projects for the core or affiliated packages:
 * Automate the release process.
 * Improve test coverage in all sub-packages.
 * Develop fancy website for tutorials with tagging, search, etc.
+* Implement uncertainties for `astropy.units.Quantity`
+* `coordinates`: implement all or part of the IAU2000 ICRS<->AltAz stack of transformations
 
 Mentors:
 
@@ -21,3 +23,4 @@ Mentors:
 * Adam Ginsburg, ESO (astroquery, specutils)
 * Tom Aldcroft, CfA
 * Neil Crighton, Swinburne (I'd prefer to help with tutorials or specutils, but anything is ok.)
+* Erik Tollerud, Yale
