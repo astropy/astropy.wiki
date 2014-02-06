@@ -14,7 +14,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 * Work on the [photutils](https://github.com/astropy/photutils) package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see [here](https://github.com/astropy/astropy-api/pull/5)). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package. [@astrofrog]
 
-* Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) package. [@wkerzendorf]
+* Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) afilliated package. Spectra are one of the most important measurements in astronomy. Over the last decades a wealth of spectral information has been collected in many different formats. This project aims to make sure that astropy enables readers and writers for all of them. No astronomy knowledge is required. [@wkerzendorf]
 
 * Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package.  This project involves using python's requests packages to create web queries and provide command-line interfaces to services that don't currently have any.  There is a [list of open issues](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open) describing catalogs that need an interface.  No astronomy knowledge is required, though it is helpful to understand what the coordinate systems (RA/Dec) refer to. [@keflavich]
 
