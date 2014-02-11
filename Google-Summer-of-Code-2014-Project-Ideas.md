@@ -24,7 +24,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Reading and writing spectra
 
-**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf)
+**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf), [@nhmc](http://github.com/nhmc)
 
 **Difficulty:** Moderate
 
