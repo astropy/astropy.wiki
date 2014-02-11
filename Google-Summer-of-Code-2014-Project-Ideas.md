@@ -85,7 +85,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Re-projection of images
 
-**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@keflavich](http://github.com/keflavich)
 
 **Difficulty:** Moderate
 
