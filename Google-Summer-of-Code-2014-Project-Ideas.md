@@ -97,7 +97,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Performance improvements
 
-**Primary Mentors:** [@mdboom](http://github.com/mdboom)
+**Primary Mentors:** [@mdboom](http://github.com/mdboom), [@taldcroft](http://github.com/taldcroft)
 
 **Difficulty:** Moderate
 
