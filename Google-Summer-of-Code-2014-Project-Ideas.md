@@ -12,7 +12,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on photometry package
 
-**Primary Mentor:** @astrofrog
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Moderate
 
@@ -24,7 +24,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Reading and writing spectra
 
-**Primary Mentor:** @wkerzendorf
+**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf)
 
 **Difficulty:** Moderate
 
@@ -36,7 +36,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on framework for plotting Astronomical images
 
-**Primary mentor:** @astrofrog
+**Primary mentor:** [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Moderate to Advanced
 
@@ -49,7 +49,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Spectral analysis tool
 
-**Primary Mentor:** @wkerzendorf
+**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf)
 
 **Difficulty:** Advanced
 
@@ -61,7 +61,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### New remote services in astroquery package
 
-**Primary Mentor:** @keflavich
+**Primary Mentors:** [@keflavich](http://github.com/keflavich)
 
 **Difficulty:** Moderate
 
@@ -73,7 +73,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Affiliated package installer and infrastructure
 
-**Primary Mentor:** @eteq
+**Primary Mentors:** [@eteq](http://github.com/eteq)
 
 **Difficulty:** Moderate
 
@@ -85,7 +85,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Re-projection of images
 
-**Primary Mentor:** @astrofrog
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Moderate
 
@@ -97,7 +97,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Performance improvements
 
-**Primary Mentor:** @mdboom
+**Primary Mentors:** [@mdboom](http://github.com/mdboom)
 
 **Difficulty:** Moderate
 
@@ -109,7 +109,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Advanced web interface for browsing/viewing tutorials
 
-**Primary Mentor:** @adrn
+**Primary Mentor(s):** [@adrn](http://github.com/adrn)
 
 **Difficulty:** Low
 
@@ -121,7 +121,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Improve test coverage
 
-**Primary Mentor:** @astrofrog
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Low
 
