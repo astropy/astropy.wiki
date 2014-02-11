@@ -10,27 +10,126 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ## Project Ideas
 
-* Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality. In addition, this project could involve working on plotting functionality in the rest of Astropy. [@astrofrog]
+### Work on photometry package
 
-* Work on the [photutils](https://github.com/astropy/photutils) package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see [here](https://github.com/astropy/astropy-api/pull/5)). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package. [@astrofrog]
+**Primary Mentor:** @astrofrog
 
-* Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) afilliated package. Spectra are one of the most important measurements in astronomy. Over the last decades a wealth of spectral information has been collected in many different formats. This project aims to make sure that astropy enables readers and writers for all of them. No astronomy knowledge is required. [@wkerzendorf]
+**Difficulty:** Moderate
 
-* Implementing a spectral analysis tool mainly to reproduce the different steps done by the iraf task _apall_.
-Analyzing spectra is a difficult task in astronomy. Astropy aims to enable the analysis of spectra in completely in python. We are at an exciting stage where we have most of the tools ready to build a spectral analysis framework in python. This project will try to build the framework using existing astropy tools and inform development for missing bits. This is and advanced project and requires good knowledge of python, numpy and astronomy. [@wkerzendorf]
+**Astronomy knowledge needed:** Basic
+
+**Programming skills**: Python, Cython
+
+**Description:** Work on the [photutils](https://github.com/astropy/photutils) package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see [here](https://github.com/astropy/astropy-api/pull/5)). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package.
+
+### Reading and writing spectra
+
+**Primary Mentor:** @wkerzendorf
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python
+
+**Description:** Work on functionality to implement reading/writing spectra from/to various file formats for the [specutils](https://github.com/astropy/specutils) afilliated package. Spectra are one of the most important measurements in astronomy. Over the last decades a wealth of spectral information has been collected in many different formats. This project aims to make sure that astropy enables readers and writers for all of them. No astronomy knowledge is required.
+
+### Work on framework for plotting Astronomical images
+
+**Primary mentor:** @astrofrog
+
+**Difficulty:** Moderate to Advanced
+
+**Astronomy knowledge needed:** Low
+
+**Programming skills**: Python, good knowledge of Matplotlib ideal
+
+**Description:** Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality. In addition, this project could involve working on plotting functionality in the rest of Astropy.
 
 
-* Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package.  This project involves using python's requests packages to create web queries and provide command-line interfaces to services that don't currently have any.  There is a [list of open issues](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open) describing catalogs that need an interface.  No astronomy knowledge is required, though it is helpful to understand what the coordinate systems (RA/Dec) refer to. [@keflavich]
+### Spectral analysis tool
 
-* Implement an affiliated package installer and improve the affiliated package infrastructure. The Astropy project includes both the `astropy` core package and a variety of community-contributed tools called "affiliated packages."  These affiliated packages are registered online, and it would be useful to have an install tool that allows anyone with `astropy` to also install affiliated packages quickly and easily.  This project could also involve improving the affiliated package web site to better advertise quality affiliated packages. Hence, it is well-suited to a student that would like to do a mix of Python coding and web page work. [@eteq]
+**Primary Mentor:** @wkerzendorf
 
-* Work on functionality to re-project images from one spherical projection to another, which is essential for combining Astronomical images into large mosaics/images. This would involve writing C/Cython code for the computationally expensive parts, and creating a high-level Python interface on top of this. [@astrofrog]
+**Difficulty:** Advanced
 
-* Work on improving performance across the board. Astropy was designed with functionality in mind, but performance is also important. The size of datasets that Astronomers are using is increasing rapidly, and typical datasets already include millions to billions of stars/galaxies. Typical datasets are now moving from the Gb to the Tb regime. This project would involve identifying parts of Astropy where performance can be improved, and speeding up the code while maintaining readability and functionality. This will include writing new performance tests using the [asv](https://github.com/spacetelescope/asv) performance monitoring tool.
+**Astronomy knowledge needed:** Good
 
-* Develop an advanced web interface for browsing/viewing user- and developer-contributed tutorials. The current tutorial system is built around [IPython Notebooks](http://ipython.org/notebook.html): tutorial authors simply contribute a notebook file and the backend renders it into a static HTML page. The tutorials are then listed on a static HTML landing page. We would like to develop a more feature-rich interface for the tutorials to 1) make them searchable, 2) organize them, e.g., via tags, and 3) automatically link to the Astropy documentation. This project requires HTML5/CSS, some Python, and (potentially) some amount of design [@adrn]
+**Programming skills**: Python
 
-* Work on improving the unit test coverage. The test coverage for Astropy is shown [here](https://coveralls.io/r/astropy/astropy), and the project will be to identify modules which are under-tested, understand the functionality, and develop new unit tests. [@astrofrog]
+**Description:** Implementing a spectral analysis tool mainly to reproduce the different steps done by the iraf task _apall_. Analyzing spectra is a difficult task in astronomy. Astropy aims to enable the analysis of spectra in completely in python. We are at an exciting stage where we have most of the tools ready to build a spectral analysis framework in python. This project will try to build the framework using existing astropy tools and inform development for missing bits. This is and advanced project and requires good knowledge of python, numpy and astronomy.
+
+### New remote services in astroquery package
+
+**Primary Mentor:** @keflavich
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None/Low
+
+**Programming skills**: Python
+
+**Description:** Implement new remote services into the [astroquery](http://www.astropy.org/astroquery/) package.  This project involves using python's requests packages to create web queries and provide command-line interfaces to services that don't currently have any.  There is a [list of open issues](https://github.com/astropy/astroquery/issues?labels=New+Service&page=1&state=open) describing catalogs that need an interface.  No astronomy knowledge is required, though it is helpful to understand what the coordinate systems (RA/Dec) refer to.
+
+### Affiliated package installer and infrastructure
+
+**Primary Mentor:** @eteq
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python, Web development
+
+Implement an affiliated package installer and improve the affiliated package infrastructure. The Astropy project includes both the `astropy` core package and a variety of community-contributed tools called "affiliated packages."  These affiliated packages are registered online, and it would be useful to have an install tool that allows anyone with `astropy` to also install affiliated packages quickly and easily.  This project could also involve improving the affiliated package web site to better advertise quality affiliated packages. Hence, it is well-suited to a student that would like to do a mix of Python coding and web page work.
+
+### Re-projection of images
+
+**Primary Mentor:** @astrofrog
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python (and Cython and C desirable)
+
+**Descrption:** Work on functionality to re-project images from one spherical projection to another, which is essential for combining Astronomical images into large mosaics/images. This would involve writing C/Cython code for the computationally expensive parts, and creating a high-level Python interface on top of this.
+
+### Performance improvements
+
+**Primary Mentor:** @mdboom
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python
+
+**Description:** Work on improving performance across the board. Astropy was designed with functionality in mind, but performance is also important. The size of datasets that Astronomers are using is increasing rapidly, and typical datasets already include millions to billions of stars/galaxies. Typical datasets are now moving from the Gb to the Tb regime. This project would involve identifying parts of Astropy where performance can be improved, and speeding up the code while maintaining readability and functionality. This will include writing new performance tests using the [asv](https://github.com/spacetelescope/asv) performance monitoring tool.
+
+### Advanced web interface for browsing/viewing tutorials
+
+**Primary Mentor:** @adrn
+
+**Difficulty:** Low
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python, Web development
+
+**Description:** Develop an advanced web interface for browsing/viewing user- and developer-contributed tutorials. The current tutorial system is built around [IPython Notebooks](http://ipython.org/notebook.html): tutorial authors simply contribute a notebook file and the backend renders it into a static HTML page. The tutorials are then listed on a static HTML landing page. We would like to develop a more feature-rich interface for the tutorials to 1) make them searchable, 2) organize them, e.g., via tags, and 3) automatically link to the Astropy documentation. This project requires HTML5/CSS, some Python, and (potentially) some amount of design.
+
+### Improve test coverage
+
+**Primary Mentor:** @astrofrog
+
+**Difficulty:** Low
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python
+
+**Description:** Work on improving the unit test coverage. The test coverage for Astropy is shown [here](https://coveralls.io/r/astropy/astropy), and the project will be to identify modules which are under-tested, understand the functionality, and develop new unit tests.
 
 ## Available Mentors
 
