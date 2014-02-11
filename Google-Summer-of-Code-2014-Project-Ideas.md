@@ -73,7 +73,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Affiliated package installer and infrastructure
 
-**Primary Mentors:** [@eteq](http://github.com/eteq)
+**Primary Mentors:** [@eteq](http://github.com/eteq) [@embray](http://github.com/embray)
 
 **Difficulty:** Moderate
 
@@ -97,7 +97,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Performance improvements
 
-**Primary Mentors:** [@mdboom](http://github.com/mdboom), [@taldcroft](http://github.com/taldcroft)
+**Primary Mentors:** [@mdboom](http://github.com/mdboom), [@taldcroft](http://github.com/taldcroft), [@embray](http://github.com/embray)
 
 **Difficulty:** Moderate
 
@@ -109,7 +109,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Advanced web interface for browsing/viewing tutorials
 
-**Primary Mentor(s):** [@adrn](http://github.com/adrn)
+**Primary Mentor(s):** [@adrn](http://github.com/adrn), [@embray](http://github.com/embray)
 
 **Difficulty:** Low
 
@@ -133,7 +133,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### High-performance ASCII table reader and memory view tables
 
-**Primary Mentors:** [@taldcroft](http://github.com/taldcroft)
+**Primary Mentors:** [@taldcroft](http://github.com/taldcroft), [@embray](http://github.com/embray)
 
 **Difficulty:** Moderate
 
