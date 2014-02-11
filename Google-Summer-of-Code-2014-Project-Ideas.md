@@ -131,6 +131,19 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 **Description:** Work on improving the unit test coverage. The test coverage for Astropy is shown [here](https://coveralls.io/r/astropy/astropy), and the project will be to identify modules which are under-tested, understand the functionality, and develop new unit tests.
 
+### High-performance ASCII table reader and memory view tables
+
+**Primary Mentors:** [@taldcroft](http://github.com/taldcroft)
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None
+
+**Programming skills**: Python, Cython, possibly C
+
+**Description:** The `astropy.io.ascii` package reads and writes text-based data tables in variety of formats, with an emphasis on flexibility and ease-of-use over speed.  However, in many cases the data format is simple (e.g. CSV) and there is an opportunity to use a faster, less-flexible parser.  The goal of this project is to write a table parser which can read Gb-sized files into the astropy Table structure.  In addition to improving speed, a key goal is lowering the memory footprint by not storing intermediate string versions of column values.  If this part of the project is completed there is a natural follow-on to implement memory-mapped views of text-based tables via the `Table` class.
+
+
 ## Available Mentors
 
 * [Tom Aldcroft](https://github.com/taldcroft), Harvard-Smithsonian Center for Astrophysics, USA
