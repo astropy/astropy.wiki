@@ -143,6 +143,17 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 **Description:** The `astropy.io.ascii` package reads and writes text-based data tables in variety of formats, with an emphasis on flexibility and ease-of-use over speed.  However, in many cases the data format is simple (e.g. CSV) and there is an opportunity to use a faster, less-flexible parser.  The goal of this project is to write a table parser which can read Gb-sized files into the astropy Table structure.  In addition to improving speed, a key goal is lowering the memory footprint by not storing intermediate string versions of column values.  If this part of the project is completed there is a natural follow-on to implement memory-mapped views of text-based tables via the `Table` class.
 
+### Implement uncertainties in Quantity
+
+**Primary Mentors:** [@eteq](http://github.com/eteq)
+
+**Difficulty:** Moderate to Advanced
+
+**Astronomy knowledge needed:** None, but statistics background or a familiarity with physics/astronomy experimental methods might help.
+
+**Programming skills**: Python
+
+**Description:** The `astropy.units` package includes a `Quantity` class that represents a value (or array of values) with a unit.  Currently, it does not include support for any uncertainty on the value, limiting its usefulness for certain types of astronomy projects.  `astropy.nddata` has initial work on a framework for such uncertainties.  This project would involve porting relevant parts of the `nddata` uncertainties framework to `Quantity`, as well as implementing propagation of those uncertainties where`Quantity` objects are combined. As time allows, it might further expand to developing more powerful ways of representing uncertainties in `Quantity`.
 
 ## Available Mentors
 
