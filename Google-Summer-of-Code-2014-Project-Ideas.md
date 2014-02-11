@@ -12,7 +12,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on photometry package
 
-**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@eteq](http://github.com/eteq)
 
 **Difficulty:** Moderate
 
@@ -49,7 +49,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Spectral analysis tool
 
-**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf)
+**Primary Mentors:** [@wkerzendorf](http://github.com/wkerzendorf), [@eteq](http://github.com/eteq)
 
 **Difficulty:** Advanced
 
