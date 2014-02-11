@@ -155,6 +155,18 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 **Description:** The `astropy.units` package includes a `Quantity` class that represents a value (or array of values) with a unit.  Currently, it does not include support for any uncertainty on the value, limiting its usefulness for certain types of astronomy projects.  `astropy.nddata` has initial work on a framework for such uncertainties.  This project would involve porting relevant parts of the `nddata` uncertainties framework to `Quantity`, as well as implementing propagation of those uncertainties where`Quantity` objects are combined. As time allows, it might further expand to developing more powerful ways of representing uncertainties in `Quantity`.
 
+### Implement IAU2000 celestial coordinate transformations
+
+**Primary Mentors:** [@eteq](http://github.com/eteq)
+
+**Difficulty:** Advanced
+
+**Astronomy knowledge needed:** Some, primarily enough to understand the basics of the IAU transformation stack (an example primer that needs to be understood is [here](http://aa.usno.navy.mil/publications/docs/Circular_179.php))
+
+**Programming skills**: Python, Cython
+
+**Description:** The `astropy.coordinates` package includes a framework for representing celestial coordinates and their transformations.  It does not yet, however, include the full stack of transformations necessary to get from coordinates in a standard catalog/astronomical journal article format all the way down to coordinates as seen from a certain point on the Earth.  This project would be to implement the transformations as defined by the IAU 2000 symposium (with some minor amendments since then).  A lot of this would involve wrapping the (ERFA C library)[https://github.com/liberfa/erfa] functions in a form suitable for use by `astropy.coordinates` via Cython.
+
 ## Available Mentors
 
 * [Tom Aldcroft](https://github.com/taldcroft), Harvard-Smithsonian Center for Astrophysics, USA
