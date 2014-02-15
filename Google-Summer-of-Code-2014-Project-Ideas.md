@@ -36,7 +36,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on framework for plotting Astronomical images
 
-**Primary mentor:** [@astrofrog](http://github.com/astrofrog)
+**Primary mentor:** [@astrofrog](http://github.com/astrofrog) [@adrn](http://github.com/adrn)
 
 **Difficulty:** Moderate to Advanced
 
@@ -61,7 +61,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### New remote services in astroquery package
 
-**Primary Mentors:** [@keflavich](http://github.com/keflavich)
+**Primary Mentors:** [@keflavich](http://github.com/keflavich) [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Moderate
 
@@ -157,7 +157,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Implement IAU2000 celestial coordinate transformations
 
-**Primary Mentors:** [@eteq](http://github.com/eteq)
+**Primary Mentors:** [@eteq](http://github.com/eteq) [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Advanced
 
