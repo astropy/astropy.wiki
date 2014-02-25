@@ -12,7 +12,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on photometry package
 
-**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@eteq](http://github.com/eteq)
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@eteq](http://github.com/eteq), [@cdeil](https://github.com/cdeil)
 
 **Difficulty:** Moderate
 
@@ -36,7 +36,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Work on framework for plotting Astronomical images
 
-**Primary mentor:** [@astrofrog](http://github.com/astrofrog) [@adrn](http://github.com/adrn)
+**Primary mentor:** [@astrofrog](http://github.com/astrofrog), [@adrn](http://github.com/adrn), [@cdeil](https://github.com/cdeil)
 
 **Difficulty:** Moderate to Advanced
 
@@ -45,7 +45,6 @@ Below are ideas of projects for students. For any questions about the projects, 
 **Programming skills**: Python, good knowledge of Matplotlib ideal
 
 **Description:** Work on a new framework for plotting Astronomical images for integration in Astropy. Astronomical images can be plotted using special curvilinear coordinate systems in different spherical projections, which makes this non-trivial. Examples of previous packages that have done this include [APLpy](http://aplpy.github.com/), and we are converging on a proposed API for implementing this into Astropy in a general way (see [here](https://github.com/astropy/astropy-api/pull/7)). This project would involve implementing a large part of this proposed functionality. In addition, this project could involve working on plotting functionality in the rest of Astropy.
-
 
 ### Spectral analysis tool
 
@@ -61,7 +60,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### New remote services in astroquery package
 
-**Primary Mentors:** [@keflavich](http://github.com/keflavich) [@astrofrog](http://github.com/astrofrog)
+**Primary Mentors:** [@keflavich](http://github.com/keflavich), [@astrofrog](http://github.com/astrofrog), [@cdeil](https://github.com/cdeil)
 
 **Difficulty:** Moderate
 
@@ -73,7 +72,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ### Affiliated package installer and infrastructure
 
-**Primary Mentors:** [@eteq](http://github.com/eteq) [@embray](http://github.com/embray)
+**Primary Mentors:** [@eteq](http://github.com/eteq), [@embray](http://github.com/embray)
 
 **Difficulty:** Moderate
 
@@ -85,7 +84,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Re-projection of images
 
-**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@keflavich](http://github.com/keflavich)
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog), [@keflavich](http://github.com/keflavich), [@cdeil](https://github.com/cdeil)
 
 **Difficulty:** Moderate
 
@@ -157,7 +156,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Implement IAU2000 celestial coordinate transformations
 
-**Primary Mentors:** [@eteq](http://github.com/eteq) [@astrofrog](http://github.com/astrofrog)
+**Primary Mentors:** [@eteq](http://github.com/eteq), [@astrofrog](http://github.com/astrofrog)
 
 **Difficulty:** Advanced
 
@@ -172,6 +171,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 * [Tom Aldcroft](https://github.com/taldcroft), Harvard-Smithsonian Center for Astrophysics, USA
 * [Erik Bray](https://github.com/embray), Space Telescope Science Institute
 * [Neil Crighton](https://github.com/nhmc), Swinburne University of Technology, Australia
+* [Christoph Deil](https://github.com/cdeil), Max Planck Institute for Nuclear Physics, Germany
 * [Mike Droettboom](https://github.com/mdboom), Space Telescope Science Institute
 * [Adam Ginsburg](https://github.com/keflavich), European Southern Observatory, Germany
 * [Wolfgang Kerzendorf](https://github.com/wkerzendorf), University of Toronto, Canada
