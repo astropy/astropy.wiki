@@ -20,7 +20,7 @@ If you are interested in participating, follow these steps:
 
 7. **Start working on your application (we will provide a template soon!)**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC-2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page.
 
-# Recommendations
+### Recommendations
 
 1. **Take the initiative** - we can send you information on the projects and feedback on the applications, but it is your responsibility to ask the questions and start preparing your application. We will let you know if something is missing from your application or if any of the goals are unrealistic, but we will not prepare the application for you.
 
