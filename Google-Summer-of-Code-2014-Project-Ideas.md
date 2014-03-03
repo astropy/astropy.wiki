@@ -1,7 +1,3 @@
-## Guidelines for applying
-
-If you are interested in applying, please read over our [Student Application Guidelines](wiki/GSoC-2014-Student-Application-Guidelines)!
-
 ## Background
 
 Welcome to the project ideas page for the Astropy project! Astropy is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. The project was started in 2011. Because it is a young project, there are many opportunities to make a big impact on the package by developing new features that will be used in day-to-day work by professional Astronomers.
@@ -13,6 +9,8 @@ Astropy will be participating in the Google Summer of Code 2014 under the [Pytho
 * Contribute at least one patch to the project(s) you're applying to work with
 
 Students are expected to work (remotely) on the project full time this summer, and receive a $5,500 stipend, so this is a great opportunity to contribute to Astropy, have fun, and get rewarded for it!
+
+If you are interested in applying, please read over our [Student Application Guidelines](wiki/GSoC-2014-Student-Application-Guidelines)!
 
 ## Project Ideas
 
