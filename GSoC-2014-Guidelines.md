@@ -27,3 +27,5 @@ If you are interested in participating, follow these steps:
 2. **Use Astropy** - you will gain a much better understanding of how Astropy works by actually using it. Download it, install it, and follow some of the examples in the documentation, to get a better idea of what it can do.
 
 3. **Familiarize yourself with the development guidelines for Astropy**. The [developer documentation](http://docs.astropy.org/en/stable/#developer-documentation) contains a lot of information on using git (including rebasing), how to write tests, documentation, etc. The more understanding of the workflow you can demonstrate, the better your chances.
+
+Good luck! :)
