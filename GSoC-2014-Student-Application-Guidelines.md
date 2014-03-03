@@ -10,16 +10,7 @@ If you are interested in participating, follow these steps:
 
 4. **Fill out [this form](http://goo.gl/bpwqzn)** as it makes it easier for us to keep track of your interest (note that this does not replace getting in touch with the mailing list)
 
-5. **Take a look at the [open astropy issues](https://github.com/astropy/astropy/issues?direction=desc&sort=created&state=open)**, pick an issue that is not being worked on, leave a comment that you will be attempting to solve it, and then **open a pull request**. Note that you can look for the subset of [easy issues](https://github.com/astropy/astropy/issues?direction=desc&labels=easy&page=1&sort=created&state=open) which are better suited to new contributors, but of course, the harder issues you tackle, the more impressive your application will be.
+5. **Take a look at the [open astropy issues](https://github.com/astropy/astropy/issues?direction=desc&sort=created&state=open)**, pick an issue that is not being worked on, leave a comment that you will be attempting to solve it, and then **open a pull request**. Note that you can look for the subset of [easy issues](https://github.com/astropy/astropy/issues?direction=desc&labels=easy&page=1&sort=created&state=open) which are better suited to new contributors, but of course, the harder issues you tackle, the more impressive your application will be. You are required to open a pull request for your application to be considered (but it does not matter if the pull request is merged or not before the application deadline).
 
-You are required to open a pull request for your application to be considered (but it does not matter if the pull request is merged or not before the application deadline).
+6. **Create a blog**, since this is required by the Python Software Foundation (see [here](http://wiki.python.org/moin/SummerOfCode/2014) for more details).
 
-
-
-, in particular the guidelines for prospective students, which include that students will need to:
-
-* Demonstrate to your prospective mentor(s) that you are able to complete the project you've proposed
-* Blog for their GSoC project. Free blogs are available at http://www.blogger.com/
-* Contribute at least one patch to the project(s) you're applying to work with
-
-Students are expected to work (remotely) on the project full time this summer, and receive a $5,500 stipend, so this is a great opportunity to contribute to Astropy, have fun, and get rewarded for it!
