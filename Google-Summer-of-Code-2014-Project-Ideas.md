@@ -1,6 +1,6 @@
 ## Guidelines for applying
 
-If you are interested in applying, please read over the [student application guidelines](wiki/GSoC-2014-Student-Application-Guidelines)!**
+If you are interested in applying, please read over our [Student Application Guidelines](wiki/GSoC-2014-Student-Application-Guidelines)!
 
 ## Background
 
