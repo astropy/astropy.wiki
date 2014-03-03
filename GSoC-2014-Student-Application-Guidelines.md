@@ -22,7 +22,7 @@ If you are interested in participating, follow these steps:
 
 ### Recommendations
 
-1. **Take the initiative** - we can send you information on the projects and feedback on the applications, but it is your responsibility to ask the questions and start preparing your application. We will let you know if something is missing from your application or if any of the goals are unrealistic, but we will not prepare the application for you.
+1. **Take the initiative** - we can send you information on the projects and feedback on the applications, but it is your responsibility to ask the questions and start preparing your application. We will let you know if something is missing from your application or if any of the goals are unrealistic, but we will not write the application.
 
 2. **Use Astropy** - you will gain a much better understanding of how Astropy works by actually using it. Download it, install it, and follow some of the examples in the documentation, to get a better idea of what it can do.
 
