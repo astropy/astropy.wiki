@@ -1,4 +1,8 @@
+# About
+
 Astropy is participating in the Google Summer of Code 2014 under the [Python umbrella organization](http://wiki.python.org/moin/SummerOfCode/2014). Make sure you see [here](http://wiki.python.org/moin/SummerOfCode/2014) for information about participating as part of the Python organization.
+
+# Applying
 
 If you are interested in participating, follow these steps:
 
@@ -14,3 +18,12 @@ If you are interested in participating, follow these steps:
 
 6. **Create a blog**, since this is required by the Python Software Foundation (see [here](http://wiki.python.org/moin/SummerOfCode/2014) for more details).
 
+7. **Start working on your application (we will provide a template soon!)**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC-2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page.
+
+# Recommendations
+
+1. **Take the initiative** - we can send you information on the projects and feedback on the applications, but it is your responsibility to ask the questions and start preparing your application. We will let you know if something is missing from your application or if any of the goals are unrealistic, but we will not prepare the application for you.
+
+2. **Use Astropy** - you will gain a much better understanding of how Astropy works by actually using it. Download it, install it, and follow some of the examples in the documentation, to get a better idea of what it can do.
+
+3. **Familiarize yourself with the development guidelines for Astropy**. The [developer documentation](http://docs.astropy.org/en/stable/#developer-documentation) contains a lot of information on using git (including rebasing), how to write tests, documentation, etc. The more understanding of the workflow you can demonstrate, the better your chances.
