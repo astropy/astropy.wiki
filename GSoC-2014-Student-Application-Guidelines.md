@@ -8,7 +8,7 @@ If you are interested in participating, follow these steps:
 
 3. **Join our mailing list, [astropy-dev](http://groups.google.com/group/astropy-dev), introduce yourself, and let us know of your interest**, so that we can pair you up with two prospective mentors to help you prepare your application.
 
-4. **Fill out [this form](http://goo.gl/bpwqzn)** as it makes it easier for us to keep track of your interest (note that this does not replace getting in touch with the mailing list!)
+4. **Fill out [this form](http://goo.gl/bpwqzn)** as it makes it easier for us to keep track of your interest (note that this does not replace getting in touch with the mailing list)
 
 5. Take a look at the [open astropy issues](https://github.com/astropy/astropy/issues?direction=desc&sort=created&state=open), pick an issue that is not being worked on, leave a comment that you will be attempting to solve it, and then **open a pull request**. Note that you can look for the subset of [easy issues](https://github.com/astropy/astropy/issues?direction=desc&labels=easy&page=1&sort=created&state=open) which are better suited to new contributors, but of course, the harder issues you tackle, the more impressive your application will be.
 
