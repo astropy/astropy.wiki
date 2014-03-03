@@ -4,7 +4,7 @@ If you are interested in participating, follow these steps:
 
 1. **Read over the [GSoC 2014 FAQ](https://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page)** to understand better how the program works and whether you are eligible to participate.
 
-2. **Take a look at the [project list](wiki/Google-Summer-of-Code-2014-Project-Ideas)** and pick a project that matches your skills and interest. You will increase your chances of being selected if you familiarize yourself with the project idea and show a good understanding of it when you contact the Astropy developers.
+2. **Take a look at the [project list](wiki/Google-Summer-of-Code-2014-Project-Ideas) and pick a project that matches your skills and interest**. You will increase your chances of being selected if you familiarize yourself with the project idea and show a good understanding of it when you contact the Astropy developers. What matters is not how hard the project is, but how well matched you are to the project.
 
 3. **Join our mailing list, [astropy-dev](http://groups.google.com/group/astropy-dev), introduce yourself, and let us know of your interest**, so that we can pair you up with two prospective mentors to help you prepare your application.
 
