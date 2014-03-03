@@ -18,7 +18,7 @@ If you are interested in participating, follow these steps:
 
 6. **Create a blog**, since this is required by the Python Software Foundation (see [here](http://wiki.python.org/moin/SummerOfCode/2014) for more details).
 
-7. **Start working on your application (we will provide a template soon!)**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC-2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page.
+7. **Start working on your application (we will provide a template soon!)**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC 2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page.
 
 ### Recommendations
 
