@@ -20,7 +20,7 @@ If you are interested in participating, follow these steps:
 
 6. **Create a blog**, since this is required by the Python Software Foundation (see [here](http://wiki.python.org/moin/SummerOfCode/2014) for more details).
 
-7. **Start working on your application (we will provide a template soon!)**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC 2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page. This [Sympy Application Template](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Template) should give you and idea of what to expect from the application, so you can use it to start preparing yours!
+7. **Start working on your application**. If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC 2014 Application <Your Name>:<Project Name>`` and link to this page from the [GSoC 2014 Applications](wiki/GSoC-2014-Student-Applications) page. This [Sympy Application Template](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Template) should give you and idea of what to expect from the application, so you can use it to start preparing yours!
 
 8. **Submit your application** via [Google Melange](http://www.google-melange.com/)!
 
