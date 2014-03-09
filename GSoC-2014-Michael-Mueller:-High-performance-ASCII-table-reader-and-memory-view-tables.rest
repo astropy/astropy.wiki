@@ -8,7 +8,7 @@ Student Information
 - University: Unknown (currently accepted to University of Massachusetts Amherst)
 - Email: michaeldmueller7@gmail.com
 - IRC handle: amras1
-- GitHub username: amras1
+- GitHub username: `amras1 <https://github.com/amras1>`_
 - Phone number: 413-262-6254
 
 Background
