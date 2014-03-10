@@ -2,18 +2,9 @@
  Google Summer of Code Application for 2014
 ============================================
 
-Student Information
--------------------
-- Name: Michael Mueller
-- University: Unknown (currently accepted to University of Massachusetts Amherst)
-- Email: michaeldmueller7@gmail.com
-- IRC handle: amras1
-- GitHub username: `amras1 <https://github.com/amras1>`_
-- Phone number: 413-262-6254
-
 Background
 ----------
-I am currently a 17-year-old high school senior from Massachusetts, although I will turn 18 on March 24th and will therefore meet the eligibility criteria for Google Summer of Code. My academic interests lie primarily in math, physics, and programming. Mathematics has always excited me as a subject, and I have taken online classes in multivariable calculus and differential equations with a local community college after exhausting the high school curriculum. More recently, I have become interested in physics because it so heavily relies on the application of mathematical deduction to observation, and I enjoy learning about how mathematics applies to the natural world. In addition to programming, in my spare time I enjoy running, reading, and playing or listening to music.
+I am a current high school senior, and my academic interests lie primarily in math, physics, and programming. Mathematics has always excited me as a subject, and I have taken online classes in multivariable calculus and differential equations with a local community college after exhausting my high school's curriculum. More recently, I have become interested in physics because it so heavily relies on the application of mathematical deduction to observation, and I enjoy learning about how mathematics applies to the natural world. In addition to programming, in my spare time I enjoy running, reading, and playing or listening to music.
 
 Programming Information
 -----------------------
