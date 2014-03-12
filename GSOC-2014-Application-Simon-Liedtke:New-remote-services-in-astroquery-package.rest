@@ -1,0 +1,159 @@
+Application for GSOC 2013
+=========================
+
+Student Information
+-------------------
+:Name: Simon Liedtke
+:Email: liedtke.simon@googlemail.com
+:Telephone: (+49) 160 98 46 03 68
+:IRC handle: derdon@irc.freenode.net
+:GitHub account: derdon
+:Jabber account: derdon@jabber.ccc.de
+:Blog: http://derdon.github.io/blog/
+
+University Information
+----------------------
+:University: University Of Bremen
+:Major: Computer Science
+:Current Semester: 4
+:Expected Graduation Date: Summer 2015
+:Degree: Bachelor of Science (BSc)
+
+Project Proposal Information
+----------------------------
+Title: *AstroPy: New remote services in astroquery package*
+
+Abstract
+~~~~~~~~
+..
+    1. describe astroquery: WHAT is it good for?
+    2. describe the services, how they are used and by whom (target
+       adience)
+    3. WHAT is the current problem? -> not enough services
+       WHY is it bad?
+    4. HOW will I solve this problem? WHAT will I do?
+    5. WHICH technologies will I use? libraries, methods etc.
+    6. WHAT extra / special features will I add?
+       -> command line interface (CLI)?
+       -> REPL-like interface, aka interactive shell?
+..
+    - WHAT will I do?
+    - WHY will I do it? WHAT are the benefits?
+    - WHICH current problems will I solve? WHY is it necessary?
+    - WHAT extra / special features will I add?
+
+Detailed Description
+~~~~~~~~~~~~~~~~~~~~
+Milestones:
+
+:May 19 -- May 25 (1 week):
+:May 26 -- June 1 (1 week):
+:June 2 -- June 8 (1 week):
+:June 9 -- June 29 (3 week):
+:June 27: Mid-term evaluation: Check stability. All tests muss pass and every
+          part of the public API must be documented.
+:June 30 -- July 13 (2 week):
+:July 14 -- July 20 (1 week):
+:July 21 -- July 27 (1 week):
+:July 28 -- August 3 (1 week):
+:August 4 -- August 10 (1 week):
+:August 11: Suggested 'pencils down' date. Add more tests, improve the
+            documentation, refactor and fix bugs. This is also a buffer
+            zone if features require more time than planned.
+
+Code Sample(s)
+--------------
+A pull request I submitted to the astroquery repository can be found at
+https://github.com/astropy/astroquery/pull/286.
+I changed the (X)HTML parsing library from lxml_ to BeautifulSoup_ as it
+was requested in the issue `#284_`.
+
+This patch makes it possible to parse time strings with more than six
+zeros in the microsecond part. An example for input that can be parsed
+with this patch but could not be before is ``2007-05-04T21:08:12.00000000``
+(note the eight zeros instead of six). The corresponding issue can be
+found at https://github.com/sunpy/sunpy/issues/289.
+
+I am interested in esoteric programming languages and therefore wrote a
+`an interpreter for the language chef`_. To simplify developing and
+debugging programs written in befunge_, I wrote an interactive shell
+for it, see befungeshell_.
+
+To excercise my newly developed skills in the programming language Go, I
+wrote a (still experimental) library for parsing and making images in the
+`Netpbm format`_, see netpbm_ to have a look at the code.
+
+Writing code is not the only way to contribute to open source projects: To
+help the developers of a project with improving it, it is important to
+report bugs the users have encountered. An example of a bug I have
+reported is from the urwid_ project: there is an issue with putting an
+application into the background and fetching it back into the foreground.
+The complete bug report can be found here:
+https://github.com/wardi/urwid/issues/25.
+
+The source code for my GSoC 2013 contributions can be found
+at https://github.com/sunpy/sunpy/tree/master/sunpy/database and the
+documentation for it is spliited up into the `database guide`_ and the
+`database API documentation`_. The database acts as a (possibly finite)
+cache and it's possible to select a different caching algorithm
+than LRU such as LFU or to add a custom caching algorithm easily.
+Other notable features include an undo/redo manager and the ability to detect
+already used queries to save bandwidth and query the database in this case
+instead of a remote data server.
+
+Biography
+---------
+I am a 22 year old student studying computer science in Bremen, Germany.
+When I was 12 years old, I dived into the world of coding and started to
+interest myself for the Internet and the world wide web. I wanted to find out
+how web pages are made, so I learned HTML, CSS, and JavaScript. When I read
+documentation about JavaScript, I discovered that it works on the client side,
+the browser, and thus cannot be used for interacting with a database from the
+webserver (back in my days, there was no fancy thing such as Node.js). So I
+became curious again and learned PHP (it seemed to me that there was no
+alternative option). Five years ago, I read about the programming language
+Python and found out that `PHP has many flaws`_ which I could not notice when
+I learned it because I was a beginner back then. The time I started learning
+Python was also the time I started supporting the German Python community:
+I am an active member both in the IRC channel #python.de at freenode and in
+the `German Python forum`_. When I used Python for web programming, I used
+Werkzeug_ and Flask_ as web frameworks and Genshi_ as the template engine.
+
+Last year I contributed as a GSoC student for SunPy_. During that project,
+I added the database package which makes it possible to save queried and
+retrieved data in a local or remote database. More information can be
+found in the "Code Sample(s)" section.
+
+I have thorough experience with git, sphinx, the testing framework py.test
+and working on open source projects in general. Because of my contributions to
+SunPy, I also have advanced experience with developing database applications
+using SQLAlchemy_. Additionally, I have basic experience with requests_
+and think I can extend my skills with this library easily.
+
+..
+    Other Schedule Information
+    --------------------------
+
+.. _A Guide to NumPy/SciPy Documentation: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
+.. _py.test: http://pytest.org
+.. _coverage.py: http://nedbatchelder.com/code/coverage
+.. _German Python forum: http://www.python-forum.de/index.php
+.. _Werkzeug: http://werkzeug.pocoo.org
+.. _Flask: http://flask.pocoo.org
+.. _Genshi: http://genshi.edgewall.org
+.. _SQLAlchemy: http://www.sqlalchemy.org
+.. _an interpreter for the language chef: https://github.com/derdon/chef
+.. _piet: http://www.dangermouse.net/esoteric/piet.html
+.. _befunge: http://en.wikipedia.org/wiki/Befunge
+.. _befungeshell: https://github.com/derdon/befungeshell
+.. _netpbm: https://github.com/derdon/netbpm
+.. _Netpbm format: http://en.wikipedia.org/wiki/Netpbm_format
+.. _urwid: http://excess.org/urwid
+.. _#284: https://github.com/astropy/astroquery/issues/284
+.. _requests: http://docs.python-requests.org/en/latest/
+.. _PHP has many flaws: http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/
+.. _database guide: http://sunpy.readthedocs.org/en/stable/guide/acquiring_data/database.html
+.. _database API documentation: http://sunpy.readthedocs.org/en/stable/code_ref/database.html
+.. _beautifulsoup: http://beautiful-soup-4.readthedocs.org/en/latest/
+.. _lxml: http://lxml.de/
+.. _SunPy: http://sunpy.org/
