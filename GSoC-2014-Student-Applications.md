@@ -2,6 +2,8 @@ If you would like us to give feedback on your application, please create a new p
 
 **Note:** you can leave out the *Student Informtion* section (and any other personal information) from the applications below - this is just for us to be able to give feedback. But make sure you include these sections in the Google Melange application!
 
+**IMPORTANT: create a page for your application using the 'New page' button - do not delete this page! Once you have created a separate page, add a link below**
+
 * [Michael Mueller: High performance ASCII table reader and memory view tables](https://github.com/astropy/astropy/wiki/GSoC-2014-Michael-Mueller:-High-performance-ASCII-table-reader-and-memory-view-tables)
 * [Ashish Mishra: Work on photometry package](https://github.com/astropy/astropy/wiki/GSoC-2014-Student-Applications-Ashish-Mishra-:-Work-on-photometry-package)
 * [Rohit Patil: Work on photometry package](https://github.com/astropy/astropy/wiki/GSoC-2014-Student-Applications-Rohit-Patil:Work-On-Photometry-Package)
