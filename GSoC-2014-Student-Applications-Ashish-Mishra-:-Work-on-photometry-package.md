@@ -1,8 +1,8 @@
 **University Information**
-    University(*): Indian Institute of Space Science and Technology
-    Major(*): Physical Sciences 
-    Current Year and Expected Graduation date(*): 4th Year, September,2014
-    Degree(*) (e.g. BSc, PhD): B. Tech
+    University: Indian Institute of Space Science and Technology
+    Major: Physical Sciences 
+    Current Year and Expected Graduation date: 4th Year, September,2014
+    Degree: B. Tech
 
 **Project Proposal Information**
 
