@@ -6,8 +6,6 @@
 
 **Project Proposal Information**
 
-    Proposal Title (*)
-        Astropy :  Work on photometry package
-    Proposal Abstract (*)
-The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages. Astronomical objects drift in the pixel space in time but not in RA, Dec..So doing doing photometry allows us to compensate for that.
+    Proposal Title: Astropy :  Work on photometry package
+    Proposal Abstract: The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages. Astronomical objects drift in the pixel space in time but not in RA, Dec..So doing doing photometry allows us to compensate for that.
         
