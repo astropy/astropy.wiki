@@ -7,3 +7,4 @@ If you would like us to give feedback on your application, please create a new p
 * [Michael Mueller: High performance ASCII table reader and memory view tables](https://github.com/astropy/astropy/wiki/GSoC-2014-Michael-Mueller:-High-performance-ASCII-table-reader-and-memory-view-tables)
 * [Ashish Mishra: Work on photometry package](https://github.com/astropy/astropy/wiki/GSoC-2014-Student-Applications-Ashish-Mishra-:-Work-on-photometry-package)
 * [Rohit Patil: Work on photometry package](https://github.com/astropy/astropy/wiki/GSoC-2014-Student-Applications-Rohit-Patil:Work-On-Photometry-Package)
+* [Simon Liedtke: New remote services for astroquery package](https://github.com/astropy/astropy/wiki/GSOC-2014-Application-Simon-Liedtke:New-remote-services-in-astroquery-package)
