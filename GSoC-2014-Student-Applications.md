@@ -1,0 +1,5 @@
+If you would like us to give feedback on your application, please create a new page on this wiki with the name ``GSoC 2014 Application <Your Name>:<Project Name>`` and link to this page from the list below. Note that this does not constitute a formal application and is for feedback only. Once you have iterated on feedback with your mentor(s), you should go ahead and submit an initial version through Google Melange. Note that Melange allows you to update the proposal up to the deadline.
+
+**Note:** you can leave out the *Student Informtion* section (and any other personal information) from the applications below - this is just for us to be able to give feedback. But make sure you include these sections in the Google Melange application!
+
+* [GSoC 2014 Michael Mueller: High performance ASCII table reader and memory view tables](https://github.com/astropy/astropy/wiki/GSoC-2014-Michael-Mueller:-High-performance-ASCII-table-reader-and-memory-view-tables)
