@@ -20,7 +20,11 @@ Project Details
 ---------------
 Abstract
 ~~~~~~~~
-Currently, the ``astropy.io.ascii`` package of Astropy contains classes with reading and writing support for a number of different text-based formats. These range from simpler formats like CSV and RDB to more complex formats such as IPAC and DAOphot. Although the current model of inheritance from ``ascii.BaseReader`` is highly configurable and allows for the relatively easy creation of new readers and writers, speed is an important concern in table parsing, and the current implementation of simpler formats is not optimized for maximum performance. In particular, ASCII readers and writers extending from ``ascii.Basic`` simply use the functionality of base classes in ``ascii.core`` (such as ``BaseSplitter``, ``BaseHeader``, and ``BaseData``) in order to convert input rows into table data using delimiters. 
+Currently, the ``astropy.io.ascii`` package of Astropy contains classes with reading and writing support for a number of different text-based formats. These range from simpler formats like CSV and RDB to more complex formats such as IPAC and DAOphot. For simple formats that require little flexibility, it would be very useful to have an optimized parser that can efficiently read table data from large files. My proposal will involve implementing fast reading and writing for these formats, possibly making use of existing functionality in the Pandas data analysis library. It will also include the possibility of implementing memory mapping for ASCII parsers, similar to existing memory mapping in ``astropy.io.fits``. If all of this is done, I hope to work on general performance enhancement for Astropy.
+
+Detailed Description
+~~~~~~~~~~~~~~~~~~~~
+Although the current model of inheritance from ``ascii.BaseReader`` is highly configurable and allows for the relatively easy creation of new readers and writers, speed is an important concern in table parsing, and the current implementation of simpler formats is not optimized for maximum performance. In particular, ASCII readers and writers extending from ``ascii.Basic`` simply use the functionality of base classes in ``ascii.core`` (such as ``BaseSplitter``, ``BaseHeader``, and ``BaseData``) in order to convert input rows into table data using delimiters. 
 
 My proposal, which aims to improve Astropy’s reading and writing performance in cases when flexibility is unimportant, will involve the reimplementation of table readers and writers for simple formats like CSV, RDB, and commented header files. My approach will involve extensive use of the open source asv benchmarking tool (https://github.com/spacetelescope/asv). I will begin by writing benchmarks for the current readers and writers in ``io.ascii``, as well as the relevant parts of ``astropy.table.Table``, in order to assess the performance of the current implementation and look for areas that require improvement.
 
@@ -30,8 +34,8 @@ A major benefit of the Flexible Image Transport System (FITS) format in Astropy 
 
 Finally, if there is time left over at the end of the summer after I have implemented the ideas defined above, I will work on improving the overall performance of Astropy. This would involve the continued use of Cython and the asv benchmarking tool. Since the task of increasing general performance is highly open-ended, this addition ensures that I will be able to contribute as much as possible to Astropy over the course of the summer. While it is very possible that there will be insufficient time to begin work on this extra project, I plan to leave the option open in the hopes of dealing with all potential eventualities.
 
-Detailed Description
-~~~~~~~~~~~~~~~~~~~~
+Timeline
+~~~~~~~~
 :Community bonding period (April 21 — May 18):
  Become more familiar with Cython and the Pandas data analysis library. Continue working on general Astropy issues on GitHub.
 
