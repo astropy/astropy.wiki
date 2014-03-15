@@ -100,9 +100,7 @@ photometry, including real-life examples</td>
 <td>Finish work on accuracy implementations and if time allows implement any other aspects of the API document
 that have not yet been implemented.</td>
 </tr>
-<tr>
-<td></td>
-</tr>
+
 </tbody>
 </table>
 </center>
@@ -111,7 +109,7 @@ that have not yet been implemented.</td>
 Fixed Documentation errors on Astropy issue #1221
 
 ###Links to additional information
->Code to a public project I design and built for Make during my summer internship of 2013: https://github.com/treeloy/Pet-Water-Warden
+>Code to a public project I designed and built for Make during my summer internship of 2013: https://github.com/treeloy/Pet-Water-Warden
 >My Online portfolio and resume can be found at http://www.eloysalinas.com
 Resume: http://www.eloysalinas.com/docs/EloyResume.pdf
 
