@@ -9,3 +9,4 @@ If you would like us to give feedback on your application, please create a new p
 * [Rohit Patil: Work on photometry package](https://github.com/astropy/astropy/wiki/GSoC-2014-Student-Applications-Rohit-Patil:Work-On-Photometry-Package)
 * [Simon Liedtke: New remote services for astroquery package](https://github.com/astropy/astropy/wiki/GSOC-2014-Application-Simon-Liedtke:New-remote-services-in-astroquery-package)
 * [Eloy Salinas: Photometry Package](https://github.com/astropy/astropy/wiki/GSoC-2014-Application-Eloy-Salinas:Photometry-package)
+* [Karan Grover: Advanced web interface for browsing/viewing tutorials](https://github.com/astropy/astropy/wiki/GsoC-2014-Application-Karan-Grover:--Developing-an-advanced-user-interface-for-browsing-and-viewing-tutorials.)
