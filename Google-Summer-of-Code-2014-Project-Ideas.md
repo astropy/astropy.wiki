@@ -124,7 +124,7 @@ Implement an affiliated package installer and improve the affiliated package inf
 
 ### Improve test coverage
 
-**Primary Mentors:** [@astrofrog](http://github.com/astrofrog)
+**Primary Mentors:** [@astrofrog](http://github.com/astrofrog) [@embray](http://github.com/embray)
 
 **Difficulty:** Low
 
