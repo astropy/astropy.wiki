@@ -1,4 +1,4 @@
-Application for GSOC 2013
+Application for GSOC 2014
 =========================
 
 Student Information
@@ -35,8 +35,8 @@ data (e.g. ESO).
 Currently, the number of supported web services is 17 (see the section
 "List of Modules" at the astroquery_ page). The major plan is to add
 support for more services to the astroquery package. I will also fix
-astroquery issues to improve the stability and extend existing web service
-interfaces.
+astroquery issues to improve the stability and to extend existing web
+service interfaces.
 
 Detailed Description
 ~~~~~~~~~~~~~~~~~~~~
@@ -46,7 +46,10 @@ Milestones:
                             especially the `testing guide`_ to get more
                             familiar with testing remote services and the
                             `template module`_ to find out how modules for
-                            remote services can be implemented.
+                            remote services can be implemented. Also read
+                            the implementation of already supported remote
+                            services to get a better understanding of how
+                            to add support for new services.
 :May 19 -- May 25 (1 week): Add support for the remote service CDS xMatch. See
                             `issue #49`_. The documentation contains a `usage
                             example`_ which makes this service a good start.
@@ -55,8 +58,8 @@ Milestones:
                             will be used to query the respective server.
 :June 2 -- June 8 (1 week): Add support for box queries for `SIMBAD`_. See
                             `issue #216`_. There is already support for
-                            querying the SIMBAD service in many different
-                            ways, but there is no support to `query SIMBAD by
+                            querying the SIMBAD service in different ways,
+                            but there is no support to `query SIMBAD by
                             criteria`_ yet.
 :June 9 -- June 15 (1 week): Add service *Atomic Line List*. See `issue
                              #290`_. There is a `web form to query Atomic
@@ -64,7 +67,14 @@ Milestones:
                              Kentucky which will be used to query this service.
 :June 16 -- June 29 (2 weeks): Use BeautifulSoup_ instead of lxml_ in the
                                ESO package. This finishes the work I have
-                               started in the `pull request #284`_.
+                               started in the `pull request #284`_. lxml
+                               uses C-bindings to improve performance, but
+                               the drawback of this is that building this
+                               library manually can lead to issues (see
+                               `issue #278`_ for example). BeautifulSoup,
+                               on the other hand, is Python-only and
+                               therefore doesn't cause any trouble
+                               installing.
 :June 27: Mid-term evaluation: Check stability. All tests muss pass and every
           part of the public API must be documented.
 :June 30 -- July 13 (2 weeks): Add multi-object query interface. See
@@ -191,6 +201,7 @@ compensate for the previous weeks.
 .. _issue #216: https://github.com/astropy/astroquery/issues/216
 .. _issue #222: https://github.com/astropy/astroquery/issues/222
 .. _issue #228: https://github.com/astropy/astroquery/issues/228
+.. _issue #278: https://github.com/astropy/astroquery/issues/278
 .. _pull request #284: https://github.com/astropy/astroquery/pull/284
 .. _issue #290: https://github.com/astropy/astroquery/issues/290
 .. _#284: https://github.com/astropy/astroquery/issues/284
