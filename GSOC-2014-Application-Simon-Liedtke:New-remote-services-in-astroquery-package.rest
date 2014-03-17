@@ -1,4 +1,4 @@
-Application for GSoC 2014
+Application for GSOC 2013
 =========================
 
 Student Information
@@ -23,41 +23,47 @@ Title: *AstroPy: New remote services in astroquery package*
 
 Abstract
 ~~~~~~~~
-..
-    1. describe astroquery: WHAT is it good for?
-    2. describe the services, how they are used and by whom (target
-       adience)
-    3. WHAT is the current problem? -> not enough services
-       WHY is it bad?
-    4. HOW will I solve this problem? WHAT will I do?
-    5. WHICH technologies will I use? libraries, methods etc.
-    6. WHAT extra / special features will I add?
-       -> command line interface (CLI)?
-       -> REPL-like interface, aka interactive shell?
-..
-    - WHAT will I do?
-    - WHY will I do it? WHAT are the benefits?
-    - WHICH current problems will I solve? WHY is it necessary?
-    - WHAT extra / special features will I add?
+Astropy_ is a Python library for astronomy and astrophysics. One of its
+affiliated packages is astroquery_. Astroquery offers APIs to web services
+to query astronomical data. Every service has its own API because every
+service targets different kind of data and thus has a different set of
+query options. Some services can only be used to search remote databases
+(e.g. IRSA) while others also offer possibilities to download associated
+data (e.g. ESO).
+
+Currently, the number of supported web services is 17 (see the section
+"List of Modules" at the astroquery_ page). The major plan is to add
+support for more services to the astroquery package. I will also fix
+astroquery issues to improve the stability and extend existing web service
+interfaces.
 
 Detailed Description
 ~~~~~~~~~~~~~~~~~~~~
 Milestones:
 
-:May 19 -- May 25 (1 week):
-:May 26 -- June 1 (1 week):
-:June 2 -- June 8 (1 week):
-:June 9 -- June 29 (3 week):
+:May 19 -- May 25 (1 week): CDS's xmatch API. See `issue #49`_. The
+                            documentation contains a `usage example`_
+                            which makes this service a good start.
+:May 26 -- June 1 (1 week): SKYVIEW. See `issue #215`_.
+:June 2 -- June 8 (1 week): Box queries for SIMBAD. See `issue #216`_.
+:June 9 -- June 15 (1 week): Atomic Line List. See `issue #290`_.
+:June 16 -- June 29 (2 weeks): Use BeautifulSoup_ instead of lxml_ in the
+                               ESO package. This finishes the work I have
+                               started in the `pull request #284`_.
 :June 27: Mid-term evaluation: Check stability. All tests muss pass and every
           part of the public API must be documented.
-:June 30 -- July 13 (2 week):
-:July 14 -- July 20 (1 week):
-:July 21 -- July 27 (1 week):
-:July 28 -- August 3 (1 week):
-:August 4 -- August 10 (1 week):
+:June 30 -- July 13 (2 weeks): Add multi-object query interface. See
+                               `issue #228`_.
+:July 14 -- July 27 (2 weeks): Add the new services *Solar System Object
+                               Search* and *JPL Solar System Dynamics*.
+                               See `issue #222`_.
+:July 28 -- August 10 (2 weeks): Keep server URLs up-to-date. See `issue
+                                 #109`_.
 :August 11: Suggested 'pencils down' date. Add more tests, improve the
-            documentation, refactor and fix bugs. This is also a buffer
-            zone if features require more time than planned.
+            documentation, refactor and fix bugs. If there hasn't been
+            time before, support for coveralls_ will be added here.
+            This is also a buffer zone if features require more time than
+            planned.
 
 Code Sample(s)
 --------------
@@ -66,13 +72,7 @@ https://github.com/astropy/astroquery/pull/286.
 I changed the (X)HTML parsing library from lxml_ to BeautifulSoup_ as it
 was requested in the issue `#284_`.
 
-This patch makes it possible to parse time strings with more than six
-zeros in the microsecond part. An example for input that can be parsed
-with this patch but could not be before is ``2007-05-04T21:08:12.00000000``
-(note the eight zeros instead of six). The corresponding issue can be
-found at https://github.com/sunpy/sunpy/issues/289.
-
-I am interested in esoteric programming languages and therefore wrote a
+I was interested in esoteric programming languages and therefore wrote a
 `an interpreter for the language chef`_. To simplify developing and
 debugging programs written in befunge_, I wrote an interactive shell
 for it, see befungeshell_.
@@ -128,9 +128,15 @@ SunPy, I also have advanced experience with developing database applications
 using SQLAlchemy_. Additionally, I have basic experience with requests_
 and think I can extend my skills with this library easily.
 
-..
-    Other Schedule Information
-    --------------------------
+Other Schedule Information
+--------------------------
+I have classes until 16 May and exam period goes from 19 May to 27 June. I
+can't tell you yet the exact dates of my exams, probably I will have
+finished them before 27 June. Maybe it is interesting for you to know that
+I'm currently studying as an ERASMUS exchange student at `BME -- Budapest
+University of Technology and Economics`_. After the exam period I will
+have more time and be able to work 40h/week or even more if I need to
+compensate for the previous weeks.
 
 .. _A Guide to NumPy/SciPy Documentation: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
 .. _py.test: http://pytest.org
@@ -147,7 +153,6 @@ and think I can extend my skills with this library easily.
 .. _netpbm: https://github.com/derdon/netbpm
 .. _Netpbm format: http://en.wikipedia.org/wiki/Netpbm_format
 .. _urwid: http://excess.org/urwid
-.. _#284: https://github.com/astropy/astroquery/issues/284
 .. _requests: http://docs.python-requests.org/en/latest/
 .. _PHP has many flaws: http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/
 .. _database guide: http://sunpy.readthedocs.org/en/stable/guide/acquiring_data/database.html
@@ -155,3 +160,18 @@ and think I can extend my skills with this library easily.
 .. _beautifulsoup: http://beautiful-soup-4.readthedocs.org/en/latest/
 .. _lxml: http://lxml.de/
 .. _SunPy: http://sunpy.org/
+.. _issue #49: https://github.com/astropy/astroquery/issues/49
+.. _issue #109: https://github.com/astropy/astroquery/issues/109
+.. _issue #215: https://github.com/astropy/astroquery/issues/215
+.. _issue #216: https://github.com/astropy/astroquery/issues/216
+.. _issue #222: https://github.com/astropy/astroquery/issues/222
+.. _issue #228: https://github.com/astropy/astroquery/issues/228
+.. _pull request #284: https://github.com/astropy/astroquery/pull/284
+.. _issue #290: https://github.com/astropy/astroquery/issues/290
+.. _#284: https://github.com/astropy/astroquery/issues/284
+.. _usage example: http://cdsxmatch.u-strasbg.fr/xmatch/doc/xmatch-API-usage-examples.html
+.. _skyview form: http://skyview.gsfc.nasa.gov/current/cgi/query.pl
+.. _BME -- Budapest University of Technology and Economics: http://www.bme.hu/?language=en
+.. _Astropy: http://www.astropy.org/
+.. _astroquery: http://www.astropy.org/astroquery/
+.. _coveralls: https://coveralls.io/
