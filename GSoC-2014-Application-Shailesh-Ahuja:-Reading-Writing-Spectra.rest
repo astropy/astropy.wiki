@@ -31,7 +31,9 @@ The following type of transformation functions can be defined in the header file
 
 In a FITS header, various keywords are reserved to define these constants in the functions. The polynomial functions can be described using the Chebyshev format, or the Legendre format. 
 In a spectra FITS file, the data units correspond to flux values at varying wavelengths. The mapping can describe
+
 (a) a meaningful physical quantity from a given pixel value (a pixel value is a point in the data array)
+
 (b) the wavelength (or frequency or energy) at a particular pixel value
 
 To save space, there can be multiple arrays recorded in the same FITS file. In that case, for each row, there will be a mapping definition in the header unit. This is known as the multispec system.
