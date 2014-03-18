@@ -7,13 +7,16 @@ Programming Background
 Being a computer science major, I have coded day and night for a few years now. If someone asks me my written languages, I say English, Hindi, Java, Python. In my spare time, I solve algorithmic challenges on websites like codeforces, topcoder, euler etc (mainly in python)
 I have been programming in python for the past 3 years. I have developed a sentiment analysis engine to extract sentiment from a given review in python. I developed a crawler, parser, and prediction engine for the same. I took an online course on computation investment in which I developed a market simulator in python. I also have worked on some data mining projects in python involving use of numpy arrays. 
 My design and analysis skills might come in handy for this project. I have acquired them through a couple internship experiences, both in start-up environments, in which I took up complete responsibilities to develop and design a specific component. I have also developed an automated financial trading system platform for my final year project in university. I developed it from scratch, so it has exponentially improved my high level design skills.
+
 Project Proposal Information
 ----------------------------
+
 Project Description
 ~~~~~~~~~~~~~~~~~~~
+
 The project aims to develop readers and writers for various spectra formats. One of the most common ways to store spectra is in FITS files. A FITS file consists of one or more Header Data Units (HDUs). Each HDU comprises of a header unit and a data unit. The header unit describes what the data in the data unit means. There are various possible mappings which are described in FITS headers. These mappings define a relation between the absolute values given in the FITS data units to the real values. 
 For instance, an array of data is defined as [0, 1, 2, 3….100]
-The following type of transformation functions can be defined in the header files:
+The following type of transformation functions can be defined in the header files-
 **Linear mapping**: Example f(y) = 2x + 1
 	Then the transformed array would be [0, 3, 5, 7...201]
 **Log Linear mapping**: Example f(y) = 10**x
@@ -27,10 +30,11 @@ In a spectra FITS file, the data units correspond to flux values at varying wave
 (b) the wavelength (or frequency or energy) at a particular pixel value
 
 To save space, there can be multiple arrays recorded in the same FITS file. In that case, for each row, there will be a mapping definition in the header unit. This is known as the multispec system.
+
 Project Timeline
 ----------------
-Community Bonding Period April 21 — May 18
-Read documentation, contribute to astropy, and get familiar with current code in specutils project
+
+:Community Bonding Period  April 21 — May 18: Read documentation, contribute to astropy, and get familiar with current code in specutils project
 :Week 1  May 19 — May 25: Read up on the exact format of spectral data in FITS files. Design an architecture on top of the current project to parse various types of mappings. Make sure that the architecture is extendable to support more formats in the future.
 :Week 2  May 26 — June 1: Write a FITS parser for linear mapping of spectral data. Design data structures to support easy access of the functions defined. Write documentation and prepare test cases for linear format. 
 :Week 3  June 2 — June 8: Study the log-linear mapping in detail. Implement the parser for log-linear header format. Make sure the values correspond to the expected values by adding test cases. If necessary, prepare custom FITS files for testing purposes. Again, write documentation as well.
