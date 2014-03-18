@@ -5,6 +5,7 @@ Student Information
 -------------------
 :Name: Simon Liedtke
 :Email: liedtke.simon@googlemail.com
+:Telephone: (+49) 160 98 46 03 68
 :IRC handle: derdon@irc.freenode.net
 :GitHub account: derdon
 :Jabber account: derdon@jabber.ccc.de
@@ -42,7 +43,7 @@ Detailed Description
 ~~~~~~~~~~~~~~~~~~~~
 Milestones:
 
-:May 12 -- May 18 (1 week): Community Bonding Period. Read documentation,
+:May 12 — May 18 (1 week): Community Bonding Period. Read documentation,
                             especially the `testing guide`_ to get more
                             familiar with testing remote services and the
                             `template module`_ to find out how modules for
@@ -50,22 +51,22 @@ Milestones:
                             the implementation of already supported remote
                             services to get a better understanding of how
                             to add support for new services.
-:May 19 -- May 25 (1 week): Add support for the remote service CDS xMatch. See
+:May 19 — May 25 (1 week): Add support for the remote service CDS xMatch. See
                             `issue #49`_. The documentation contains a `usage
                             example`_ which makes this service a good start.
-:May 26 -- June 1 (1 week): Add SKYVIEW support. See `issue #215`_. The
+:May 26 — June 1 (1 week): Add SKYVIEW support. See `issue #215`_. The
                             issue points to a `SkyView Query Form`_ which
                             will be used to query the respective server.
-:June 2 -- June 8 (1 week): Add support for box queries for `SIMBAD`_. See
+:June 2 — June 8 (1 week): Add support for box queries for `SIMBAD`_. See
                             `issue #216`_. There is already support for
                             querying the SIMBAD service in different ways,
                             but there is no support to `query SIMBAD by
                             criteria`_ yet.
-:June 9 -- June 15 (1 week): Add service *Atomic Line List*. See `issue
+:June 9 — June 15 (1 week): Add service *Atomic Line List*. See `issue
                              #290`_. There is a `web form to query Atomic
                              Line List`_ on the website of the University of
                              Kentucky which will be used to query this service.
-:June 16 -- June 29 (2 weeks): Use BeautifulSoup_ instead of lxml_ in the
+:June 16 — June 29 (2 weeks): Use BeautifulSoup_ instead of lxml_ in the
                                ESO package. This finishes the work I have
                                started in the `pull request #284`_. lxml
                                uses C-bindings to improve performance, but
@@ -77,7 +78,7 @@ Milestones:
                                installing.
 :June 27: Mid-term evaluation: Check stability. All tests muss pass and every
           part of the public API must be documented.
-:June 30 -- July 13 (2 weeks): Add multi-object query interface. See
+:June 30 — July 13 (2 weeks): Add multi-object query interface. See
                                `issue #228`_. Services such as *Vizier*
                                and *SIMBAD* allow searches towards
                                multiple objects. Using this feature very
@@ -85,14 +86,14 @@ Milestones:
                                interpreted as a DOS attack to the affected
                                web server. By bundling multiple requests
                                into one this problem will be avoided.
-:July 14 -- July 27 (2 weeks): Add the new services *Solar System Object
+:July 14 — July 27 (2 weeks): Add the new services *Solar System Object
                                Search* and *JPL Solar System Dynamics*.
                                See `issue #222`_. To query them, the web
                                forms by the `Canadian Astronomy Data Centre`_
                                and by the
                                `California Institute of Technology`_ will
                                be used, respectively.
-:July 28 -- August 10 (2 weeks): Keep server URLs up-to-date. See `issue
+:July 28 — August 10 (2 weeks): Keep server URLs up-to-date. See `issue
                                  #109`_.
 :August 11: Suggested 'pencils down' date. Add more tests, improve the
             documentation, refactor and fix bugs. If there hasn't been
@@ -168,7 +169,7 @@ Other Schedule Information
 I have classes until 16 May and exam period goes from 19 May to 27 June. I
 can't tell you yet the exact dates of my exams, probably I will have
 finished them before 27 June. Maybe it is interesting for you to know that
-I'm currently studying as an ERASMUS exchange student at `BME -- Budapest
+I'm currently studying as an ERASMUS exchange student at `BME — Budapest
 University of Technology and Economics`_. After the exam period I will
 have more time and be able to work 40h/week or even more if I need to
 compensate for the previous weeks.
@@ -207,7 +208,7 @@ compensate for the previous weeks.
 .. _#284: https://github.com/astropy/astroquery/issues/284
 .. _usage example: http://cdsxmatch.u-strasbg.fr/xmatch/doc/xmatch-API-usage-examples.html
 .. _skyview form: http://skyview.gsfc.nasa.gov/current/cgi/query.pl
-.. _BME -- Budapest University of Technology and Economics: http://www.bme.hu/?language=en
+.. _BME — Budapest University of Technology and Economics: http://www.bme.hu/?language=en
 .. _Astropy: http://www.astropy.org/
 .. _astroquery: http://www.astropy.org/astroquery/
 .. _coveralls: https://coveralls.io/
