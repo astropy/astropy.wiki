@@ -1,15 +1,16 @@
 Motivation
 ----------
 Coding takes me to a parallel world where I can control and communicate with my devices. Its analogous to having a superpower with which I can help make the world more technologically advanced. This requires a lot of commitment and that thirst to increase my knowledge horizon beyond limits.Thus, I seize all opportunities that enhance my “superpowers”. I love taking up different challenges everyday, and enjoy knowing that I will be able to do something new if I learn something new. So, I would love to participate in this program, as I wish to strengthen my programming capabilities while also contributing something for the open source world.
-Also, in my high school, I was part of an astronomy club called S.P.A.C.E. I attended astronomy all-night star gazing sessions and also went for various seminars on astronomy. I was also selected to visit Turkey with a team of astronomers to experience the total solar eclipse in 2006.
 
-So, as an astronomy lover, big data enthusiast and a python developer, I would like to contribute to astropy for the coming summer.
+Also, in my high school, I was part of an astronomy club called S.P.A.C.E. I attended astronomy all-night star gazing sessions and also went for various seminars on astronomy. I was also selected to visit Turkey with a team of astronomers to experience the total solar eclipse in 2006. So, as an astronomy lover, big data enthusiast and a python developer, I would like to contribute to astropy for the coming summer.
 
 Programming Background
 ----------------------
 
 Being a computer science major, I have coded day and night for a few years now. If someone asks me my written languages, I say English, Hindi, Java, Python. In my spare time, I solve algorithmic challenges on websites like codeforces, topcoder, euler etc (mainly in python)
+
 I have been programming in python for the past 3 years. I have developed a sentiment analysis engine to extract sentiment from a given review in python. I developed a crawler, parser, and prediction engine for the same. I took an online course on computation investment in which I developed a market simulator in python. I also have worked on some data mining projects in python involving use of numpy arrays. 
+
 My design and analysis skills might come in handy for this project. I have acquired them through a couple internship experiences, both in start-up environments, in which I took up complete responsibilities to develop and design a specific component. I have also developed an automated financial trading system platform for my final year project in university. I developed it from scratch, so it has exponentially improved my high level design skills.
 
 Project Proposal Information
