@@ -16,9 +16,10 @@ Project Description
 
 The project aims to develop readers and writers for various spectra formats. One of the most common ways to store spectra is in FITS files. A FITS file consists of one or more Header Data Units (HDUs). Each HDU comprises of a header unit and a data unit. The header unit describes what the data in the data unit means. There are various possible mappings which are described in FITS headers. These mappings define a relation between the absolute values given in the FITS data units to the real values. 
 For instance, an array of data is defined as [0, 1, 2, 3….100]
-The following type of transformation functions can be defined in the header files -
+The following type of transformation functions can be defined in the header files:
+
 **Linear mapping** - Example f(y) = 2x + 1
-	Then the transformed array would be [0, 3, 5, 7...201]
+	The transformed array would be [0, 3, 5, 7...201]
 **Log Linear mapping** - Example f(y) = 10**x
 	The transformed array would be [1, 10, 100, ….10**100]
 **Polynomial mapping** - Example f(y) = x**2 + x - 1
@@ -48,9 +49,13 @@ Project Timeline
 :Week 11  (July 28 — August 3):  It’s time for the extra features. Whether these will be implemented or not depends on a lot of factors. It might be the case that there are unexpected difficulties or extra effort needs to be made for some things. It could also be the case that the work finishes faster than expected. Then extra features can be started earlier. The new formats which can be added are Linear Spline Dispersion Function, Cubic Spline Dispersion Function, Pixel Array Dispersion Function and Sampled Array Dispersion Function.
 :Week 12  (August 4 — August 10): Same as last week. Achieve whatever maximum is possible. Discuss with mentors if they would want some other features in these weeks. If there is any spare time, contribute to the astropy project, as I will be very proficient with FITS format by this time. 
 :Buffer Week  (August 11 — August 18): Complete any remaining documentation, implement some final tweaks. 
+
 Other information
 -----------------
+
 Link to a patch: https://github.com/astropy/astropy/pull/2196
+
 Holidays
 --------
+
 Might go for vacation in the summer. Not sure of the exact dates yet, but if any time is lost, I will catch up by working on weekends/overtime.
