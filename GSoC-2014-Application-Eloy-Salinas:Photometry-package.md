@@ -49,29 +49,29 @@ Proposed Project Timeline/Milestones:
 </colgroup><tbody valign="top">
 <tr><th colspan="2">May 19 -- May 25 (1 week):</th></tr>
 <tr>
-<td>Familiarize myself further with Cython and the coordinate documentation of Astropy</td>
+<td>Familiarize myself further with Cython and the astropy.coordinates by reading the documentation of Astropy and performing any examples.</td>
 </tr>
 <tr><th colspan="2">May 26 -- June 1 (1 week):</th></tr>
 <tr>
-<td>Begin work and research on Integration with astropy.wcs and astropy.coordinates</td>
+<td>Begin work and research on Integration with astropy.wcs and astropy.coordinates by studying the documentation pages of both sections and researching online resources as needed.</td>
 </tr>
 <tr><th colspan="2">June 2 -- June 8 (1 week):</th></tr>
 <tr>
-<td>Begin to implement support for non-pixel coordinate</td>
+<td>Begin to implement support for non-pixel coordinate systems and study the "Integration with astropy.wcs and astropy.coordinates" section in the API.</td>
 </tr>
 <tr><th colspan="2">June 9 -- June 15 (1 week):</th></tr>
 <tr>
-<td>Run stress tests on non-pixel coordinates with various sets of data</td>
+<td>Run stress tests on the new non-pixel coordinates with various sets of data and document the process for the API documentation.</td>
 </tr>
 
 <tr><th colspan="2">June 16 -- June 22 (1 week):</th></tr>
 <tr>
-<td>Custom statisctic for aperature photometry</td>
+<td>Begin development of custom statistic for aperture photometry and research apertures.</td>
 </tr>
 
 <tr><th colspan="2">June 23 -- June 29 (1 week):</th></tr>
 <tr>
-<td>Integration with NDData</td>
+<td>Start the integration with NDData and Astropy</td>
 </tr>
 
 <tr><th colspan="2">June 30 -- July 6 (1 week):</th></tr>
