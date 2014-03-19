@@ -36,6 +36,9 @@
 #### Week 12
  - Debugging and documentation
 
+#### Optional if time allows:
+ - Work on smaller scale unfinished tasks from the API wishlist.
+
 #### After GSoC
  - Keep being involved in astropy development
 
