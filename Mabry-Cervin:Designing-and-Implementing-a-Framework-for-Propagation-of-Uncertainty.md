@@ -29,27 +29,35 @@ Tracking Random Variables:
 # Roadmap:
 
 April 21 - May 19
+
   Practice with Git, Sphinx (documentation tool), and test framework. Begin discussing interface details on the developer mailing list. Start diagramming proposed interfaces.
 
 May 19 - June 2
+
   Coding period begins. Finalize diagrams for interfaces. Begin defining the uncertainty class prioritizing the interface and features needed to get to a testable state.
 
 June 2 - June 16
+
   Add code to track and warn about correlated data sets. Begin working on propagation for Gaussian error using NDUncertainty as a template. Start discussion on the developer mailing list for requirements and expectations for propagation via distribution samples.
 
 June 16 - June 30
+
   Implement methods for propagating Gaussian error through basic operations (addition, subtraction, multiplication, division). Write test code and verify that framework is in a limited, but usable state.
 
 June 30 - July 14
+
   Begin defining the interface and structure of the distribution sample set method of propagation. Continue discussion on mailing list to finalize.
 
 July 14 - August 4
+
   Implement logic and tests for sample set propagation. Implement Gaussian and Poisson sample set generators and test performance versus traditional uncertainty propagation. Get feedback from mailing list.
 
 August 4 - August 18
+
   Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
 
 August 18
+
   Prepare and submit evaluations and sample code.
 
 
