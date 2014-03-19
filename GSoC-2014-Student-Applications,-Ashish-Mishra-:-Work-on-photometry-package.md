@@ -5,10 +5,27 @@
     Current Year and Expected Graduation date: 4th Year, September,2014
     Degree: B. Tech
 
+***
+
 **Project Proposal Information**
 
     Proposal Title: Astropy :  Work on photometry package
     Proposal Abstract: 
-The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages. Astronomical objects drift in the pixel space in time but not in RA, Dec..So doing photometry allows us to compensate for that and would be a lot more convenient. To do accurate photometry of crowded field, photometry based on WCS is a better option because every object has its own unique coordinate. The project work is on the photutils package involving its integratiion into the core Astropy package.
+The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages.   While analyzing an image we measure the position of the astronomical object in the pixel space. Doing several similar analysis on the multiple images does not guarantee the unique coordinates for the object which the photometry difficult. With the WCS transformation, we switch to say equatorial cooridinate system where the object's coordinates are its right ascension (RA) and Declination (Dec). The project work is on the photutils package involving its integratiion into the core Astropy package.
 
+- Implement support for using non-pixel coordinates (see the
+'Integration with astropy.wcs and astropy.coordinates' section in the
+API document).
+
+- Work on significantly improving the documentation for aperture
+photometry, including real-life examples.
+
+- Create the documentation for the PSF/PRF functionality that is
+currently under review and will be merged by then.
+
+- Carry out tests of the accuracy of the current implementations,
+using real data and other photometry tools (DAOPhot, Sextractor, etc.)
+
+- And if time allows, implement any other aspects of the API document
+that have not yet been implemented, such as source detection.
         
