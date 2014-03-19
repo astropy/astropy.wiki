@@ -1,5 +1,5 @@
-### # Astropy: Designing and Implementing a Framework
-### # for Propagation of Uncertainty
+### Astropy: Designing and Implementing a Framework
+### for Propagation of Uncertainty
 Mabry Cervin
 mpcervin@uncg.edu
 
