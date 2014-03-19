@@ -82,10 +82,8 @@ I am a junior level undergraduate at the University of North Carolina Greensboro
   GSoC has been an incredible gift to open source software. I would like to participate in the program both to give back to FOSS and because it would be an extraordinary experience for me. The subject of my proposal is relevant to my academic interests, both physics and computer science, and would provide valuable exposure to the application of them. GSoC is uniquely set up to foster new contributors to open source software. The program would allow me to grow my programming skills, not just in coding, but also in interacting with other developers, applying coding to physics, and producing code that is useful to others.
 
 I have two contributions, one when I applied last year. Both are to the Astropy project.    
-
-https://github.com/astropy/astropy/pull/2211
-
-https://github.com/astropy/astropy/pull/984
+* https://github.com/astropy/astropy/pull/2211
+* https://github.com/astropy/astropy/pull/984
 
 
 Related physics coursework:
