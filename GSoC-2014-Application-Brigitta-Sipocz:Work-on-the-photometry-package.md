@@ -1,3 +1,11 @@
+## Programing experience:
+ - I use python as my primary working environment in the last 2-3 years (numpy, pyfits, matplotlib, pp). Before that I mainly used bash/awk and gnuplot scripting for my work. I'm familiar with version tracking systems (though new to git).
+ - This would be my first contribution to a real open source project. In the past I contributed to smaller scale projects, like our group's data processing and analysing pipeline (that mainly is in python, but uses instrument optimized C/fortran code wraps) and occasional bug reports to purpose build astro codes with a singe developer.
+ - I casually started using Astropy a few month ago.  
+
+### Photometry experience:
+ - 
+
 ## Project proposal aims:
  "Work on the photutils package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see here). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package."
 
@@ -26,10 +34,13 @@
 
 ## Mid-term
 
-## Second part: Source detection
+## Second part: 
 
-#### Week 7
-#### Week 8
+#### Week 7 & 8
+ - Implementing astropy.table integration in photutils, enabling to write results in different table formats.
+Implement to add photometry results into an input tables. 
+
+
 #### Week 9
 #### Week 10
 #### Week 11
