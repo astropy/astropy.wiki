@@ -3,7 +3,7 @@ Mabry Cervin
 mpcervin@uncg.edu
 
 # Abstract
-    Astropy is a project to establish a convenient and powerful framework for astronomy related data analysis. Astronomical data in most cases is a representation of physical measurement. Any such measurement has an intrinsic uncertainty which must be handled properly throughout any computations for the result to have physical meaning. The proposal here suggests a framework allowing the propagation of uncertainty within Astropy and outlines the steps to achieve it.
+Astropy is a project to establish a convenient and powerful framework for astronomy related data analysis. Astronomical data in most cases is a representation of physical measurement. Any such measurement has an intrinsic uncertainty which must be handled properly throughout any computations for the result to have physical meaning. The proposal here suggests a framework allowing the propagation of uncertainty within Astropy and outlines the steps to achieve it.
 
 # Proposal:
     Propagation of uncertainty requires tackling both general programming issues (speed, space, modularity, etc) and physics/statistics issues (correlated data, operations that lack defined propagation methods, etc). The most efficient way to solve both types of issue is to design and implement a flexible, extensible framework for describing the uncertainty of data. 
