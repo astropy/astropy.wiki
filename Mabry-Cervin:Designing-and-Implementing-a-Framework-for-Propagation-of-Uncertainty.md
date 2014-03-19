@@ -1,12 +1,12 @@
 ### # Astropy: Designing and Implementing a Framework
 ### # for Propagation of Uncertainty
-## Mabry Cervin
-## mpcervin@uncg.edu
+Mabry Cervin
+mpcervin@uncg.edu
 
-Abstract:
+# Abstract:
     Astropy is a project to establish a convenient and powerful framework for astronomy related data analysis. Astronomical data in most cases is a representation of physical measurement. Any such measurement has an intrinsic uncertainty which must be handled properly throughout any computations for the result to have physical meaning. The proposal here suggests a framework allowing the propagation of uncertainty within Astropy and outlines the steps to achieve it.
 
-Proposal:
+# Proposal:
     Propagation of uncertainty requires tackling both general programming issues (speed, space, modularity, etc) and physics/statistics issues (correlated data, operations that lack defined propagation methods, etc). The most efficient way to solve both types of issue is to design and implement a flexible, extensible framework for describing the uncertainty of data. 
     Automating uncertainty propagation would be an incredible feature for Astropy. It would allow astrophysicists to spend more time on tasks such as data collection and interpretation, rather than the tedious mathematics of uncertainty. It is a feature that can be kept general enough to be extended and useful throughout the lifetime of Astropy as a whole.
 
@@ -27,7 +27,7 @@ Tracking Random Variables
 
     A given random variable with uncertainty can appear multiple times in a chain of computations. In many cases it is necessary to know what random variables formed a data set in order to properly determine the uncertainty for that data. E.g. given a data set ‘y’ formed by the addition of a random variable ‘x’ with uncertainty to another data set, subtracting ‘x’ back out of ‘y’ should leave the uncertainty of ‘y’ untouched by ‘x’. By tracking what variables go into forming a particular piece of data, such situations can be cleanly resolved.
 
-Roadmap:
+# Roadmap:
 
 April 21 - May 19
     Practice with Git, Sphinx (documentation tool), and test framework. Begin discussing interface details on the developer mailing list. Start diagramming proposed interfaces.
@@ -57,7 +57,7 @@ August 18
 
 
 
-Biographical:
+# Biographical:
 
 Name - Mabry Cervin
 Email - mpcervin@uncg.edu
