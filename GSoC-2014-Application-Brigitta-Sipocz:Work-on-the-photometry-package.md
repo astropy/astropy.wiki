@@ -1,5 +1,5 @@
 ## Project proposal aims:
-
+ "Work on the photutils package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see here). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package."
 
 ## Timeline with proposed project plan:
 
@@ -37,7 +37,7 @@
  - Debugging and documentation
 
 #### After GSoC
- - Keep being involved with astropy development
+ - Keep being involved in astropy development
 
 ## Patch samples
  PRs to astropy:
