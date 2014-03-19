@@ -65,24 +65,15 @@ August 18
 
 
 # Biographical:
-
-Name - Mabry Cervin
-
-Email - mpcervin@uncg.edu
-
-Telephone - 
-
-US Eastern Timezone
-
-Github Username - Epitrochoid
-
-Blog URL - mexcess.blogspot.com
-
-RSS Feed - http://mexcess.blogspot.com/feeds/posts/default?alt=rss
-
-IRC Nick - 
-
-Skype Username - 
+* Name - Mabry Cervin
+* Email - mpcervin@uncg.edu
+* Telephone - 
+* US Eastern Timezone
+* Github Username - Epitrochoid
+* Blog URL - mexcess.blogspot.com
+* RSS Feed - http://mexcess.blogspot.com/feeds/posts/default?alt=rss
+* IRC Nick - 
+* Skype Username - 
 
 I am a junior level undergraduate at the University of North Carolina Greensboro double majoring in Physics and Computer Science, seeking a BSc, and expecting to graduate in 2015.  My primary interest is in computational physics with a focus on astrophysics/cosmology. I am a long time user of Linux and almost exclusively a user of open source software. Astropy is a perfect intersection of those three topics and I am excited for the possibility of working with the project and participating in GSoC.
 
