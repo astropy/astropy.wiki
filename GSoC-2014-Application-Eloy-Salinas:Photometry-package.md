@@ -76,12 +76,12 @@ Proposed Project Timeline/Milestones:
 
 <tr><th colspan="2">June 30 -- July 6 (1 week):</th></tr>
 <tr>
-<td>Begin work on improving the documentation for aperture
-photometry, including real-life examples</td>
+<td>Finish integration and custom statistics if they are not yet complete and begin documentation of API.</td>
 </tr>
 <tr><th colspan="2">June 7 -- July 13 (1 week):</th></tr>
 <tr>
-<td>Continue work on documentation</td>
+<td>Work on improving the documentation for aperture
+photometry, including real-life examples</td>
 </tr>
 <tr><th colspan="2">July 14 -- July 20 (1 week):</th></tr>
 <tr>
