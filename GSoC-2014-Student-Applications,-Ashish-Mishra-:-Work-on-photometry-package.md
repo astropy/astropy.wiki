@@ -10,8 +10,8 @@
 **Project Proposal Information**
 
     Proposal Title: Astropy :  Work on photometry package
-    Proposal Abstract: 
-The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages.   While analyzing an image we measure the position of the astronomical object in the pixel space. Doing several similar analysis on the multiple images does not guarantee the unique coordinates for the object which the photometry difficult. With the WCS transformation, we switch to say equatorial cooridinate system where the object's coordinates are its right ascension (RA) and Declination (Dec). The project work is on the photutils package involving its integratiion into the core Astropy package.
+#     Proposal Abstract: 
+The project aims to do photometry based on WCS. WCS transformation allows us to switch between pixel space to world coordinates and vice-versa. Doing photometry based on world coordinates has its own advantages.   While analyzing an image we measure the position of the astronomical object in the pixel space. Doing several similar analysis on the multiple images does not guarantee the unique coordinates for the object which the photometry difficult. With the WCS transformation, we switch to say equatorial cooridinate system where the object's coordinates are its right ascension (RA) and Declination (Dec) which are fixed for a given object. Thus this transformation ensures unique coordinates and doing photometry based on this will be a lot more easier. The project work is on the photutils package involving its integratiion into the core Astropy package.
 
 - Implement support for using non-pixel coordinates (see the
 'Integration with astropy.wcs and astropy.coordinates' section in the
