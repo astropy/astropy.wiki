@@ -67,24 +67,35 @@ August 18
 # Biographical:
 
 Name - Mabry Cervin
+
 Email - mpcervin@uncg.edu
+
 Telephone - 
+
 US Eastern Timezone
+
 Github Username - Epitrochoid
+
 Blog URL - mexcess.blogspot.com
+
 RSS Feed - http://mexcess.blogspot.com/feeds/posts/default?alt=rss
+
 IRC Nick - 
+
 Skype Username - 
 
 I am a junior level undergraduate at the University of North Carolina Greensboro double majoring in Physics and Computer Science, seeking a BSc, and expecting to graduate in 2015.  My primary interest is in computational physics with a focus on astrophysics/cosmology. I am a long time user of Linux and almost exclusively a user of open source software. Astropy is a perfect intersection of those three topics and I am excited for the possibility of working with the project and participating in GSoC.
 
-    I am comfortable programming in C/C++, Haskell, Python, Lua, and Java. My computer science courses are taught using Java, and I have had a deep interest in Haskell and functional programming for the past two years. I have programmed in VHDL on the Xilinx FPGA platform, and I have worked in C on the Arduino.
+  I am comfortable programming in C/C++, Haskell, Python, Lua, and Java. My computer science courses are taught using Java, and I have had a deep interest in Haskell and functional programming for the past two years. I have programmed in VHDL on the Xilinx FPGA platform, and I have worked in C on the Arduino.
 
-    GSoC has been an incredible gift to open source software. I would like to participate in the program both to give back to FOSS and because it would be an extraordinary experience for me. The subject of my proposal is relevant to my academic interests, both physics and computer science, and would provide valuable exposure to the application of them. GSoC is uniquely set up to foster new contributors to open source software. The program would allow me to grow my programming skills, not just in coding, but also in interacting with other developers, applying coding to physics, and producing code that is useful to others.
+  GSoC has been an incredible gift to open source software. I would like to participate in the program both to give back to FOSS and because it would be an extraordinary experience for me. The subject of my proposal is relevant to my academic interests, both physics and computer science, and would provide valuable exposure to the application of them. GSoC is uniquely set up to foster new contributors to open source software. The program would allow me to grow my programming skills, not just in coding, but also in interacting with other developers, applying coding to physics, and producing code that is useful to others.
 
 I have two contributions, one when I applied last year. Both are to the Astropy project.    
+
 https://github.com/astropy/astropy/pull/2211
+
 https://github.com/astropy/astropy/pull/984
+
 
 Related physics coursework:
 General Physics with Calc I&II
