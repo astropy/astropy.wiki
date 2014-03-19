@@ -87,7 +87,6 @@ I have two contributions, one when I applied last year. Both are to the Astropy 
 
 
 Related physics coursework:
-
 * General Physics with Calc I&II
 * General Physics Lab I&II
 * Astrophysics
@@ -96,7 +95,6 @@ Related physics coursework:
 * Modern Physics (currently enrolled)
 
 Related computer science coursework:
-
 * Introduction to Computer Science
 * Data Structures I&II
 * Foundations of Computer Science I&II
