@@ -39,7 +39,7 @@ I also make websites on the side for money in college and have experience with P
 ###Project Proposal Information:
 >Title: Astropy: Photometry Package
 
->Abstract: Implement functionality to the proposed API and work toawrds integrating Photometry package into the core Astropy package.
+>Abstract: Implement functionality to the proposed API and work towards integrating Photometry package into the core Astropy package. The project will begin with the development of adding support for non-pixel coordinates. After support has been added the integration with NDData will be the next step. Following the integration is custom statistics in photometry for more apertures. Once integration's and support are developed and have been tested for accuracy with other photometry tools the documentation will be vastly improved and revised. Focusing on the documentation for real-life examples in aperture photometry, for the PSF/PRF functionality once merged and is currently being reviewed, and if time allows any other portions of the API documentation that has not been done. 
 
 Proposed Project Timeline/Milestones:
 <center>
@@ -66,12 +66,12 @@ Proposed Project Timeline/Milestones:
 
 <tr><th colspan="2">June 16 -- June 22 (1 week):</th></tr>
 <tr>
-<td>Ensure non-pixel coordinate support works with real world data</td>
+<td>Custom statisctic for aperature photometry</td>
 </tr>
 
 <tr><th colspan="2">June 23 -- June 29 (1 week):</th></tr>
 <tr>
-<td>Debug and finalize support for non-pixel coordinates</td>
+<td>Integration with NDData</td>
 </tr>
 
 <tr><th colspan="2">June 30 -- July 6 (1 week):</th></tr>
@@ -85,7 +85,7 @@ photometry, including real-life examples</td>
 </tr>
 <tr><th colspan="2">July 14 -- July 20 (1 week):</th></tr>
 <tr>
-<td>Finish work on documentation usuing real world examples</td>
+<td>Finish work on documentation using real world examples</td>
 </tr>
 <tr><th colspan="2">July 21 -- July 27 (1 week):</th></tr>
 <tr>
