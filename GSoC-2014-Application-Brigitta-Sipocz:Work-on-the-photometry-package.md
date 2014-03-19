@@ -1,7 +1,9 @@
-# Project proposal aims:
+## Project proposal aims:
 
 
-# Timeline with proposed project plan:
+## Timeline with proposed project plan:
+
+***
 
 ## First part: Implementing WCS (non-pixel) based, list driven photometry
 #### Community bonding period and Week 1
@@ -33,4 +35,13 @@
 #### Week 11
 #### Week 12
  - Debugging and documentation
+
+#### After GSoC
+ - Keep being involved with astropy development
+
+## Patch samples
+ PRs to astropy:
+   - Adding feature to pyfits, FITS-rec objects can be pickled (waiting for review): https://github.com/astropy/astropy/pull/2193 
+   - script driven fix of broken API links in various packages (merged): https://github.com/astropy/astropy/pull/2162
+   - fixing all, but autolink generated broken links in coordinates (merged): https://github.com/astropy/astropy/pull/2192
 
