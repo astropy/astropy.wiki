@@ -98,19 +98,21 @@ https://github.com/astropy/astropy/pull/984
 
 
 Related physics coursework:
-General Physics with Calc I&II
-General Physics Lab I&II
-Astrophysics
-Microinterfacing for Scientists
-Computational Physics I&II (currently enrolled in II)
-Modern Physics (currently enrolled)
+
+* General Physics with Calc I&II
+* General Physics Lab I&II
+* Astrophysics
+* Microinterfacing for Scientists
+* Computational Physics I&II (currently enrolled in II)
+* Modern Physics (currently enrolled)
 
 Related computer science coursework:
-Introduction to Computer Science
-Data Structures I&II
-Foundations of Computer Science I&II
-Software Engineering (currently enrolled)
+
+* Introduction to Computer Science
+* Data Structures I&II
+* Foundations of Computer Science I&II
+* Software Engineering (currently enrolled)
 
 
-    I am also a musician playing drums and piano. I perform in a band that has recorded an album and toured the east coast. Our Soundcloud page is available at:
+  I am also a musician playing drums and piano. I perform in a band that has recorded an album and toured the east coast. Our Soundcloud page is available at:
 https://soundcloud.com/burn-doordoordoordoor
