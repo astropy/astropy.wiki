@@ -4,7 +4,7 @@
  - I casually started using Astropy a few month ago.  
 
 ### Photometry experience:
- - 
+ - As an astronomer I am very experienced with photometry and photometric data reduction. I mainly work with optical and NIR data (mainly imaging) and photometric data products. 
 
 ## Project proposal aims:
  "Work on the photutils package, which is used to measure the brightness of stars. Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see here). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package."
@@ -36,9 +36,11 @@
 
 ## Second part: 
 
-#### Week 7 & 8
+#### Week 7
  - Implementing astropy.table integration in photutils, enabling to write results in different table formats.
-Implement to add photometry results into an input tables. 
+
+#### Week 8 
+ - Implement photometry wrapper that inputs tables (e.g. an astrometry table), does photometry using specified columns from input, and returns the photometry result in an updated table containing the input information from the input (e.g. source classification, any quality flags, metadata from original image headers). Having such an output will be very handy for e.g. light curve generation. 
 
 
 #### Week 9
