@@ -18,39 +18,39 @@ The statistical side of the uncertainty propagation framework will be split into
 
   The framework will neatly solve many practical problems encountered when operating on large sets of physical data with uncertainty. This includes:
 
-Correlated Error
+Correlated Error:
 
   Uncertainties in different data sets may be correlated. Performing an operation on two or more datasets with correlated error requires different methods when propagating error. Data can either be correlated intrinsically at the time of measurement (systematic correlation) or one set can be derived from another making those two correlated. The former can be handled by allowing astronomers to mark data sets as correlated and tracking those markers through sequential operations. The latter is handled by tagging data sets with a unique ID and storing the IDs in the resulting data set each computation. Methods for propagating error can either propagate the correlated error properly, or issue a warning and propagate as if there is no correlation. 
 
-Tracking Random Variables
+Tracking Random Variables:
 
   A given random variable with uncertainty can appear multiple times in a chain of computations. In many cases it is necessary to know what random variables formed a data set in order to properly determine the uncertainty for that data. E.g. given a data set ‘y’ formed by the addition of a random variable ‘x’ with uncertainty to another data set, subtracting ‘x’ back out of ‘y’ should leave the uncertainty of ‘y’ untouched by ‘x’. By tracking what variables go into forming a particular piece of data, such situations can be cleanly resolved.
 
 # Roadmap:
 
 April 21 - May 19
-    Practice with Git, Sphinx (documentation tool), and test framework. Begin discussing interface details on the developer mailing list. Start diagramming proposed interfaces.
+  Practice with Git, Sphinx (documentation tool), and test framework. Begin discussing interface details on the developer mailing list. Start diagramming proposed interfaces.
 
 May 19 - June 2
-    Coding period begins. Finalize diagrams for interfaces. Begin defining the uncertainty class prioritizing the interface and features needed to get to a testable state.
+  Coding period begins. Finalize diagrams for interfaces. Begin defining the uncertainty class prioritizing the interface and features needed to get to a testable state.
 
 June 2 - June 16
-    Add code to track and warn about correlated data sets. Begin working on propagation for Gaussian error using NDUncertainty as a template. Start discussion on the developer mailing list for requirements and expectations for propagation via distribution samples.
+  Add code to track and warn about correlated data sets. Begin working on propagation for Gaussian error using NDUncertainty as a template. Start discussion on the developer mailing list for requirements and expectations for propagation via distribution samples.
 
 June 16 - June 30
-    Implement methods for propagating Gaussian error through basic operations (addition, subtraction, multiplication, division). Write test code and verify that framework is in a limited, but usable state.
+  Implement methods for propagating Gaussian error through basic operations (addition, subtraction, multiplication, division). Write test code and verify that framework is in a limited, but usable state.
 
 June 30 - July 14
-    Begin defining the interface and structure of the distribution sample set method of propagation. Continue discussion on mailing list to finalize.
+  Begin defining the interface and structure of the distribution sample set method of propagation. Continue discussion on mailing list to finalize.
 
 July 14 - August 4
-    Implement logic and tests for sample set propagation. Implement Gaussian and Poisson sample set generators and test performance versus traditional uncertainty propagation. Get feedback from mailing list.
+  Implement logic and tests for sample set propagation. Implement Gaussian and Poisson sample set generators and test performance versus traditional uncertainty propagation. Get feedback from mailing list.
 
 August 4 - August 18
-    Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
+  Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
 
 August 18
-    Prepare and submit evaluations and sample code.
+  Prepare and submit evaluations and sample code.
 
 
 
