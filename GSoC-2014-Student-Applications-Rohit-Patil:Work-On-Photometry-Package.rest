@@ -55,41 +55,57 @@ I started using python very recently (6 months back). But from the past 3 months
 
 Project Proposal Information
 ----------------------------
-**Title: Improving the photometry package and implementing calibration of stars using Photometric Standard stars**
+**Title: Work on improving the photometry package **
 
 Abstract
 ~~~~~~~~
-In the field of astronomy, there is a constant need to find the accurate apparent magnitude of a source. The magnitudes which we obtain after doing photometry by any means are the instrumental magnitudes. It is very important to convert these instrumental magnitudes to a standard scale. We used different photometric standards for this purpose. Apart from that, the photometric standards can also be used to correct for atmospheric extinction.
+Photometry is a technique in astronomy concerned with measuring the brightness of an astronomical object's electromagnetic radiation. Whatever your area of research in astronomy you will need to find the brightness of an object from time to time. There are a lot of tools already available to perform photometry. The most popular one is the Stetson's DAOPHOT package. All these packages already have a lot of features. So a question may arise, why to create a new package to do the same thing when there are already well established packages in circulation? There are many reason for this, but the most important one I find is that, most of these packages just perform a limited number of operations. And once we obtain the results of the photometry we do have to switch to some programming language for performing further analysis (for e.g. using the magnitudes to plot a light curve, then find its slope, etc. Which is not possible to do in the photometry tools available). But if we have a python photometry package, it would be far more convenient. With a vast set of libraries and a powerful scripting language like python, we could play around with the photometry results as we want. This is a strong motivation behind my choosing this project.
 
-My project aim is to implement this feature into photutils package along with imporving the package itself. As far as I know, no other photometry package provides this feature so this would be a great help to the astronomy community. And it can be implemented by just using the basic photometry already implemented in photutils.
+The work of creating such a package has already started in astropy's photutils. The aim of my project would be to improve its functionality, add some more features, and take this package one step ahead in becoming a full fledged photometry tool.
 
 Detailed Description
 ~~~~~~~~~~~~~~~~~~~~
+The current development of the photutils is reached to the stage where user can do aperture photometry. PSF photometry has also been implemented, but is currently under review. I would begin my project by improving the documentation of the aperture photometry. Currently the examples given in the documentation are very simple. Those examples demonstrate doing photometry on a 2d array with the '1' stored in each data cell. This does gives a basic idea to the user about how to proceed with the photometry. But the photometry is usually done on files with certain format, for e.g. fits. In the end you do get an array from the fits image with the counts in each pixel stored in the corresponding cell of the array. But including examples which specify exactly how this is done using other astropy packages like ``io.fits`` would be more helpful. So I would work on improving the documentation, along with including real-life examples.
 
-There are just a few set of catalogues for each filter systems. We can include these catalogues into the package itself. These catalogues have RA, Dec, magnitudes and color information of each standard stars. Assuming the fits images provided contain WCS info we can get the pixel coordinates of the standard stars and perform photometry on them. These magnitudes thus obtained can them be compared with those from the database, and the transformation coefficients can be found, which then can be applied on other fields to get the standard magnitudes of the required object.
+Next I would work on including certain crucial features. Some of them are as follows:
 
-An option can also be added to calculate the atmospheric extinction coefficient as well if the user has images of the same standard stars observed at different times over a single night. It would give a relation between the airmass and the magnitudes which are related linearly with the slope as the extinction coefficients.
+- Centering coordinates: Currently the aperture photometry task takes in the coordinates from the user, makes apertures around these coordinates and counts the flux. But the user may not be able to determine the exact centre of the source. So we can implement a centering algorithm, which finds and determines the centre of the source and then performs photometry. Alternatively psf photometry can also help us determine the centre. So an option can be added to the psf photometry function to do this.
 
-These objectives do seem a bit far fetched considering the current package is in a very infant stage. There are other, frequently used features (like source detection, source matching, etc.), which require to be implemented sooner. But while implementing this a lot of small features would be added like calculating the airmass from the header information, applying the exposure time correction to the magnitudes, which is available in IRAF's daophot package. Also I have already implemented a crude version of the this in python using photometry results from the daophot package, so it won't take much of our time for this and I would mainly be focusing on the original objectives of this project.
+- Integration with NDData: NDData are like numpy arrays, but they can store additional metadata like uncertainties, masks, units, coordinate system, etc. Therefore it would be good if we could pass NDData objects to the photometry routines. But there should also be an option to do the photometry without using these, so the user can specify the uncertainties, wcs, etc. in the photometry function itself.
+
+- Support for non-pixel coordinates:If the above is implemented, then a problem can arise. If the user gives in World coordinates as input, the pixel location corresponding to these points may lie off the image. Therefore our program should take this into account and take proper actions against such situation, like returning NaN for those pixels or masking them.
+
+- Compute statistics for aperture photometry: There should be an option to do either the sum of the fluxes, or mean, or median inside the aperture.
+
+- Generating a Curve of Growth: if the user has done photometry using multiple apertures, it would be a good idea to plot a graph of flux vs apertures radius. This gives an idea of how far the source extends and where sky begins, as well as what final flux value should be associated with the source being analyzed. Plus we can implement a function to convert the flux to magnitudes.
+
+With time and discussions with the mentors, a few more things could be added. This being done, we can then start checking the accuracy of the results obtained from our photometry with the ones obtained by other tools like Daophot, Sextractor, Aperture Photometry Tool, etc. This would be done on real data. The results would be checked thoroughly, and if they have large deviations, possible reason for the error would be investigated and implemented.
+
+The basic work on PSF photometry is also done. But the documentation is not available for it yet. It is very crucial to have the documentation ready before this could be released. So I would work next on understand the working of PSF photometry and simultaneously creating the documentation. I will try to include real-life examples in the beginning itself, so that there will not be a need to change the documentation in the future.
+
+After this is done, I will spend some time reviewing the work done up till now. If the mentors are okay with the progress being done, then I would start working on implementing another feature, which is, source detection. A lot of secondary things would be required to develop this.
+- Calculation of full width at half maxima (FWHM)
+- Estimating the sky level and its variance
+- Ways to find the sharpness and roundness of the source
+Most probably the time period alloted would have been finished by now. But still I would continue to work on it even after the submissions, and see to it that these things get finished.
 
 Milestones:
 
-:May 8 -- May 18 (1.5 weeks):  Familiarize myself with the technical stuffs like coding convention, github, etc. Read the documentation thoroughly, especially the aperture photometry part. Find out what all improvements can be made.
-:May 19 -- June 1 (2 weeks): Work on imporving the documentation of aperture photometry. Include some real-life examples. Also add some simple features like generating a growth curve and getting a single aperture magnitude. (DAOgrow)
-:June 2 -- June 8 (1 week): Familiarize with the psf photometry, which is to be merged. And start working on its documentation. 
-:June 9 -- June 22 (2 weeks): Implement the unfinished tasks related to psf photometry mentioned in the photometry api. 
+:May 8 -- May 18 (1.5 weeks):  Familiarize myself with the astropy team and the technical stuffs like coding conventions, github, etc. Read the documentation, especially the aperture photometry part. Research for the improvements that can be made. 
+:May 19 -- May 28 (1.5 weeks): Work on improving the documentation of aperture photometry. Read the documentation of other photometry tools and check about all the stuffs that the current documentation lacks. Include some real-life examples for each tasks.
+:May 29 -- June 11 (2 weeks): Start the actual work by implementing simple stuffs in the API. For example, making plots of Flux vs error; writing photometry results to different files; Centering the coordinates; and other similar stuffs to get the hang of the work.
+:June 12 -- June 25 (2 weeks): Work on the psf related tasks. Add an optional argument to psf photometry to perform coordinate tuning; add a function to add and subtract psfs from an image to perform psf photometry iteratively; add an option to return residual image after psf photometry.
 :June 23 -- June 27 (1 week): Mid-term Evaluation
-:June 28 -- July 4 (1 week): Make a database of all the standard photometric star fields. And integrate with the package.
-:July 5 -- July 11 (1 week): Implement a method to calculate the airmass from the header information (ra, dec, ut, etc.) and observatory information (latitude, longitude, altitude). If possible make a database of major observatories with basic info about them, like the one in IRAF.
-:July 12 -- July 18 (1 week): Implement the calibration scheme using the photometric stars.
-:July 19 -- July 25 (1 week): Test the accuracy of the photometry implementation using other packages on real data. Simultaneously test the calibration schemes on real data and verify them with the literature.
-:July 26 -- August 1 (1 week): Work on using non-pixel coordinates
-:August 2 -- August 11 (1.5 week): Finish up the documentation of PSF/PRF functionality
-:August 12 -- August 17: Make final tests. Check for bugs and issues. Complete the documentation if remaining. 
+:June 28 -- July 7 (1.5 weeks): Start work on using NDData as input to photometry routines. Also implement a way to input the uncertainties, wcs, masks, etc without using NDData.
+:July 8 -- July 25 (2.5 weeks): By now I would have pretty good idea about the psf functionality as well. Due to implementing the above mentioned ideas. So I will be ready to start the documentation work of the same.
+:July 26 -- August 1 (1 week): Begin the testing of the accuracy of the current implementation with that of other tools. If inaccurate, search for possible reason for the same.
+:August 2 -- August 11 (1.5 week): Buffer Period. If everything went well till now, start working on the source detection feature to be added.
+:August 12 -- August 17: Make final tests. Check for bugs and issues. Update the documentation for changes made.
 
 Link to Patch/Code sample:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-- https://github.com/astropy/astropy/pull/2197
+- https://github.com/astropy/astropy/pull/2197 [merged]
+- https://github.com/astropy/astropy/pull/2210 [Open] Currently working on it. Its nowhere near to be merged.
 
 Other Schedule Information
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
