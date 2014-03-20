@@ -46,7 +46,7 @@ Memory mapping can be applied for reading and writing files for faster performan
 **Proposed Timeline :** 
 * 19th May - 15th June - Fast ASCII Reader 
 * 16th June - 30th June - Fast ASCII Writer
-* 1st July- 15th July - Maemory mapping for ASCII files
+* 1st July- 15th July - Memory mapping for ASCII files
 * 16th July -31st July - Benchmarking  
 * 1st August - 18th August - Further improvement and optimizations. 
 
@@ -54,5 +54,7 @@ Memory mapping can be applied for reading and writing files for faster performan
 Documentation improvement for issue #1221  "Fix non-functional API links " with pull request #2217 : https://github.com/astropy/astropy/issues/2217
 
 ### Code Samples
-Video Converter - A ffmpeg based python converter to convert 1080p files to 320p and 640p. 
-Source : [Github repository ](https://github.com/shanmbic/converter)
+* **Video Converter** - A ffmpeg based python converter to convert 1080p files to 320p and 640p. 
+Source : https://github.com/shanmbic/converter
+* **Invaders Game ** - A replica of classic Alien Invaders game written in C# and .NET framework. https://docs.google.com/file/d/0B9R0fgcz54PtSmJoMHE3alVETTQ/edit
+
