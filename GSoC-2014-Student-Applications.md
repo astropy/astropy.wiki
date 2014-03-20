@@ -14,3 +14,4 @@ If you would like us to give feedback on your application, please create a new p
 (https://github.com/astropy/astropy/wiki/GSoC-2014-Application-Shailesh-Ahuja:-Reading-Writing-Spectra)
 * [Mabry Cervin: Designing and Implementing a Framework for Propagation of Uncertainty]
 (https://github.com/astropy/astropy/wiki/Mabry-Cervin:Designing-and-Implementing-a-Framework-for-Propagation-of-Uncertainty)
+* [Daniel Datsev: Implement uncertainties in Quantity](https://github.com/astropy/astropy/wiki/GSoC-2014-Application-Daniel-Datsev-:-Implement-uncertainties-in-Quantity)
