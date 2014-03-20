@@ -31,7 +31,7 @@ The asv package can be used to perform benchmark testing for the reading and wri
 
 **Fast Reader**
 It consists of a table parser which can be used for writing data from large files. Optimization operations including prevention of storage of intermediate data into memory at the time of reading, guessing the data format, using attributes and parameters including column delimiter, 
-the guess function can be empowered with the sniffing functionality as in Pandas project for faster operation. In case of heavy data load it is possible to achieve sizeable speed-ups by offloading work to cython. Providing type information , using ndarray , looping over numpy arrays using cython,  
+the guess function can be empowered with the sniffing functionality as in Pandas project for faster operation. In case of heavy data load it is possible to achieve sizeable speed-ups by offloading work to cython. Providing type information , using ndarray , looping over numpy arrays using cython are some basic implementation ideas for optimization using cython. Advance optimization can be carried out using C libraries in Cython. 
 
 
 **Fast Writer**
