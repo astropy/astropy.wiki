@@ -107,6 +107,7 @@ that have not yet been implemented.</td>
 
 ###Patch/Code Sample:
 Fixed Documentation errors on Astropy issue #1221
+https://github.com/astropy/astropy/pull/2200
 
 ###Links to additional information
 >Code to a public project I designed and built for Make during my summer internship of 2013: https://github.com/treeloy/Pet-Water-Warden
