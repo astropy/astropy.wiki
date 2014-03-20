@@ -32,12 +32,10 @@ The present Astropy structure uses astropy.io.ascii module which provides a flex
 The asv package can be used to perform benchmark testing for the reading and writing operations for the io.ascii module. Performance warnings can be raised if the testing fails for various ascii formats. Memory benchmarks and timing benchmarks can be used for performance evaluation. 
 
 **Fast Reader**
-It consists of a table parser which can be used for writing data from large files. Optimization operations including prevention of storage of intermediate data into memory at the time of reading, guessing the data format, using attributes and parameters including column delimiter, 
-the guess function can be empowered with the sniffing functionality as in Pandas project for faster operation. In case of heavy data load it is possible to achieve sizeable speed-ups by offloading work to cython. Providing type information , using ndarray , looping over numpy arrays using cython are some basic implementation ideas for optimization using cython. Advance optimization can be carried out using C libraries in Cython. 
-
+The ascii reader can be implemented for reading in data from various file formats including AASTex, CDs, Latex etc. It consists of a table parser which can be used for writing data from large files. The basic class and inheritance structure of astropy can be further developed for performance improvements. Optimization operations including prevention of storage of intermediate data into memory at the time of reading, guessing the data format, using attributes and parameters including column delimiter.The guess function can be empowered with the sniffing functionality as in Pandas project for faster operation. Splitters and Separator functions in the existing code can be further optimized. In case of heavy data load it is possible to achieve sizeable speed-ups by offloading work to cython. Providing type information , using ndarray , looping over numpy arrays using cython are some basic implementation ideas for optimization using cython. Advance optimization can be carried out by importing C libraries in Cython. 
 
 **Fast Writer**
-Using "chunksize" as argument can reduce the memory usage during writing. Similarly using "expectedrows" can optimize read/write performance.  
+The present writer for astropy can write the astropy.table data into number of formats.It can be further developed specially for writing it to CSV format. The performance can be improved by using explicit buffering(on top of python buffer) . Using "chunksize" as argument can reduce the memory usage during writing. Similarly using "expectedrows" can optimize read/write performance. Normalization of missing or NaN values  
 
 
 
