@@ -1,6 +1,6 @@
 # Google Summer of Code 2014 Proposal - Astropy
 
-**Python Software Foundation **
+## Python Software Foundation
 
 ### Sub Organization 
 **Astropy** -  Development of a core package for Astronomy in Python, and fosters interoperability between Python Astronomy packages
@@ -38,7 +38,7 @@ The ascii reader can be implemented for reading in data from various file format
 The present writer for astropy can write the astropy.table data into number of formats.It can be further developed specially for writing it to CSV format. The performance can be improved by using explicit buffering(on top of python buffer) . Using "chunksize" as argument can reduce the memory usage during writing. Similarly using "expectedrows" can optimize read/write performance. Normalization of missing or NaN values  
 
 **Memory mapped ASCII files**
-Memory mapping can be applied for reading and writing files for faster performance . Using a memory mapped file significantly increase the performance over explicitly reading chunks of the file. The io.fits module uses memormapping to write FITS table. A similar approach can be developed for ascii read and write operations. 
+Memory mapping can be applied for reading and writing files for faster performance . Using a memory mapped file significantly increase the performance over explicitly reading chunks of the file. The io.fits module uses memory mapping to write FITS table. A similar approach can be developed for ascii read and write operations. 
 
 **Proposed Timeline :** 
 * 19th May - 15th June - Fast ASCII Reader 
@@ -47,3 +47,5 @@ Memory mapping can be applied for reading and writing files for faster performan
 * 16th July -31st July - Benchmarking  
 * 1st August - 18th August - Further improvement and optimizations. 
 
+### Contribution to the Project
+Documentation improvement for issue #1221  "Fix non-functional API links " with pull request # 
