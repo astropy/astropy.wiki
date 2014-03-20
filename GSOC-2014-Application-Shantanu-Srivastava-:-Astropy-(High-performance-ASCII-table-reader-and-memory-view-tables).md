@@ -60,6 +60,7 @@ Source : https://github.com/shanmbic/converter
 
 ## About Me
 "Coding is Life"
+
 Dedicated towards learning leading edge new technologies and skills of the dynamic software world through live projects and opportunities. Innovation accompanied with creativity to solve various coding issues with ability to assimilate and rapidly utilize emerging technologies. 
 
 ### Aim and Goal
