@@ -40,10 +40,10 @@ The present writer for astropy can write the astropy.table data into number of f
 **Memory mapped ASCII files**
 Memory mapping can be applied for reading and writing files for faster performance . Using a memory mapped file significantly increase the performance over explicitly reading chunks of the file. The io.fits module uses memormapping to write FITS table. A similar approach can be developed for ascii read and write operations. 
 
-Proposed Timeline : 
-19th May - 15th June - Fast ASCII Reader 
-16th June - 30th June - Fast ASCII Writer
-1st July- 15th July - Maemory mapping for ASCII files
-16th July -31st July - Benchmarking  
-1st August - 18th August - Further improvement and optimizations. 
+**Proposed Timeline :** 
+* 19th May - 15th June - Fast ASCII Reader 
+* 16th June - 30th June - Fast ASCII Writer
+* 1st July- 15th July - Maemory mapping for ASCII files
+* 16th July -31st July - Benchmarking  
+* 1st August - 18th August - Further improvement and optimizations. 
 
