@@ -28,13 +28,14 @@ Current Year and Expected Graduation date: Fourth year, Graduating by July 2014
 
 Degree: B.Tech
 
+
 Programming Experience
 ----------------------
 Programming Languages known: Python, C, (a bit of C++)
 
 Platform used: Linux
 
-Editor: I prefer Emacs. I find emacs perfect for anything you want to do where you need to type. Apart from programming the auctex package made writing latex documents also so much convenient for me. The best feature I like about Emacs is its dired mode.
+Editor: I prefer Emacs. I find emacs perfect for anything you want to do where you need to type. Apart from programming the auctex package made writing latex documents also so much convenient for me. Therefore the rich editing features that this editor provides, can be used for almost everything. The best feature I like about Emacs is its dired mode.
 
 Mainly used programming for academic purposes. Some of the works done using C are as follows:
 
@@ -51,21 +52,23 @@ Works done using python:
 - Created pyraf scripts to perform some tedious tasks using iraf (Method of template subtraction on fits images)
 
 - Made scripts to calibrate a source with the help of landolt field stars.
-I started using python very recently (6 months back). But from the past 3 months I have been using it extensively in my project work. Apart from the one mentioned above I haven't done much useful projects. Just been using it to solve programming puzzles on sites like codechef and project euler. But have pretty good knowledge about the most common packages used. The thing I liked most about Python is its conciseness. List comprehension, returning more than two values from a function, creation of anonymous functions, and lot more stuffs like map() have made programming a lot more easier in python.
+I started using python very recently (6 months back). But from the past 3 months I have been using it extensively in my project work. Apart from the one mentioned above I haven't done much useful projects. Just been using it to solve programming puzzles on sites like codechef and project euler. But have pretty good knowledge about the most common packages used. The thing I liked most about Python is its conciseness. List comprehension, returning more than two values from a function, creation of anonymous functions, and lot more stuffs like map() have made programming a lot more easier in python. 
+
+I had no prior experience of git and cython though. Made an account on github recently. But I have learnt to do a few things by now, like cloning a repository and making pull requests. And I will learn about cython as well before the project starts. 
 
 Project Proposal Information
 ----------------------------
-**Title: Work on improving the photometry package **
+** Title: Work on improving the photometry package **
 
 Abstract
 ~~~~~~~~
-Photometry is a technique in astronomy concerned with measuring the brightness of an astronomical object's electromagnetic radiation. Whatever your area of research in astronomy you will need to find the brightness of an object from time to time. There are a lot of tools already available to perform photometry. The most popular one is the Stetson's DAOPHOT package. All these packages already have a lot of features. So a question may arise, why to create a new package to do the same thing when there are already well established packages in circulation? There are many reason for this, but the most important one I find is that, most of these packages just perform a limited number of operations. And once we obtain the results of the photometry we do have to switch to some programming language for performing further analysis (for e.g. using the magnitudes to plot a light curve, then find its slope, etc. Which is not possible to do in the photometry tools available). But if we have a python photometry package, it would be far more convenient. With a vast set of libraries and a powerful scripting language like python, we could play around with the photometry results as we want. This is a strong motivation behind my choosing this project.
+Photometry is a technique in astronomy concerned with measuring the brightness of an astronomical object's electromagnetic radiation. Whatever your area of research in astronomy you will need to find the brightness of an object from time to time. There are a lot of tools already available to perform photometry. The most popular one is the Stetson's DAOPHOT package. All these packages already have a lot of features. So a question may arise, why to create a new package to do the same thing when there are already well established packages in circulation? There are many reason for this, but the most important one I find is that, most of these packages just perform a limited number of operations. And once we obtain the results of the photometry we do have to switch to some programming language for performing further analysis (for e.g. using the magnitudes to plot a light curve, then find its slope, etc. Which is not possible to do in the conventional photometry tools available). But if we have a python photometry package, it would be far more convenient. With a vast set of libraries and a powerful scripting language like python, we could play around with the photometry results as we want. This is a strong motivation behind my choosing this project as well.
 
 The work of creating such a package has already started in astropy's photutils. The aim of my project would be to improve its functionality, add some more features, and take this package one step ahead in becoming a full fledged photometry tool.
 
 Detailed Description
 ~~~~~~~~~~~~~~~~~~~~
-The current development of the photutils is reached to the stage where user can do aperture photometry. PSF photometry has also been implemented, but is currently under review. I would begin my project by improving the documentation of the aperture photometry. Currently the examples given in the documentation are very simple. Those examples demonstrate doing photometry on a 2d array with the '1' stored in each data cell. This does gives a basic idea to the user about how to proceed with the photometry. But the photometry is usually done on files with certain format, for e.g. fits. In the end you do get an array from the fits image with the counts in each pixel stored in the corresponding cell of the array. But including examples which specify exactly how this is done using other astropy packages like ``io.fits`` would be more helpful. So I would work on improving the documentation, along with including real-life examples.
+The current development of the photutils is reached to the stage where user can do aperture photometry. PSF photometry has also been implemented, but is currently under review. I would begin my project by improving the documentation of the aperture photometry. Currently the examples given in the documentation are very simple. Those examples demonstrate doing photometry on a 2d array with '1' stored in each data cell. This does give a basic idea to the user about how to proceed with the photometry. But the photometry is usually done on files with certain format, for e.g. fits. In the end you do get an array from the fits image with the counts in each pixel stored in the corresponding cell of the array. But including examples which specify exactly how this is done using other astropy packages like ``io.fits`` would be more helpful. So I would work on improving the documentation, along with including real-life examples.
 
 Next I would work on including certain crucial features. Some of them are as follows:
 
@@ -73,7 +76,7 @@ Next I would work on including certain crucial features. Some of them are as fol
 
 - Integration with NDData: NDData are like numpy arrays, but they can store additional metadata like uncertainties, masks, units, coordinate system, etc. Therefore it would be good if we could pass NDData objects to the photometry routines. But there should also be an option to do the photometry without using these, so the user can specify the uncertainties, wcs, etc. in the photometry function itself.
 
-- Support for non-pixel coordinates:If the above is implemented, then a problem can arise. If the user gives in World coordinates as input, the pixel location corresponding to these points may lie off the image. Therefore our program should take this into account and take proper actions against such situation, like returning NaN for those pixels or masking them.
+- Support for non-pixel coordinates:If the above is implemented, then a problem can arise. If the user gives World coordinates as input, the pixel location corresponding to these points may lie off the image. Therefore our program should take this into account and perform proper actions, like returning NaN for those pixels or masking them.
 
 - Compute statistics for aperture photometry: There should be an option to do either the sum of the fluxes, or mean, or median inside the aperture.
 
@@ -83,11 +86,7 @@ With time and discussions with the mentors, a few more things could be added. Th
 
 The basic work on PSF photometry is also done. But the documentation is not available for it yet. It is very crucial to have the documentation ready before this could be released. So I would work next on understand the working of PSF photometry and simultaneously creating the documentation. I will try to include real-life examples in the beginning itself, so that there will not be a need to change the documentation in the future.
 
-After this is done, I will spend some time reviewing the work done up till now. If the mentors are okay with the progress being done, then I would start working on implementing another feature, which is, source detection. A lot of secondary things would be required to develop this.
-- Calculation of full width at half maxima (FWHM)
-- Estimating the sky level and its variance
-- Ways to find the sharpness and roundness of the source
-Most probably the time period alloted would have been finished by now. But still I would continue to work on it even after the submissions, and see to it that these things get finished.
+After this is done, I will spend some time reviewing the work done up till now. If the mentors are okay with the progress being done, then I would start working on implementing another feature, which is, source detection. A lot of secondary things would be required to develop this. Calculation of full width at half maxima (FWHM), Estimating the sky level and its variance, Ways to find the sharpness and roundness of the source, etc. Most probably the time period alloted would have been finished by now. But still I would continue to work on it even after the submissions, and see to it that these things get finished.
 
 Milestones:
 
@@ -96,16 +95,16 @@ Milestones:
 :May 29 -- June 11 (2 weeks): Start the actual work by implementing simple stuffs in the API. For example, making plots of Flux vs error; writing photometry results to different files; Centering the coordinates; and other similar stuffs to get the hang of the work.
 :June 12 -- June 25 (2 weeks): Work on the psf related tasks. Add an optional argument to psf photometry to perform coordinate tuning; add a function to add and subtract psfs from an image to perform psf photometry iteratively; add an option to return residual image after psf photometry.
 :June 23 -- June 27 (1 week): Mid-term Evaluation
-:June 28 -- July 7 (1.5 weeks): Start work on using NDData as input to photometry routines. Also implement a way to input the uncertainties, wcs, masks, etc without using NDData.
-:July 8 -- July 25 (2.5 weeks): By now I would have pretty good idea about the psf functionality as well. Due to implementing the above mentioned ideas. So I will be ready to start the documentation work of the same.
-:July 26 -- August 1 (1 week): Begin the testing of the accuracy of the current implementation with that of other tools. If inaccurate, search for possible reason for the same.
+:June 28 -- July 7 (1.5 weeks): Start work on using NDData as input to photometry routines. Also implement a way to input the uncertainties, wcs, masks, etc without using NDData. Also implement the growth curve feature in aperture photometry.
+:July 8 -- July 25 (2.5 weeks): By now I would have pretty good idea about the psf functionality as well. So I will be ready to start the documentation work of the same. Complete the documentation. Add the option to compute different statistics in the aperture photometry task as well.
+:July 26 -- August 1 (1 week): Begin the testing of the accuracy of the current implementation with that of other tools. If inaccurate, search for possible reason for the errors.
 :August 2 -- August 11 (1.5 week): Buffer Period. If everything went well till now, start working on the source detection feature to be added.
 :August 12 -- August 17: Make final tests. Check for bugs and issues. Update the documentation for changes made.
 
 Link to Patch/Code sample:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 - https://github.com/astropy/astropy/pull/2197 [merged]
-- https://github.com/astropy/astropy/pull/2210 [Open] Currently working on it. Its nowhere near to be merged.
+- https://github.com/astropy/astropy/pull/2210 [Open] Currently working on it. Plan to fix it in a week or two
 
 Other Schedule Information
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
