@@ -27,7 +27,7 @@ Tables are the most widely used form for storing data. Tables come with a writin
 
 The present Astropy structure uses astropy.io.ascii module which provides a flexible table reader and writer. It can be optimized to make it a high performance module for reading and writing large sized files. 
 
-**Optimizing Performance with Benchmarking - Aerospace velocity (asv) Python Benchmarking package **
+**Optimizing Performance with Benchmarking - Aerospace velocity (asv) Python Benchmarking package**
 
 The asv package can be used to perform benchmark testing for the reading and writing operations for the io.ascii module. Performance warnings can be raised if the testing fails for various ascii formats. Memory benchmarks and timing benchmarks can be used for performance evaluation. 
 
@@ -37,6 +37,13 @@ The ascii reader can be implemented for reading in data from various file format
 **Fast Writer**
 The present writer for astropy can write the astropy.table data into number of formats.It can be further developed specially for writing it to CSV format. The performance can be improved by using explicit buffering(on top of python buffer) . Using "chunksize" as argument can reduce the memory usage during writing. Similarly using "expectedrows" can optimize read/write performance. Normalization of missing or NaN values  
 
+**Memory mapped ASCII files**
+Memory mapping can be applied for reading and writing files for faster performance . Using a memory mapped file significantly increase the performance over explicitly reading chunks of the file. The io.fits module uses memormapping to write FITS table. A similar approach can be developed for ascii read and write operations. 
 
-
+Proposed Timeline : 
+19th May - 15th June - Fast ASCII Reader 
+16th June - 30th June - Fast ASCII Writer
+1st July- 15th July - Maemory mapping for ASCII files
+16th July -31st July - Benchmarking  
+1st August - 18th August - Further improvement and optimizations. 
 
