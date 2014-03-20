@@ -1,4 +1,5 @@
 # Google Summer of Code 2014 Proposal - Astropy
+
 **Python Software Foundation **
 
 ### Sub Organization 
@@ -27,6 +28,7 @@ Tables are the most widely used form for storing data. Tables come with a writin
 The present Astropy structure uses astropy.io.ascii module which provides a flexible table reader and writer. It can be optimized to make it a high performance module for reading and writing large sized files. 
 
 **Optimizing Performance with Benchmarking - Aerospace velocity (asv) Python Benchmarking package **
+
 The asv package can be used to perform benchmark testing for the reading and writing operations for the io.ascii module. Performance warnings can be raised if the testing fails for various ascii formats. Memory benchmarks and timing benchmarks can be used for performance evaluation. 
 
 **Fast Reader**
