@@ -56,5 +56,13 @@ Documentation improvement for issue #1221  "Fix non-functional API links " with 
 ### Code Samples
 * **Video Converter** - A ffmpeg based python converter to convert 1080p files to 320p and 640p. 
 Source : https://github.com/shanmbic/converter
-* **Invaders Game ** - A replica of classic Alien Invaders game written in C# and .NET framework. https://docs.google.com/file/d/0B9R0fgcz54PtSmJoMHE3alVETTQ/edit
+* **Invaders Game** - A replica of classic Alien Invaders game written in C# and .NET framework. https://docs.google.com/file/d/0B9R0fgcz54PtSmJoMHE3alVETTQ/edit
 
+## About Me
+"Coding is Life"
+Dedicated towards learning leading edge new technologies and skills of the dynamic software world through live projects and opportunities. Innovation accompanied with creativity to solve various coding issues with ability to assimilate and rapidly utilize emerging technologies. 
+
+### Aim and Goal
+Artificial Intelligence Pro with gaining specialization in fields of Machine Intelligence and Learning , Data mining, Robotics, Natural Language Processing and Information Retrieval, Search optimization and Social Intelligence 
+
+"Live your dreams to the fullest ! Work hard to make your dreams true otherwise you will be hired by someone else to make his dream true !!"
