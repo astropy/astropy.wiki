@@ -39,7 +39,7 @@
 
 ## Mid-term
 
-## Second part: 
+## Second part: photutils input and output, implementing astropy.table and astropy.nddata integration
 
 #### Week 7
  - Implementing astropy.table integration in photutils, enabling to write results in different table formats.
