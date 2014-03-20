@@ -16,10 +16,10 @@
 * Blogs : http://shantheandroider.blogspot.in/
 
 ### University Information
-University: Indian Institute OF Information Technology and Management, Gwalior, India
-Major : Information Technology 
-Current year and Expected Completion date : 2nd year(sophomore), 2017 
-Degree : Integrated Post Graduation ( Bachelor of Technology + Masters of Technology)
+* University: Indian Institute OF Information Technology and Management, Gwalior, India
+* Major : Information Technology 
+* Current year and Expected Completion date : 2nd year(sophomore), 2017 
+* Degree : Integrated Post Graduation ( Bachelor of Technology + Masters of Technology)
 
 ### Project Proposal
 ## High-performance ASCII table reader and memory view tables
@@ -27,17 +27,20 @@ Tables are the most widely used form for storing data. Tables come with a writin
 
 The present Astropy structure uses astropy.io.ascii module which provides a flexible table reader and writer. It can be optimized to make it a high performance module for reading and writing large sized files. 
 
-**Optimizing Performance with Benchmarking - Aerospace velocity (asv) Python Benchmarking package**
+* **Optimizing Performance with Benchmarking - Aerospace velocity (asv) Python Benchmarking package**
 
 The asv package can be used to perform benchmark testing for the reading and writing operations for the io.ascii module. Performance warnings can be raised if the testing fails for various ascii formats. Memory benchmarks and timing benchmarks can be used for performance evaluation. 
 
-**Fast Reader**
+* **Fast Reader**
+
 The ascii reader can be implemented for reading in data from various file formats including AASTex, CDs, Latex etc. It consists of a table parser which can be used for writing data from large files. The basic class and inheritance structure of astropy can be further developed for performance improvements. Optimization operations including prevention of storage of intermediate data into memory at the time of reading, guessing the data format, using attributes and parameters including column delimiter.The guess function can be empowered with the sniffing functionality as in Pandas project for faster operation. Splitters and Separator functions in the existing code can be further optimized. In case of heavy data load it is possible to achieve sizeable speed-ups by offloading work to cython. Providing type information , using ndarray , looping over numpy arrays using cython are some basic implementation ideas for optimization using cython. Advance optimization can be carried out by importing C libraries in Cython. 
 
-**Fast Writer**
+* **Fast Writer**
+
 The present writer for astropy can write the astropy.table data into number of formats.It can be further developed specially for writing it to CSV format. The performance can be improved by using explicit buffering(on top of python buffer) . Using "chunksize" as argument can reduce the memory usage during writing. Similarly using "expectedrows" can optimize read/write performance. Normalization of missing or NaN values  
 
-**Memory mapped ASCII files**
+* **Memory mapped ASCII files**
+
 Memory mapping can be applied for reading and writing files for faster performance . Using a memory mapped file significantly increase the performance over explicitly reading chunks of the file. The io.fits module uses memory mapping to write FITS table. A similar approach can be developed for ascii read and write operations. 
 
 **Proposed Timeline :** 
