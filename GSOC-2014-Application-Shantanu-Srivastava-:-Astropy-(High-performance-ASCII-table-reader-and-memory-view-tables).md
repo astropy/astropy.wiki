@@ -6,14 +6,14 @@
 **Astropy** -  Development of a core package for Astronomy in Python, and fosters interoperability between Python Astronomy packages
 
 ### Student Information
-Name : Shantanu Srivastava
-Email : shan_mbic@rediffmail.com , shantanu1002@gmail.com
-Telephone: (+91)8989101730, (+91)8400754218
-Timezone : Indian Standard Time(IST), GMT + 5:30 
-Github Username : shanmbic
-Skype: shantanu.srivastava11
-Google plus : https://plus.google.com/+SHANTANUSRIVASTAVA
-Blogs : http://shantheandroider.blogspot.in/
+* Name : Shantanu Srivastava
+* Email : shan_mbic@rediffmail.com , shantanu1002@gmail.com
+* Telephone: (+91)8989101730, (+91)8400754218
+* Timezone : Indian Standard Time(IST), GMT + 5:30 
+* Github Username : shanmbic
+* Skype: shantanu.srivastava11
+* Google plus : https://plus.google.com/+SHANTANUSRIVASTAVA
+* Blogs : http://shantheandroider.blogspot.in/
 
 ### University Information
 University: Indian Institute OF Information Technology and Management, Gwalior, India
