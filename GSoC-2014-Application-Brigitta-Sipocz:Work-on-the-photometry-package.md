@@ -1,7 +1,5 @@
 ## Project proposal aims:
- - I propose to work on the photutils package, which is used to measure the brightness of stars.  I propose to implement astropy.wcs, astropy.coordinates, and astropy.table integration in photutils. At the current state photometry is carried out using a (x,y), image pixel-based, coordinate pairs. My implementation would allow the package to work with non-pixel based coordinates, Angle objects (part of astropy.coordinates), and to use the wcs information of the images to make the transformations to pixel space. This is clearly a very much needed feature, as it is very common in astronomy to use external catalogue coordinates or master image source catalogues 
-
- integration Photometry is a fundamental aspect of Astronomy, and we are converging on a proposed API for implementation in Astropy (see here). This project would involve implementing a large part of this functionality and working towards integrating this package into the core Astropy package."
+ - I propose to work on the photutils package, which is used to measure the brightness of stars.  The backbone of my proposal is the implementation of ``astropy.wcs``, ``astropy.coordinates``, and ``astropy.table`` integration in photutils. Currently photometry is carried out using a (x,y) - image pixel-based - coordinate pairs. My implementation would allow the package to work with non-pixel based coordinates, Angle objects (part of ``astropy.coordinates``), and to use the wcs information of the images in order to make the necessary transformations to pixel space. This is clearly a very much needed feature, as it is very common to use external catalogue coordinates or a (single) master image source catalogue to perform photometry. 
 
 
 ## Programing experience:
@@ -39,7 +37,7 @@
 
 ## Mid-term
 
-## Second part: photutils input and output, implementing astropy.table and astropy.nddata integration
+## Second part: Improvements on photutils input and output: implementing astropy.table and astropy.nddata integration
 
 #### Week 7
  - Implementing astropy.table integration in photutils, enabling to write results in different table formats.
@@ -48,16 +46,16 @@
  - Implement photometry wrapper that inputs tables (e.g. an astrometry table), does photometry using specified columns from input, and returns the photometry result in an updated table containing the input information from the input (e.g. source classification, any quality flags, metadata from original image headers). Having such an output will be very handy for e.g. light curve generation. 
 
 #### Week 9 & Week 10
- - Integration with astropy.nddata
+ - Integration of NDData objects (astropy.nddata) in photutils. 
 
 #### Week 11
- - 
+ - Implementing custom statistics for aperture photometry.
  
 #### Week 12
  - Debugging and final documentation
 
 #### Optional if time allows:
- - Work on smaller scale unfinished tasks from the API wishlist.
+ - Work on other, smaller scale unfinished tasks from the API wishlist.
 
 #### After GSoC
  - Keep being involved in astropy development
