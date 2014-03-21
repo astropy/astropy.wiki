@@ -14,6 +14,7 @@
 * Skype: shantanu.srivastava11
 * Google plus : https://plus.google.com/+SHANTANUSRIVASTAVA
 * Blogs : http://shantheandroider.blogspot.in/
+* Blog Feed (GSOC) : http://shantheandroider.blogspot.com/feeds/posts/default
 
 ### University Information
 * University: Indian Institute OF Information Technology and Management, Gwalior, India
