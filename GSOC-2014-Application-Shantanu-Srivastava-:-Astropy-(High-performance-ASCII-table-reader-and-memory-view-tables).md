@@ -45,7 +45,9 @@ Memory mapping can be applied for reading and writing files for faster performan
 
 **Proposed Timeline :** 
 * 19th May - 15th June - Fast ASCII Reader 
+  During this time period I would like to work on the 'Fast ASCII Reader' , starting work with developing the class structure and methods based on the present astropy.io.ascii class and then optimizing the performance using the above mentioned optimizations. 
 * 16th June - 30th June - Fast ASCII Writer
+  
 * 1st July- 15th July - Memory mapping for ASCII files
 * 16th July -31st July - Benchmarking  
 * 1st August - 18th August - Further improvement and optimizations. 
