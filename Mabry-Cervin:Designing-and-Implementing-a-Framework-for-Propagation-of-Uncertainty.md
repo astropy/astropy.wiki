@@ -36,27 +36,35 @@ Tracking Random Variables:
 # Roadmap:
 
 April 21 - May 19
+
   Practice with Git, Sphinx (documentation tool), and test framework. Create github and mailing list for the affiliated package. Learn the Uncertainties package and begin participating on their developer mailing list.
 
 May 19 - June 2
+
   Coding period begins. Create uncertainty propagation class that integrates the Uncertainties package with Quantity. Focus on getting the framework to a minimal, but testable state using the existing Uncertainties framework for Numpy arrays.
 
 June 2 - June 16
+
   Make sure simple operations (addition/subtraction/multiplication/division) from Uncertainty work as expected. Write tests for each operation. Begin mailing list discussions for Astropy specific requirements.
 
 June 16 - June 30
+
   Verify that all Uncertainties operations (including trig functions, log, etc) work and have tests. Verify that random variable tracking from Uncertainties works and has tests. Using mailing list discussions evaluate what changes need to be made to Uncertainties code.
     
 June 30 - July 14
+
   Add code to track and warn about correlated data sets (based off pull request #984). Identify mailing list suggestions that are critical and begin implementing and testing them. Make sure that framework is in a usable state.
 
 July 14 - August 4
+
   Continuing to use mailing list feedback, identify steps to fully integrate the package into Astropy. Make sure tests and documentation are fully up to Astropy standards.
 
 August 4 - August 18
+
   Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
 
 August 18
+
   Prepare and submit evaluations and sample code. Monitor the framework’s use in Astropy and continue developing where necessary to make it a useful package.
 
 
