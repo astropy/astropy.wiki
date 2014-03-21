@@ -47,8 +47,8 @@ Memory mapping can be applied for reading and writing files for faster performan
 * 19th May - 15th June - Fast ASCII Reader - During this time period I would like to work on the 'Fast ASCII Reader' , starting work with developing the class structure and methods based on the present astropy.io.ascii class and then optimizing the performance using the above mentioned optimizations. 
 * 16th June - 30th June - Fast ASCII Writer - The next approach would be to develop a fast ascii reader for io.ascii using the optimization technique described. The main focus would be to develop the ascii writer for csv formats. 
 * 1st July- 15th July - Memory mapping for ASCII files
-* 16th July -31st July - Benchmarking  
-* 1st August - 18th August - Further improvement and optimizations. 
+* 16th July -31st July - Benchmarking - Developing the benchmarking framework using the asv tool
+* 1st August - 18th August - Further improvement and optimizations can be carried out using the results and stats of the benchmarking tool . 
 
 ### Contribution to the Project
 Documentation improvement for issue #1221  "Fix non-functional API links " with pull request #2217 : https://github.com/astropy/astropy/issues/2217
@@ -67,3 +67,5 @@ Dedicated towards learning leading edge new technologies and skills of the dynam
 Artificial Intelligence Pro with gaining specialization in fields of Machine Intelligence and Learning , Data mining, Robotics, Natural Language Processing and Information Retrieval, Search optimization and Social Intelligence 
 
 "Live your dreams to the fullest ! Work hard to make your dreams true otherwise you will be hired by someone else to make his dream true !!"
+
+I am very passionate about getting my hands on real world projects. I have experience of programming in Python, C++ and C# and have worked on Open Source projects too. I am well aware of the associated data structures and algorithms. My passion is for coding and computer technologies. I love learning and sharing new ideas. I am always open for new opportunities and exploring challenging research areas.
