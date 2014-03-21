@@ -69,4 +69,6 @@ Artificial Intelligence Pro with gaining specialization in fields of Machine Int
 
 "Live your dreams to the fullest ! Work hard to make your dreams true otherwise you will be hired by someone else to make his dream true !!"
 
+### Why me ?
+I have started contributing to the project with documentation fix bugs and have started developing a good understanding of the workflow of Astropy. I assure you that I can develop and contribute to the maximum possible extent to take this project to completion . 
 I am very passionate about getting my hands on real world projects. I have experience of programming in Python, C++ and C#. I am well aware of the associated data structures and algorithms. My passion is for coding and computer technologies. I love learning and sharing new ideas. I am always open for new opportunities and exploring challenging research areas.
