@@ -68,4 +68,4 @@ Artificial Intelligence Pro with gaining specialization in fields of Machine Int
 
 "Live your dreams to the fullest ! Work hard to make your dreams true otherwise you will be hired by someone else to make his dream true !!"
 
-I am very passionate about getting my hands on real world projects. I have experience of programming in Python, C++ and C# and have worked on Open Source projects too. I am well aware of the associated data structures and algorithms. My passion is for coding and computer technologies. I love learning and sharing new ideas. I am always open for new opportunities and exploring challenging research areas.
+I am very passionate about getting my hands on real world projects. I have experience of programming in Python, C++ and C#. I am well aware of the associated data structures and algorithms. My passion is for coding and computer technologies. I love learning and sharing new ideas. I am always open for new opportunities and exploring challenging research areas.
