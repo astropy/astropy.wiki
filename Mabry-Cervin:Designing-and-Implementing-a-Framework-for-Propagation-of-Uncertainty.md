@@ -7,13 +7,14 @@ Astropy is a project to establish a convenient and powerful framework for astron
 
 # Proposal
 Propagation of uncertainty requires tackling both general programming issues (speed, space, modularity, etc) and physics/statistics issues (correlated data, operations that lack defined propagation methods, etc). The most efficient way to solve both types of issue is to design and implement a flexible, extensible framework for describing the uncertainty of data. 
+
   Automating uncertainty propagation would be an incredible feature for Astropy. It would allow astrophysicists to spend more time on tasks such as data collection and interpretation, rather than the tedious mathematics of uncertainty. It is a feature that can be kept general enough to be extended and useful throughout the lifetime of Astropy as a whole.
 
   The framework will be an affiliated package for Astropy. The first goal will be to integrate the functionality of the Python package Uncertainties with Astropy’s class Quantity. Making the uncertainty propagation framework an affiliated package will allow it to be powerful enough to be useful, but without needing complicated changes to what is a widely used core class.
  
  Once the framework supports using Uncertainties within Quantity, it will be extended to support more specific astronomy features such as alternative uncertainty distributions. Keeping the framework general and well documented will allow developers to adapt it to even more specific uses that they might encounter.
 
-    Integrating the Uncertainties package will make the framework almost immediately useful for Astropy users and leverage existing open source code. The Uncertainties package supports uncertainty propagation by automatic differentiation which is a very low overhead technique and equivalent to the standard methods of propagation in physics and astronomy. While not all functionality of Uncertainties will work for Astropy, it will allow for rapid development of a more specific framework as more features can be developed in place. Changes made to the Uncertainties code will likely be general enough to be pushed back and benefit both projects.
+  Integrating the Uncertainties package will make the framework immediately useful for Astropy users and leverage existing open source code. The Uncertainties package supports uncertainty propagation by automatic differentiation which is a very low overhead technique and equivalent to the standard methods of propagation in physics and astronomy. While not all functionality of Uncertainties will work for Astropy, it will allow for rapid development of a more specific framework as more features can be developed in place. Changes made to the Uncertainties code will likely be general enough to be pushed back and benefit both projects.
 
 
   The interface for the uncertainty framework will be designed with heavy input from the community using Astropy. A large subset of the Astropy userbase will be able to benefit from automatic uncertainty propagation and the interface will need to fit into their existing workflow. The Astropy mailing list is very active and interface discussion will make excellent use of the GSoC Community Bonding Period.
@@ -35,36 +36,29 @@ Tracking Random Variables:
 # Roadmap:
 
 April 21 - May 19
-
-  Practice with Git, Sphinx (documentation tool), and test framework. Begin discussing interface details on the developer mailing list. Start diagramming proposed interfaces.
+    Practice with Git, Sphinx (documentation tool), and test framework. Create github and mailing list for the affiliated package. Learn the Uncertainties package and begin participating on their developer mailing list.
 
 May 19 - June 2
-
-  Coding period begins. Finalize diagrams for interfaces. Begin defining the uncertainty class prioritizing the interface and features needed to get to a testable state.
+    Coding period begins. Create uncertainty propagation class that integrates the Uncertainties package with Quantity. Focus on getting the framework to a minimal, but testable state using the existing Uncertainties framework for Numpy arrays.
 
 June 2 - June 16
-
-  Add code to track and warn about correlated data sets. Begin working on propagation for Gaussian error using NDUncertainty as a template. Start discussion on the developer mailing list for requirements and expectations for propagation via distribution samples.
+    Make sure simple operations (addition/subtraction/multiplication/division) from Uncertainty work as expected. Write tests for each operation. Begin mailing list discussions for Astropy specific requirements.
 
 June 16 - June 30
-
-  Implement methods for propagating Gaussian error through basic operations (addition, subtraction, multiplication, division). Write test code and verify that framework is in a limited, but usable state.
-
+    Verify that all Uncertainties operations (including trig functions, log, etc) work and have tests. Verify that random variable tracking from Uncertainties works and has tests. Using mailing list discussions evaluate what changes need to be made to Uncertainties code.
+    
 June 30 - July 14
-
-  Begin defining the interface and structure of the distribution sample set method of propagation. Continue discussion on mailing list to finalize.
+    Add code to track and warn about correlated data sets (based off pull request #984). Identify mailing list suggestions that are critical and begin implementing and testing them. Make sure that framework is in a usable state.
 
 July 14 - August 4
-
-  Implement logic and tests for sample set propagation. Implement Gaussian and Poisson sample set generators and test performance versus traditional uncertainty propagation. Get feedback from mailing list.
+    Continuing to use mailing list feedback, identify steps to fully integrate the package into Astropy. Make sure tests and documentation are fully up to Astropy standards.
 
 August 4 - August 18
-
-  Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
+    Implement feedback from mailing list. Make sure all tests are working. Write documentation including guides and tutorials for using framework features. End of coding period.
 
 August 18
+    Prepare and submit evaluations and sample code. Monitor the framework’s use in Astropy and continue developing where necessary to make it a useful package.
 
-  Prepare and submit evaluations and sample code.
 
 
 
