@@ -52,7 +52,7 @@ Memory mapping can be applied for reading and writing files for faster performan
 * 1st August - 18th August - Further improvement and optimizations can be carried out using the results and stats of the benchmarking tool . 
 
 ### Contribution to the Project
-Documentation improvement for issue #1221  "Fix non-functional API links " with pull request #2217 : https://github.com/astropy/astropy/issues/2217
+Documentation improvement for issue #1221  "Fix non-functional API links " with pull request #2217 : https://github.com/astropy/astropy/issues/2217 . The merged version : https://github.com/astropy/astropy/pull/2279 
 
 ### Code Samples
 * **Video Converter** - A ffmpeg based python converter to convert 1080p files to 320p and 640p. 
