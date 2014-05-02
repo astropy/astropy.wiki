@@ -29,30 +29,32 @@ or incorrect status info.
 # Astropy API proposals
 
 We also have the Astropy API proposals: https://github.com/astropy/astropy-api/
+
 The numbers given are the GitHub issue numbers.
 
-* [#1](https://github.com/astropy/astropy-api/issues/1),
-"Quantity class API", Adrian Price-Whelan, merged
-* [#2](https://github.com/astropy/astropy-api/issues/2),
-"Add quantity API", Adrian Price-Whelan, merged
-* [#3](https://github.com/astropy/astropy-api/issues/3),
-"Adding plot API for discussion", Adrian Price-Whelan, open,
-* [#4](https://github.com/astropy/astropy-api/issues/4),
-"API Document for WCSAxes (v2)", Thomas Robitaille, merged
-* [#5](https://github.com/astropy/astropy-api/issues/5),
-"Proposed Photometry API", Thomas Robitaille, open
-* [#6](https://github.com/astropy/astropy-api/issues/6),
-"Conversion from celestial to altaz coordinates", Marshall Perrin, open
-* [#7](https://github.com/astropy/astropy-api/issues/7),
-"API Document for WCSAxes", Thomas Robitaille, merged
-* [#8](https://github.com/astropy/astropy-api/issues/8),
-"adding ccdproc", Steve Crawford, open
-* [#9](https://github.com/astropy/astropy-api/issues/9),
-"added new model parameter API", Wolfgang Kerzendorf, open
-* [#10](https://github.com/astropy/astropy-api/issues/10),
-"Generalized WCS", Nadia Dencheva, open
-* [#11](https://github.com/astropy/astropy-api/issues/11),
-"Proposal to add an Angle format specifier to Angle.to_string()", Tom Aldcroft, open
-* [#12](https://github.com/astropy/astropy-api/issues/12),
-"Coordinates API, take 2", Erik Tollerud, merged
+In-progress discussions (open PRs) are in bold.
 
+* [#1](https://github.com/astropy/astropy-api/issues/1), merged
+"Quantity class API", Adrian Price-Whelan
+* [#2](https://github.com/astropy/astropy-api/issues/2), merged
+"Add quantity API", Adrian Price-Whelan
+* **[#3](https://github.com/astropy/astropy-api/issues/3), open
+"Adding plot API for discussion", Adrian Price-Whelan**
+* [#4](https://github.com/astropy/astropy-api/issues/4), merged
+"API Document for WCSAxes (v2)", Thomas Robitaille
+* **[#5](https://github.com/astropy/astropy-api/issues/5), open
+"Proposed Photometry API", Thomas Robitaille**
+* **[#6](https://github.com/astropy/astropy-api/issues/6), open
+"Conversion from celestial to altaz coordinates", Marshall Perrin**
+* [#7](https://github.com/astropy/astropy-api/issues/7), merged
+"API Document for WCSAxes", Thomas Robitaille
+* **[#8](https://github.com/astropy/astropy-api/issues/8), open
+"adding ccdproc", Steve Crawford**
+* **[#9](https://github.com/astropy/astropy-api/issues/9), open
+"added new model parameter API", Wolfgang Kerzendorf**
+* **[#10](https://github.com/astropy/astropy-api/issues/10), open
+"Generalized WCS", Nadia Dencheva**
+* **[#11](https://github.com/astropy/astropy-api/issues/11), open
+"Proposal to add an Angle format specifier to Angle.to_string()", Tom Aldcroft**
+* [#12](https://github.com/astropy/astropy-api/issues/12), merged
+"Coordinates API, take 2", Erik Tollerud
