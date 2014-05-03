@@ -14,12 +14,16 @@ Jenkins: TODO
 
 (alphabetical order)
 
+* [APLpy](https://github.com/aplpy/aplpy/):
+[![Build Status](https://travis-ci.org/aplpy/aplpy.png?branch=master)](https://travis-ci.org/aplpy/aplpy)
 * [astroML](https://github.com/astroML/astroML/):
 [![Build Status](https://travis-ci.org/astroML/astroML.png?branch=master)](https://travis-ci.org/astroML/astroML)
 * [astropysics](https://github.com/eteq/astropysics/):
 [![Build Status](https://travis-ci.org/eteq/astropysics.png?branch=master)](https://travis-ci.org/eteq/astropysics)
 * [astroquery](https://github.com/astropy/astroquery/):
 [![Build Status](https://travis-ci.org/astropy/astroquery.png?branch=master)](https://travis-ci.org/astropy/astroquery)
+* [ccdproc](https://github.com/astropy/ccdproc/):
+[![Build Status](https://travis-ci.org/astropy/ccdproc.png?branch=master)](https://travis-ci.org/astropy/ccdproc)
 * [gammapy](https://github.com/gammapy/gammapy/):
 [![Build Status](https://travis-ci.org/gammapy/gammapy.png?branch=master)](https://travis-ci.org/gammapy/gammapy)
 * [ginga](https://github.com/ejeschke/ginga/):
@@ -34,6 +38,10 @@ Jenkins: TODO
 [![Build Status](https://travis-ci.org/astropy/photutils.png?branch=master)](https://travis-ci.org/astropy/photutils)
 * [pydl](https://github.com/weaverba137/pydl/):
 [![Build Status](https://travis-ci.org/weaverba137/pydl.png?branch=master)](https://travis-ci.org/weaverba137/pydl)
+* [pyvo](https://github.com/pyvirtobs/pyvo/):
+[![Build Status](https://travis-ci.org/pyvirtobs/pyvo.png?branch=master)](https://travis-ci.org/pyvirtobs/pyvo)
+* [sncosmo](https://github.com/sncosmo/sncosmo/):
+[![Build Status](https://travis-ci.org/sncosmo/sncosmo.png?branch=master)](https://travis-ci.org/sncosmo/sncosmo)
 * [specutils](https://github.com/astropy/specutils/):
 [![Build Status](https://travis-ci.org/astropy/specutils.png?branch=master)](https://travis-ci.org/astropy/specutils)
 
@@ -46,8 +54,6 @@ Jenkins: TODO
 
 ### Other astronomy packages
 
-* [APLpy](https://github.com/aplpy/aplpy/):
-[![Build Status](https://travis-ci.org/aplpy/aplpy.png?branch=master)](https://travis-ci.org/aplpy/aplpy)
 * [ATpy](https://github.com/atpy/atpy/):
 [![Build Status](https://travis-ci.org/atpy/atpy.png?branch=master)](https://travis-ci.org/atpy/atpy)
 * [pyephem](https://github.com/brandon-rhodes/pyephem):
