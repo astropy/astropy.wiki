@@ -28,11 +28,9 @@ or incorrect status info.
 
 # Astropy API proposals
 
-We also have the Astropy API proposals: https://github.com/astropy/astropy-api/
+We also have the Astropy API proposals: https://github.com/astropy/astropy-api/ .  These are mostly historical (from before APEs), but may also store some API proposals that are associated with particular APEs (e.g., # 12 was part of APE5).
 
 The numbers given are the GitHub issue numbers.
-
-In-progress discussions (open PRs) are in bold.
 
 * [#1](https://github.com/astropy/astropy-api/issues/1), merged
 "Quantity class API", Adrian Price-Whelan
