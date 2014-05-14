@@ -1,4 +1,4 @@
-The general scheme for Astropy's releases is detailed in [APE2](https://github.com/astropy/astropy-APEs/blob/master/APE2.rst) - this calendar has the actual planned dates for the next few upcoming milestones and releases.
+The general scheme for Astropy's releases is detailed in [APE2](https://github.com/astropy/astropy-APEs/blob/master/APE2.rst) - this calendar has the planned dates for the next few upcoming milestones and releases.
 
 Event | Date
 ----- | ----
