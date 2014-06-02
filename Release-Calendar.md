@@ -3,8 +3,8 @@ The general scheme for Astropy's releases is detailed in [APE2](https://github.c
 Event | Scheduled Date | Actual Date
 ----- | -------------- | -----------
 v0.4 Feature Freeze | May 2, 2014 | May 2, 2014
-v0.4 Release Candidate | May 27, 2014 |
-v0.4 Release | June 3, 2014 |
+v0.4 Release Candidate | June 4, 2014 |
+v0.4 Release | June 10, 2014 |
 v1.0 Feature Freeze | October 31, 2014 |
 v1.0 Release Candidate | November 25, 2014 |
 v1.0 Release | December 2, 2014 |
