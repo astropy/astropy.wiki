@@ -3,7 +3,6 @@ In order to encourage new contributions, we should use the following labels to d
 * ``package-novice`` - accessible to someone who has no knowledge of astropy internals and can be done without this knowledge.
 * ``package-intermediate`` - accessible to someone who has at least good experience in using the package and understands the issue well.
 * ``package-expert`` - accessible only to people intimately familiar with the sub-package/functionality.
-
 * ``effort-low`` - a few hours at most
 * ``effort-medium`` - a day at most
 * ``effort-high`` - long term project
