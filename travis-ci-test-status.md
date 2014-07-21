@@ -28,8 +28,6 @@ Jenkins: TODO
 [![Build Status](https://travis-ci.org/gammapy/gammapy.png?branch=master)](https://travis-ci.org/gammapy/gammapy)
 * [ginga](https://github.com/ejeschke/ginga/):
 [![Build Status](https://travis-ci.org/ejeschke/ginga.png?branch=master)](https://travis-ci.org/ejeschke/ginga)
-* [kcorrect](https://github.com/astropy/kcorrect/):
-[![Build Status](https://travis-ci.org/astropy/kcorrect.png?branch=master)](https://travis-ci.org/astropy/kcorrect)
 * [montage-wrapper](https://github.com/astropy/montage-wrapper/):
 [![Build Status](https://travis-ci.org/astropy/montage-wrapper.png?branch=master)](https://travis-ci.org/astropy/montage-wrapper)
 * [package-template](https://github.com/astropy/package-template/):
