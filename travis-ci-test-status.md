@@ -40,10 +40,13 @@ Jenkins: TODO
 [![Build Status](https://travis-ci.org/weaverba137/pydl.png?branch=master)](https://travis-ci.org/weaverba137/pydl)
 * [pyvo](https://github.com/pyvirtobs/pyvo/):
 [![Build Status](https://travis-ci.org/pyvirtobs/pyvo.png?branch=master)](https://travis-ci.org/pyvirtobs/pyvo)
+* [reproject](https://github.com/astrofrog/reproject/):
+[![Build Status](https://travis-ci.org/astrofrog/reproject.png?branch=master)](https://travis-ci.org/astrofrog/reproject)
 * [sncosmo](https://github.com/sncosmo/sncosmo/):
 [![Build Status](https://travis-ci.org/sncosmo/sncosmo.png?branch=master)](https://travis-ci.org/sncosmo/sncosmo)
 * [specutils](https://github.com/astropy/specutils/):
 [![Build Status](https://travis-ci.org/astropy/specutils.png?branch=master)](https://travis-ci.org/astropy/specutils)
+* [wcsaxes](https://github.com/astrofrog/wcsaxes/):
 [![Build Status](https://travis-ci.org/astrofrog/wcsaxes.png?branch=master)](https://travis-ci.org/astrofrog/wcsaxes)
 
 ### Other astropy repositories
