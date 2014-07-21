@@ -44,6 +44,7 @@ Jenkins: TODO
 [![Build Status](https://travis-ci.org/sncosmo/sncosmo.png?branch=master)](https://travis-ci.org/sncosmo/sncosmo)
 * [specutils](https://github.com/astropy/specutils/):
 [![Build Status](https://travis-ci.org/astropy/specutils.png?branch=master)](https://travis-ci.org/astropy/specutils)
+[![Build Status](https://travis-ci.org/astrofrog/wcsaxes.png?branch=master)](https://travis-ci.org/astrofrog/wcsaxes)
 
 ### Other astropy repositories
 
