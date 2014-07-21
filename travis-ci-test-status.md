@@ -60,6 +60,8 @@ Jenkins: TODO
 
 * [ATpy](https://github.com/atpy/atpy/):
 [![Build Status](https://travis-ci.org/atpy/atpy.png?branch=master)](https://travis-ci.org/atpy/atpy)
+* [gammafit](https://github.com/zblz/gammafit/):
+[![Build Status](https://travis-ci.org/zblz/gammafit.png?branch=master)](https://travis-ci.org/zblz/gammafit)
 * [pyephem](https://github.com/brandon-rhodes/pyephem):
 [![Build Status](https://travis-ci.org/brandon-rhodes/pyephem.png?branch=master)](https://travis-ci.org/brandon-rhodes/pyephem)
 * [pyregion](https://github.com/leejjoon/pyregion):
