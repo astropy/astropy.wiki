@@ -26,6 +26,8 @@ Jenkins: TODO
 [![Build Status](https://travis-ci.org/astropy/ccdproc.png?branch=master)](https://travis-ci.org/astropy/ccdproc)
 * [gammapy](https://github.com/gammapy/gammapy/):
 [![Build Status](https://travis-ci.org/gammapy/gammapy.png?branch=master)](https://travis-ci.org/gammapy/gammapy)
+* [imexam](https://github.com/spacetelescope/imexam/):
+[![Build Status](https://travis-ci.org/spacetelescope/imexam.png?branch=master)](https://travis-ci.org/spacetelescope/imexam)
 * [ginga](https://github.com/ejeschke/ginga/):
 [![Build Status](https://travis-ci.org/ejeschke/ginga.png?branch=master)](https://travis-ci.org/ejeschke/ginga)
 * [montage-wrapper](https://github.com/astropy/montage-wrapper/):
