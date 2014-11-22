@@ -10,3 +10,4 @@ Ideas, in no specific order:
 - Coordinate benchmarks
 - statistics
 - Analytic functions
+- The astropy-helpers framework for affiliated packages
