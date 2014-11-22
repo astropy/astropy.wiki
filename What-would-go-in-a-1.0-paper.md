@@ -8,6 +8,8 @@ Ideas, in no specific order:
 - New coordinate framework
 - Convolution
 - Coordinate benchmarks
+- Brief discussion of the ambiguities of Galactic coordinates. (As part of a push to standardize?)
 - statistics
 - Analytic functions
 - The astropy-helpers framework for affiliated packages
+- Organizational challenges and how we surmounted them (or didn't...)
