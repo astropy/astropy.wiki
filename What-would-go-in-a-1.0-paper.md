@@ -7,3 +7,4 @@ Ideas, in no specific order:
 - Table grouping
 - New coordinate framework
 - Convolution
+- Coordinate benchmarks
