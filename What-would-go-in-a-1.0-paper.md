@@ -9,3 +9,4 @@ Ideas, in no specific order:
 - Convolution
 - Coordinate benchmarks
 - statistics
+- Analytic functions
