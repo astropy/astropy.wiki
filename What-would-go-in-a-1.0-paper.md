@@ -8,3 +8,4 @@ Ideas, in no specific order:
 - New coordinate framework
 - Convolution
 - Coordinate benchmarks
+- statistics
