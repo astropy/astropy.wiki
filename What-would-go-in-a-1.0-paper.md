@@ -1,3 +1,9 @@
+Overall goals of the paper, in no specific order:
+
+- Discuss implementation details, tests with other implementations, show robustness, referring to externals tests such as comparison of PINT (which relies on `Time`) with standard pulsar timing package tempo2
+- Give update of new capabalities (enhancements of Quantity, modelling, Tables with time and coordinate columns, etc.) [MHvK: seems slightly premature]
+- Show how astropy fits in a larger ecosystem (VO work, fits files, ...) [???]
+
 Ideas, in no specific order:
 
 - Modeling
