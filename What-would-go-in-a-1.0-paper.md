@@ -19,3 +19,4 @@ Ideas, in no specific order:
 - Analytic functions
 - The astropy-helpers framework for affiliated packages
 - Organizational challenges and how we surmounted them (or didn't...)
+- Would it be worth referring to any specific research that has used Astropy in a particularly interesting way?
