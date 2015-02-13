@@ -4,7 +4,7 @@
 
 Background
 ----------
-I am a current high school senior, and my academic interests lie primarily in math, physics, and programming. Mathematics has always excited me as a subject, and I have taken online classes in multivariable calculus and differential equations with a local community college, as well as linear algebra with Oklahoma State University, after exhausting my high school's curriculum. More recently, I have become interested in physics because it so heavily relies on the application of mathematical deduction to observation, and I enjoy learning about how mathematics applies to the natural world. In addition to programming, I enjoy running, reading, and playing or listening to music in my spare time.
+I am a current high school senior, and my academic interests lie primarily in math, physics, and programming. Mathematics has always interested me as a subject, and I have taken online classes in multivariable calculus and differential equations with a local community college, as well as linear algebra with Oklahoma State University, after exhausting my high school's curriculum. More recently, I have become interested in physics because as I enjoy learning about how mathematics applies to the natural world. In addition to programming, I enjoy running, reading, and playing or listening to music in my spare time.
 
 Programming Information
 -----------------------
