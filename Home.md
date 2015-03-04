@@ -19,6 +19,12 @@ The Astropy Project is a community effort to develop a single core package for A
 
 ## Google Summer of Code
 
+### GSoC 2015
+
+* [GSoC 2015 Guidelines](wiki/GSoC-2015-Guidelines) - read these first!
+* [GSoC 2015 Project Ideas](wiki/Google-Summer-of-Code-2015-Project-Ideas)
+* [GSoC 2015 Student Applications](wiki/GSoC-2015-Student-Applications)
+
 ### GSoC 2014
 
 * [GSoC 2014 Guidelines](wiki/GSoC-2014-Guidelines) - read these first!
