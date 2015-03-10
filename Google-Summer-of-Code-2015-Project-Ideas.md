@@ -10,7 +10,7 @@ Astropy will be participating in the Google Summer of Code 2015 under the [Pytho
 
 Students are expected to work (remotely) on the project full time this summer, and receive a $5,500 stipend, so this is a great opportunity to contribute to Astropy, have fun, and get rewarded for it!
 
-If you are interested in applying, please read over our [Student Application Guidelines](/GSoC-2015-Guidelines)!
+If you are interested in applying, please read over our [Student Application Guidelines](GSoC-2015-Guidelines)!
 
 ## Project Ideas for the Astropy Core package
 
