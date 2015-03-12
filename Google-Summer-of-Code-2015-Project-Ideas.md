@@ -208,7 +208,7 @@ necessary changes to make the ERFA python API public.  This includes:
 
 ### Develop an affiliated package for observation planning / scheduling
 
-*Suggested Mentor(s):* [Christoph Deil](http://github.com/cdeil)
+*Suggested Mentor(s):* [Christoph Deil](http://github.com/cdeil), [Erik Tollerud](http://github.com/eteq)
 
 *Difficulty:* Beginner
 
@@ -339,7 +339,6 @@ bloggart engine. Currently it is getting a bit stale for a few reasons:
 * The website code itself is convoluted and difficult to maintain / improve
 
 The proposal is to start over with all modern tools to bring fresh energy and involvement into this project.  All details of how to do this to be determined, but one requirement is to migrate all the current content.  Part of this would be re-evaluating current resources as well as digging around to freshen up the resource list.
-
 
 
 
