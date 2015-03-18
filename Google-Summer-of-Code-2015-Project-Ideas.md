@@ -249,7 +249,7 @@ planning / scheduling and plotting / GUIs.
 
 #### Description
 
-[Gammapy](https://gammapy.readthedocs.org/en/latest/) is an Astropy-affiliated package to simulate and analyse data from gamma-ray telescopes such as Fermi, H.E.S.S. and CTA. A lot of basic functionality is still missing, specifically we think that contributing to one of the sub-packages gammapy.background (background modeling), gammapy.detect (source detection methods) or gammapy.spectrum (spectral analysis methods) would be a good GSoC project if you are interested in implementing specific established data analysis algorithms (e.g. adaptive-ring or reflected region or template background estimation, or spectrum forward-folding or unfolding methods) used in gamma-ray astronomy (but no prior gamma-ray data experience / knowledge needed).
+[Gammapy](https://gammapy.readthedocs.org/en/latest/) is an Astropy-affiliated package to simulate and analyse data from gamma-ray telescopes such as Fermi, H.E.S.S. and CTA. A lot of basic functionality is still missing, specifically we are offering projects on source detection, spectra and background modeling as briefly described [here](https://github.com/gammapy/gammapy/wiki/Gammapy-GSoC-2015-ideas).
 
 
 ### Astropy Acknowledgement/Citation Generator
@@ -339,6 +339,5 @@ bloggart engine. Currently it is getting a bit stale for a few reasons:
 * The website code itself is convoluted and difficult to maintain / improve
 
 The proposal is to start over with all modern tools to bring fresh energy and involvement into this project.  All details of how to do this to be determined, but one requirement is to migrate all the current content.  Part of this would be re-evaluating current resources as well as digging around to freshen up the resource list.
-
 
 
