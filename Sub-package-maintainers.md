@@ -5,9 +5,9 @@ List of people who are responsible for signing off on pull requests and maintain
 | ``astropy.analytic_functions`` |                         |                             |
 | ``astropy.constants``          |                         |                             |
 | ``astropy.convolution``        | @adonath                | @astrofrog                  |
-| ``astropy.coordinates``        | @eteq                   |                             |
+| ``astropy.coordinates``        | @eteq                   | @taldcroft                  |
 | ``astropy.cosmology``          | @aconley                | @nhmc                       |
-| ``astropy.io.ascii``           | @taldcroft              |                             |
+| ``astropy.io.ascii``           | @taldcroft              | @hamogu                     |
 | ``astropy.io.fits``            | @embray                 |                             |
 | ``astropy.io.misc.hdf5``       | @astrofrog              |                             |
 | ``astropy.io.misc``            | @astrofrog              |                             |
