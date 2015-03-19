@@ -13,7 +13,7 @@ List of people who are responsible for signing off on pull requests and maintain
 | ``astropy.io.misc``            | @astrofrog              |                             |
 | ``astropy.io.votable``         | @mdboom                 |                             |
 | ``astropy.modeling``           | @embray                 | @nden                       |
-| ``astropy.nddata``             |                         |                             |
+| ``astropy.nddata``             |                         | @wkerzendorf                |
 | ``astropy.stats``              |                         |                             |
 | ``astropy.table``              | @taldcroft              | @mhvk                       |
 | ``astropy.time``               | @taldcroft              | @mhvk                       |
