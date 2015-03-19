@@ -6,7 +6,7 @@ Background
 ----------
 I am currently a first-year student at the University of Massachusetts Amherst, majoring in mathematics and computer science. I am also interested in physics and enjoy reading about physics (especially the Feynman Lectures). This semester, I am working on a research project to study the melting of "active" crystals, whose constituent elements have a biased rather than purely random pattern of motion. The melting is simulated by small (6 mm wide) plastic particles vibrated on a shaker at ~50 Hz, with particular geometries that cause biased motion. I have found it really interesting to see how programming work can be useful for physics experiments, as a major part of my project has involved image processing in Python using scikit-image and scipy.ndimage (for convolutions and so forth).
 
-Last year, I participated in GSOC with Astropy and completed a project to write an optimized C/Cython engine for `io.ascii` based on the approach used by Pandas for ``read_csv``. My blog from the summer is viewable at http://muellergsoc.blogspot.com/ and the primary pull request involved is at https://github.com/astropy/astropy/pull/2716. My mentors were Tom Aldcroft, Erik Bray, and .
+Last year, I participated in GSOC with Astropy and completed a project to write an optimized C/Cython engine for `io.ascii` based on the approach used by Pandas for ``read_csv``. My blog from the summer is viewable at http://muellergsoc.blogspot.com/ and the primary pull request involved is at https://github.com/astropy/astropy/pull/2716. My mentors were Tom Aldcroft, Erik Bray, and Michael Droettboom.
 
 In addition to programming, I enjoy running, reading, and playing or listening to music in my spare time.
 
@@ -89,56 +89,28 @@ Timeline
  ``Series`` class handles indexing, and read about B-trees (which might be used as an indexing data structure).
 
 :May 25 — May 31 (1 week):
- Using asv, create benchmarks for current ``Table`` database operations and row retrieval by column value, which should scale linearly with number of rows. Write high-level code to keep a
-(not yet implemented) indexing data structure in memory and pass data from the
-``Table`` class into this data structure. This will serve as a temporary means
-for creating an index by passing control to the indexing data structure through new
-methods (e.g. ``create_index(col)``).
+ Using asv, create benchmarks for current ``Table`` database operations and row retrieval by column value, which should scale linearly with number of rows. Write high-level code to keep a (not yet implemented) indexing data structure in memory and pass data from the ``Table`` class into this data structure. This will serve as a temporary means for creating an index by passing control to the indexing data structure through new methods (e.g. ``create_index(col)``).
 
 :June 1 — June 14 (2 weeks):
- After discussing with my mentors which data structure would make the most sense to use
-for indexing in ``Table``, such as a B-tree or a hash table, implement this structure.
-Include a testing suite to ensure that the structure works properly, and take initial
-benchmarks of the structure's performance using asv.
+ After discussing with my mentors which data structure would make the most sense to use for indexing in ``Table``, such as a B-tree or a hash table, implement this structure. Include a testing suite to ensure that the structure works properly, and take initial benchmarks of the structure's performance using asv.
 
 :June 15 — June 21 (1 week):
- Without worrying about maintaining the integrity of the index as column or
-table properties change, incorporate the new indexing data structure into the ``Table``
-class by writing a basic indexing API (e.g. a method ``create_index(col)`` and methods
-to select rows based on column values). Dispatch a separate data structure for each indexed column without affecting the internal
-data itself, i.e. make the indexes non-clustered.
+ Without worrying about maintaining the integrity of the index as column or table properties change, incorporate the new indexing data structure into the ``Table`` class by writing a basic indexing API (e.g. a method ``create_index(col)`` and methods to select rows based on column values). Dispatch a separate data structure for each indexed column without affecting the internal data itself, i.e. make the indexes non-clustered.
 
 :June 22 — July 5 (2 weeks):
- Draw on indexing implementations in Pandas and MySQL, as well as any other possible
-algorithms, to decide how to maintain the integrity of the index data structure
-upon row insertion/removal or any other change of table properties. Implement this
-functionality and test with ordinary data as well as corner cases.
+ Draw on indexing implementations in Pandas and MySQL, as well as any other possible algorithms, to decide how to maintain the integrity of the index data structure upon row insertion/removal or any other change of table properties. Implement this functionality and test with ordinary data as well as corner cases.
 
 :July 6 — July 12 (1 week):
- For the special case where a unique identifier for each row is useful, implement
-a method to designate a single column as a so-called "primary key". If feasible,
-make the primary key a clustered index, i.e. make the indexing information part
-of the ``Table`` itself. For example, this might mean sorting rows in memory based
-on their primary key values.
+ For the special case where a unique identifier for each row is useful, implement a method to designate a single column as a so-called "primary key". If feasible, make the primary key a clustered index, i.e. make the indexing information part of the ``Table`` itself. For example, this might mean sorting rows in memory based on their primary key values.
 
 :July 13 — July 19 (1 week):
- Take another set of benchmarks and work on optimization of the indexing data
-structure, the algorithm(s) used to preserve the sorted order of the index,
-and any other time-critical operations. Rewrite performance bottlenecks in
-Cython.
+ Take another set of benchmarks and work on optimization of the indexing data structure, the algorithm(s) used to preserve the sorted order of the index, and any other time-critical operations. Rewrite performance bottlenecks in Cython.
 
 :July 20 — August 2 (2 weeks):
- Go through the existing code in ``Table``, particularly the basic database
-operations currently supported, and adjust these methods to make use of table
-indexing wherever doing so would improve performance. Also modify functions outside
-the ``astropy.table`` package that would benefit from the new indexing
-capability of ``Table``. Document the new API for table indexing and write tests
-for all new changes to the Astropy code base.
+ Go through the existing code in ``Table``, particularly the basic database operations currently supported, and adjust these methods to make use of table indexing wherever doing so would improve performance. Also modify functions outside the ``astropy.table`` package that would benefit from the new indexing capability of ``Table``. Document the new API for table indexing and write tests for all new changes to the Astropy code base.
 
 :August 3 — August 16 (2 weeks):
- These two weeks will serve as a buffer period in case earlier steps of the proposal require more time, unforeseen difficulties arise, etc. If everything runs smoothly and the buffer period is unnecessary, then work on implementing additional features for
-the ``Table`` class. For example, it would be nice to have nested tables or Excel-style dynamically computed columns
-with dependencies.
+ These two weeks will serve as a buffer period in case earlier steps of the proposal require more time, unforeseen difficulties arise, etc. If everything runs smoothly and the buffer period is unnecessary, then work on implementing additional features for the ``Table`` class. For example, it would be nice to have nested tables or Excel-style dynamically computed columns with dependencies.
 
 :August 17 (suggested pencils down date) — August 21 (final evaluation deadline):
  Write documentation for all previous code and add any tests I may have missed during the main coding period. Look for potential bugs and fix any that arise.
