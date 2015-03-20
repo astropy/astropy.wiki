@@ -11,6 +11,7 @@ To add an entry, use the following Markdown syntax:
 ```
 
 * [Michael Mueller: Adding indexing capability to Table object](https://github.com/astropy/astropy/wiki/GSOC-2015-Michael-Mueller:-Adding-indexing-capability-to-Table-object)
+* [Manuel Paz Arribas: implementing background models in Gammapy](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Manuel-Paz-Arribas:-implementing-background-models-in-Gammapy)
 
 *
 *
