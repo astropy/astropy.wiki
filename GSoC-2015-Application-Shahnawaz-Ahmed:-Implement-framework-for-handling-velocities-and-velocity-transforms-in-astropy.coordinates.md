@@ -31,7 +31,7 @@ For collecting data related to real estate price fluctuations I developed script
 
 I run an automated service for lawyers which notifies them of their cases via an SMS after searching a list of cases from the website of the High Court. This involved a fair use of regular expressions and I learnt the basics of NLTP while developing the service. This was my first experience of implementing a real world service using python and I managed to grow a customer base of over 80 lawyers who tested my service. This project also introduced me to Google App Engine and scheduling.    
 
-I have also used NetworkX to create graphs outlining relationships between suburbs of Mumbai city based on the correlations between the price fluctuations in real estate. I am currently exploring javascript libraries like D3S for data visualization. 
+I have also used NetworkX to create graphs outlining relationships between suburbs of Mumbai city based on the correlations between the price fluctuations in real estate. I am currently exploring javascript libraries like d3js for data visualization. 
 
 I did a 2 month summer course in Java Programming and have completed one semester of Programming with C.
 
