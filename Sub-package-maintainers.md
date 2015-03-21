@@ -24,3 +24,4 @@ List of people who are responsible for signing off on pull requests and maintain
 | ``astropy.vo.validator``       | @pllim                  |                             |
 | ``astropy.vo.samp``            | @astrofrog              |                             |
 | ``astropy.wcs``                | @mdboom                 | @nden                       |
+| Testing-related changes        |                         |                             |
