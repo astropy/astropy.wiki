@@ -14,5 +14,5 @@ To add an entry, use the following Markdown syntax:
 * [Manuel Paz Arribas: Astropy: background modeling for Gammapy](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Manuel-Paz-Arribas:-Astropy:-background-modeling-for-Gammapy)
 
 * [Shahnawaz Ahmed: Implement framework for handling velocities and velocity transforms in astropy.coordinates]
-(https://github.com/astropy/astropy/wiki/GSoC-2015-Application-:-Shahnawaz-Ahmed-:-Implement-framework-for-handling-velocities-and-velocity-transforms-in-astropy.coordinates)
+(https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Shahnawaz-Ahmed:-Implement-framework-for-handling-velocities-and-velocity-transforms-in-astropy.coordinates)
 *
