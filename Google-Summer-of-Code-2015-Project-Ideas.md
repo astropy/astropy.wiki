@@ -339,3 +339,46 @@ bloggart engine. Currently it is getting a bit stale for a few reasons:
 * The website code itself is convoluted and difficult to maintain / improve
 
 The proposal is to start over with all modern tools to bring fresh energy and involvement into this project.  All details of how to do this to be determined, but one requirement is to migrate all the current content.  Part of this would be re-evaluating current resources as well as digging around to freshen up the resource list.
+
+### Enhancements to Ginga: A Toolkit for Building Astronomical Image Viewers
+
+*Suggested Mentor(s):* Eric Jeschke
+
+*Difficulty:* Intermediate
+
+*Astronomy knowledge needed:* Basic / none
+
+*Programming skills:* Python, GUI toolkit and event-driven programming
+
+#### Description
+
+Ginga is an astropy-affiliated project that implements a toolkit for
+building astronomical image viewers.  It provides a widget that can
+display and navigate numpy-based 2D data arrays with highly interactive
+performance.  This project would cover a number of enhancements to the
+basic widget or to the example reference viewer that comes with the
+package.  A project might cover one or more of the following areas
+depending on the knowledge and interests of the applicant: 
+
+* Enhance region analysis capabilities.  
+    Ginga provides a number of geometric shapes that can be drawn on an
+    image canvas, such as boxes, ellipses, polygons, etc.  This subproject
+    would add the ability to cut out numpy data arrays corresponding to
+    one or more drawn shapes with the non-contained pixels masked out.
+    The project would also create a basic plugin to allow a user's custom
+    python analysis routines to be easily registered that operate on such
+    shapes and cutouts. 
+  
+* Support ds9 region files.
+    ds9 is a popular FITS viewer for astronomical data.  This subproject
+    would add support for importing compatible ds9 region files via the
+    pyregion module.  This would create ginga geometric shapes
+    corresponding to the ds9 regions.  Part of this work would probably
+    involve adding support to the plugin described above to load and save
+    such region files.
+
+* Improve astropy-affiliated code base 
+    This project would bring the ginga codebase into PEP-8 compliance, add
+    additional unit tests and update the setup/installation to be closer
+    to the astropy affiliated package standard.
+  
