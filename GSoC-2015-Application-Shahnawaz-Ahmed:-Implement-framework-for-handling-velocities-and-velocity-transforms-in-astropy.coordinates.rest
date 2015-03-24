@@ -1,29 +1,24 @@
-# Sub-organization information
+Sub-organization information
+----------------------------
 Astropy
 
-# Student Information
-Name -Shahnawaz Ahmed
+Student Information
+-------------------
+| **Name** -Shahnawaz Ahmed 
+| **IRC** - sahmed95  
+| **Github username** - sahmed95
+| **Email** - shd339@gmail.com
+| **Blog** - http://sahmed95.blogspot.in/
 
-IRC - sahmed95
+University Information
+----------------------
+| **University**: BITS Pilani K K Birla Goa Campus
+| **Major**: Physics, Electrical and Electronics Engineering
+| **Current Year and Expected Graduation date**: 2nd Year, August 2018
+| **Degree**: M.sc.(Hons.) in Physics, B.E.(Hons.) in Electrical and Electronics Engineering
 
-Github username - sahmed95
-
-Email - shd339@gmail.com
-
-Blog - http://sahmed95.blogspot.in/
-
-# University Information
-
-University: BITS Pilani K K Birla Goa Campus
-
-Major: Physics, Electrical and Electronics Engineering
-
-Current Year and Expected Graduation date: 2nd Year, August 2018
-
-Degree: M.sc.(Hons.) in Physics, B.E.(Hons.) in Electrical and Electronics Engineering
-
-
-# Programming experiences
+Programming experiences
+-----------------------
 
 I started exploring Machine Learning last summer and have used Python as my preferred programming language ever since. I have ported a few octave implementations of machine learning algorithms like SVM, Neural Networks etc to python using Numpy and Matplotlib. As part of my summer project, I worked on a neural network model to predict malignancy of breast cancer masses based on data from around 900 patients.
 
@@ -46,26 +41,29 @@ This will be my first time contributing to open source and I believe that it wil
 My physics background suits perfectly for the project I intend to take up. I have dealt with coordinate transformations in Classical Mechanics using Euler angles and other transformation matrices. I have also completed one semester of Introductory Astronomy and hence have beginner level knowledge of astronomical coordinate systems. More on this at the end of the application. 
 
 
-# Project Proposal Information
+Project Proposal Information
+----------------------------
 
 Astropy : Implement framework for handling velocities and velocity transforms in astropy.coordinates
 
-## Proposal Abstract
-
+Abstract
+~~~~~~~~~~~
 The coordinates subpackage in Astropy currently only supports transforming positional coordinates. Astropy intends to develop a consistent framework for also transforming velocities (e.g., proper motion to proper motion, or proper motion to cartesian) with full support for barycentric, galactocentric, and LSR motion. I wish to lay the first stone in building this framework by implementing a new class to handle velocities and carry out transformations similar to the existing class for handling coordinates (SkyCoord).
  
 Keeping in mind the discussion on the planned architecture of the astropy.coordinates subpackage by astropy mentors, this framework will try to provide a more user-friendly interface while splitting the class hierarchy.
 
 This project is a huge new addition and a very important core feature implementation. As a result, it will require a lot of review, core development, collaboration and feedback from astropy developers before getting merged as a core package. However, this GSoC project can be the first attempt towards implementing a unified handling of coordinates and velocities in Astropy and can be an affiliated package.
 
-### Deliverables
+Deliverables
+~~~~~~~~~~~~
 * Create a new class to store velocity in the existing astropy coordinates systems (Galactic, ICRS, FK4, FK5) 
 
 * Write functions for handling velocity transformations (Use SOFA/ERFA library) 
 
 * Write an Ipython notebook explaining the use of the velocity object
 
-## Detailed description
+Detailed description
+~~~~~~~~~~~~~~~~~~~~
 
 SkyCoord will serve as the reference for the implementation of the velocity framework. The same concept of “transformation graph” will be used to search for the shortest path from the starting velocity to the target. Like the coordinate transformations, this allows only the simplest transformations to be defined, and the package will automatically determine how to combine those transformations to get from one system to another.
 
@@ -81,7 +79,8 @@ The next step will be adding support for different frames such as Galactic, FK4,
 
 ...More details on defining velocity storage class  
   
-* Transformations
+Transformations
+~~~~~~~~~~~~~~~
 
 There are several code snippets available online which carry out these transformations and they will help with the implementation in a pythonic way written along the lines of SkyCoord class. Some examples are as follows : 
 
@@ -96,12 +95,33 @@ The call for transformation will be similar to the coordinate transformation cal
 Once proper motion transformations are implemented using standard transformation matrices, the next step would be to look at the use of ERFA/SOFA libraries for transformation using Cython. This will ensure that the conversions follow strict IUA guidelines. 
 ...More on transformations 
 
-# ..Time line
 
-* 
-*
+Timeline
+~~~~~~~~
+:Community bonding period (April 27 — May 24):
+ Become more familiar with the existing database functionality in ``Table``, look at the Pandas codebase 
 
+:May 25 — May 31 (1 week):
+ coding period
+:June 1 — June 14 (2 weeks):
+ implementation
+:June 15 — June 21 (1 week):
+ tests
+:June 22 — July 5 (2 weeks):
+ TODO
+:July 6 — July 12 (1 week):
+ TODO
+:July 13 — July 19 (1 week):
+ TODO
+:July 20 — August 2 (2 weeks):
+ TODO
+:August 3 — August 16 (2 weeks):
+ TODO
+:August 17 (suggested pencils down date) — August 21 (final evaluation deadline):
+ TODO
 
-# Physics background
+Physics background
+------------------
 
 I am in my 2nd year of a 5 year dual degree in Physics (M.sc.) and Electrical & Electronics Engineering (B.E.). I am very passionate about Physics and plan to make a career in academics and research. I started exploring scientific computing after doing a project for my Introductory Astronomy course which dealt with Quantification of dark matter in the solar system using Galaxy Rotation Curves. I realized the importance of having good programming skills as a physicist and ever since I have tried to learn more about scientific computation. I have completed a semester of Classical Mechanics using both Lagrangian and Hamiltonian formulations and have dealt with coordinate and velocity transformations (using Euler angles). This is one of the reasons that draws me to the project. I am currently working on a project in statistical analysis in which I am trying to study the time evolution of a network representing the relationship between real estate price fluctuations among different suburbs of Mumbai city.
+
