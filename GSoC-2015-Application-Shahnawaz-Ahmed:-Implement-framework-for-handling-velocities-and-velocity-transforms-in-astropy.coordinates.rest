@@ -58,7 +58,7 @@ Deliverables
 ~~~~~~~~~~~~
 * Create a new class to store velocity in the existing astropy coordinates systems (Galactic, ICRS, FK4, FK5) 
 
-* Write functions for handling velocity transformations (Use SOFA/ERFA library) 
+* Write functions for handling velocity transformations 
 
 * Write an Ipython notebook explaining the use of the velocity object
 
