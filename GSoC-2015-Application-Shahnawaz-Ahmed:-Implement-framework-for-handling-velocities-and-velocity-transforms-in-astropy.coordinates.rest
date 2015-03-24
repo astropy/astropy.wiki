@@ -99,8 +99,7 @@ Once proper motion transformations are implemented using standard transformation
 Timeline
 ~~~~~~~~
 :Community bonding period (April 27 — May 24):
- Become more familiar with the existing database functionality in ``Table``, look at the Pandas codebase 
-
+ Become more familiar with the existing coordinates package, read up on astronomical frames of reference and representations. Brush up linear algebra, matrix rotations and try to find papers/examples implementing transformations
 :May 25 — May 31 (1 week):
  coding period
 :June 1 — June 14 (2 weeks):
