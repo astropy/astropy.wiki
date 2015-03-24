@@ -89,4 +89,4 @@ Buffer:
 
 ### Links to patches:
 * [First test editing high-level doc](https://github.com/gammapy/gammapy/pull/243)
-* [Add 3FGL catalog to Gammapy](https://github.com/gammapy/gammapy/pull/244) adresing issue [#228](https://github.com/gammapy/gammapy/issues/228)
+* [Add 3FGL catalog to Gammapy](https://github.com/gammapy/gammapy/pull/244) addressing issue [#228](https://github.com/gammapy/gammapy/issues/228)
