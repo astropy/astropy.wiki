@@ -8,7 +8,7 @@ Student Information
 | **IRC** - sahmed95  
 | **Github username** - sahmed95
 | **Email** - shd339@gmail.com
-| **Blog** - http://sahmed95.blogspot.in/
+| **Blog** - http://gsoc2015sahmed95.blogspot.in/
 
 University Information
 ----------------------
@@ -19,20 +19,14 @@ University Information
 
 Programming experiences
 -----------------------
-
+Languages : Python, Java, C, Octave
 I started exploring Machine Learning last summer and have used Python as my preferred programming language ever since. I have ported a few octave implementations of machine learning algorithms like SVM, Neural Networks etc to python using Numpy and Matplotlib. As part of my summer project, I worked on a neural network model to predict malignancy of breast cancer masses based on data from around 900 patients.
 
 For collecting data related to real estate price fluctuations I developed scripts for web scrapping using BeautifulSoup and Regular Expressions. 
 
 I run an automated service for lawyers which notifies them of their cases via an SMS after searching a list of cases from the website of the High Court. This involved a fair use of regular expressions and I learnt the basics of NLTP while developing the service. This was my first experience of implementing a real world service using python and I managed to grow a customer base of over 80 lawyers who tested my service. This project also introduced me to Google App Engine and scheduling.    
 
-I have also used NetworkX to create graphs outlining relationships between suburbs of Mumbai city based on the correlations between the price fluctuations in real estate. I am currently exploring javascript libraries like d3js for data visualization. 
-
-I did a 2 month summer course in Java Programming and have completed one semester of Programming with C.
-
-This is my 3rd year of using Linux and I have completely changed my preference to open source softwares (Replacing Photoshop with GIMP, Adobe Studio with Audacity)
-
-I prefer sublime text for writing code. 
+I prefer sublime text for writing code and use Ubuntu 14.04.  
 
 With regards to Astropy, I am familiar with the coordinates package, its use and structure. I have also fixed some issues (3495,3505) for Astropy and I am getting familiar with the workflow for Astropy developers. Being new to open source development, I have been reading up on good practices and the pythonic way of writing code. 
 
@@ -40,68 +34,62 @@ This will be my first time contributing to open source and I believe that it wil
 
 My physics background suits perfectly for the project I intend to take up. I have dealt with coordinate transformations in Classical Mechanics using Euler angles and other transformation matrices. I have also completed one semester of Introductory Astronomy and hence have beginner level knowledge of astronomical coordinate systems. More on this at the end of the application. 
 
-
 Project Proposal Information
-----------------------------
-
+============================
+Proposal Title
+~~~~~~~~~~~~~~
 Astropy : Implement framework for handling velocities and velocity transforms in astropy.coordinates
 
-Abstract
-~~~~~~~~~~~
-The coordinates subpackage in Astropy currently only supports transforming positional coordinates. Astropy intends to develop a consistent framework for also transforming velocities (e.g., proper motion to proper motion, or proper motion to cartesian) with full support for barycentric, galactocentric, and LSR motion. I wish to lay the first stone in building this framework by implementing a new class to handle velocities and carry out transformations similar to the existing class for handling coordinates (SkyCoord).
- 
-Keeping in mind the discussion on the planned architecture of the astropy.coordinates subpackage by astropy mentors, this framework will try to provide a more user-friendly interface while splitting the class hierarchy.
+Proposal Abstract
+~~~~~~~~~~~~~~~~~
+The coordinates subpackage in Astropy currently only supports transforming positional coordinates. Astropy intends to develop a consistent framework for also transforming velocities (e.g., proper motion to proper motion, or proper motion to cartesian) with full support for barycentric, galactocentric, and LSR motion. This project aims to develop a package to handle velocities and carry out transformations similar to the existing SkyCoord class which handles coordinates. It will provide an easy interface to store and work with velocities and can be a precursor to the long term goal of creating a subclass that handles positions and velocities simultaneously.
 
-This project is a huge new addition and a very important core feature implementation. As a result, it will require a lot of review, core development, collaboration and feedback from astropy developers before getting merged as a core package. However, this GSoC project can be the first attempt towards implementing a unified handling of coordinates and velocities in Astropy and can be an affiliated package.
-
+Proposal Detailed Description/Timeline
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Deliverables
-~~~~~~~~~~~~
-* Create a new class to store velocity in the existing astropy coordinates systems (Galactic, ICRS, FK4, FK5) 
+Create a new class to store velocity in the existing astropy coordinates systems (Galactic, ICRS, FK4, FK5)
 
-* Write functions for handling velocity transformations 
+Following modular class hierarchy define functions for handling velocity conversions, transformations, usage etc.
 
-* Write an Ipython notebook explaining the use of the velocity object
-
-Detailed description
-~~~~~~~~~~~~~~~~~~~~
+Write an Ipython notebook explaining the use of the package
 
 SkyCoord will serve as the reference for the implementation of the velocity framework. The same concept of “transformation graph” will be used to search for the shortest path from the starting velocity to the target. Like the coordinate transformations, this allows only the simplest transformations to be defined, and the package will automatically determine how to combine those transformations to get from one system to another.
 
-* The first part of the project will deal with making a new class for storing velocities in the format already used for coordinates. This means that the user can create velocity objects as easily as : 
-``` python
-v = SkyVel(x=0, y=1, z=2, unit='km_per_sec', frame = 'ICRS')
-```
-The units can be formed as u.kilometer/u.second by using a combination of available fundamental units from astropy.units. 
+The first part of the project will deal with making the data representation classes and “low-level” container classes to store velocity information. These classes will store the actual spatial information of the velocity (proper motion, cartesian) and position (coordinates) as Quantity subclasses (e.g., radial velocity, angular velocity). They will be linked to the representation classes to specify the frame in which the user declares them (Galactic, Alt-Az, ICRS) and may inherit the SkyCoord class so that the distance information can be given as a SkyCoord object. 
 
-This can be followed by storing velocities in cylindrical, spherical, lon/lat and polar representations.   
+This will be followed by testing all the cases and dealing with invalid inputs and warnings for mis-match/incorrect units etc using the warnings class. The next step will be working on including barycentric, galactocentric, and LSR corrections. The user should now be able to store velocities by simply creating a new SkyVel object. 
 
-The next step will be adding support for different frames such as Galactic, FK4, FK5, etc and running validation tests to check for all cases of input and dealing with missing values of input or mis-match between specified frame and the values supplied.
+		``` python v = SkyVel(radial = 0*u.km/s, angular = 0.3*u.rad/s, coord = SkyCoord_object, frame = 'ICRS' )```
+		
+I plan to read up more on the various frames of references used in astronomy and rank them by their popularity, use and availability of published papers giving their direct transformation equations (matrices) during the pre-GSoC period so that I can construct a graph to find least number of paths required to go from one representation to another.
 
-...More details on defining velocity storage class  
-  
-Transformations
-~~~~~~~~~~~~~~~
+The second part of the project is implementation of the transformations. A good way to start can be to look at how coordinate transformations are implemented in Astropy and defining the transformation matrices. A number of papers have been published in this regard :
 
-There are several code snippets available online which carry out these transformations and they will help with the implementation in a pythonic way written along the lines of SkyCoord class. Some examples are as follows : 
+Proper motion to cartesian :
+http://www.astronexus.com/a-a/motions-long-term
 
+Galactic space velocities given proper motion, parallax and radial velocity : Johnson, D. R. H. & Soderblom 
+
+Transformation from FK4 system to FK5 system :
+Soma, M. & Aoki, S. 
+
+The major part of the project will be to define these transformations so that the user can call a simple .transfom_to(‘FK4’) or call .cartesian() to get the velocity. 
+
+Examples such as the following can be a good start.
+
+http://idlastro.gsfc.nasa.gov/ftp/pro/astro/gal_uvw.pro
 http://www.lpl.arizona.edu/~ianc/python/_modules/astrolib.html
-https://pythonhosted.org/Astropysics/coremods/coords.html
-http://idlastro.gsfc.nasa.gov/ftp/pro/astro/glactc_pm.pro
 
-I intend to use these examples to start with simple implementations for transforming proper motion to cartesian velocities and vice versa. Since the position of the object will be required to calculate angular velocities (proper motion), the velocity class can inherit SkyCoord and take an input giving the position of an object.
+This will have to be followed by rigorous testing and fixing any bugs/loopholes. 
 
-The call for transformation will be similar to the coordinate transformation call (.transform_to())
-
-Once proper motion transformations are implemented using standard transformation matrices, the next step would be to look at the use of ERFA/SOFA libraries for transformation using Cython. This will ensure that the conversions follow strict IUA guidelines. 
-...More on transformations 
-
+The last part of the project will include documentation and writing an Ipython notebook which explains the use of the package. 
 
 Timeline
 ~~~~~~~~
 :Community bonding period (April 27 — May 24):
  Become more familiar with the existing coordinates package, read up on astronomical frames of reference and representations. Brush up linear algebra, matrix rotations and try to find papers/examples implementing transformations
 :May 25 — May 31 (1 week):
- coding period
+ 
 :June 1 — June 14 (2 weeks):
  implementation
 :June 15 — June 21 (1 week):
