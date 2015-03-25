@@ -17,3 +17,5 @@ To add an entry, use the following Markdown syntax:
 (https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Shahnawaz-Ahmed:-Implement-framework-for-handling-velocities-and-velocity-transforms-in-astropy.coordinates)
 
 * [Jazmin Berlanga Medina: Python based Observation Scheduling Tool for Telescopes](https://github.com/astropy/astropy/wiki/GSoC-2015-Application:-Astropy:--Jazmin-Berlanga-Medina:-Python-based-Observation-Scheduling-Tool-for-Telescopes)
+
+* [GSoC 2015 Application Brett Morris: Develop an affiliated package for observation planning scheduling](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Brett-Morris:-Develop-an-affiliated-package-for-observation-planning-scheduling)
