@@ -1,3 +1,5 @@
+Application [template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2015)
+
 ### Sub-organization information
 
 Sub-organization with whom you hope to work: Python  Software Foundation - Astropy
@@ -39,7 +41,7 @@ Degree (e.g. BSc, PhD): PhD
 Proposal Title: "Astropy: Observing planning/scheduling tools"
 
 Proposal Abstract (*)
-A short description of your proposed project
+We propose a new astropy-affiliated package for planning and scheduling astronomical observations. This package will allow observers to enter a table of astronomical targets and a range of observing dates in order to retrieve (1) rise/set times, moon/sun separation angles, and other essential positional criteria necessary for determining the observability of a target, and (2) a roughly optimized observing schedule for the list of targets. The planning computations will optionally allow for flexible user input on the limitations of their observatory, such as: telescope pointing limits, buffer time needed to acquire targets (for slewing/guider acquisition). This project will take advantage of the already-developed infrastructure for the necessary computations established in the coordinates, time, and table modules of astropy. 
 
 Proposal Detailed Description/Timeline (*)
 
