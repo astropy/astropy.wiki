@@ -5,13 +5,19 @@ Sub-organization with whom you hope to work(*): Python  Software Foundation - As
 Student Information
 
 Name: Brett Morris
+
 Email: bmmorris@uw.edu
+
 Telephone: 631 860 5116
+
 Time zone: Pacific
 
 Source control username(s): GitHub - [bmorris3](https://github.com/bmorris3)
+
 Twitter: [@brettmor](https://twitter.com/brettmor)
+
 Home Page(s): http://brettmorr.is/
+
 Blog(s):
 
 Note: Blogging about your progress for GSoC will be required. You will need to blog every 2 weeks. If you do not yet have a blog or want to have one specifically for GSoC, please set one up via a service like http://blogger.com before submitting your application.
@@ -23,18 +29,22 @@ Other personal information you think we would find relevant:
 
 University Information
 
-University(*): University of Washington (Seattle)
-Major(*): Astronomy and Astrobiology
-Current Year and Expected Graduation date(*): Second year, 2018
-Degree(*) (e.g. BSc, PhD): PhD
+University: University of Washington (Seattle)
+
+Major: Astronomy and Astrobiology
+
+Current Year and Expected Graduation date: Second year, 2018
+
+Degree (e.g. BSc, PhD): PhD
 
 
 Project Proposal Information
 
-Proposal Title (*)
-"Astropy: Observing planning/scheduling tools"
+Proposal Title: "Astropy: Observing planning/scheduling tools"
+
 Proposal Abstract (*)
 A short description of your proposed project
+
 Proposal Detailed Description/Timeline (*)
 
 Please include timeline with milestones, preferably weekly ones. You may wish to read the GSoC student guide which includes several examples of good proposals with timelines, or our own information at SummerOfCode/Application
