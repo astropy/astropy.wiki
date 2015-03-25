@@ -1,8 +1,8 @@
-Sub-organization information
+### Sub-organization information
 
-Sub-organization with whom you hope to work(*): Python  Software Foundation - Astropy
+Sub-organization with whom you hope to work: Python  Software Foundation - Astropy
 
-Student Information
+### Student Information
 
 Name: Brett Morris
 
@@ -18,16 +18,12 @@ Twitter: [@brettmor](https://twitter.com/brettmor)
 
 Home Page(s): http://brettmorr.is/
 
-Blog(s):
+Blog(s): http://bmmorris.blogspot.com/
 
-Note: Blogging about your progress for GSoC will be required. You will need to blog every 2 weeks. If you do not yet have a blog or want to have one specifically for GSoC, please set one up via a service like http://blogger.com before submitting your application.
-GSoC Blog RSS feed(*):
-
-This will be included on a blog aggregator for all the GSoC student blogs and probably on Planet Python as well in 2014, so please make sure it will be only relevant and appropriate content. (Note the Python Community Code of Conduct.) We recommend using a tag of "GSoC" or "Python" on your blog.
-Other personal information you think we would find relevant:
+GSoC Blog RSS feed: http://bmmorris.blogspot.com/feeds/posts/default?alt=rss
 
 
-University Information
+### University Information
 
 University: University of Washington (Seattle)
 
@@ -38,7 +34,7 @@ Current Year and Expected Graduation date: Second year, 2018
 Degree (e.g. BSc, PhD): PhD
 
 
-Project Proposal Information
+### Project Proposal Information
 
 Proposal Title: "Astropy: Observing planning/scheduling tools"
 
