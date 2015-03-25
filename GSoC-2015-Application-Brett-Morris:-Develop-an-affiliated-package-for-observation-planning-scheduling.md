@@ -4,16 +4,15 @@ Sub-organization with whom you hope to work(*): Python  Software Foundation - As
 
 Student Information
 
-Name(*): Brett Morris
-Email(*): bmmorris@uw.edu
-Telephone(*): 631 860 5116
-Time zone(*): Pacific
+Name: Brett Morris
+Email: bmmorris@uw.edu
+Telephone: 631 860 5116
+Time zone: Pacific
 
-Source control username(s)(*):
-GitHub: [bmorris3](https://github.com/bmorris3)
+Source control username(s): GitHub - [bmorris3](https://github.com/bmorris3)
 Twitter: [@brettmor](https://twitter.com/brettmor)
 Home Page(s): http://brettmorr.is/
-Blog(s)(*):
+Blog(s):
 
 Note: Blogging about your progress for GSoC will be required. You will need to blog every 2 weeks. If you do not yet have a blog or want to have one specifically for GSoC, please set one up via a service like http://blogger.com before submitting your application.
 GSoC Blog RSS feed(*):
