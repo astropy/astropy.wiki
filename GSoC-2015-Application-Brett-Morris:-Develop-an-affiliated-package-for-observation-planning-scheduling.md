@@ -43,7 +43,11 @@ Proposal Title: "Astropy: Observing planning/scheduling tools"
 ##### Abstract
 We propose a new astropy-affiliated package for planning and scheduling astronomical observations. This package will allow observers to enter a table of astronomical targets and a range of observing dates in order to retrieve (1) rise/set times, moon/sun separation angles, and other essential positional criteria necessary for determining the observability of a target, and (2) a roughly optimized observing schedule for the list of targets. The planning computations will optionally allow for flexible user input on the limitations of their observatory, such as: telescope pointing limits, buffer time needed to acquire targets (for slewing/guider acquisition). This project will take advantage of the already-developed infrastructure for the necessary computations established in the coordinates, time, and table modules of astropy. 
 
-Proposal Detailed Description/Timeline (*)
+
+##### Proposal Detailed Description/Timeline
+
+
+*** 
 
 Please include timeline with milestones, preferably weekly ones. You may wish to read the GSoC student guide which includes several examples of good proposals with timelines, or our own information at SummerOfCode/Application
 Note that any pre-work such as setup and reading documentation should take place during the community bonding period (April 27-May 24). Students will be expected to start producing code starting on May 25th.
