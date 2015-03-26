@@ -24,3 +24,55 @@ The end products of this project would include this API, complete with documenta
 
 Milestones
 
+    April 27 - May 25
+        Identify existing tables/plots for airmass, parallectic angle, etc., for use in testing code.
+        Set up repository framework on GitHub and announce call for testers.
+    May 25 - June 1
+        Determine all necessary calculations/parameters and identify which ones are already in Astropy, affiliated packages, or non-affiliated packages.
+        Get familiarized with object-oriented conventions in Python/Astropy.
+        Plan out API framework (possible classes: body, site, table, plot)
+    June 1 - June 8
+        Put together method or working example that duplicates functionality of get_sun() for the moon.
+    June 8 - June 15
+        Design site and body classes.
+        Write methods connecting site and body objects.
+    June 15 - June 22
+        Test site and body classes.
+        Incorporate fixes and tester feedback.
+        Update docs and modify repo framework.
+    June 22 - June 29
+        Start design of table and plot classes.
+        Work on midterm evaluation for Python.
+    June 29 - July 1
+        Finish Python midterm evaluation & submit by July 1.
+        Work on midterm evaluation for Google.
+    July 1 - July 3
+        Finish Google midterm evaluation & submit by July 3.
+    July 4 - July 12
+        4th of July Holiday break & travel.
+    July 13 - July 20
+        Finish design of table and plot classes.
+        Write methods connecting body and site to table and plot classes.
+    July 20 - July 27
+        Test table and plot classes.
+        Incorporate fixes and tester feedback.
+        Update docs and modify repo framework.
+    July 27 - Aug 3
+        Test workflow of body/site to table/plot classes.
+        Incorporate fixes.
+        Update docs.
+    Aug 3 - Aug 10
+        Design simple scheduler and/or simple GUI interface with classes.
+    Aug 10 - Aug 17
+        Test workflow of body/site to table/plot to scheduler or GUI.
+        Incorporate fixes.
+        Update docs and modify repo framework.
+    Aug 17 - Aug 24.
+        Continue testing and incorporating fixes.
+        Clean up docs and repo.
+        Work on Python midterm evaluation.
+    Aug 24 - Aug 26
+        Finish Python midterm evaluation & submit by Aug 26.
+        Work on Google midterm evaluation.
+    Aug 26 - Aug 28
+        Finish Google midterm evaluation & submit by Aug 28.
