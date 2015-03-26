@@ -78,11 +78,11 @@ To construct the new package, we will:
 
 * Week 5-6 (June 22): Develop observatory module that allows users to input observatory/telescope constraints to aid the scheduler, developed next. Develop observability charts and other visualization tools with matplotlib (and maybe automated finder chart queries?). Complete mid-term evaluations.
 
-* Week 7-8 (July 6): Implement the scheduler – design a penalty system for determining which observations should be made at a given time in order to produce the most efficient observing schedule. This module will take a range of times and a list of observational priorities as inputs, and return an optimized observing schedule.
+* Week 7-8 (July 6): Implement the scheduler – design a penalty system for determining which observations should be made at a given time in order to produce the most efficient observing schedule. This module will take a range of times and a list of observational priorities as inputs, and return an optimized observing schedule. Also implement options for prioritizing timed events, like occultations and eclipses that must be observed at particular times.
 
-* Week 9-10 (July 20): Sharing the preliminary scheduler with mentors/collaborators to solicit for feature requests from observers with a wide range of scheduling needs (from Keck Observatory to balloon-born observatories).
+* Week 9-10 (July 20): Share the preliminary scheduler with mentors/collaborators to solicit for feature requests from observers with a wide range of scheduling needs (from brown dwarf spectroscopy at Keck Observatory to exoplanet photometry with balloon-born observatories). Create example observatory input files with default observing constraints at some major observatories.
 
-* Week 11-12 (August 3): At this point, given sufficient time or collaborative input from the community, we can choose to implement some basic solar system ephemeris features - like moon rise/transit/set times - which would interface with JPL's HORIZONS ephemerides.
+* Week 11-12 (August 3): At this point, given sufficient time or collaborative input from the community, we can choose to implement some basic solar system ephemeris features - like moon rise/transit/set times - which would interface with JPL's HORIZONS ephemerides. 
 
 * Week 13-14 (August 17): "Pencils down" - time to write tests, and documentation, polish code.
 
