@@ -35,6 +35,8 @@ Current Year and Expected Graduation date: Second year, 2018
 
 Degree (e.g. BSc, PhD): PhD
 
+### Quick Bio
+
 
 ### Project Proposal Information
 
