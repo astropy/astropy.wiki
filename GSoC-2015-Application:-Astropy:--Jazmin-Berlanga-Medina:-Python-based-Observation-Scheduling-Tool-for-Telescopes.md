@@ -1,3 +1,30 @@
+# Background
+
+Academic
+
+My bachelor's and master's degrees are in physics and my research interests have always been in astronomy.  My undergraduate and master's thesis work has involved the study of spiral galaxies. 
+
+My most recent project involved running N-body simulations Milky Way-based models and looking at the pitch angle, an indicator of spiral arm tightness that has been tied to mass distribution in galaxies.
+
+I've taught three semesters of Introduction to Astronomy lab as a graduate TA.  This involves, among other things, leading night-time labs and teaching lab activities using planetarium software.
+
+Programming
+
+Although I initially dabbled in code while working on my undergraduate honors thesis, I didn't really learn until I started working on my master's project.  Since then, I've worked mostly in Linux, primarily using bash scripting and Python (including various Astropy and related packages).  I've also used Matlab, R and LaTeX, as well tweaked and run code in IDL, Fortran, C and C++. 
+
+Some examples of research or academic-related coding include:
+
+*    Automated pipeline for measuring galaxy spiral arm pitch angles, including analysis and multi-step format conversions from initial simulation output to final data.  This included use of Python packages such PyRAF and Astropy. 
+*     Wrote Python program to digitally overlay images of galaxies with spirals of given pitch angle to aid in visual check of measurements.  This included use of various Astropy functions.
+*     Designed preliminary C++ code with another student to determine density profiles of dark matter halos.
+*     Created Python plotting utility to look at various parameters of interest for extra-solar planetary system databases.
+
+I've taken classes in Scientific Computing (using Matlab) and Cluster Computing (using bash, MySQL, etc. on a supercomputer), as well as an astrostatistics course (Summer School for Astrostatistics 2013 at Penn State, using R).
+
+Other
+
+Co-PI - XSEDE Allocation TG-AST140017.  Awarded on SDSC’s Gordon.  January 2014 - June 2015.
+
 # Proposal Abstract
 
 Planning telescope observations using Python presently requires non-trivial amounts of coding in order to calculate rise/set times, airmass, parallactic angle and moon separation.  We'd like to build a flexible tool set or API by by defining classes, methods and I/O, as well as documentation. This would allow the user to produce tables, plots and scheduler input with just a few lines of code. Additional products may include a simple scheduler and GUI interface.
@@ -25,8 +52,8 @@ The end products of this project would include this API, complete with documenta
 Milestones
 
 April 27 - May 25
-    * Identify existing tables/plots for airmass, parallectic angle, etc., for use in testing code.
-    * Set up repository framework on GitHub and announce call for testers.
+*     * Identify existing tables/plots for airmass, parallectic angle, etc., for use in testing code.
+*     * Set up repository framework on GitHub and announce call for testers.
 May 25 - June 1
     * Determine all necessary calculations/parameters and identify which ones are already in Astropy, affiliated packages, or non-affiliated packages.
     * Get familiarized with object-oriented conventions in Python/Astropy.
