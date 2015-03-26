@@ -47,40 +47,38 @@ The coordinates subpackage in Astropy currently only supports transforming posit
 Proposal Detailed Description/Timeline
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Deliverables
-Create a new class to store velocity in the existing astropy coordinates systems (Galactic, ICRS, FK4, FK5)
-
-Following modular class hierarchy define functions for handling velocity conversions, transformations, usage etc.
-
+Create a subclass to store velocity which inherits SkyCoord, existing frames
+Following modular class hierarchy and define functions for handling velocity conversions, transformations ( try to use existing transformations )
 Write an Ipython notebook explaining the use of the package
 
-SkyCoord will serve as the reference for the implementation of the velocity framework. The same concept of “transformation graph” will be used to search for the shortest path from the starting velocity to the target. Like the coordinate transformations, this allows only the simplest transformations to be defined, and the package will automatically determine how to combine those transformations to get from one system to another.
+SkyCoord will serve as the reference for the implementation of the velocity framework. The same concept of “transformation graph” will be used to search for the shortest path from the starting velocity to the target. Like the coordinate transformations, this allows only the simplest transformations to be defined, and the package will automatically determine how to combine those transformations to get from one system to another. This is implemented in the transformation module.
 
-The first part of the project will deal with making the data representation classes and “low-level” container classes to store velocity information. These classes will store the actual spatial information of the velocity (proper motion, cartesian) and position (coordinates) as Quantity subclasses (e.g., radial velocity, angular velocity). They will be linked to the representation classes to specify the frame in which the user declares them (Galactic, Alt-Az, ICRS) and may inherit the SkyCoord class so that the distance information can be given as a SkyCoord object. 
+The first part of the project will deal with making the data representation classes and “low-level” container classes to store velocity information. These classes will store the actual spatial information of the velocity (proper motion, cartesian) and position (coordinates) as Quantity subclasses (e.g., radial velocity, angular velocity). This will inherit the the representation classes to specify the frame in which the user declares them (Galactic, Alt-Az, ICRS). SkyCoord will act as the super class.
 
 This will be followed by testing all the cases and dealing with invalid inputs and warnings for mis-match/incorrect units etc using the warnings class. The next step will be working on including barycentric, galactocentric, and LSR corrections. The user should now be able to store velocities by simply creating a new SkyVel object. 
 
-		``` python v = SkyVel(radial = 0*u.km/s, angular = 0.3*u.rad/s, coord = SkyCoord_object, frame = 'ICRS' )```
-		
-I plan to read up more on the various frames of references used in astronomy and rank them by their popularity, use and availability of published papers giving their direct transformation equations (matrices) during the pre-GSoC period so that I can construct a graph to find least number of paths required to go from one representation to another.
+		v = SkyVel(radial = 0*u.km/s, angular = 0.3*u.rad/s, coord = SkyCoord_object, frame = 'ICRS' )
 
-The second part of the project is implementation of the transformations. A good way to start can be to look at how coordinate transformations are implemented in Astropy and defining the transformation matrices. A number of papers have been published in this regard :
+Added functionalities like pairwise_velcity, relative_velocitie will   be added.
+		
+The second part of the project is implementation of the transformations. A good way to start can be to look at how coordinate transformations are already implemented in Astropy and trying to modify them for re-use. (Finite difference method)  An alternate resort is defining the transformation matrices from scratch (Not recommended). A number of papers have been published in this regard :
 
 Proper motion to cartesian :
 http://www.astronexus.com/a-a/motions-long-term
 
-Galactic space velocities given proper motion, parallax and radial velocity : Johnson, D. R. H. & Soderblom 
+Galactic space velocities given proper motion, parallax and radial velocity : Johnson, D. R. H. & Soderblom, D. R. 
 
 Transformation from FK4 system to FK5 system :
 Soma, M. & Aoki, S. 
 
-The major part of the project will be to define these transformations so that the user can call a simple .transfom_to(‘FK4’) or call .cartesian() to get the velocity. 
+The major part will be to define these transformations so that the user can call a simple “.transfom_to(‘FK4’)” or “.cartesian()” to get the velocity in the representation required. 
 
 Examples such as the following can be a good start.
 
 http://idlastro.gsfc.nasa.gov/ftp/pro/astro/gal_uvw.pro
 http://www.lpl.arizona.edu/~ianc/python/_modules/astrolib.html
 
-This will have to be followed by rigorous testing and fixing any bugs/loopholes. 
+This will be followed by rigorous testing and fixing any bugs/loopholes. 
 
 The last part of the project will include documentation and writing an Ipython notebook which explains the use of the package. 
 
