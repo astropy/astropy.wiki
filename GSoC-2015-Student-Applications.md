@@ -21,3 +21,6 @@ To add an entry, use the following Markdown syntax:
 * [GSoC 2015 Application Brett Morris: Develop an affiliated package for observation planning scheduling](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Brett-Morris:-Develop-an-affiliated-package-for-observation-planning-scheduling)
 
 * [Patti Carroll: Efficient Modeling Fitting and Image Rasterization](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Patti-Carroll:-Efficient-Modeling-Fitting-and-Image-Rasterization)
+
+*[Aman Jhunjhunwala: Revamping Astropython.org]
+(https://github.com/astropy/astropy/wiki/Aman-Jhunjhunwala-:-Revamping-astropython.org)
