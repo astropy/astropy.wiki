@@ -13,7 +13,22 @@
 - **Blog**: http://ezbc.github.io/website/blog.html
 - **RSS Feed**: http://ezbc.github.io/website/atom.xml
 
+## University Information
+
+- **University**: University of Wisconsin Madison
+- **Degree**: Pending PhD in Astronomy
+- **Expected Graduation Date**: 2017
+
+## Background
+
+
 ## Project Proposal Information
+
+### Proposal Title
+
+### Proposal Abstract
+
+### Proposal Detailed Description & Timeline
 
 1) This project would be with Erik Tollerud and Adrian Price-Whelan.  It's probably the hardest one listed in that a lot of it will require thinking about just how this will fit into the existing coordinate API and hence may require some trial and error, as well as interaction with the community about how things will be most understandable for others. You might want to check out [APE5](https://github.com/astropy/astropy-APEs/blob/master/APE5.rst) for an overview of the design philosophy (which this project should fit in with).
 
@@ -25,3 +40,6 @@
 * Next, we'll want to add some functionality to make it easy to create common distributions like Gaussian/Normal or Poisson distributions, given a particular quantity.
 * After that, we'll need to write a section of the documentation about how to actually use it.
 * *If* there's time remaining at that point, we can consider adding more generalized tricks like allowing some of the Distributions to act like analytic distributions, rather than samples.  But that's sort of "bonus" - once you've reached the last bullet point I'd consider the project done and sucessful.
+
+## Other Schedule Information
+
