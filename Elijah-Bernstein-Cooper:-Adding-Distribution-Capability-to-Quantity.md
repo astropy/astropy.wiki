@@ -24,7 +24,7 @@
 - **Expected Graduation Date**: 2017
 
 ## Background
-
+I have written more than 10,000 lines of code in Python to accomplish my research. This includes using libraries such as Astropy, Numpy and Scipy for array and matrix manipulation, minimization, and statistical analysis of a variety of observational data. One [example project](https://bitbucket.org/ezbc/planckpy) I've developed is to extract the Planck satellite archival data in HEALPix projection to smaller regions in Cartesian projection. I've written many [Python modules](https://bitbucket.org/ezbc/python_modules) and [analysis scripts](https://bitbucket.org/ezbc/scripts_and_logs) for personal use as well.
 
 ## Project Proposal Information
 
