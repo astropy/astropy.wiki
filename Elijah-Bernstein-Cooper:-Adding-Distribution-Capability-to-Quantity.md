@@ -1,4 +1,17 @@
-# GSoC 2015 Application
+# GSoC 2015 Application (Draft)
+
+## Student Information
+
+- **Name**: Elijah Bernstein-Cooper
+- **Email**: e.bernsteincooper@gmail.com
+- **Telephone**: (608) 628-8288
+- **Time zone**: Central
+- **IRC network**: astro.wisc.edu
+- **Source Control Username**: Github: [ezbc](https://github.com/ezbc)
+- **Twitter**: [ebernste1](https://twitter.com/ebernste1)
+- **Home page**: http://www.astro.wisc.edu/~ezbc/
+- **Blog**: http://ezbc.github.io/website/blog.html
+- **RSS Feed**: http://ezbc.github.io/website/atom.xml
 
 ## Project Proposal Information
 
