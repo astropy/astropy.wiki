@@ -22,5 +22,7 @@ To add an entry, use the following Markdown syntax:
 
 * [Patti Carroll: Efficient Modeling Fitting and Image Rasterization](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Patti-Carroll:-Efficient-Modeling-Fitting-and-Image-Rasterization)
 
+* [Sudheesh Singanamalla: Revamp astropython.org website](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Sudheesh-Singanamalla:-Astropy---Revamp-astropython.org-web-site)
+
 * [Aman Jhunjhunwala: Revamping Astropython.org]
 (https://github.com/astropy/astropy/wiki/Aman-Jhunjhunwala-:-Revamping-astropython.org)
