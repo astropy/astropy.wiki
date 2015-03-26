@@ -8,36 +8,36 @@
 
  
 
-Name: Aman Jhunjhunwala
-Email: amanjjw@gmail.com
-Telephone:+91 9608722727
-Time zone(*): Indian Standard Time -IST (UTC +5.30)
-Github:  https://github.com/amanXCalibre
-Facebook: https://www.facebook.com/Jhunjhunwala.Aman
-Blog: https://xcalibregsoc.wordpress.com/
-GSoC Blog RSS feed : https://xcalibregsoc.wordpress.com/feed/
+Name: Aman Jhunjhunwala  
+Email: amanjjw@gmail.com  
+Telephone:+91 9608722727  
+Time zone: Indian Standard Time -IST (UTC +5.30)  
+Github:  https://github.com/amanXCalibre  
+Facebook: https://www.facebook.com/Jhunjhunwala.Aman  
+Blog: https://xcalibregsoc.wordpress.com/  
+GSoC Blog RSS feed : https://xcalibregsoc.wordpress.com/feed/  
  
 
  
 
  
 
-University Information
+### University Information
 
  
 
-University : Birla Institute of Technology ,Mesra  , India
-Major : Computer Science and Engineering
-Currently : Second Year , Undergraduate
-Expected Graduation date: May, 2017
-Degree : Bachelor of Engineering
+University : Birla Institute of Technology ,Mesra  , India  
+Major : Computer Science and Engineering    
+Currently : Second Year , Undergraduate  
+Expected Graduation date: May, 2017  
+Degree : Bachelor of Engineering  
  
 
  
 
-Project Proposal
+## Project Proposal
 
-" Revamping astropython.org for Astropy "
+### " Revamping astropython.org for Astropy "
 
 Astropython.org acts as a community knowledge source for performing astronomy research with Python. Its main components are a forum for advice and discussion, tutorials on specific topics, a wiki of useful resources and storing of code snippets from users for future reference. It is currently slow, outdated and difficult to maintain. Through my proposal , I wish to underline a comprehensive plan to revamp the website from its roots up using the latest and stable web technologies available to us making the application fast, secure, easy to maintain and scalable across all devices. In addition to redesigning and revamping each of its original components, I propose certain new features that would be of tremendous productive value to the community.
 
@@ -175,7 +175,7 @@ o Create a newsletter delivery system using one of Django’s prebuilt packages.
 
  
 
-• Timeline for Execution
+### • Timeline for Execution
 
 
 • 27th April - 25th May: Community bonding Period. Through detailed interaction with the mentor and community, refine the general idea, acquaint myself with the expectations and essential requirements. Get acquainted to using AskBot and other Django packages I plan to use in the project by making basic applications of each. Finalize the design and layout of the entire website with my mentor and create a base template. Finalize the models,views, database schemas and tables.
@@ -224,7 +224,7 @@ Note : My university begins for the next semester from 1st August. There might b
 
  
 
-Other Information
+### Other Information
 
 Link to a pull request fixing 3 issues for Astropy:
 https://github.com/astropy/astropy-tutorials/pull/77
@@ -238,7 +238,4 @@ https://drive.google.com/file/d/0Bxc6HbrmToSVVWFyRllEVGRZWFE/view?usp=sharing
  
 
 Why this particular project and why me ? - I have always been excited by Web Development projects and had been searching to contribute to the Open Source Community in my own little way.Google Summer of Code gives me an incredible opportunity to enhance my skills and become better at my work. This project is a combination of 3-4 different projects amalgamated into one- Tutorials, Code Snippets, Forum,etc and presents to me a challenge that I would love to take on -given that I have made medium scale projects in the past such as a basic ecommerce site and have the experience to take on this project and would work hard and closely co-ordinate with my mentor to complete the project successfully.
- 
-
-Other Proposals written : Other than Python Software Foundation , I would apply to "International Neuroinformatics Coordinating Facility(INCF)" through Google Summer of Code ,2015 and in case I am selected for both these organizations , I would like to work for Python Software Foundation . My INCF proposal is just guided by the fact that it dwelves on the intersection area of my interests - Machine Learning and Python Django Web Development, but I have not been in contact with the mentor for the project that I am applying to there and have not done any background work for them. It is highly unlikely that my proposal there would be accepted.
  
