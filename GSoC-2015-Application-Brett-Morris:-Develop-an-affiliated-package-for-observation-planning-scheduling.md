@@ -39,35 +39,37 @@ Degree (e.g. BSc, PhD): PhD
 
 ### Bio
 
+*Note*: the funny link formatting here is just to make it easier to enter to Melange later.
+
 My name is Brett Morris, I'm a second year graduate student at the University of Washington, working on a PhD in Astronomy and Astrobiology. My graduate research focuses on characterization of exoplanets primarily with ground-based, near-infrared transmission spectroscopy. I have six years experience coding in Python for astronomical research, and two years experience with git/GitHub.
 
-As an undergraduate, I created and led a team that built an open source photometry package in Python for amateur astronomers called OSCAAR. You can view the project at [0]. This project grew out of photometry tools that I developed for detection of exoplanets at the University of Maryland's small observatory. Once I demonstrated that my photometry package was robust against the challenges associated with data from small observatories, there were several other undergrads interested in using the package for their own work. I taught myself how to use git and formed a team of undergraduates to assist me in developing and maintaining an open source package that we could all use. 
+As an undergraduate, I created and led a team that built an open source photometry package in Python for amateur astronomers called OSCAAR. You can view the project at [0], and see AAS presentation abstracts for OSCAAR-related posters at [1, 2]. This project grew out of photometry tools that I developed for detection of exoplanets at the University of Maryland's small observatory. Once I demonstrated that my photometry package was robust against the challenges associated with data from small observatories, there were several other undergrads interested in using the package for their own work. I taught myself how to use git and formed a team of undergraduates to assist me in developing and maintaining an open source package that we could all use. 
 
-I used GitHub to collaborate with my fellow contributors as we became dispersed throughout the country. My proudest moment working on the project involves my most frequent contributor, Dharmatej Mikkilineni. Dharmatej worked for a summer on OSCAAR's GUI, and used his experience working on OSCAAR as his primary work experience when he applied for a contract job at Google. He got a contract job there, and then later a full-time position. I feel honored to have created a platform and community that others have to gain experience and flex some programming muscle. The package has been adopted by several amateur astronomers for backyard detections of exoplanets, and was featured in a NASA press release [2].
+I used GitHub to collaborate with my fellow contributors as we became dispersed throughout the country. My proudest moment working on the project involves my most frequent contributor, Dharmatej Mikkilineni. Dharmatej worked for a summer on OSCAAR's GUI, and used his experience working on OSCAAR as his primary work experience when he applied for a contract job at Google. He got a contract job there, and then later a full-time position. I feel honored to have created a platform and community that others have to gain experience and flex some programming muscle. The package has been adopted by several amateur astronomers for backyard detections of exoplanets, and was featured in a NASA press release [3].
 
-I'm currently advising two sophomore undergraduates at the University of Washington on a research project for credit. We are using observations to put constraints on the frequency of transiting planets orbiting white dwarfs. We're maintaining an open source repository for this project, primarily because I think knowledge of Python and git are the two most useful deliverables I can give undergraduates interested in STEM careers. Our repository is accessible at [0.5].
+I'm currently advising two sophomore undergraduates at the University of Washington on a research project for credit. We are using observations to put constraints on the frequency of transiting planets orbiting white dwarfs. We're maintaining an open source repository for this project, primarily because I think knowledge of Python and git are the two most useful deliverables I can give undergraduates interested in STEM careers. Our repository is accessible at [4].
 
-I have a strong preference to work on is the task: Develop an affiliated package for observation planning / scheduling. As an observer, I have written several Python toolkits for planning observations with PyEphem, an established Python package for computing ephemerides. One of them, for example, is currently used by the ASTR497 undergraduate observational astronomy course at UW to predict exoplanet transits visible from our small observatory (see transitephem on GitHub [4]). I've also written more rigorous versions that have enabled me to plan and execute my own observations at Keck Observatory and the Apache Point Observatory, which take into consideration which stars are visible given a telescope's pointing limits, which stars are at safe separations from the Moon, etc. I've been meaning to migrate this code from PyEphem to astropy for some time, and this project would be the perfect way to do so, while making the tools I develop available to everyone with thorough documentation (internally, and on the blog).
+I have a strong preference to work on is the task: Develop an affiliated package for observation planning / scheduling. As an observer, I have written several Python toolkits for planning observations with PyEphem, an established Python package for computing ephemerides. One of them, for example, is currently used by the ASTR497 undergraduate observational astronomy course at UW to predict exoplanet transits visible from our small observatory (see transitephem on GitHub [5]). I've also written more rigorous versions that have enabled me to plan and execute my own observations at Keck Observatory and the Apache Point Observatory, which take into consideration which stars are visible given a telescope's pointing limits, which stars are at safe separations from the Moon, etc. I've been meaning to migrate this code from PyEphem to astropy for some time, and this project would be the perfect way to do so, while making the tools I develop available to everyone with thorough documentation (internally, and on the blog).
 
-I've contributed basic pull requests to astropy at [5, 6].
+I've contributed basic pull requests to astropy at [6, 7].
 
 Links:
 
 [0] OSCAAR on GitHub: http://oscaar.github.io/OSCAAR/
 
-[0.5] SPAMS on GitHub: https://github.com/bmorris3/SPAMS
+[1] OSCAAR reference #1: http://adsabs.harvard.edu/abs/2013AAS...22221717M
 
-[1] NASA Press Release on OSCAAR: http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
+[2] OSCAAR reference #2: http://adsabs.harvard.edu/abs/2014AAS...22334709M
 
-[2] OSCAAR reference #1: http://adsabs.harvard.edu/abs/2013AAS...22221717M
+[3] NASA Press Release on OSCAAR: http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
 
-[3] OSCAAR reference #2: http://adsabs.harvard.edu/abs/2014AAS...22334709M
+[4] SPAMS on GitHub: https://github.com/bmorris3/SPAMS
 
-[4] transitephem: https://github.com/bmorris3/transitephem
+[5] transitephem: https://github.com/bmorris3/transitephem
 
-[5] PR #1: https://github.com/astropy/astropy/issues/3114
+[6] PR #1: https://github.com/astropy/astropy/issues/3114
 
-[6] PR #2: https://github.com/astropy/astropy/issues/3604
+[7] PR #2: https://github.com/astropy/astropy/issues/3604
 
 ### Project Proposal Information
 
