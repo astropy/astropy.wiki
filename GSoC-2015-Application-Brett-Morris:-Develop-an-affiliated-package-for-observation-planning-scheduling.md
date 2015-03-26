@@ -48,6 +48,8 @@ We propose a new astropy-affiliated package for planning and scheduling astronom
 
 Deliverables: 
 
+To construct the new package, we will:
+
 * Construct Astroquery interface layer that obtains sky coordinates for targets of interest. This layer can be run optionally, if the user does not already have positions for the targets.
 * Create astropy.table interface layer that enters inputs for the planner/scheduler (and later outputs) into easily accessible, consistent data structure. 
 * Use astropy.coordinates and astropy.time to determine where targets will be in the sky at times of interest, and apply cuts in magnitude, altitude, airmass, etc. 
