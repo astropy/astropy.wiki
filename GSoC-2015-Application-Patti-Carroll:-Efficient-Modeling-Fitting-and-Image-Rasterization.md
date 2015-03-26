@@ -10,36 +10,22 @@ Astropy: Efficient Modeling Fitting and Image Rasterization
 
 ### Proposal Detailed Description/Timeline
 
-Fitting models to sources in images is at the heart of astronomical research across the electromagnetic spectrum. However, convolving a sky model with the point spread function is computationally expensive and typically the limiting factor when fitting source models to data. Under-sampling results in large uncertainties and a loss of information at sub-pixel scales, so there must be a balance between resolution and CPU-time. By developing more efficient model fitting and image rasterization methods, higher precision can be achieved, translating directly into improved accuracy of scientific results. 
+Fitting models to sources in images is at the heart of astronomical research across the electromagnetic spectrum. However, convolving a source catalog with a point spread function to generate a sky model is computationally expensive and typically the limiting factor when fitting many sources in large images. Under-sampling results in large uncertainties and a loss of information at sub-pixel scales, so there must be a balance between resolution and CPU-time. By developing more efficient model fitting and image rasterization methods, higher precision can be achieved, translating directly into improved accuracy of scientific results. 
 
-**Related Work**
+**Model Rasterization** (5-6 weeks)
+Currently, Astropy models have an _evaluate_ method that returns model values on a grid of pixel centers. A major challenge in rasterization of astronomical models is the need to maintain fidelity, e.g. flux conservation. One approach is oversampling (e.g. [astropy.convolution.discretize_model (http://docs.astropy.org/en/stable/api/astropy.convolution.discretize_model.html), but this is limited by computation time and is not efficient or feasible for large datasets.  It would be useful to add methods that allow fast and precise rasterization of models, similar to what graphics libraries do.
+
+The [reproject](http://reproject.readthedocs.org/en/latest/reproject/index.html) package is a promising attempt at re-projection based on [Montage](http://montage.ipac.caltech.edu/index.html), a fast and scalable astronomical mosaic building software. Reproject is still in an experimental phase and requires further development and testing. PyOpenGL, Sherpa, and SkyMaker are other Python-based open source projects that address model rasterization issues. During the community bonding period, I will research and evaluate potential approaches, contribute to ongoing discussion (gammapy issues #232 and #233), and work with my mentors to to determine the best plan of action that is executable with an appropriate time frame. 
+
+**Model Class Improvements** (optional, 2 weeks)
+
+One improvement to the model class that can be implemented fairly quickly, would be the ability to store model fit parameters in a common format such as JSON, YAML, or XML. This simple addition would allow researchers to use Astropy more easily in conjunction with other analysis and visualization tools, increasing it's value to the community. Estimating the uncertainties on model parameters is another potential improvement that could be implemented fairly quickly given existing tools in scipy and scikit-learn. Development of the model class will require overhead time for API discussions though astropy-dev, which may be beyond the scope of this project and be left to future contributions. 
+
+**Interactive Demonstration** (5-6 weeks)
+During the final month of the project, I will develop an interactive web application of the fast model rasterization methods to showcase Astropy capabilities to the astronomical community. I will use [JS9](http://js9.si.edu/), a web-based implementation of DS9, the standard software for displaying astronomical FITS images. The existing Python interface [pyJS9](https://github.com/ericmandel/pyjs9) will allow for the development of on-the-fly re-computation of models given user inputs. I'll build on current functionality to run back-end analysis in response to user actions. For this demo, I plan to use data and source catalogs from my PhD research. This user-friendly "flashy" product will be beneficial in terms of exposure for both the Astropy and JS9 projects.   
+
 
 **Approximate Timeline**
-Community Bonding: Research methods, formulate API, become familiar with the existing framework.
 
-Weeks 1-4 Implement basic missing features in the astropy.modeling package:
-  - Fit parameter uncertainties
-  - Poisson fit statistic
-  - PSF-convolved models
-  - Serialization of model parameters fit result
-      - e.g. YAML, JSON or XML
-
-Weeks 5-8: Develop methods for fast and precise rasterization of models:
-  - Sparse subsampling
-  - Resampling on model dependent grids
-  - Anti-aliasing
-
-Weeks 9-12: Build a showcase demo web application:
-  - Develop a web browser based GUI
-  - Display data, model and residual images
-  - Display model and fit parameters.
-  - Allow the user to adjust parameters
-  - Allow the user to zoom and pan
-
-
-**Bio**
-I am a PhD candidate in Astronomy with plans to pursue a data science career in industry. The hacking has always been my favorite part of the research process, and I enthusiastically engaged with the still budding astroinformatics and “big data” movement. Although I’m an adept scientific hacker, the science result is the end-goal and the quality of the code used to get there is undervalued. The GSoC will allow me to grow as a developer while contributing to a project that is highly regarded within the field. The proposed work meshes well with my research, and it will be fun to incorporate my own data into the testing and demos. While academia isn’t right for me right now, I plan to keep one foot in the door and continue contributing to Astropy and other open source projects. With a number of telescopes slated for first-light within the next decade, computational expertise will be imperative to stay afloat in the oncoming flood of data. 
-
-My research is focused on source-finding and classification in radio images from the Murchison Widefield Array using a novel approached based on machine learning techniques. The motivation was to minimize the number of assumptions and retain time-series information allowing for a self-consistent measure of source confidence in the presence of noise and artifacts.
 
 ### Links to patches:
