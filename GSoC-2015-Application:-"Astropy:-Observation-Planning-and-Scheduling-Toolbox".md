@@ -34,7 +34,7 @@ Co-PI - XSEDE Allocation TG-AST140017.  Awarded on SDSC’s Gordon.  January 201
 
 # Proposal Abstract
 
-Planning telescope observations using Python presently requires non-trivial amounts of coding in order to calculate rise/set times, airmass, parallactic angle and moon separation.  We'd like to build a flexible tool set or API by by defining classes, methods and I/O, as well as documentation. This would allow the user to produce tables, plots and scheduler input with just a few lines of code. Additional products may include a simple scheduler and GUI interface.
+Planning telescope observations using Python presently requires non-trivial amounts of coding in order to calculate rise/set times, airmass, parallactic angle and moon separation.  We'd like to build a flexible tool set or API by defining classes, methods and I/O, as well as documentation. This would allow the user to produce tables, plots and scheduler input with just a few lines of code. Additional products may include IPython notebooks and a GUI to showcase the functionality of the toolbox.
 
 # Proposal Details
 
@@ -48,13 +48,14 @@ Currently, designing and implementing a Python-based workflow for planning obser
 
 - The diversity of needs among observatories and astronomers, including scientific goals and existing software/hardware systems.
 
-Consequently, there is need in the community for a set of tools that allows individual observation projects to quickly pick out the information they need  and write short scripts that produce this data, whether it be tables, plots, or scheduler input. 
+Consequently, there is need in the community for a set of tools that allows individual observation projects to quickly pick out the information they need  and write short scripts that produce this data, whether it be tables or plots. 
 
 We propose to build this tool set as an Astropy-affiliated package.  It would be organized around an API defining the various classes, methods, object attributes, input and output formats, etc.
 
 For instance, if an astronomer needs to know whether the moon will be too close to a relatively faint target object on a given night, she would compute their separation in the sky.  This could be accomplished via the API by creating two instances of objects of class "body", one each for the moon and the target.  Each "body" object would have attributes related to location, velocity, etc. given an input date/time and selection of a coordinate system.  The astronomer could then easily pull location information from each object, and produce tables giving the spatial or angular separation over the night in question.  These tables could then be fed to plotting scripts, queue schedulers or GUIs.
 
-The end products of this project would include this API, complete with documentation and worked examples.  Additional products may include a set of methods used to produce commonly used plots (i.e., airmass or parallectic angle vs. time with marked start/end times for observing slots), a simple queue scheduler, and a simple GUI.
+The end products of this project would include this API, complete with documentation.  Possible classes include body (to be used with "planetary" bodies such as the moon or Sun), site (to be used for information related to specific observing sites and telescopes) and tables (to be used for output data).  Methods will make use of existing Astropy functionality (such as astropy.coordinates).  Additional products may include a set of IPython notebooks showing how to use this package from the command line, as well as a simple desktop GUI written in PyQT. 
+
 
 Milestones
 
