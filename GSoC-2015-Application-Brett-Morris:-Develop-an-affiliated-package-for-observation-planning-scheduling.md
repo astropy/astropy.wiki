@@ -44,6 +44,7 @@ I have a strong preference to work on is the task: Develop an affiliated package
 I've contributed basic pull requests to astropy at [5, 6].
 
 Links:
+
 [1] NASA Press Release on OSCAAR: http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
 
 [2] OSCAAR reference #1: http://adsabs.harvard.edu/abs/2013AAS...22221717M
