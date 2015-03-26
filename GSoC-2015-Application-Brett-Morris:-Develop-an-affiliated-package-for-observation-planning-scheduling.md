@@ -45,10 +45,15 @@ I've contributed basic pull requests to astropy at [5, 6].
 
 Links:
 [1] http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
+
 [2] http://adsabs.harvard.edu/abs/2013AAS...22221717M
+
 [3] http://adsabs.harvard.edu/abs/2014AAS...22334709M
+
 [4] https://github.com/bmorris3/transitephem
+
 [5] PR #1: https://github.com/astropy/astropy/issues/3114
+
 [6] PR #2: https://github.com/astropy/astropy/issues/3604
 
 ### Project Proposal Information
