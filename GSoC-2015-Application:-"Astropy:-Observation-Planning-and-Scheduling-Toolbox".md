@@ -19,7 +19,14 @@ Some examples of research or academic-related coding include:
 *     Designed preliminary C++ code with another student to determine density profiles of dark matter halos.
 *     Created Python plotting utility to look at various parameters of interest for extra-solar planetary system databases.
 
-I've taken classes in Scientific Computing (using Matlab) and Cluster Computing (using bash, MySQL, etc. on a supercomputer), as well as an astrostatistics course (Summer School for Astrostatistics 2013 at Penn State, using R).
+Please see following link for samples: LINKLINKLINKLINK
+
+I've taken classes in:
+
+*     Scientific Computing (using Matlab)
+*     Cluster Computing (using bash, MySQL, etc. on a supercomputer)
+*     Introduction to Computing with Java (HKUSTx: COMP102x; Summer 2014 online via EdX)
+*     Summer School for Astrostatistics 2013 (week-long workshop; included instruction in R)
 
 Other
 
