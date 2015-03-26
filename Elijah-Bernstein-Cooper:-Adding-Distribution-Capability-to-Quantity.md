@@ -31,14 +31,16 @@ I have written more than 10,000 lines of code in Python to accomplish my researc
 ## Project Proposal Information
 
 ### Proposal Title
+Bringing Statistics to Astronomy
 
 ### Proposal Abstract
 
+
+
 ### Proposal Detailed Description & Timeline
 
-1) This project would be with Erik Tollerud and Adrian Price-Whelan.  It's probably the hardest one listed in that a lot of it will require thinking about just how this will fit into the existing coordinate API and hence may require some trial and error, as well as interaction with the community about how things will be most understandable for others. You might want to check out [APE5](https://github.com/astropy/astropy-APEs/blob/master/APE5.rst) for an overview of the design philosophy (which this project should fit in with).
+The Quantity class is powerful but doesn't have particularly useful support for uncertainties on quantities or other statistical approaches to thinking about numbers. A very straightforward way to make progress on this would be to create a subclass of Quantity called “Distribution” (or similar) that represents a probability density function of a quantity as Monte-Carlo-sampled arrays. This project would involve implementing this subclass, propagating operations while combining distributions, as well as tools for extracting useful information from such distributions. If there is time, this could also involve expanding this system to support common analytically-representable distributions such as Gaussian and Poisson distributions.
 
-2) Adding distribution subclass to Quantity class.
 
 * The distribution class will be a subclass of Quantity where one of the axes is just samples from a distribution.  It will have convinience methods to let a user treat it like a quantity based on the median or something like that when it makes sense, but the core of it will just be a Quantity with an extra dimension.
 * First you'll need to finalize the API for the Distribution class you'll be adding.  I and some of the other astropy devs have a pretty good idea of what this should look like, but some of the details like the exact name of certain methods still need to be determined.
