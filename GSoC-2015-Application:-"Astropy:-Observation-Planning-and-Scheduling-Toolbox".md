@@ -66,67 +66,65 @@ April 27 - May 25
 May 25 - June 1
 *      Determine all necessary calculations/parameters and identify which ones are already in Astropy, affiliated packages, or non-affiliated packages.
 *      Get familiarized with object-oriented conventions in Python/Astropy.
-*      Plan out API framework (possible classes: body, site, table, plot)
+*      Plan out API framework.
 
 June 1 - June 8
-*      Put together method or working example that duplicates functionality of get_sun() for the moon.
+*      Make working example that duplicates functionality of astropy.coordinates.get_sun() for the moon to evaluate feasibility of creating get_moon() function.
 
 June 8 - June 15
 *      Design site and body classes.
 *      Write methods connecting site and body objects.
 
 June 15 - June 22
-*      Test site and body classes.
-*      Incorporate fixes and tester feedback.
-*      Update docs and modify repo framework.
+*     Test site and body classes.
+*     Incorporate fixes and tester feedback.
+*     Update docs.
 
 June 22 - June 29
-*      Start design of table and plot classes.
-*      Work on midterm evaluation for Python.
+*     Continue testing site and body classes.
+*     Continue to incorporate fixes and tester feedback.
+*     Update docs.
+*     Write up IPython examples on use of site/body classes.
 
-June 29 - July 1
-*      Finish Python midterm evaluation & submit by July 1.
-*      Work on midterm evaluation for Google.
-
-July 1 - July 3
-*      Finish Google midterm evaluation & submit by July 3.
+June 29 - July 3
+*     Design table (and perhaps plot) class.
+*     Write methods connecting site/body to table objects.
+*     Submit Python midterm evaluation by July 1.
+*     Submit Google midterm evaluation by July 3.
 
 July 4 - July 12
-*      4th of July Holiday break & travel.
+*     4th of July Holiday break & travel.
 
 July 13 - July 20
-*      Finish design of table and plot classes.
-*      Write methods connecting body and site to table and plot classes.
+*     Test table (and perhaps plot) class.
+*     Incorporate fixes and tester feedback.
+*     Update docs.
 
 July 20 - July 27
-*      Test table and plot classes.
-*      Incorporate fixes and tester feedback.
-*      Update docs and modify repo framework.
+*     Test site/body to object class workflow.
+*     Incorporate fixes and tester feedback.
+*     Update docs.
 
 July 27 - Aug 3
-*      Test workflow of body/site to table/plot classes.
-*      Incorporate fixes.
-*      Update docs.
+*     Test workflow of body/site to table objects.
+*     Incorporate fixes.
+*     Update docs.
 
 Aug 3 - Aug 10
-*      Design simple scheduler and/or simple GUI interface with classes.
+*     Continue to test body/site to table objects.
+*     Continue to incorporate fixes and tester feedback.
+*     Update docs.
+*     Write up IPython examples on use of table objects.
 
 Aug 10 - Aug 17
-*      Test workflow of body/site to table/plot to scheduler or GUI.
-*      Incorporate fixes.
-*      Update docs and modify repo framework.
+*     Test all IPython example notebooks.
+*     Design simple GUI.
 
-Aug 17 - Aug 24.
-*      Continue testing and incorporating fixes.
-*      Clean up docs and repo.
-*      Work on Python midterm evaluation.
-
-Aug 24 - Aug 26
-*      Finish Python midterm evaluation & submit by Aug 26.
-*      Work on Google midterm evaluation.
-
-Aug 26 - Aug 28
-*      Finish Google midterm evaluation & submit by Aug 28.
+Aug 17 - Aug 28
+*     Test GUI with worked examples.
+*     Update docs.
+*     Submit Python midterm evaluation by Aug 26 
+*     Submit Google midterm evaluation by Aug 28.
 
 # Patch sample
 Link to a patch/code sample, preferably one you have submitted to your sub-org (*)
