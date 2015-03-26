@@ -37,13 +37,23 @@ Degree (e.g. BSc, PhD): PhD
 
 ### Bio
 
-My name is Brett Morris, I'm a second year graduate student at the University of Washington, working on a PhD in Astronomy and Astrobiology. My graduate research focuses on characterization of exoplanets primarily with ground-based, near-infrared transmission spectroscopy. I have six years experience coding in Python for astronomical research, and two years experience with git/GitHub after leading a development team for an open source photometry package called OSCAAR (see this NASA press release [1] for background, and these abstracts [2,3] on ADS).
+My name is Brett Morris, I'm a second year graduate student at the University of Washington, working on a PhD in Astronomy and Astrobiology. My graduate research focuses on characterization of exoplanets primarily with ground-based, near-infrared transmission spectroscopy. I have six years experience coding in Python for astronomical research, and two years experience with git/GitHub.
+
+As an undergraduate, I created and led a team that built an open source photometry package in Python for amateur astronomers called OSCAAR. You can view the project at [0]. This project grew out of photometry tools that I developed for detection of exoplanets at the University of Maryland's small observatory. Once I demonstrated that my photometry package was robust against the challenges associated with data from small observatories, there were several other undergrads interested in using the package for their own work. I taught myself how to use git and formed a team of undergraduates to assist me in developing and maintaining an open source package that we could all use. 
+
+I used GitHub to collaborate with my fellow contributors as we became dispersed throughout the country. My proudest moment working on the project involves my most frequent contributor, Dharmatej Mikkilineni. Dharmatej worked for a summer on OSCAAR's GUI, and used his experience working on OSCAAR as his primary work experience when he applied for a contract job at Google. He got a contract job there, and then later a full-time position. I feel honored to have created a platform and community that others have to gain experience and flex some programming muscle. The package has been adopted by several amateur astronomers for backyard detections of exoplanets, and was featured in a NASA press release [2].
+
+I'm currently advising two sophomore undergraduates at the University of Washington on a research project for credit. We are using observations to put constraints on the frequency of transiting planets orbiting white dwarfs. We're maintaining an open source repository for this project, primarily because I think knowledge of Python and git are the two most useful deliverables I can give undergraduates interested in STEM careers. Our repository is accessible at [0.5].
 
 I have a strong preference to work on is the task: Develop an affiliated package for observation planning / scheduling. As an observer, I have written several Python toolkits for planning observations with PyEphem, an established Python package for computing ephemerides. One of them, for example, is currently used by the ASTR497 undergraduate observational astronomy course at UW to predict exoplanet transits visible from our small observatory (see transitephem on GitHub [4]). I've also written more rigorous versions that have enabled me to plan and execute my own observations at Keck Observatory and the Apache Point Observatory, which take into consideration which stars are visible given a telescope's pointing limits, which stars are at safe separations from the Moon, etc. I've been meaning to migrate this code from PyEphem to astropy for some time, and this project would be the perfect way to do so, while making the tools I develop available to everyone with thorough documentation (internally, and on the blog).
 
 I've contributed basic pull requests to astropy at [5, 6].
 
 Links:
+
+[0] OSCAAR on GitHub: http://oscaar.github.io/OSCAAR/
+
+[0.5] SPAMS on GitHub: https://github.com/bmorris3/SPAMS
 
 [1] NASA Press Release on OSCAAR: http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
 
@@ -111,10 +121,6 @@ To construct the new package, we will:
 
 
 *** 
-
-Please include timeline with milestones, preferably weekly ones. You may wish to read the GSoC student guide which includes several examples of good proposals with timelines, or our own information at SummerOfCode/Application
-Note that any pre-work such as setup and reading documentation should take place during the community bonding period (April 27-May 24). Students will be expected to start producing code starting on May 25th.
-Link to a patch/code sample, preferably one you have submitted to your sub-org (*)
 
 Note: Python requires all students to submit a patch. This does not need to be accepted and merged into your project, but it does need to be online and available for potential mentors to inspect. It should be a patch for the sub-org with whom you will be working if accepted for GSoC, unless your mentors specifically indicate to you that another code sample would be acceptable. Contact your mentors if you are unsure what would be an appropriate patch to submit.
 Links to additional information
