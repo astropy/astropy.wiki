@@ -35,8 +35,21 @@ Current Year and Expected Graduation date: Second year, 2018
 
 Degree (e.g. BSc, PhD): PhD
 
-### Quick Bio
+### Bio
 
+My name is Brett Morris, I'm a second year graduate student at the University of Washington, working on a PhD in Astronomy and Astrobiology. My graduate research focuses on characterization of exoplanets primarily with ground-based, near-infrared transmission spectroscopy. I have six years experience coding in Python for astronomical research, and two years experience with git/GitHub after leading a development team for an open source photometry package called OSCAAR (see this NASA press release [1] for background, and these abstracts [2,3] on ADS).
+
+I have a strong preference to work on is the task: Develop an affiliated package for observation planning / scheduling. As an observer, I have written several Python toolkits for planning observations with PyEphem, an established Python package for computing ephemerides. One of them, for example, is currently used by the ASTR497 undergraduate observational astronomy course at UW to predict exoplanet transits visible from our small observatory (see transitephem on GitHub [4]). I've also written more rigorous versions that have enabled me to plan and execute my own observations at Keck Observatory and the Apache Point Observatory, which take into consideration which stars are visible given a telescope's pointing limits, which stars are at safe separations from the Moon, etc. I've been meaning to migrate this code from PyEphem to astropy for some time, and this project would be the perfect way to do so, while making the tools I develop available to everyone with thorough documentation (internally, and on the blog).
+
+I've contributed basic pull requests to astropy at [5, 6].
+
+Links:
+[1] http://www.nasa.gov/content/goddard/nasa-funded-program-helps-amateur-astronomers-detect-alien-worlds/
+[2] http://adsabs.harvard.edu/abs/2013AAS...22221717M
+[3] http://adsabs.harvard.edu/abs/2014AAS...22334709M
+[4] https://github.com/bmorris3/transitephem
+[5] PR #1: https://github.com/astropy/astropy/issues/3114
+[6] PR #2: https://github.com/astropy/astropy/issues/3604
 
 ### Project Proposal Information
 
