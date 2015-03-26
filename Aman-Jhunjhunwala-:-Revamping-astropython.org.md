@@ -1,13 +1,10 @@
  
-Python Software Foundation : Astropy
+# **Python Software Foundation : Astropy**
 
-2015 Google Summer of Code 
+## 2015 Google Summer of Code  
+  
 
- 
-
- 
-
-Personal Information
+### Personal Information
 
  
 
