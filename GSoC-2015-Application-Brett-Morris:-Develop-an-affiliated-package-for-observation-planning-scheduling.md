@@ -44,7 +44,19 @@ Proposal Title: "Astropy: Observing planning/scheduling tools"
 We propose a new astropy-affiliated package for planning and scheduling astronomical observations. This package will allow observers to enter a table of astronomical targets and a range of observing dates in order to retrieve (1) the sky-coordinates for their targets, (2) rise/set times, moon/sun separation angles, airmass ephemerides, and other essential positional criteria necessary for determining the observability of a target, and (3) a roughly optimized observing schedule for the list of targets. The planning computations will optionally allow for flexible user input of the limitations imposed by their observatory, such as: telescope pointing limits, buffer time needed to acquire targets (for slewing/guider acquisition). This project will take advantage of the already-developed infrastructure for these calculations un the coordinates, time, and table modules of astropy, and the Astroquery package - an astropy-affiliated package. 
 
 
-##### Proposal Detailed Description/Timeline
+##### Proposal Detailed Description
+
+Deliverables: 
+
+* Construct Astroquery interface layer that obtains sky coordinates for targets of interest. This layer can be run optionally, if the user does not already have positions for the targets.
+* Create astropy.table interface layer that enters inputs (and later outputs) into easily accessible, consistent data structure. 
+* Use astropy.coordinates and astropy.time to determine where targets will be in the sky at times of interest, and apply cuts in magnitude, altitude, airmass, etc. 
+* Implement a telescope/observatory module that allows users to specify limitations imposed on the observations by their hardware, apply cuts to targets based on these limits
+* Implement a scoring system to create a rough observing schedule -- a true optimization scheme might be outside of the scope of this project, but proposing a rough schedule should be attainable.
+* Develop demonstrations and tutorials for using the new tools in the form of iPython notebooks, published on the blog
+
+
+##### Timeline
 
 
 *** 
@@ -82,4 +94,3 @@ Students should be contacting the mentors and the sub-organizations about projec
 Mentors are often available on IRC, as well as the respective sub-organizations mailing lists. The mailing list for each sub-org is listed here: SummerOfCode/2015. As a reciprocal courtesy students are expected to also be regularly available on IRC and/or available via e-mail and reasonably responsive to questions and requests for improvements. Students are encouraged to help other students with proposals and help answer questions in IRC or the mailing lists.
 
 If for any reason you have not been able to find a mentor who can help you with your proposal, or you have a question that you think will be relevant to more than just your sub-organization, you can direct your questions to the soc2015-general@python.org mailing list. You should sign up here before you post: http://mail.python.org/mailman/listinfo/soc2015-general/ If you absolutely need to get in touch with the Python org admins, you can do so using the mail alias soc2015-general-owner@python.org
-
