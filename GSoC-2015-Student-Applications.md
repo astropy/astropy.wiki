@@ -19,3 +19,5 @@ To add an entry, use the following Markdown syntax:
 * [Jazmin Berlanga Medina: Python based Observation Scheduling Tool for Telescopes](https://github.com/astropy/astropy/wiki/GSoC-2015-Application:-Astropy:--Jazmin-Berlanga-Medina:-Python-based-Observation-Scheduling-Tool-for-Telescopes)
 
 * [GSoC 2015 Application Brett Morris: Develop an affiliated package for observation planning scheduling](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Brett-Morris:-Develop-an-affiliated-package-for-observation-planning-scheduling)
+
+* [Patti Carroll: Efficient Modeling Fitting and Image Rasterization](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Patti-Carroll:-Efficient-Modeling-Fitting-and-Image-Rasterization)
