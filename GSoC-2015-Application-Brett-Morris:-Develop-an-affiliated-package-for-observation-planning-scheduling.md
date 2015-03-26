@@ -50,12 +50,12 @@ Deliverables:
 
 To construct the new package, we will:
 
-* Construct Astroquery interface layer that obtains sky coordinates for targets of interest. This layer can be run optionally, if the user does not already have positions for the targets.
-* Create astropy.table interface layer that enters inputs for the planner/scheduler (and later outputs) into easily accessible, consistent data structure. 
+* Construct an Astroquery interface layer that obtains sky coordinates for targets of interest. This layer can be run optionally, if the user does not already have positions for the targets.
+* Interface with astropy.table to enter inputs for the planner/scheduler (and later outputs) into an easily accessible, consistent data structure. 
 * Use astropy.coordinates and astropy.time to determine where targets will be in the sky at times of interest, and apply cuts in magnitude, altitude, airmass, etc. 
-* Implement a telescope/observatory module that allows users to specify limitations imposed on the observations by their hardware, apply cuts to targets based on these limits
-* Implement a scoring system to create a rough observing schedule -- a true optimization scheme might be outside of the scope of this project, but proposing a rough schedule should be attainable.
-* Develop demonstrations and tutorials for using the new tools in the form of iPython notebooks, published on the blog
+* Implement a complementary telescope/observatory module that allows users to specify limitations imposed on the observations by their hardware, apply cuts to targets based on these limits.
+* Implement a scoring/penalty system to rank target to create a roughly optimized observing schedule -- a true optimization scheme might be outside of the scope of this project, but suggesting a rough schedule should be feasible
+* Develop demonstrations and tutorials for using the new tools in the form of iPython notebooks, published on the blog, and the astropy tutorials page.
 
 
 ##### Timeline
