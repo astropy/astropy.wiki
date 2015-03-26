@@ -48,13 +48,15 @@ We propose a new astropy-affiliated package for planning and scheduling astronom
 
 ##### Proposal Detailed Description
 
-You are an astronomer, and you've just written up the science justification for a proposal for time at Big Telescope Observatory. You've read the relevant literature, you've designed an astronomical experiment that can be tested with new observations, and you know which targets you need to observe. Great! Now you need to check the availability of various celestial targets given many constraints: your observatory's geographic location, the time of year in the proposal semester, magnitude limits, minimum separation from the Moon, maximum airmass, finite observing schedule blocks (first half or second half of the night?), etc. What's the most efficient way to manage these computations?
+You are an astronomer, and you've just written up the science justification for a proposal for time at Big Telescope Observatory. You've read the relevant literature, you've designed an astronomical experiment that can be tested with new observations, and you know which targets you need to observe. Great! Now you need to check the availability of various celestial targets given many constraints: your observatory's geographic location, the time of year in the proposal semester, magnitude limits, minimum separation from the Moon, maximum airmass, finite observing schedule blocks (first half or second half of the night?), etc. What's the most efficient way to manage these computations? And once you've calculated which targets are accessible, how do you plan an efficient observing schedule to observe as many targets as possible, at the best times?
 
 We propose a solution to this common logistical challenge faced by observational astronomers. By combining many powerful tools already contained in the well-established package astropy, we will create a complimentary astropy-affiliated package designed specifically to aid astronomers in planning and scheduling observations of celestial targets at any observatory. 
 
 This project will take advantage of my experience as an observational astronomer who has built several such observation planning modules using an alternative package to astropy (PyEphem). As a result of the limited scope of the alternative module, the previous observation planning packages that I developed required me to invent many layers of functionality, including: an interface for querying web databases to retrieve coordinates of targets, careful handling of time conventions, and juggling many different table output options for collaborators who prefer to view the candidate target tables in FITS, ascii, CSV, and other formats.
 
-Astropy already has solutions to each of these smaller problems, so our proposed project will link together the very general components of astropy to produce a versatile and powerful toolkit specifically for planning and scheduling observations at ground-based observatories. The (astropy-affiliated) Astroquery package can resolve target names and retrieve their celestial positions. The astropy.coordinates module allows for clean and simple computations on the positions of targets in the sky. The astropy.time module facilitates highly precise timing and quick conversions to/from a variety of time standards. Finally, the astropy.table module to enables us to exchange flexible inputs/outputs to/from our code - to satisfy any collaborators preferred file-type.
+Astropy already has solutions to each of these smaller problems, so our proposed project will link together the very general components of astropy to produce a versatile and powerful toolkit specifically for planning and scheduling observations at ground-based observatories. The (astropy-affiliated) Astroquery package can resolve target names and retrieve their celestial positions. The astropy.coordinates module allows for clean and simple computations on the positions of targets in the sky. The astropy.time module facilitates highly precise timing and quick conversions to/from a variety of time standards. Finally, the astropy.table module to enables us to exchange flexible inputs/outputs to/from our code - to satisfy any collaborators preferred file-type. 
+
+Astropy does not yet have simple functions for calculating ephemerides for solar system objects, like the Moon, which will be important for creating a useful planner. I am interested in collaborating with others to help promote that much-needed code base, but for the purposes of this GSoC project we will use PyEphem or python-skyfield to do these basic computations. We will be cautious to keep the portions of code that access these packages modular and replaceable for the day when astropy supports these computations.
 
 Deliverables: 
 
@@ -64,11 +66,29 @@ To construct the new package, we will:
 * Interface with astropy.table to enter inputs for the planner/scheduler (and later outputs) into an easily accessible, consistent data structure. 
 * Use astropy.coordinates and astropy.time to determine where targets will be in the sky at times of interest, and apply cuts in altitude, airmass, magnitude, etc. 
 * Implement a complementary telescope/observatory module that allows users to specify limitations imposed on the observations by their hardware, apply cuts to targets based on these limits.
-* Implement a scoring/penalty system for ranking targets to create a roughly optimized observing schedule -- a true optimization scheme might be outside of the scope of this project, but suggesting a rough schedule should be feasible
+* Implement a scoring/penalty system for ranking targets to create a roughly optimized observing schedule -- a true optimization scheme might be outside of the scope of this project, but suggesting a rough schedule should be feasible. 
 * Develop demonstrations and tutorials for using the new tools in the form of iPython notebooks, published on the blog, and the astropy tutorials page.
 
 
 ##### Timeline
+
+* Week 1-2 (May 25): Engage mentors/collaborators for must-have features not already mentioned by my proposal, prioritize goals for the first half of the project. Implement basic classes, get to know the details of astropy.
+
+* Week 3-4 (June 8): Develop proof-of-concept code that can take a list of potential targets as input and generates ephemerides for each target on specific nights including altitude, airmass, lunar separation, etc. Query mentors/collaborators for feedback.
+
+* Week 5-6 (June 22) We must complete mid-term evaluations.
+
+* Week 7-8 (July 6):
+
+* Week 9-10 (July 20):
+
+* Week 11-12 (August 3): At this point, given sufficient time, we can choose to implement some basic solar system ephemeris features - like moon rise/transit/set times - which would interface with JPL's ephemerides.
+
+* Week 13-14 (August 17): "Pencils down" - time to write tests, and documentation, polish code.
+
+* Week 15-16 (August 27): Submit final evaluation, promote code on the blog and Twitter.
+
+
 
 
 *** 
