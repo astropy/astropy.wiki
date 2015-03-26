@@ -120,3 +120,7 @@ Aug 24 - Aug 26
 Aug 26 - Aug 28
 *      Finish Google midterm evaluation & submit by Aug 28.
 
+# Patch sample
+Link to a patch/code sample, preferably one you have submitted to your sub-org (*)
+
+Added a test to astropy/coordinates/tests (test_sun_02 in test_funcs.py): https://github.com/astropy/astropy/pull/3626
