@@ -87,7 +87,7 @@ Week 13-14: Scrub code, write tests, improve documentation, final evaluation.
 
 
 ###Link to a patch
-[Timing benchmark for make_gaussian_sources](https://github.com/astropy/<wbr/>photutils-benchmarks/pull/2)
+[Timing benchmark for make_gaussian_sources](https://github.com/astropy/photutils-benchmarks/pull/2)
 
  
 
