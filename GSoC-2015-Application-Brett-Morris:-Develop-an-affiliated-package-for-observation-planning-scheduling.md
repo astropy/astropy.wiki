@@ -2,7 +2,7 @@ Application [template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemp
 
 ### Sub-organization information
 
-Sub-organization with whom you hope to work: Python  Software Foundation - Astropy
+Sub-organization with whom you hope to work: Astropy
 
 ### Student Information
 
@@ -105,9 +105,9 @@ To construct the new package, we will:
 
 ##### Timeline
 
-* Week 1-2 (May 25): Engage mentors/collaborators for must-have features not already mentioned by my proposal, prioritize goals for the first half of the project. Implement basic classes, get to know the details of astropy.
+* Week 1-2 (May 25): Engage mentors/collaborators for must-have features not already mentioned by my proposal, prioritize goals for the first half of the project. Implement basic classes, get to know the details of astropy. Organize and design tests for the classes and methods to come, and approach development with test-oriented design.
 
-* Week 3-4 (June 8): Develop proof-of-concept code that can take a list of potential targets as input and generates ephemerides for each target on specific nights including altitude, airmass, lunar separation, etc. Query mentors/collaborators for feedback.
+* Week 3-4 (June 8): Develop proof-of-concept code that can take a list of potential targets as input and generates ephemerides for each target on specific nights including altitude, airmass, lunar separation, etc. Query mentors/collaborators for feedback. 
 
 * Week 5-6 (June 22): Develop observatory module that allows users to input observatory/telescope constraints to aid the scheduler, developed next. Develop observability charts and other visualization tools with matplotlib (and maybe automated finder chart queries?). Complete mid-term evaluations.
 
@@ -117,6 +117,6 @@ To construct the new package, we will:
 
 * Week 11-12 (August 3): At this point, given sufficient time or collaborative input from the community, we can choose to implement some basic solar system ephemeris features - like moon rise/transit/set times - which would interface with JPL's HORIZONS ephemerides. 
 
-* Week 13-14 (August 17): "Pencils down" - time to write tests, and documentation, polish code.
+* Week 13-14 (August 17): "Pencils down" - time to write some more tests, and documentation, polish code.
 
 * Week 15-16 (August 27): Submit final evaluation, promote code on the blog and Twitter.
