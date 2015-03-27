@@ -4,25 +4,6 @@
 
 [Astropy](http://www.astropy.org/)
 
-## Student Information
-
-- **Name**: Elijah Bernstein-Cooper
-- **Email**: e.bernsteincooper@gmail.com
-- **Telephone**: (608) 628-8288
-- **Time zone**: Central
-- **IRC network**: astro.wisc.edu
-- **Source Control Username**: Github: [ezbc](https://github.com/ezbc)
-- **Twitter**: [ebernste1](https://twitter.com/ebernste1)
-- **Home page**: http://www.astro.wisc.edu/~ezbc/
-- **Blog**: http://ezbc.github.io/website/blog.html
-- **RSS Feed**: http://ezbc.github.io/website/atom.xml
-
-## University Information
-
-- **University**: University of Wisconsin Madison
-- **Degree**: Pending PhD in Astronomy
-- **Expected Graduation Date**: 2017
-
 ## Background
 I'm a second-year PhD student in astronomy at the [University of Wisconsin Madison](http://www.astro.wisc.edu/) using large 3D and 2D observations to determine how molecular hydrogen forms. 
 
@@ -39,19 +20,25 @@ Bringing Accessible Statistics to Astronomy
 
 ### Proposal Detailed Description & Timeline
 
-The rapid growth of data available to astronomers demands application of 
+The rapid growth of data available to astronomers demands the application of rigorous statistical analysis. Despite the excess of data, astronomers will always push observations to the noise limit. Astronomy heavily relies on uncertainties of measured or model parameters. One robust method for calculating uncertainties is [Monte Carlo](http://en.wikipedia.org/wiki/Monte_Carlo_method) sampling, which simulates an observation many times. Many astronomers have written their own Monte Carlo methods. My proposed project this summer will be to integrate uncertainty analysis into the ``astropy`` Python module.
 
-The Quantity class is powerful but doesn't have particularly useful support for uncertainties on quantities or other statistical approaches to thinking about numbers. A very straightforward way to make progress on this would be to create a subclass of Quantity called “Distribution” (or similar) that represents a probability density function of a quantity as Monte-Carlo-sampled arrays. This project would involve implementing this subclass, propagating operations while combining distributions, as well as tools for extracting useful information from such distributions. If there is time, this could also involve expanding this system to support common analytically-representable distributions such as Gaussian and Poisson distributions.
+``astropy`` includes a seamless approach to handling quantities with units. The class [``astropy.units.Quantity``](http://docs.astropy.org/en/stable/units/quantity.html#subclassing-quantity) allows users to represent values with associated units. Users can perform most ``numpy`` functions on ``Quantity`` instances, which track units. This class allows for easy manipulating of values.
 
+We will integrate a subclass of ``Quantity`` called ``Distribution`` that represents a probability density function of a quantity as Monte-Carlo-sampled arrays. One of the axes of a ``Quantity`` instance will be samples from a distribution. ``Distribution`` will have convenience methods to let a user treat it like a quantity by some statistical function, e.g., a median.
+
+Next we will develop methods to propagate operations while combining distributions. Often astronomers are interested in the uncertainties in a variable, which is a function of more than one parameter each with their own probability density function. Propagating distributions through operations on ``Quantity`` instances will allow users to estimate uncertainties of variables dependent on more than one parameter. 
+
+Finally we will incorporate tools for extracting useful information from ``Distribution`` instances. These will likely be convenience functions. Examples include confidence interval estimates, medians, or a random sample from the distribution. If there is time, this could also involve expanding this system to support common analytically-representable distributions such as Gaussian and Poisson distributions.
 
 #### Timeline
 
-* The distribution class will be a subclass of Quantity where one of the axes is just samples from a distribution.  It will have convenience methods to let a user treat it like a quantity based on the median or something like that when it makes sense, but the core of it will just be a Quantity with an extra dimension.
-* First you'll need to finalize the API for the Distribution class you'll be adding.  I and some of the other astropy devs have a pretty good idea of what this should look like, but some of the details like the exact name of certain methods still need to be determined.
-* Once that's done, you can start implementing this API.  This includes writing a comprehensive test suite to make sure it works the way we think it should
-* Next, we'll want to add some functionality to make it easy to create common distributions like Gaussian/Normal or Poisson distributions, given a particular quantity.
-* After that, we'll need to write a section of the documentation about how to actually use it.
-* *If* there's time remaining at that point, we can consider adding more generalized tricks like allowing some of the Distributions to act like analytic distributions, rather than samples.  But that's sort of "bonus" - once you've reached the last bullet point I'd consider the project done and sucessful.
+**May 25 - May 31 (1 week)** Develop design of API for the ``Distribution`` class.
+
+**June 6 - June 22, June 29 - July 12 (4 weeks)** Implement the API. Develop a comprehensive test suite.
+
+**July 13 - August 9 (4 weeks)** Develop operations on distributions. Add some functionality to make it easy to create common distributions such as Gaussian/Normal or Poisson distributions, given a particular quantity.
+
+**August 10 - August 17 (1 week)** Write documentation for use of ``Distribution``.
 
 ## Other Schedule Information
-
+I will be attending a workshop from June 1 - June 6, and plan to take holiday for one week at the end of June.
