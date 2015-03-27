@@ -28,30 +28,36 @@ I run an automated service for lawyers which notifies them of their cases via an
 
 I prefer sublime text for writing code and use Ubuntu 14.04.  
 
-With regards to Astropy, I am familiar with the coordinates package, its use and structure. I have also fixed some issues (3495,3505) for Astropy and I am getting familiar with the workflow for Astropy developers. Being new to open source development, I have been reading up on good practices and the pythonic way of writing code. 
-
-This will be my first time contributing to open source and I believe that it will be a learning opportunity for me. I am quick learner and I intend to use this opportunity to dive into the world of open source development.
+With regards to Astropy, I am familiar with the coordinates package, its use and structure. I have also fixed some issues (3495,3505) for Astropy and I am getting familiar with the workflow for Astropy developers. 
 
 My physics background suits perfectly for the project I intend to take up. I have dealt with coordinate transformations in Classical Mechanics using Euler angles and other transformation matrices. I have also completed one semester of Introductory Astronomy and hence have beginner level knowledge of astronomical coordinate systems. More on this at the end of the application. 
 
 Project Proposal Information
-
+----------------------------
 Abstract
+~~~~~~~~
 The coordinates subpackage in Astropy currently only supports transforming positional coordinates. Astropy intends to develop a consistent framework for also transforming velocities (e.g., proper motion to Cartesian) with full support for barycentric, galactocentric and LSR motion. This project aims to develop a package to handle velocities and carry out transformations in a similar way as defined in the existing module for coordinates (SkyCoord). It will provide an easy interface to store and work with velocities and can be a precursor to the long term goal of creating a unified framework that handles both position and velocity. 
+
 Title
+~~~~~~
 Astropy : Implement framework for handling velocities and velocity transforms in astropy.coordinates
 Detailed Description/Timeline
+
 Deliverables
-Create a subclass to store velocity which inherits SkyCoord. Methods will closely follow those in SkyCoord for easy integration to it later.
-Following modular class hierarchy define functions for handling velocity conversions, calculation of relative velocities, transformations etc. 
-Write an Ipython notebook explaining the use of the package developed
-Inspiration: 
+~~~~~~~~~~~~
+* Create a subclass to store velocity which inherits SkyCoord. Methods will closely follow those in SkyCoord for easy integration to it later.
+* Following modular class hierarchy define functions for handling velocity conversions, calculation of relative velocities, transformations etc. 
+* Write an Ipython notebook explaining the use of the package developed
+
+Inspiration:
+~~~~~~~~~~~ 
 
 SkyCoord will act as the super class and serve as the inspiration for the structure of this subclass. This is necessary for easy integration of this framework with the coordinates framework later. The same concept of “transformation graph” will be used to search for the shortest path from the starting velocity to the target. The representation classes for frames will be inherited Like the coordinate transformations, this allows only the simplest transformations to be defined, and the package will automatically determine how to combine those transformations to get from one system to another. This is implemented in the transformation module which will be followed for defining velocity transformations.
 
 Implementation:
-
+~~~~~~~~~~~~~~
 STAGE I
+~~~~~~~
 
 The first part of the project will deal with making the data representation classes and “low-level” container classes to store velocity information. These classes will store the actual spatial information of the velocity (proper motion, cartesian) and position (coordinates) as Quantity subclasses (e.g., radial velocity, angular velocity). This will use the the representation classes provided in the coordinates package (Galactic, Alt-Az, ICRS). Initially, the position information will be directly passed as an input of the object type SkyCoord. The velocity subclass will inherit all the methods of SkyCoord and use them to manipulate coordinates. 
 This will be followed by testing all the cases and dealing with invalid inputs and warnings for mis-match/incorrect units etc. using the "warnings" class. The next step will be working on including barycentric, galactocentric, and LSR corrections. The user should now be able to store velocities by simply creating an object in the following manner.
@@ -60,7 +66,7 @@ v = SkyVel(radial = 0*u.km/s, angular = 0.3*u.rad/s, coord = SkyCoord_object)
 The frame information will be accessed from the SkyCoord_object. 
 Functions like pairwise_velocity, relative_velocity will be added next.
 STAGE-II
-
+~~~~~~~~
 The second part of the project is implementation of the transformations. A good way to start can be to look at how coordinate transformations are already implemented in Astropy and use them. The velocity transformation will be the time derivative of the position and will involve differentiation of the coordinate transformation matrices. Finite difference method will be explored to approximate the derivative of the transformation matrices. In the case of Galactic space velocity a matrix multiplied with the coordinate transformation matrix does the trick as it can be seen in the paper by Johnson, D. R. H. & Soderblom, D. R.   
 "built_in frames" in the coordinates package contains all the transformation functions. (Glactic, CIRS, ICRS) and can be used directly. 
 An alternate resort is defining the transformation matrices from scratch (Last resort). A number of papers have been published in this regard. 
@@ -78,29 +84,8 @@ http://www.lpl.arizona.edu/~ianc/python/_modules/astrolib.html
 
 This will be followed by rigorous testing and fixing any bugs/loopholes.
 STAGE-III 
-
-The last part of the project will include documentation and writing an Ipython notebook which explains the use of the package.Timeline
-~~~~~~~~
-:Community bonding period (April 27 — May 24):
- Become more familiar with the existing coordinates package, read up on astronomical frames of reference and representations. Brush up linear algebra, matrix rotations and try to find papers/examples implementing transformations
-:May 25 — May 31 (1 week):
- 
-:June 1 — June 14 (2 weeks):
- implementation
-:June 15 — June 21 (1 week):
- tests
-:June 22 — July 5 (2 weeks):
- TODO
-:July 6 — July 12 (1 week):
- TODO
-:July 13 — July 19 (1 week):
- TODO
-:July 20 — August 2 (2 weeks):
- TODO
-:August 3 — August 16 (2 weeks):
- TODO
-:August 17 (suggested pencils down date) — August 21 (final evaluation deadline):
- TODO
+~~~~~~~~~
+The last part of the project will include documentation and writing an Ipython notebook which explains the use of the package.
 
 Physics background
 ------------------
