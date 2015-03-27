@@ -4,6 +4,26 @@
 
 [Astropy](http://www.astropy.org/)
 
+## Student Information
+
+- **Name**: Elijah Bernstein-Cooper
+- **Email**: e.bernsteincooper@gmail.com
+- **Telephone**: (608) 628-8288
+- **Time zone**: Central
+- **IRC network**: astro.wisc.edu
+- **Source Control Username**: Github: [ezbc](https://github.com/ezbc)
+- **Twitter**: [ebernste1](https://twitter.com/ebernste1)
+- **Home page**: http://www.astro.wisc.edu/~ezbc/
+- **Blog**: http://ezbc.github.io/website/blog.html
+- **RSS Feed**: http://ezbc.github.io/website/atom.xml
+
+## University Information
+
+- **University**: University of Wisconsin Madison
+- **Degree**: Pending PhD in Astronomy
+- **Expected Graduation Date**: 2017
+
+
 ## Background
 I'm a second-year PhD student in astronomy at the [University of Wisconsin Madison](http://www.astro.wisc.edu/) using large 3D and 2D observations to determine how molecular hydrogen forms. 
 
