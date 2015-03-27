@@ -2,14 +2,13 @@
 </ul>
 
 ---
-
 <p><span style="font-family: verdana, geneva;">&nbsp;</span></p>
-<p><span style="font-family: verdana, geneva;">I am a third-year Computer Engineering student, mainly interested in software development and engineering.</span></p>
-<p><span style="font-family: verdana, geneva;">Regarding my experience, I have been coding in Java for three years,took a C/C++ class and worked with algorithms, database, web, and mobile implementation using mainly Java.</span></p>
-<p><span style="font-family: verdana, geneva;">I use Eclipse for Java and C++ and Android Studio for android. I use Windows machine but I worked on Linux before for approximately one year so switching OS if needed won't be a problem. &nbsp;</span></p>
-<p><span style="font-family: verdana, geneva;">As I am &nbsp;new to Python I found myself very comfortable learning and writing it because of its C-style syntax and it became more powerful when I used OOP with it, I use Anaconda and Spyder IDE and tried pycharm, worked with ipython notebooks and experimented with packages, including Astropy and SciPy.</span></p>
-<p><span style="font-family: verdana, geneva;">I took three physics classes and a Statistics and Probability class, which served as an introductory point to understand the nature of this project. In addition, I am doing further self-study courses on related subjects to this project before the program starts to make sure my progress will meet the timeline suggested.</span></p>
-<p><span style="font-family: verdana, geneva;">I am generally interested in astronomy and cosmology and very interested in computational science implementation. Other hobbies include reading, sci-fi movies and documentaries, video games and open source hardware (Arduino and recently Raspberry Pi).</span></p>
+I am a third-year Computer Engineering student, mainly interested in software development and engineering. Regarding my experience, I have been coding in Java for three years,took a C/C++ class and worked with algorithms, database, web, and mobile implementation using mainly Java.
+I use Eclipse for Java and C++ and Android Studio for android. I use Windows machine but I worked on Linux before for approximately one year so switching OS if needed won't be a problem. 
+As I am new to Python I found myself very comfortable learning and writing it because of its C-style syntax and it became more powerful when I used OOP with it, I use Anaconda and Spyder IDE and tried pycharm, worked with ipython notebooks and experimented with packages, including Astropy and SciPy.
+I took three physics classes and a Statistics and Probability class, which served as an introductory point to understand the nature of this project. In addition, I am doing further self-study courses on related subjects to this project before the program starts to make sure my progress will meet the timeline suggested.
+I am generally interested in astronomy and cosmology and very interested in computational science implementation. Other hobbies include reading, sci-fi movies and documentaries, video games and open source hardware (Arduino and recently Raspberry Pi).</span></p>
+
 ---
 <p><span style="font-family: verdana, geneva;"><strong>Project&nbsp;Details&nbsp;</strong></span></p>
 <li><span style="font-family: verdana, geneva;">Proposal Abstract:</span></li>
