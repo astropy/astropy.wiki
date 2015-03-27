@@ -26,13 +26,16 @@ Project Proposal Information
 Proposal Title: Develop testing procedures for pyjs9, including the ability to communicate with a web browser
 
 Proposal Abstract
-
-
+I want to work on pyjs9, a Python package to interact with the JS9 astronomical image viewer from Python. First I make pyjs9 work with Python 3, then I set up automatic tests using Selenium and pytest. Then I improve the pyjs9 API to make it more Pythonic and simpler to use and write docstrings and a high-level tutorial. If this goes smoothly I will work on pyds9, make the API uniform with pyjs9 and again add tests and docs.
 
 
 Proposal Detailed Description/Timeline 
-Make pyjs9 work in both python2 and python3 (1 week)
-Developing a test suite for PyJS9   (6 weeks)
-develop the ability for pyjs9 to communicate with a web browser (5 weeks)
 
+Timeline:
+- make pyjs9 work with Python 3 (1 week)
+- set up automatic tests with Selenium and pytest (5 weeks)
+- improve API (2 weeks)
+- write docstrings (1 week)
+- write high-level docs (a tutorial) (1 week)
+- Week 11 & 12: buffer, finish work on pyjs9 or work on pyds9
 
