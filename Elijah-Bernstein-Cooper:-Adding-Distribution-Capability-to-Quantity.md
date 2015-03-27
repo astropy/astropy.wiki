@@ -31,7 +31,7 @@ I have written more than 10,000 lines of code in Python to accomplish my researc
 ## Project Proposal Information
 
 ### Proposal Title
-Bringing Statistics to Astronomy
+Bringing Accessible Statistics to Astronomy
 
 ### Proposal Abstract
 
@@ -39,10 +39,14 @@ Bringing Statistics to Astronomy
 
 ### Proposal Detailed Description & Timeline
 
+The rapid growth of data available to astronomers demands application of 
+
 The Quantity class is powerful but doesn't have particularly useful support for uncertainties on quantities or other statistical approaches to thinking about numbers. A very straightforward way to make progress on this would be to create a subclass of Quantity called “Distribution” (or similar) that represents a probability density function of a quantity as Monte-Carlo-sampled arrays. This project would involve implementing this subclass, propagating operations while combining distributions, as well as tools for extracting useful information from such distributions. If there is time, this could also involve expanding this system to support common analytically-representable distributions such as Gaussian and Poisson distributions.
 
 
-* The distribution class will be a subclass of Quantity where one of the axes is just samples from a distribution.  It will have convinience methods to let a user treat it like a quantity based on the median or something like that when it makes sense, but the core of it will just be a Quantity with an extra dimension.
+#### Timeline
+
+* The distribution class will be a subclass of Quantity where one of the axes is just samples from a distribution.  It will have convenience methods to let a user treat it like a quantity based on the median or something like that when it makes sense, but the core of it will just be a Quantity with an extra dimension.
 * First you'll need to finalize the API for the Distribution class you'll be adding.  I and some of the other astropy devs have a pretty good idea of what this should look like, but some of the details like the exact name of certain methods still need to be determined.
 * Once that's done, you can start implementing this API.  This includes writing a comprehensive test suite to make sure it works the way we think it should
 * Next, we'll want to add some functionality to make it easy to create common distributions like Gaussian/Normal or Poisson distributions, given a particular quantity.
