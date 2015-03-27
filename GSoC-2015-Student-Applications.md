@@ -30,4 +30,4 @@ To add an entry, use the following Markdown syntax:
 * [Elijah Bernstein-Cooper: Adding Distribution Capability to Quantity](https://github.com/astropy/astropy/wiki/Elijah-Bernstein-Cooper:-Adding-Distribution-Capability-to-Quantity)
 
 * [Juliana Gomez: Develop testing procedures for pyjs9]
-(https://github.com/astropy/astropy/wiki/GSoC-2015-Application--Juliana-Gomez-:-Develop-testing-procedures-for-pyjs9)
+(https://github.com/astropy/astropy/wiki/GSoC-2015-Application--Juliana-Gomez-:-Improve-pyjs9)
