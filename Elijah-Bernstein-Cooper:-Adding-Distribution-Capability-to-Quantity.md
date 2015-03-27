@@ -32,9 +32,9 @@ Finally we will incorporate tools for extracting useful information from ``Distr
 
 #### Timeline
 
-**May 25 - May 31 (1 week)** Develop design of API for the ``Distribution`` class.
+** April 27 - May 24 (Community bonding period, 4 weeks)** Develop design of API for the ``Distribution`` class. Outline methods associated with ``Quantity`` instances, which handle the ``Distribution`` axis.
 
-**June 6 - June 22, June 29 - July 12 (4 weeks)** Implement the API. Develop a comprehensive test suite.
+**May 25 - June 22, June 29 - July 12 (5 weeks)** Implement the API. Develop a comprehensive test suite.
 
 **July 13 - August 9 (4 weeks)** Develop operations on distributions. Add some functionality to make it easy to create common distributions such as Gaussian/Normal or Poisson distributions, given a particular quantity.
 
