@@ -9,7 +9,7 @@ I'm a second-year PhD student in astronomy at the [University of Wisconsin Madis
 
 I have written more than 10,000 lines of code in Python to accomplish my research. This includes using libraries such as Astropy, Numpy and Scipy for array and matrix manipulation, minimization, and statistical analysis of a variety of observational data. One [example project](https://bitbucket.org/ezbc/planckpy) I've developed is to extract the Planck satellite archival data in HEALPix projection to smaller regions in Cartesian projection. I've written many [Python modules](https://bitbucket.org/ezbc/python_modules) and [analysis scripts](https://bitbucket.org/ezbc/scripts_and_logs) for personal use as well.
 
-My formal education in statistics and coding has prepared me well for the proposed project. I'm trained in Python, Matlab, java and R. Below is a list of the classes I have completed in the past.
+My formal education in statistics and coding has prepared me well for the proposed project. I'm trained in Python, Matlab, java and R. Below is a list of the classes I have completed in the past:
 
 |                  Statistics                 |                     C.S.                    |
 |:-------------------------------------------:|:-------------------------------------------:|
@@ -25,9 +25,11 @@ Bringing Accessible Statistics to Astronomy
 
 ### Proposal Abstract
 
+Astronomy heavily rely on uncertainties of measured or model variables in large datasets. My proposed project this summer will be to integrate uncertainty analysis into the ``astropy`` Python module. I will integrate the capability for ``astropy`` users to track probability density functions in the [``astropy.units.Quantity``](http://docs.astropy.org/en/stable/units/quantity.html#subclassing-quantity) class. My proposed addition will provide a harmonious framework for users to track uncertainties throughout their analysis.
+
 ### Proposal Detailed Description & Timeline
 
-The rapid growth of data available to astronomers demands the application of rigorous statistical analysis. Despite the excess of data, astronomers will always push observations to the noise limit. Astronomy heavily relies on uncertainties of measured or model parameters. One robust method for calculating uncertainties is [Monte Carlo](http://en.wikipedia.org/wiki/Monte_Carlo_method) sampling, which simulates an observation many times. Many astronomers have written their own Monte Carlo methods. My proposed project this summer will be to integrate uncertainty analysis into the ``astropy`` Python module.
+The rapid growth of data available to astronomers demands the application of rigorous statistical analysis. Despite the excess of data, astronomers will always push observations to the noise limit. Astronomy heavily rely on uncertainties of measured or model parameters. One robust method for calculating uncertainties is [Monte Carlo](http://en.wikipedia.org/wiki/Monte_Carlo_method) sampling, which simulates an observation many times. Many astronomers have written their own Monte Carlo methods. My proposed project this summer will be to integrate uncertainty analysis into the ``astropy`` Python module, providing an approachable method for astronomers to perform rigorous statistics on large amounts of data.
 
 ``astropy`` includes a seamless approach to handling quantities with units. The class [``astropy.units.Quantity``](http://docs.astropy.org/en/stable/units/quantity.html#subclassing-quantity) allows users to represent values with associated units. Users can perform most ``numpy`` functions on ``Quantity`` instances, which track units. This class allows for easy manipulating of values.
 
@@ -41,7 +43,12 @@ Finally we will incorporate tools for extracting useful information from ``Distr
 
 **April 27 - May 24 (Community bonding period, 4 weeks)** Develop design of API for the ``Distribution`` class. Outline methods associated with ``Quantity`` instances, which handle the ``Distribution`` axis.
 
-**May 25 - June 22, June 29 - July 12 (5 weeks)** Implement the API for ``Distribution``. Develop a comprehensive test suite. 
+**May 25 - June 22, June 29 - July 12 (3 weeks)** Begin implementing the API for ``Distribution``. Add additional axis to ``Quantity``
+
+**June 29 - July 12 (3 weeks)** Implement the API for ``Distribution``. 
+
+
+Develop a comprehensive test suite. 
 
 **July 13 - August 9 (4 weeks)** Develop operations on distributions. Add some functionality to make it easy to create common distributions such as Gaussian/Normal or Poisson distributions, given a particular quantity.
 
