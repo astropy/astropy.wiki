@@ -2,19 +2,20 @@
 ### Sub-organization:
 [Astropy](http://www.astropy.org/)
 
-
-##Project proposal information
-### Proposal title:
-Astropy: background modeling for Gammapy
-
-### Personal background and programming experience:
+## Personal background and programming experience:
 I am a PhD student working on gamma-ray astronomy. I work on data analysis using H.E.S.S. (ref: http://www.mpi-hd.mpg.de/hfm/HESS/) observations and CTA (ref: https://portal.cta-observatory.org/Pages/Home.aspx) simulations.
 
 As a member of both the H.E.S.S. Collaboration and the CTA Consortium I have been working on the past few years in developing, testing and improving the analysis code. In particular for H.E.S.S. I have been active in morphology analysis (skymaps and profiles), spectral analysis and background modeling. For CTA I have helped in addapting the H.E.S.S. code for reading CTA simulations. In addition I have developped code to perform trigger rate and data rate estimations as well as the analysis of simulated gamma-ray sources.
 
-The software I have been working on serves a large community (200+ members) so I am used to work in a collaborative way. Unfortunately the code is not open source, so I cannot provide links to my contributions in the application. Since the code is mostly written in C++ and based on ROOT (https://root.cern.ch) classes, I have a large experience in C++ coding. I have also some experience with python scripting and some of its packages: numpy, matplotlib, scipy.
+The software I have been working on serves a large community (200+ members), therefore I am used to work in a collaborative way. Unfortunately the code is not open source, so I cannot provide links to my contributions in the application. Since the code is mostly written in C++ and based on ROOT (https://root.cern.ch) classes, I have a large experience in C++ coding. I have also some experience with python scripting and some of its packages: numpy, matplotlib, scipy.
+
+I have largely worked with CVS and sometimes with SVN, therefore I understand the procedures of working on repositories. Although git is new to me I already performed some tutorials and several pull requests for the Gammapy affiliated package, so I already have the basic know-how needed for actively participate in the development.
 
 Since the use of python as a programming language for analysis code and scripting is extending among the scientific community in general and the astronomy community in particular, I feel excited about participating in a project, where I can develop my programming skills in python and its packages. In addition, the astronomy community is putting much effort in the development of common tools in python with Astropy (ref: http://www.astropy.org/) and its affiliated packages like Gammapy (ref: https://gammapy.readthedocs.org/en/latest/). This project would allow me to gain expertise with these tools that I can later apply to my research.
+
+##Project proposal information
+### Proposal title:
+Astropy: background modeling for Gammapy
 
 ### Proposal abstract:
 Gamma-ray astronomy has experienced a fast development in the past 2 decades with both ground-based imaging atmospheric Cherenkov telescope (IACT) experiments like H.E.S.S. (ref: http://www.mpi-hd.mpg.de/hfm/HESS/), MAGIC (ref: https://magic.mpp.mpg.de/) and VERITAS (ref: http://veritas.sao.arizona.edu/) and satellites like Fermi (ref: http://fermi.gsfc.nasa.gov/). In addition the next generation of IACT experiment CTA (ref: https://portal.cta-observatory.org/Pages/Home.aspx) is in its prototype phase.
@@ -88,5 +89,10 @@ Buffer:
 - ~week 12: August 17 - August 21: reserved as a buffer period to finish a pull request in case something takes longer than expected or unforeseen difficulties arise. If everything runs smoothly and the buffer period is unnecessary the time will be used for improving the implemented methods or implementation of new ones from Berge 2007 (ref: http://adsabs.harvard.edu/abs/2014A%26A...568A.117F).
 
 ### Links to patches:
-* [First test editing high-level doc](https://github.com/gammapy/gammapy/pull/243)
-* [Add 3FGL catalog to Gammapy](https://github.com/gammapy/gammapy/pull/244) addressing issue [#228](https://github.com/gammapy/gammapy/issues/228)
+* [First test editing high-level doc.](https://github.com/gammapy/gammapy/pull/243)
+* [Add 3FGL catalog to Gammapy](https://github.com/gammapy/gammapy/pull/244) addressing issue [#228](https://github.com/gammapy/gammapy/issues/228).
+* [Define input parameters and return values of doc strings of methods in Gammapy image utils.](https://github.com/gammapy/gammapy/pull/247)
+* [Added method for filling image with radial acceptance in FoV bg](https://github.com/gammapy/gammapy/pull/248) addressing issue [#5](https://github.com/gammapy/gammapy/issues/5)
+
+### Link to GSoC 2015 blog:
+* [GSoC 2015 blog](http://mapaz-gsoc2015-blog.blogspot.com/)
