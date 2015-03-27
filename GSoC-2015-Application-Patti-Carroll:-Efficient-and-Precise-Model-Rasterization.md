@@ -10,6 +10,21 @@ Astropy: Efficient and Precise Model Rasterization
 Fitting models to sources in images is at the heart of astronomical research across the electromagnetic spectrum. However, evaluating complex models precisely on large scales is computationally expensive. Under-sampling results in large uncertainties and a loss of information at sub-pixel scales, so there must be a balance between model resolution and CPU-time. By developing more efficient model rasterization methods, higher precision can be achieved, translating directly into improved accuracy of scientific results. 
 ### Proposal Detailed Description/Timeline
 
+
+**Bio & Background**
+I am a PhD candidate in Astronomy with plans to pursue a data science career. The hacking has always been my favorite part of the research process, and I enthusiastically engaged with the still budding astroinformatics and “big data” movement. Although I’m an adept scientific hacker, this means that the science result is the end-product and the quality of the code used to get there is undervalued. The GSoC will allow me to grow as a true developer while contributing to a project that is highly regarded within the field. The proposed work meshes well with my research, and it will be fun to incorporate my own data into the testing and demos. While academia isn’t right for me right now, I plan to keep one foot in the door and continue contributing to Astropy and other open source projects in the future. 
+
+Summary of technical skills and experience:
+
+- 8 years of experience coding in Python and familiarity with all of the standard astronomy and statistics packages
+- 8 years of (less extensive) experience coding in IDL
+- Basic knowledge of SQL and relational databases
+- Experience with Git version control 
+- Experience with distributed computing
+- Completed graduate level coursework in Statistics, Machine Learning, Python for Scientific Computing, and "Big Data" in Astronomy
+- Participated in Astro Hack Week (Seattle, 2014), Astroinformatics Conference (Sydney, 2013; travel grant recipient), and the Penn State Summer School in Statistics for Astronomers (Penn State, June 2015)
+
+
 **Fast Model Rasterization** (5-6 weeks)
 Currently, Astropy models have an _evaluate_ method that returns model values on a grid of pixel centers. A major challenge in rasterization of astronomical models however, is the need to maintain the model fidelity. For example, if the PSF width of a source is on order of the pixel size, the model changes significantly across the pixel and a flux based solely on the sample at the pixel center would be erroneous. One approach to address this is by oversampling (e.g. [astropy.convolution.discretize_model] (http://docs.astropy.org/en/stable/api/astropy.convolution.discretize_model.html), but this is limited by computation time and is not efficient or feasible for large datasets.  It would be useful to add methods that allow for both fast and precise rasterization of models.
 
