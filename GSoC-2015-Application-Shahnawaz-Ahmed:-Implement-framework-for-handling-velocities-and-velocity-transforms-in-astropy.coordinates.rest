@@ -1,3 +1,5 @@
+Link to final application : http://www.google-melange.com/gsoc/proposal/public/google/gsoc2015/sahmed95/5629499534213120
+
 Sub-organization information
 ----------------------------
 Astropy
@@ -65,6 +67,7 @@ v = SkyVel(radial = 0*u.km/s, angular = 0.3*u.rad/s, coord = SkyCoord_object)
 
 The frame information will be accessed from the SkyCoord_object. 
 Functions like pairwise_velocity, relative_velocity will be added next.
+
 STAGE-II
 ~~~~~~~~
 The second part of the project is implementation of the transformations. A good way to start can be to look at how coordinate transformations are already implemented in Astropy and use them. The velocity transformation will be the time derivative of the position and will involve differentiation of the coordinate transformation matrices. Finite difference method will be explored to approximate the derivative of the transformation matrices. In the case of Galactic space velocity a matrix multiplied with the coordinate transformation matrix does the trick as it can be seen in the paper by Johnson, D. R. H. & Soderblom, D. R.   
@@ -83,6 +86,7 @@ http://idlastro.gsfc.nasa.gov/ftp/pro/astro/gal_uvw.pro
 http://www.lpl.arizona.edu/~ianc/python/_modules/astrolib.html
 
 This will be followed by rigorous testing and fixing any bugs/loopholes.
+
 STAGE-III 
 ~~~~~~~~~
 The last part of the project will include documentation and writing an Ipython notebook which explains the use of the package.
@@ -91,4 +95,3 @@ Physics background
 ------------------
 
 I am in my 2nd year of a 5 year dual degree in Physics (M.sc.) and Electrical & Electronics Engineering (B.E.). I am very passionate about Physics and plan to make a career in academics and research. I started exploring scientific computing after doing a project for my Introductory Astronomy course which dealt with Quantification of dark matter in the solar system using Galaxy Rotation Curves. I realized the importance of having good programming skills as a physicist and ever since I have tried to learn more about scientific computation. I have completed a semester of Classical Mechanics using both Lagrangian and Hamiltonian formulations and have dealt with coordinate and velocity transformations (using Euler angles). This is one of the reasons that draws me to the project. I am currently working on a project in statistical analysis in which I am trying to study the time evolution of a network representing the relationship between real estate price fluctuations among different suburbs of Mumbai city.
-
