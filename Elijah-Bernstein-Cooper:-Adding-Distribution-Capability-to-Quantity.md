@@ -37,6 +37,8 @@ My formal education in statistics and coding has prepared me well for the propos
 | Applied Categorical Data Analysis           | Introduction to Scientific Programming      |
 | Introduction to Statistical Modeling        |                                             |
 
+My previous experience and devotion to open-source software make me an excellent candidate for the Google Summer of Code 2015 program.
+
 ## Project Proposal Information
 
 ### Proposal Title
