@@ -2,7 +2,7 @@
 ### Sub-organization:
 [Astropy](http://www.astropy.org/)
 
-## Personal background and programming experience:
+## Personal background and programming experience
 I am a PhD student working on gamma-ray astronomy. I work on data analysis using H.E.S.S. (ref: http://www.mpi-hd.mpg.de/hfm/HESS/) observations and CTA (ref: https://portal.cta-observatory.org/Pages/Home.aspx) simulations.
 
 As a member of both the H.E.S.S. Collaboration and the CTA Consortium I have been working on the past few years in developing, testing and improving the analysis code. In particular for H.E.S.S. I have been active in morphology analysis (skymaps and profiles), spectral analysis and background modeling. For CTA I have helped in addapting the H.E.S.S. code for reading CTA simulations. In addition I have developped code to perform trigger rate and data rate estimations as well as the analysis of simulated gamma-ray sources.
