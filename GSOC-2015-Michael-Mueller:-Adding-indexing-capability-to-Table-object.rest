@@ -6,7 +6,7 @@ Background
 ----------
 I am currently a first-year student at the University of Massachusetts Amherst, majoring in mathematics and computer science. I am also interested in physics and enjoy reading about physics (especially the Feynman Lectures). This semester, I am working on a research project to study the melting of "active" crystals, whose constituent elements have a biased rather than purely random pattern of motion. The melting is simulated by small (6 mm wide) plastic particles vibrated on a shaker at ~50 Hz, with particular geometries that cause biased motion. I have found it really interesting to see how programming work can be useful for physics experiments, as a major part of my project has involved image processing in Python using scikit-image and scipy.ndimage (for convolutions and so forth).
 
-Last year, I participated in GSOC with Astropy and completed a project to write an optimized C/Cython engine for `io.ascii` based on the approach used by Pandas for ``read_csv``. My blog from the summer is viewable at http://muellergsoc.blogspot.com/ and the primary pull request involved is at https://github.com/astropy/astropy/pull/2716. My mentors were Tom Aldcroft, Erik Bray, and Michael Droettboom.
+Last year, I participated in GSOC with Astropy and completed a project to write an optimized C/Cython engine for ``io.ascii`` based on the approach used by Pandas for ``read_csv``. My blog from the summer is viewable at http://muellergsoc.blogspot.com/ and the primary pull request involved is at https://github.com/astropy/astropy/pull/2716. My mentors were Tom Aldcroft, Erik Bray, and Michael Droettboom.
 
 In addition to programming, I enjoy running, reading, and playing or listening to music in my spare time.
 
@@ -28,7 +28,7 @@ The ``Table`` class is a central data structure in Astropy and is useful for man
 As of now, the ``Table`` class offers functionality for certain database operations analogous to those in SQL, such
 as grouping (splitting the table into chunks by common fields), joining (combining tables based on matching values),
 etc. It would be useful to add more advanced database operations to the ``Table`` class; in particular, adding
-indexing capability to ``Table`` would allow for increased efficiency in searching for individual records in a table. My proposal will involve implementing indexing functionality for ``Table`` while ensuring that adding and removing
+indexing capability to ``Table`` would allow for increased efficiency in searching for individual records in a table, and primary key indexing (such as by time) would improve the functionality of Table in dealing with time series data. My proposal will involve implementing indexing functionality for ``Table`` while ensuring that adding and removing
 records from each table works correctly in terms of the internal indexing system and that addition/removal operations
 suffer minimal slowdown due to indexing.
 
@@ -76,7 +76,7 @@ any algorithms that might be used to minimize the time/memory impact of these ch
 will be to designate a single column as the "primary key" for a table, meaning that each row can be uniquely
 identified by its value in the column in the same way that the ``Series`` class in Pandas associates each
 data point with a unique ID. Ideally, the primary key will be a "clustered" index, so that the data itself
-will be sorted internally based on the primary key values.
+will be sorted internally based on the primary key values. A significant application of this primary key functionality will be the ability to create a ``Table`` for time series data and designate a time column as the primary key, so that there exists an efficient API for retrieving table rows by time value.
 
 After further optimization of the structures previously implemented, I will make use of table indexing
 wherever possible by altering the database operations in ``Table`` (as well as another relevant Astropy
