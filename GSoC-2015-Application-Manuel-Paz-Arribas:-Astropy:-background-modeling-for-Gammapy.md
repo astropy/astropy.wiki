@@ -89,10 +89,10 @@ Buffer:
 - ~week 12: August 17 - August 21: reserved as a buffer period to finish a pull request in case something takes longer than expected or unforeseen difficulties arise. If everything runs smoothly and the buffer period is unnecessary the time will be used for improving the implemented methods or implementation of new ones from Berge 2007 (ref: http://adsabs.harvard.edu/abs/2014A%26A...568A.117F).
 
 ### Links to patches:
-* [First test editing high-level doc.](https://github.com/gammapy/gammapy/pull/243)
+* [First test editing high-level doc](https://github.com/gammapy/gammapy/pull/243).
 * [Add 3FGL catalog to Gammapy](https://github.com/gammapy/gammapy/pull/244) addressing issue [#228](https://github.com/gammapy/gammapy/issues/228).
-* [Define input parameters and return values of doc strings of methods in Gammapy image utils.](https://github.com/gammapy/gammapy/pull/247)
-* [Added method for filling image with radial acceptance in FoV bg](https://github.com/gammapy/gammapy/pull/248) addressing issue [#5](https://github.com/gammapy/gammapy/issues/5)
+* [Define input parameters and return values of doc strings of methods in Gammapy image utils](https://github.com/gammapy/gammapy/pull/247).
+* [Added method for filling image with radial acceptance in FoV bg](https://github.com/gammapy/gammapy/pull/248) addressing issue [#5](https://github.com/gammapy/gammapy/issues/5).
 
 ### Link to GSoC 2015 blog:
-* [GSoC 2015 blog](http://mapaz-gsoc2015-blog.blogspot.com/)
+* [GSoC 2015 blog](http://mapaz-gsoc2015-blog.blogspot.com/).
