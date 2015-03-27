@@ -42,3 +42,6 @@ Finally we will incorporate tools for extracting useful information from ``Distr
 
 ## Other Schedule Information
 I will be attending a workshop from June 1 - June 6, and plan to take holiday for one week at the end of June.
+
+## Pull Requests for Astropy
+[Expanding ``bootstrap`` generality](https://github.com/astropy/astropy/pull/3628#issuecomment-86727379)
