@@ -17,7 +17,6 @@ I am a PhD candidate in Astronomy with plans to pursue a data science career. Th
 Summary of technical skills and experience:
 
 - 8 years of experience coding in Python and familiarity with all of the standard astronomy and statistics packages
-- 8 years of (less extensive) experience coding in IDL
 - Basic knowledge of SQL and relational databases
 - Experience with Git version control 
 - Experience with distributed computing
