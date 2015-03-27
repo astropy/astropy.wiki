@@ -6,27 +6,6 @@ Please see the final application [here](http://www.google-melange.com/gsoc/propo
 
 ###Sub-organization information
 Astropy
-
-
-###Student Information
-
-Name: Patricia Carroll
-Email: pa07carr@gmail.com 
-Telephone: +1 (518) 729-0172
-Time zone: PDT
-Source control username(s): github.com/patti
-Twitter: @astronomista
-Home Page:  patti.github.io
-LinkedIn: www.linkedin.com/in/pattica
-Blog:  www.astronomista.blogspot.com
-GSoC Blog RSS feed:  http://astronomista.blogspot.com/feeds/posts/default?alt=rss
-
-University Information
-
-University: University of Washington
-Major: Astronomy
-Expected Graduation date: 12/2015
-Degree: PhD
   
 
 ###Background
