@@ -10,3 +10,10 @@ In order to encourage new contributions, we should use the following labels to d
 The effort should be indicated for the ``package-...`` level specified (so the effort may be lower for a more experienced developer). We also use the following tags:
 
 * ``domain-specialist`` - indicates that knowledge of the specific domain (e.g. cosmology, coordinate transformation) is needed.
+
+Packages that use the above convention:
+
+* [astropy core](http://github.com/astropy/astropy)
+* [astropy tutorials](https://github.com/astropy/astropy-tutorials)
+* [photutils](https://github.com/astropy/photutils)
+* [ccdproc](https://github.com/astropy/ccdproc)
