@@ -16,6 +16,7 @@ The Astropy Project is a community effort to develop a single core package for A
 * [Distribution](wiki/Distribution)
 * [Git(hub) tips](wiki/git-hub-tips)
 * [Python and Numpy versions](wiki/Python-and-Numpy-versions-available-in-various-distros)
+* [Issue labeling convention](/wiki/Issue-labeling-convention)
 
 ## Google Summer of Code
 
