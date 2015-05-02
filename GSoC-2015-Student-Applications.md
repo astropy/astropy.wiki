@@ -25,7 +25,7 @@ To add an entry, use the following Markdown syntax:
 * [Sudheesh Singanamalla: Revamp astropython.org website](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Sudheesh-Singanamalla:-Astropy---Revamp-astropython.org-web-site)
 
 * [Aman Jhunjhunwala: Revamping Astropython.org]
-(https://github.com/astropy/astropy/wiki/Aman-Jhunjhunwala-:-Revamping-astropython.org)
+(https://github.com/astropy/astropy/wiki/GSOC-2015-Application-:-Revamping-astropython.org)
 
 * [Elijah Bernstein-Cooper: Adding Distribution Capability to Quantity](https://github.com/astropy/astropy/wiki/Elijah-Bernstein-Cooper:-Adding-Distribution-Capability-to-Quantity)
 
