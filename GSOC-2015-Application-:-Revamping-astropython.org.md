@@ -229,12 +229,6 @@ Note : My university begins for the next semester from 1st August. There might b
 
 ### Other Information
 
-Link to a pull request fixing 3 issues for Astropy:
-https://github.com/astropy/astropy-tutorials/pull/77
- 
-
-Links to Resume :  
-https://drive.google.com/file/d/0Bxc6HbrmToSVVWFyRllEVGRZWFE/view?usp=sharing 
  
 
  Commitments: I have no commitments to any organization or university or course from 16th May to 1st August and I am completely available to work for Google Summer of Code
