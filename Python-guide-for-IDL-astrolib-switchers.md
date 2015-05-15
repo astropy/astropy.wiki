@@ -1,1 +1,1 @@
-This page has moved to [here](https://github.com/astropy/pyidlastro/wiki/Python-guide-for-IDL-astrolib-switchers)
+Currently hosted on [AstroBetter](http://www.astrobetter.com/wiki/tiki-index.php?page=Python+Switchers+Guide)
