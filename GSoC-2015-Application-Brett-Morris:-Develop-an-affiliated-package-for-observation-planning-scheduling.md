@@ -22,7 +22,7 @@ Home Page(s): http://brettmorr.is/
 
 CV: http://staff.washington.edu/bmmorris/docs/BrettMorrisCV.pdf
 
-Blog(s): http://bmmorris.blogspot.com/
+Blog(s): http://bmmorris.blogspot.com/search/label/gsoc2015
 
 GSoC Blog RSS feed: http://bmmorris.blogspot.com/feeds/posts/default?alt=rss
 
