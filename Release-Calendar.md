@@ -8,6 +8,6 @@ v0.4 Release | June 3, 2014 | July 17, 2014
 v1.0 Feature Freeze | December 19, 2014 | December 19, 2014
 v1.0 Release Candidate | January 16, 2015 | January 19, 2015
 v1.0 Release | January 23, 2015 | February 19, 2015
-v1.1 Feature Freeze | June 26, 2015 |
-v1.1 Release Candidate | July 16, 2015 |
-v1.1 Release | July 23, 2015 |
+v1.1 Feature Freeze | July 23, 2015 |
+v1.1 Release Candidate | August 13, 2015 |
+v1.1 Release | August 20, 2015 |
