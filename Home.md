@@ -41,3 +41,4 @@ The Astropy Project is a community effort to develop a single core package for A
 ## Archives
 
 * [Original Developer Sign-up](wiki/Original-developer-sign-up)
+* [Past Committee Members](wiki/Past-Committee-Members)
