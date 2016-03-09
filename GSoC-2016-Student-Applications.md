@@ -9,3 +9,5 @@ To add an entry, use the following Markdown syntax:
 ```
 [Your Name: Project title](https://github.com/astropy/astropy/wiki/page_name)
 ```
+
+[Esteban Pardo: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application--Esteban-Pardo:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
