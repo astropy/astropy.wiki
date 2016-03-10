@@ -33,4 +33,5 @@ I was introduced to Astropy in January 2016,Since then I have been consistently 
 * https://github.com/astropy/astropy/pull/4470
 
 ## Links to additional information
-
+* http://www.iausofa.org/thirdparty.html
+* 
