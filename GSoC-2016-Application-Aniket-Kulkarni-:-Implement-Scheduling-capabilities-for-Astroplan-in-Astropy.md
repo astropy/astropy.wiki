@@ -9,7 +9,7 @@ Major: Computer Engineering
 Current Year and Expected Graduation date: Second Year, 2018  
 Degree: B. Tech.  
 ### Project Proposal Information
-##### Proposal Title: Astropy: Implement Scheduling capabilities for Astroplan  
+##### Proposal Title: Astropy: Implement Scheduling Capabilities for Astroplan  
 ##### Proposal Abstract:  
  * Main goal is to provide basic scheduling capabilities for an observing run. It targets individuals  
    as well as small-collaborations.  
