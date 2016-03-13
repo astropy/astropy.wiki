@@ -11,3 +11,6 @@ To add an entry, use the following Markdown syntax:
 ```
 
 [Esteban Pardo: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application--Esteban-Pardo:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
+
+[Manikanta Reddy D: Ephemerides for Solar System objects in Astropy]
+(https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Manikanta-Reddy-D-:-Ephemerides-for-Solar-System-objects-in-Astropy)
