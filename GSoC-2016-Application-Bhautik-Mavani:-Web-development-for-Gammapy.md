@@ -16,11 +16,11 @@
 I use Linux mint 17.3 "Rosa" as my primary work machine and **Atom** as my primary text editor because it's very promising new editor and provide a lot of new functionality.Sometimes I also use Sublime Text 3. I am very much familiar with Git and Github.
 
 ## Programming experience
-I have been programming from last three years,I have 3-year programming experience in web developing and 2-year programming experience in python. Apart from python I have experience in C, Java, JavaScript, PHP. I have experience in numpy and Cython. I have done 3-month internship as a web developer and 1-month internship as a game developer.
+I have 3-year programming experience in web developing and 2-year programming experience in python. I have done 3-month internship as a web developer and 1-month internship as a game developer. I had developed more then 6 web app and two website using HTML,CSS,javascript(es5 and es6),AngularJS,Jquery,BackboneJS,React,Bootstrap,materialize,material-UI in Front-end and Django,NodeJS in Back-end using database MongoDB and Mysql. I am doing programming using python and java.I have done Data Analysis and Statistics course on coursera.
 
 # Project Proposal Information
 ## Proposal Title
-Implement Public API for ERFA
+Web development for Gammapy
 ## Proposal Abstract
 
 ## Proposal Detailed Description/Timeline
@@ -33,5 +33,4 @@ I was introduced to Astropy in January 2016,Since then I have been consistently 
 * https://github.com/astropy/astropy/pull/4470
 
 ## Links to additional information
-* http://www.iausofa.org/thirdparty.html
-* 
+
