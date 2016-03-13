@@ -35,6 +35,6 @@ Degree: B. Tech.
 * [https://github.com/astropy/astropy/pull/4687](https://github.com/astropy/astropy/pull/4687) [OPEN]  
 
 ##### Links to additional information:  
-* A project written in C to visualize Sorting Techniques/Algorithms can be found [here].(https://github.com/aniketk21/Sorting-Algorithms)  
+* A project written in C to visualize Sorting Techniques/Algorithms can be found [here](https://github.com/aniketk21/Sorting-Algorithms).  
 
 ### Other Schedule Information:  
