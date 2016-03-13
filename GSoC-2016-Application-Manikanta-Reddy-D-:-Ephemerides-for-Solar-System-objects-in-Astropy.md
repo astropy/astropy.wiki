@@ -38,6 +38,7 @@ In the project we will:
  + Provide for flexible choice of input and output systems.
  + Create a documentation and tutorial for using the new features, as a blog and in astropy docs.
 
+[Here](https://github.com/manikantareddyd/astropy/commit/ac2fe76e51cb0989d571c891c70b1855d9ac18ac) is a snippet of get_moon I've tried to implement
 #### Proposed Timeline
 
 
