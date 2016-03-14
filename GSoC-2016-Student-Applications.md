@@ -16,3 +16,5 @@ To add an entry, use the following Markdown syntax:
 (https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Manikanta-Reddy-D-:-Ephemerides-for-Solar-System-objects-in-Astropy)
 
 [Aniket Kulkarni: Implement Scheduling Capabilities for Astroplan in Astropy] (https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Aniket-Kulkarni-:-Implement-Scheduling-capabilities-for-Astroplan-in-Astropy)
+
+[Kumar Ayush: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Kumar-Ayush:Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
