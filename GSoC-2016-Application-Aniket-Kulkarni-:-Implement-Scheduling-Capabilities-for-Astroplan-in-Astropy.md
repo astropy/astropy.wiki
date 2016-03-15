@@ -32,7 +32,8 @@ Degree: B. Tech.
 * 15 August - 23 August: Final week  
 
 ##### Link to a patch/code sample, preferably one you have submitted to your sub-org: 
-* [https://github.com/astropy/astropy/pull/4687](https://github.com/astropy/astropy/pull/4687) [OPEN]  
+* [Add theta parameter to GaussianKernel2D](https://github.com/astropy/astropy/pull/4687) [OPEN]
+* [Make modeling render function convert to float](https://github.com/astropy/astropy/issues/4681) [Currently working on it]  
 
 ##### Links to additional information:  
 * A project written in C to visualize Sorting Techniques/Algorithms can be found [here](https://github.com/aniketk21/Sorting-Algorithms).  
