@@ -1,4 +1,6 @@
 [DRAFT]
+### Organization: OpenAstronomy  
+### Sub-org: Astropy
 ### Student Information
 Name: Aniket Kulkarni  
 Time zone: UTC +5:30  
