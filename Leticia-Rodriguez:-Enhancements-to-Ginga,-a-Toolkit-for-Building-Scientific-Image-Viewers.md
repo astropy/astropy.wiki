@@ -6,7 +6,7 @@ Email: letyrodri@gmail.com
 
 Time-zone: GMT- 3 Buenos Aires
 
-Github/BitBucket username: letyrodridc
+Github/BitBucket username: letyrodridc / letyrodri
 
 Blog: http://csnebule.blogspot.com.ar/
 
