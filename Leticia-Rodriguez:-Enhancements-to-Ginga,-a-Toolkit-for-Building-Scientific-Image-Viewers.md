@@ -1,4 +1,4 @@
-# Student Information
+## Student Information
 
 Name: Leticia Lorena Rodriguez
 
@@ -13,7 +13,7 @@ Blog: http://csnebule.blogspot.com.ar/
 Blog RSS feed: http://csnebule.blogspot.com.ar/feeds/posts/default?alt=rss
 
 
-# University Information
+## University Information
 
 University: Universidad de Buenos Aires UBA
 
