@@ -95,3 +95,4 @@ Final touches: Write documentation, clean the code...
 
 Link to patch:
 https://github.com/astropy/astropy/pull/4666
+https://github.com/astropy/photutils/pull/336
