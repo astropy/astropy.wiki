@@ -13,9 +13,10 @@ Degree: B. Tech.
 ### Project Proposal Information
 ##### Proposal Title: Astropy: Implement Scheduling Capabilities for Astroplan  
 ##### Proposal Abstract:  
- * Main goal is to provide basic scheduling capabilities for an observing run. It targets individuals  
-   as well as small-collaborations.  
- * Adding to the existing code to create a full-fledged API and the actual scheduler(s).  
+ * Main goal is to provide basic scheduling capabilities for an observing run. It targets individuals as well as small-collaborations.  
+ * Adding to the existing code to create a full-fledged API and to implement scheduling algorithm(s) for the actual scheduler(s).  
+ * Creating a GUI for Astroplan.
+  
 
 ##### Proposal Detailed Description/Timeline:  
 * 22 Apr - 22 May: Community Bonding Period. Read documentation. Set-up development environment. Get to know mentor(s).  
