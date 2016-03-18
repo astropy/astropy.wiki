@@ -32,7 +32,7 @@ Implement PSF photometry for fitting several overlapping objects at once
 
 ## Proposal Abstract
 
-Crowded field images usually present many overlapping astronomical objects in which classic aperture photometry performs poorly. In order to compute accurate photometry measurements, both the location and shape of each object in a cluster have to be estimated accurately. With that information, all light sources affecting a pixel can be deblended, which means that flux information can be obtained for each source. In this Summer of Code I will research algorithms that can solve the avobe mentioned problem and I will implement one of them.
+Crowded field images usually present many overlapping astronomical objects in which classic aperture photometry performs poorly. In order to compute accurate photometry measurements, both the location and shape of each object in a cluster have to be estimated accurately. With that information, all light sources affecting a pixel can be deblended, which means that flux information can be obtained for each source. In this Summer of Code I will research algorithms that can solve the avobe mentioned problem and I will implement one of them. This task includes finding and performing a cuantitative comparison of photometry algorithms in terms of flux estimation accuracy or efficiency. Once an algorithm is selected, it will be implemented using astropy and photutils. After the implementation, the algorithm will be evaluated on a dataset and the resulting performance will be documented.
 
 ## Proposal Detailed Description
 
