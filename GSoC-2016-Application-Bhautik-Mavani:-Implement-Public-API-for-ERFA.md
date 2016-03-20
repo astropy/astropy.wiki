@@ -20,7 +20,7 @@ I have 3-year programming experience in web developing and 2-year programming ex
 
 # Project Proposal Information
 ## Proposal Title
-Web development for Gammapy
+Implement Public API for ERFA
 ## Proposal Abstract
 
 ## Proposal Detailed Description/Timeline
