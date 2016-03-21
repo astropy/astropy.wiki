@@ -1,4 +1,3 @@
-[DRAFT]
 ### Organization: OpenAstronomy  
 ### Sub-org: Astropy
 ### Student Information
