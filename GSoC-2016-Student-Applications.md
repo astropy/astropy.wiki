@@ -20,3 +20,5 @@ To add an entry, use the following Markdown syntax:
 [Kumar Ayush: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Kumar-Ayush:Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
 
 [Michele Costa: Bridge sherpa and astropy fitting](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Michele-Costa:-Bridge-sherpa-and-astropy-fitting)
+
+[Parikshit Sakurikar: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Parikshit-Sakurikar:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
