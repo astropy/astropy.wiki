@@ -38,30 +38,51 @@ Also, a GUI using PyQT would be developed for Astroplan. This would make the Ast
 
 #####Timeline:  
  * 22 Apr - 22 May (Community Bonding Period):  
-Get to know Astropy, Astroplan and related modules/packages in detail by reading documentation and writing small programs. Design a overall concept-map for the project by discussing with the mentor(s). 
+   * Get to know Astropy, Astroplan and related modules/packages in detail by reading documentation and writing small programs. Learn PyQT. Design a overall concept-map for the project by discussing with the mentor(s). 
 
  * 23 May - 29 May (week 1):  
-   * Discuss about missing features/classes in the API with the mentor(s) (`moon_rise_time()` and `moon_set_time()`in particular). Start writing pseudo-code for classes/features and start implementing them.  
+   * Discuss about missing features/classes in the API with the mentor(s) (`moon_rise_time()` and `moon_set_time()`in particular). Read information on these features/classes. Start writing pseudo-code for classes/features and start implementing them.  
 
    * Prioritize goals for weeks 1-4.  
+
  * 30 May - 5 June (week 2):  
    * Discuss and implement important classes/functions.  
    * Write unit tests, docs.  
+
  * 6 June - 12 June (week 3):  
    * Finish writing features/classes.  
-   * Decide the components of the algorithm and dependencies. Discuss with mentor(s), write pseudo-code for classes and data-structures, and draw flowcharts.
-   * Update docs.
+   * Write tests.
+   * Update docs.  
+
  * 13 June - 19 June (week 4):  
-Discuss and implement classes and data-structures for the scheduler. Write unit tests, docs.
- * 20 June - 26 June (week 5): Mid term evaluation  
+   * Decide the components of the scheduling algorithm and dependencies. Discuss with mentor(s), write pseudo-code for classes and data-structures, and draw flowcharts.  
+
+ * 20 June - 26 June (week 5): (Mid term evaluation)  
+   * Discuss and implement classes and data-structures for the scheduler. Write unit tests, docs.  
+    
  * 27 June - 3 July (week 6):  
+   * Develop modules which will interact with the scheduler viz. Time, Coordinates, Sky charts, Graphs. These will be obtained from the existing modules.  
+
  * 4 July - 10 July (week 7):  
- * 11 July - 17 July (week 8):  
+   * Start implementing the overall scheduler. Take inputs from mentor(s).  
+
+ * 11 July - 17 July (week 8):
+   * [Implementing scheduler] [TODO] [Advice from mentor]  
+
  * 18 July - 24 July (week 9):  
+   * Finish learning PyQT. Start with GUI development.  
+
  * 25 July - 31 July (week 10):  
+TODO----GUI dev------  
+
  * 1 August - 7 August (week 11):  
- * 8 August - 14 August (week 12):  
- * 15 August - 23 August (week 13): Final week  
+TODO----GUI dev------  
+
+ * 8 August - 14 August (week 12):
+   * Buffer week. In case anything remains.  
+  
+ * 15 August - 23 August (week 13): (Final week)  
+   * Code clean-up. Improve docs. Write final tests.   
  
 ##### Link to a patch/code sample, preferably one you have submitted to your sub-org: 
 * [Add theta parameter to GaussianKernel2D](https://github.com/astropy/astropy/pull/4687) [OPEN]
