@@ -10,6 +10,9 @@ Major: Computer Engineering
 Current Year and Expected Graduation date: Second Year, 2018  
 Degree: B. Tech.  
 
+### Background:  
+I am Aniket Kulkarni, currently pursuing a B. Tech. in Computer Engg. at College of Engineering, Pune (COEP), India. I am in Second Year  
+
 ### Project Proposal Information  
 
 ##### Proposal Title: Astropy: Implement Scheduling Capabilities for Astroplan  
@@ -96,4 +99,4 @@ TODO----GUI dev------ [Advice from mentor]
 ### Other Schedule Information:  
 I have my University Final Exams from 29 April - 12 May. After that I will be having viva-voce exams within 2-4 days.  
 I commit to work for 40 hours a week (Mon-Sat). I am also willing to work on Sundays if my mentor(s) and I feel that I am falling behind with my project work.  
-I may take a vacation of 4-5 days during the GSoC period. However, I will continue to work on the project during that period, although for lesser amount of time. 
+I may take a vacation of 4-5 days during the GSoC period. However, I will continue to work on the project during that period, although for lesser amount of time.  
