@@ -22,7 +22,7 @@ Degree: PhD
 
 ###Programming Experience
 
-I have been using python for approximately 3 years (astropy, numpy, scipy, etc...) to do many of the tasks which I have to perform during my research project. A particular time that python has been most useful was when the system admin was having an issue with installing a software package. This is used to run multiple instances of some software in parallel to speed up the generation of models. So I rewrote it using basic python packages allowing it to be run on most computers. I also wrote a data reduction pipeline for my group which wraps a pre-existing software but automates many of the required steps and adds a GUI in some situations in which point and click is more useful. It also enforces a consistent naming scheme which helps to stop replication of effort. This would be my first contribution to large open source project and git is still vary new to me. 
+I have been using python for approximately 3 years (astropy, numpy, scipy, etc...) to do many of the tasks which I have to perform during my research project. A particular time that python has been most useful was when the system admin was having an issue with installing a software package. This is used to run multiple instances of some software in parallel to speed up the generation of models. So I rewrote it using basic python packages allowing it to be run on most computers. I also wrote a data reduction pipeline for my group which wraps a pre-existing software but automates many of the required steps and adds a GUI in some situations in which point and click is more useful. This would be my first contribution to large open source project and git is still vary new to me.
 
 ##### Project Proposal Information
 
