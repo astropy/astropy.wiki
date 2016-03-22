@@ -10,8 +10,24 @@ Major: Computer Engineering
 Current Year and Expected Graduation date: Second Year, 2018  
 Degree: B. Tech.  
 
-### Background:  
-I am Aniket Kulkarni, currently pursuing a B. Tech. in Computer Engg. at College of Engineering, Pune (COEP), India. I am in Second Year  
+### Bio:  
+My name is Aniket Kulkarni and I’m a Second Year UG student at College of Engineering, Pune (COEP), India. My major is Computer Engineering.
+I am very familiar with C and Python. I also have basic knowledge of Java. I have 6 months of experience with git/GitHub. I’m using Ubuntu for programming/college projects for nearly 2 years now. I’ve also completed 2 MOOCs on Python(see [1] and [2]). I’ve taken classes in Data Structures and Algorithms (DSA), Object Oriented Programming (OOP), Physics and Mathematics in college. I have basic familiarity with the Tkinter module for GUI.
+I’m currently working on a Tic-Tac-Toe game in Python for a college project. This uses the PyGTK and GTK APIs. The minimax algorithm will be implemented in this project.
+
+I’m familiar with basic Astronomy. I’ve attended talks on topics related to Astronomy organized by the Science Club and the Astronomy Club in my college.
+My name is Aniket Kulkarni and I’m a Second Year UG student at College of Engineering, Pune (COEP), India. My major is Computer Engineering.
+I am very familiar with C and Python. I also have basic knowledge of Java. I have 6 months of experience with git/GitHub. I’m using Ubuntu for programming/college projects for nearly 2 years now. I’ve also completed 2 MOOCs on Python(see [1] and [2]). I’ve taken classes in Data Structures and Algorithms (DSA), Object Oriented Programming (OOP), Physics and Mathematics in college. I have basic familiarity with the Tkinter module for GUI.
+I’m currently working on a Tic-Tac-Toe game in Python for a college project. This uses the PyGTK and GTK APIs. The minimax algorithm will be implemented in this project.
+
+I’m familiar with basic Astronomy. I’ve attended talks on topics related to Astronomy organized by the Science Club and the Astronomy Club in my college.  My name is Aniket Kulkarni and I’m a Second Year UG student at College of Engineering, Pune (COEP), India. My major is Computer Engineering.
+I am very familiar with C and Python. I also have basic knowledge of Java. I have 6 months of experience with git/GitHub. I’m using Ubuntu for programming/college projects for nearly 2 years now. I’ve also completed 2 MOOCs on Python(see [1] and [2]). I’ve taken classes in Data Structures and Algorithms (DSA), Object Oriented Programming (OOP), Physics and Mathematics in college. I have basic familiarity with the Tkinter module for GUI.
+I’m currently working on a Tic-Tac-Toe game in Python for a college project. This uses the PyGTK and GTK APIs. The minimax algorithm will be implemented in this project.
+
+I’m familiar with basic Astronomy. I’ve attended talks on topics related to Astronomy organized by the Science Club and the Astronomy Club in my college.  
+
+[1]: [MITx 6.00.1x on edX](https://www.edx.org/course/introduction-computer-science-mitx-6-00-1x-6)
+[2]: [UMich Programming for Everybody on Coursera](https://www.coursera.org/learn/python)
 
 ### Project Proposal Information  
 
@@ -88,15 +104,19 @@ TODO----GUI dev------ [Advice from mentor]
    * Submit code sample.   
  
 ##### Link to a patch/code sample, preferably one you have submitted to your sub-org: 
-* [Add theta parameter to GaussianKernel2D](https://github.com/astropy/astropy/pull/4687) [OPEN]
-* [Make modeling render function convert to float](https://github.com/astropy/astropy/pull/4697) [OPEN]
-* [Update Cython version to >=0.19 in installation docs](https://github.com/astropy/astropy/pull/4710) [OPEN] 
+* [#4687](https://github.com/astropy/astropy/pull/4687): Add theta parameter to GaussianKernel2D [OPEN]
+* [#4697](https://github.com/astropy/astropy/pull/4697): Make modeling render function convert to float [OPEN]
+* [#4710](https://github.com/astropy/astropy/pull/4710): Update Cython version to >=0.19 in installation docs [OPEN] 
 
 ##### Links to additional information:  
 * A project written in C to visualize Sorting Techniques/Algorithms can be found [here](https://github.com/aniketk21/Sorting-Algorithms).  
-* Word games(Hangman and Anagram) written in Python can be found [here](https://github.com/aniketk21/word-games).  
+* Word games(Hangman and Anagram) written in Python can be found [here](https://github.com/aniketk21/word-games).
+* Open Source Contribution: [#27](https://github.com/kivy-garden/garden.recycleview/pull/27) Fixed a typo in documentation of garden.recycleview in Kivy-garden.
+  
 
 ### Other Schedule Information:  
 I have my University Final Exams from 29 April - 12 May. After that I will be having viva-voce exams within 2-4 days.  
 I commit to work for 40 hours a week (Mon-Sat). I am also willing to work on Sundays if my mentor(s) and I feel that I am falling behind with my project work.  
-I may take a vacation of 4-5 days during the GSoC period. However, I will continue to work on the project during that period, although for lesser amount of time.  
+I may take a vacation of 4-5 days during the GSoC period. However, I will continue to work on the project during that period, although for lesser amount of time.
+
+TODO: How to contact mentor during GSoC period? Communication channel, etc.  
