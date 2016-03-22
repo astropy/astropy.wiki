@@ -72,10 +72,10 @@ Also, a GUI using PyQT would be developed for Astroplan. This would make the Ast
    * Finish learning PyQT. Discuss about overall design of the UI, UX, components of the interface.
 
  * **25 July - 31 July (week 10):**  
-   * Start with GUI development. 
+   * Start with GUI development.
 
  * **1 August - 7 August (week 11):**  
-TODO----GUI dev------  
+TODO----GUI dev------ [Advice from mentor] 
 
  * **8 August - 14 August (week 12):**
    * Buffer week. In case anything remains.  
@@ -91,7 +91,7 @@ TODO----GUI dev------
 
 ##### Links to additional information:  
 * A project written in C to visualize Sorting Techniques/Algorithms can be found [here](https://github.com/aniketk21/Sorting-Algorithms).  
-* Word games(Hangman and Anagram) written in Python can be found here(TODO).  
+* Word games(Hangman and Anagram) written in Python can be found [here](https://github.com/aniketk21/word-games).  
 
 ### Other Schedule Information:  
 I have my University Final Exams from 29 April - 12 May. After that I will be having viva-voce exams within 2-4 days.  
