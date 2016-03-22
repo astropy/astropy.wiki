@@ -24,3 +24,5 @@ To add an entry, use the following Markdown syntax:
 [Parikshit Sakurikar: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Parikshit-Sakurikar:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
 
 [Mandar Gondhalekar: Ephemerides for Solar System objects in Astropy](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Mandar-Gondhalekar:Ephemerides-for-Solar-System-objects-in-Astropy)
+
+[Anchit Jain: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Anchit-Jain:Implement-Public-API-for-ERFA)
