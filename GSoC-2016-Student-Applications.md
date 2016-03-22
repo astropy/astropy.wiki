@@ -26,3 +26,5 @@ To add an entry, use the following Markdown syntax:
 [Mandar Gondhalekar: Ephemerides for Solar System objects in Astropy](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Mandar-Gondhalekar:Ephemerides-for-Solar-System-objects-in-Astropy)
 
 [Anchit Jain: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Anchit-Jain:Implement-Public-API-for-ERFA)
+
+[Bhautik Mavani: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Bhautik-Mavani:-Implement-Public-API-for-ERFA)
