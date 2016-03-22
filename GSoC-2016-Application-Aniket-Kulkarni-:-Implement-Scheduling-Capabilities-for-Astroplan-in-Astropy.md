@@ -69,10 +69,10 @@ Also, a GUI using PyQT would be developed for Astroplan. This would make the Ast
    * [Implementing scheduler] [TODO] [Advice from mentor]  
 
  * **18 July - 24 July (week 9):**  
-   * Finish learning PyQT. Start with GUI development.  
+   * Finish learning PyQT. Discuss about overall design of the UI, UX, components of the interface.
 
  * **25 July - 31 July (week 10):**  
-TODO----GUI dev------  
+   * Start with GUI development. 
 
  * **1 August - 7 August (week 11):**  
 TODO----GUI dev------  
