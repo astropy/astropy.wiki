@@ -63,13 +63,13 @@ I have no other plans for this summer and I am quite sure that I'll be able to g
 
 ##Link to a patch/code sample, preferably one you have submitted to your sub-org
 I was introduced to Astropy in January 2016,Since then I have been consistently contributing and learning from the great community.Here is a list of all pull requests in chronological order.
- https://github.com/astropy/astropy/pull/4511
- https://github.com/astropy/astropy/pull/4637
- https://github.com/astropy/astropy/pull/4608
-https://github.com/astropy/astropy/pull/4470
+* https://github.com/astropy/astropy/pull/4511
+* https://github.com/astropy/astropy/pull/4637
+* https://github.com/astropy/astropy/pull/4608
+* https://github.com/astropy/astropy/pull/4470
 
 ##Links to additional information
-http://intermediate-and-advanced-software-carpentry.readthedocs.org/en/latest/c++-wrapping.html
-https://docs.python.org/2/extending/extending.html
-Guidelines for writing documentation http://www.astropy.org/affiliated/
-To write documentation http://www.sphinx-doc.org/en/stable/
+* http://intermediate-and-advanced-software-carpentry.readthedocs.org/en/latest/c++-wrapping.html
+* https://docs.python.org/2/extending/extending.html
+* Guidelines for writing documentation http://www.astropy.org/affiliated/
+* To write documentation http://www.sphinx-doc.org/en/stable/
