@@ -25,7 +25,7 @@ Implement Public API for ERFA
 ##Proposal Abstract
 
 API is a software-to-software interface, not a user interface. With APIs, applications talk to each other without any user knowledge or intervention. APIs also allow user to access certain internal functions of a program. In the simplest terms, an API allows one piece of software to interact with another piece of software. So we can use this public API with another project easily and any third party user can also use this API. 
-Proposal Detailed Description
+##Proposal Detailed Description
 The main goal of this project is pulling erfa out and making it public API so that any project can use it without needing astropy. The basic idea of the project is to create a new python package that provides an Python interface to the C library "ERFA". ERFA is a licensed copy of another library called SOFA, containing low-level astronomy tools. Need to figure out “_erfa” dependency and set up this dependency in new public API erfa. Make changes in “_erfa” files in new erfa API. I set up for test erfa using pytest.
 After remove _erfa from Astropy I need to change some files which is dependent in _erfa of Astropy and then I add “erfa” in “dependencies” and modify all dependent files which is dependent on _erfa. I write documentation for erfa and then build using sphinx.
 
