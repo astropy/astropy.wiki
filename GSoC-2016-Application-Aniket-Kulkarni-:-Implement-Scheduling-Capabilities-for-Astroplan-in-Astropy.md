@@ -12,12 +12,12 @@ Degree: B. Tech.
 
 ### Bio:  
 My name is Aniket Kulkarni and I’m a Second Year UG student at College of Engineering, Pune (COEP), India. My major is Computer Engineering.
-I am very familiar with C and Python. I also have basic knowledge of Java. I have 6 months of experience with git/GitHub. I’m using Ubuntu for programming/college projects for nearly 2 years now. I’ve also completed 2 MOOCs on Python(see [1] and [2]). I’ve taken classes in Data Structures and Algorithms (DSA), Object Oriented Programming (OOP), Physics and Mathematics in college. I have basic familiarity with the Tkinter module for GUI.
+I am very familiar with C and Python. I also have basic knowledge of Java. I have 6 months of experience with git/GitHub. I’m using Ubuntu for programming/college projects for nearly 2 years now. I’ve also completed 2 MOOCs on Python(see [1] and [2] below). I’ve taken classes in Data Structures and Algorithms (DSA), Object Oriented Programming (OOP), Physics and Mathematics in college. I have basic familiarity with the Tkinter module for GUI.
 I’m currently working on a Tic-Tac-Toe game in Python for a college project. This uses the PyGTK and GTK APIs. The minimax algorithm will be implemented in this project.
 
 I’m familiar with basic Astronomy. I’ve attended talks on topics related to Astronomy organized by the Science Club and the Astronomy Club in my college.  
 
-[1]: [MITx 6.00.1x on edX](https://www.edx.org/course/introduction-computer-science-mitx-6-00-1x-6)
+[1]: [MITx 6.00.1x on edX](https://www.edx.org/course/introduction-computer-science-mitx-6-00-1x-6)  
 [2]: [UMich Programming for Everybody on Coursera](https://www.coursera.org/learn/python)
 
 ### Project Proposal Information  
