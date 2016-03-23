@@ -35,13 +35,14 @@ Many features like
  * Built-in plotting functions for standard observation planning plots (airmass, parallactic angle, sky maps)  
  * Determining observability of sets of targets given an arbitrary set of constraints (i.e., altitude, airmass, moon separation/illumination  
 
-have been implemented previously in GSoC 2015. This project aims to build on this base. Existing modules viz. `astropy.coordinates`: for representing a variety of celestial/spatial coordinates, as well as converting between common coordinate systems, `astropy.time`: for conversions to/from various time standards, and the Astroquery package for accessing online astronomical data would be used. An algorithm to generate a rough schedule for observation would be developed. This algorithm will take into consideration various parameters like Observer Position, Target Position, Time of Observation, Movement of Target in a time window, and the time at which airmass in the atmosphere and light pollution from the Moon is minimum. Some efforts in developing the algorithm have taken place. We intend to further develop the algorithm.  
-`moon_rise_time()` and `moon_set_time()` are major functions that have not been implemented yet. These would be implemented.  
-Also, a GUI using PyQT would be developed for Astroplan. This would make the Astroplan package more appealing and easy to use for the user. 
+have been implemented previously in GSoC 2015. This project aims to build on this base. Existing modules like astropy.coordinates and astropy.time will be used. astropy.coordinates is used for representing a variety of celestial/spatial coordinates as well as converting between common coordinate systems. astropy.time is used for conversions to/from various time standards.The Astroquery (Astropy affiliated) package for accessing online astronomical data would be used. An algorithm to generate a rough schedule for observation would be developed. This algorithm will take into consideration various parameters like Observer Position, Target Position, Time of Observation, Movement of Target in a time window, and the time at which airmass in the atmosphere and light pollution from the Moon is minimum. Some efforts in developing the algorithm have taken place. We intend to further develop the algorithm.  
+
+`moon_rise_time()` and `moon_set_time()` are major functions that have not been implemented yet. These would be implemented. Also, any remaining functionalities would be implemented to make the Astroplan API feature-complete.  
+Also, a GUI using PyQT would be developed for Astroplan. The user will be able to enter parameters like Location, Coordinates, Target, Time of Observation, etc. A rough schedule for observation will be generated and displayed to the user making use of the algorithm developed. An option to display various graphs viz. Airmass vs. Time, Parallactic Angle vs. Time, and Sky Charts will be available. This would make the Astroplan package more appealing and easy to use for the user.  
 
 #####Deliverables:
  * An algorithm to generate a rough schedule for observations.
- * Additions to the Astroplan API. 
+ * Additions to the functionalities/features of the Astroplan API (`moon_rise_time()` and `moon_set_time()` in particular). 
  * GUI for Astroplan.
   
 
