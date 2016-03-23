@@ -38,6 +38,7 @@ Many features like
 have been implemented previously in GSoC 2015. This project aims to build on this base. Existing modules like astropy.coordinates and astropy.time will be used. astropy.coordinates is used for representing a variety of celestial/spatial coordinates as well as converting between common coordinate systems. astropy.time is used for conversions to/from various time standards.The Astroquery (Astropy affiliated) package for accessing online astronomical data would be used. An algorithm to generate a rough schedule for observation would be developed. This algorithm will take into consideration various parameters like Observer Position, Target Position, Time of Observation, Movement of Target in a time window, and the time at which airmass in the atmosphere and light pollution from the Moon is minimum. Some efforts in developing the algorithm have taken place. We intend to further develop the algorithm.  
 
 `moon_rise_time()` and `moon_set_time()` are major functions that have not been implemented yet. These would be implemented. Also, any remaining functionalities would be implemented to make the Astroplan API feature-complete.  
+
 Also, a GUI using PyQT would be developed for Astroplan. The user will be able to enter parameters like Location, Coordinates, Target, Time of Observation, etc. A rough schedule for observation will be generated and displayed to the user making use of the algorithm developed. An option to display various graphs viz. Airmass vs. Time, Parallactic Angle vs. Time, and Sky Charts will be available. This would make the Astroplan package more appealing and easy to use for the user.  
 
 #####Deliverables:
@@ -47,16 +48,18 @@ Also, a GUI using PyQT would be developed for Astroplan. The user will be able t
   
 
 #####Timeline:  
+ * **Pre-GSoC period (Upto 22 Apr):**
+   * Continue working on Astropy issues and open new Pull Requests on GitHub. Read information/documentation related to the project. Learn PyQT.  
  * **22 Apr - 22 May (Community Bonding Period):**  
-   * Get to know Astropy, Astroplan and related modules/packages in detail by reading documentation and writing small programs. Learn PyQT. Design a overall concept-map for the project by discussing with the mentor(s). 
+   * Get to know Astropy, Astroplan and related modules/ packages in detail by reading documentation and writing small programs. Design a overall concept-map for the project by discussing with the mentor(s). Discuss about missing features/classes in the API with the mentor(s).  
 
  * **23 May - 29 May (week 1):**  
-   * Discuss about missing features/classes in the API with the mentor(s) (`moon_rise_time()` and `moon_set_time()`in particular). Read information on these features/classes. Start writing pseudo-code for classes/features and start implementing them.  
+   * Read information on these features/classes. Start implementing missing features/classes (moon_rise_time() and moon_set_time() in particular).  
 
    * Prioritize goals for weeks 1-4.  
 
  * **30 May - 5 June (week 2):**  
-   * Discuss and implement important classes/functions.  
+   * Discuss and implement planned classes/features.  
    * Write unit tests, docs.  
 
  * **6 June - 12 June (week 3):**  
@@ -72,21 +75,24 @@ Also, a GUI using PyQT would be developed for Astroplan. The user will be able t
     
  * **27 June - 3 July (week 6):**  
    * Develop modules which will interact with the scheduler viz. Time, Coordinates, Sky charts, Graphs. These will be obtained from the existing modules.  
+   * Update docs.  
 
  * **4 July - 10 July (week 7):**  
    * Start implementing the overall scheduler. Take inputs from mentor(s).  
+   * Update docs.  
 
  * **11 July - 17 July (week 8):**
-   * [Implementing scheduler] [TODO] [Advice from mentor]  
+   * [Implementing scheduler] [TODO] **[Advice from mentor]**  
 
  * **18 July - 24 July (week 9):**  
-   * Finish learning PyQT. Discuss about overall design of the UI, UX, components of the interface.
+   * Finish learning PyQT. Discuss about overall design of the UI, UX, components of the GUI for Astroplan.
 
  * **25 July - 31 July (week 10):**  
-   * Start with GUI development.
+   * Start with GUI development.  
+   * Update docs.
 
  * **1 August - 7 August (week 11):**  
-TODO----GUI dev------ [Advice from mentor] 
+TODO----GUI dev------ **[Advice from mentor]** 
 
  * **8 August - 14 August (week 12):**
    * Buffer week. In case anything remains.  
@@ -111,4 +117,4 @@ I have my University Final Exams from 29 April - 12 May. After that I will be ha
 I commit to work for 40 hours a week (Mon-Sat). I am also willing to work on Sundays if my mentor(s) and I feel that I am falling behind with my project work.  
 I may take a vacation of 4-5 days during the GSoC period. However, I will continue to work on the project during that period, although for lesser amount of time.
 
-TODO: How to contact mentor during GSoC period? Communication channel, etc.  
+**TODO**: How to contact mentor during GSoC period? Communication channel, etc.  
