@@ -25,7 +25,7 @@ I’m familiar with basic Astronomy. I’ve attended talks on topics related to 
 ##### Proposal Title: Astropy: Implement Scheduling Capabilities for Astroplan  
 
 ##### Proposal Abstract:  
-This project aims at providing basic scheduling capabilities for astronomical observations. It targets individuals as well as small-collaborations. We'd like to make the API feature-complete and to implement scheduling algorithm(s) for providing a rough schedule for an observing run. We'd also like to create a GUI for Astroplan where user can input parameters like _Location_, _Coordinates_, _Target_, _Time of Observation_, etc. and a rough schedule for observation will be shown. An option to show graphs(Airmass vs. Time, Parallactic Angle vs. Time, and Sky Charts) will also be available.  
+This project aims at providing basic scheduling capabilities for astronomical observations. It targets individuals as well as small-collaborations. We'd like to make the API feature-complete and to implement scheduling algorithm(s) for providing a rough schedule for an observing run. We'd also like to create a GUI for Astroplan where user can input parameters like _Location_, _Coordinates_, _Target_, _Time of Observation_, etc. and a rough schedule for observation will be generated. An option to show graphs(Airmass vs. Time, Parallactic Angle vs. Time, and Sky Charts) will also be available.  
 
 ##### Proposal Detailed Description/Timeline:  
 
