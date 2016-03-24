@@ -1,5 +1,5 @@
 # Student Information
-* name: Ze
+* name: Zé Vinícius
 * email: jvmirca@gmail.com
 * blog: http://mirca.github.io
 
