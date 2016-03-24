@@ -49,79 +49,78 @@ This project includes looking at other astronomy codes to see how they tackle th
   </tr>
   <tr>
     <td>May 9-<br />May 13</td>
-    <td>What do we miss?</td>
-    <td>There is an implementation for DAOPHOT's daofind in photutils.detection.findstars which supposedly naively attempts to fit for as many stars in a region without taking any special care for overlapped functions. I need to verify the current implementation in detail and then jot down the details of how we differ from the DAOPHOT implementation. <br /><i><b>#TODO</b>: Talk to mentor about the code</i></td>
+    <td>The Secret Ingredient</td>
+    <td>photutils has sufficient capability to detect sources but the problem lies in fitting for overlapped sources. We naively try to fit at all positions we have in our list but that may not work best. My test results from previous week should describe the problems better. I am guessing there are issues with quality of the fits more than this being a computational cost problem. <br />This week, I will try to write pseudo-code for how DAOPHOT fits for overlapped sources; splitting them into subgroups to reduce the number of free parameters.</td>
   </tr>
   <tr>
     <td>May 16-<br />May 20</td>
-    <td>The Best Strategy</td>
-    <td>Making a critical assumption that I have a detailed idea of implementation, I will discuss during this week with the community about the possible approaches to integrate it with the current framework. If all goes well, these discussions will move straight ahead to gory details of the code such as which methods to edit; what object classes need to be defined or used, which parts may later need to be cythonized and so on. 
-    </td>
+    <td>Sharpening the Sword</td>
+    <td>Before I go ahead to implement the said pseudo-code, I would want to take a quick look into literature and learn more about the alternative approaches. I have used photutils for aperture photometry but am not very familiar with PSF photometry aspects. This is also the time I get familiar with the code in detail, deepen my community bonding and gather opinion about my implementation ideas.</td>
   </tr>
   <tr>
-    <td>May 23-May 27</td>
-    <td></td>
-    <td></td>
+    <td>May 23-<br />May 27</td>
+    <td>Strike #1</td>
+    <td>Implement the DAOPHOT algorithm for fitting multiple sources in Python</td>
   </tr>
   <tr>
     <td>May 30-June 3</td>
-    <td></td>
-    <td></td>
+    <td>Strike #1 contd.</td>
+    <td>With the critical assumption that I am able to make the algorithm work in the previous week, I think it will take me this full week to integrate it with the astropy and photutils data types and framework, while furnishing the code to work with different parameters or options and documentation.</td>
   </tr>
   <tr>
     <td>June 6-June 10</td>
-    <td></td>
-    <td></td>
+    <td>Testing the prototype</td>
+    <td>I will run performance tests whose nature I have already mentioned in the second week, to compare how my code works against the DAOPHOT standard. In the ideal scenario, there should be a difference in speed but the quality of fitting ought to be identical. If we're deviating from the ideal scenario, I will have to find the cause and fix it. In either case, I will also identify the speed critical parts of the code.</td>
   </tr>
   <tr>
     <td>June 13-June 17</td>
-    <td></td>
-    <td></td>
+    <td>Strike #2</td>
+    <td>Write speed critical parts in Cython. If I am able to get that working within a week, I am enthusiastic about trying out jit for the speed critical parts or a wrapper on FORTRAN code. This is partly for learning and fun.</td>
   </tr>
   <tr>
     <td>June 20-<br />June 25</td>
     <td>Midterm Evaluation</td>
-    <td>One day can be devoted to midterm evaluations.</td>
+    <td>One day can be devoted to midterm evaluations. I should have a demo for the photutils implementation of the DAOPHOT algorithm for fitting overlapped sources. I will write preliminary documentation for that too.</td>
   </tr>
   <tr>
-    <td>June 27-July 1</td>
-    <td></td>
-    <td></td>
+    <td>June 27-<br />July 1</td>
+    <td>Strike #2 contd./Buffer</td>
+    <td>I will complete the cythonization as mentioned. And I am keeping this week as buffer if there are unprecedented delays in my timeline above.</td>
   </tr>
   <tr>
-    <td>July 4-July 8</td>
-    <td></td>
-    <td></td>
+    <td>July 4-<br />July 8</td>
+    <td>Strike #3</td>
+    <td>Write methods and/or object classes for the complete loop of processing overlapped sources:detecting, fitting, subtracting; detecting again to find sources which we missed in the previous run because of neighboring brighter sources, fitting, subtracting;repeat. If I have the code for fitting multiple sources ready, writing and perfecting this loop should be finished withing this week.</td>
   </tr>
   <tr>
-    <td>July 11-July 15</td>
-    <td></td>
-    <td></td>
+    <td>July 11-<br />July 15</td>
+    <td>Strike #3-contd./Buffer</td>
+    <td>I have a system that works. I can now document and test it against IRAF DAOPHOT. Second buffer this week if something is off schedule.</td>
   </tr>
   <tr>
-    <td>July 18-July 22</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>July 25-July 29</td>
+    <td>July 18-<br />July 22</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>August 1-August 5</td>
+    <td>July 25-<br />July 29</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>August 8-August 12</td>
+    <td>August 1-<br />August 5</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>August 15-August 23</td>
-    <td></td>
-    <td></td>
+    <td>August 8-<br />August 12</td>
+    <td>Documentation, tests and CI</td>
+    <td>I will write documentation about my code, write the tests I've been using into standard photutils tests and pay greater attention to CI warnings if any. The current tests look fairly simple but as perfect as they have to be, I believe much thought goes into them so that could take time to write.</td>
+  </tr>
+  <tr>
+    <td>August 15-<br />August 23</td>
+    <td>Final Blow</td>
+    <td>Correcting lints, improving documentation, checking if all tests and builds work fine. Anyone should be able to use and improve the code without my intervention - those are the ideals I aim to achieve this week.</td>
   </tr>
   <tr>
     <td>August 24-August 30</td>
