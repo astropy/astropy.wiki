@@ -27,6 +27,14 @@ The popular standard DAOPHOT splits the sources into subgroups to reduce the num
 
 I want to be less ambitious and first perfect a system which works at par with an established code before looking at modern alternatives.
 
+**Technical Details**: <br />
+Here are the technical details referenced in my timeline and proposal. <br />
+<ul>
+    <li>DAOPHOT GROUP: This is the DAOPHOT algorithm that I keep mentioning through the loop [<a href="#ref2">2</a>]. The task of fitting N stars involves O(N<sup>3</sup>) computations which can be reduced to O(N<sup>3</sup>/v<sup>2</sup>) computations if divided into v subgroups. This division can be done based on a parameter where stars that fall closer than this are part of the same group.</li>
+    <li>The exact method of grouping the stars can be relevant to the optimization you obtain in terms of quality of the fit. In addition to the naive single paramter based approach, I am thinking of using a Barnes-Hut tree [<a href="#ref3">3</a>] to form and store these groups.</li>
+    <li>The above grouping can lead me towards a modification in DAOPHOT GROUP. We can fit for fewer parameters for all groups on a higher level and then fit for more parameters on a lower level only if the residuals exceed a pre-defined error limit. For example, in a field of 400 stars, we can fit for 300 stars ignoring the 100 stars which are close to some of the other 300 and if the residuals between PSF and aperture magnitude vary by more than a parameter for a subgroup of say 25 stars, we fit again withing this subgroup. This is partially inspired from Adaptive Quadrature. [<a href="#ref4">4</a>]</li>
+</ul>
+
 **Timeline**: <br />
 <table>
   <tr>
@@ -42,7 +50,7 @@ I want to be less ambitious and first perfect a system which works at par with a
   <tr>
     <td>May 2-<br />May 6</td>
     <td>Measuring the mountain</td>
-    <td><a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a> provides a performance comparison for source extraction between DAOPHOT/ALLSTAR and SExtractor. Their emphasis is on the reliability of detection and quality of results in terms of magnitudes and centroids. <br />They use artifical image simulations from Stuff and SkyMaker which allow us to know exactly the percentage and the type of input sources and their photometric properties. I will test the performance of photutils and IRAF DAOPHOT/ALLSTAR in crowded stellar fields based on photometric depth, residuals between PSF and input magnitudes and several other paramters as described in the reference.
+    <td><a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a> provides a performance comparison for source extraction between DAOPHOT/ALLSTAR and SExtractor. Their emphasis is on the reliability of detection and quality of results in terms of magnitudes and centroids. <br />They use artifical image simulations from Stuff and SkyMaker which allow us to know exactly the percentage and the type of input sources and their photometric properties. I will test the performance of photutils and IRAF DAOPHOT/ALLSTAR in crowded stellar fields based on photometric depth, residuals between PSF and input magnitudes and several other paramters as described in the reference. [<a href="#ref1">1</a>]
 <br /> You would notice and point out that I am already placing an emphasis on DAOPHOT. Being a part of IRAF, DAOPHOT stands to be the standard among professional astronomers as of now. Before we step into checking what else is available, I believe it is a safer bet to try imitating DAOPHOT's results</td>
   </tr>
   <tr>
@@ -131,3 +139,9 @@ I want to be less ambitious and first perfect a system which works at par with a
 **Additional Information**: A lot of challenges become easier for me as I have used AstroPy extensively in my projects. Please take a look at my Astro [Projects](http://cheekujodhpur.github.io/projects).
 
 I used photutils in December 2015 to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
+
+## References
+<span id="ref1">[1]</span>: <a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a><br />
+<span id="ref2">[2]</span>: DAOPHOT 1987PASP...99..191S <br />
+<span id="ref3">[3]</span>: <a href="http://arborjs.org/docs/barnes-hut">Barnes Hut</a><br />
+<span id="ref4">[4]</span>: <a href="https://en.wikipedia.org/wiki/Adaptive_quadrature">Adaptive Quadrature</a><br />
