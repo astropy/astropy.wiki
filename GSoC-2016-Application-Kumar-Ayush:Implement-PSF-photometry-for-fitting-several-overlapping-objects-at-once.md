@@ -11,13 +11,6 @@ OpenAstronomy/AstroPy
 **Homepage**: http://cheekujodhpur.github.io<br />
 **Blog**: http://cheekujodhpur.github.io/gsoc <br />
 
-#### Bio
-**About Me:** A 19 yo who loves doing Physics and writing code. I play the Violin in my free time. I also love road trips. I am a Convener for the Web n Coding Club in my institute.<br />
-**Astronomy Experience:** I have represented India twice at International Astronomy Olympiads and can brag silver medals. Last year, I contributed to selecting and mentoring the Indian team to the Olympiad which won 3 golds and the Best Team Award. 
-<br />Apart from this, I would like you to take a look at my Astronomy [Projects](http://cheekujodhpur.github.io/projects). One of them involved writing a neural network for calculating photometric redshifts and the most recent one made me well acquainted with photutils where I had to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
-<br />I also gave a talk on CCD Photometry this semester catering to the Astronomy Club in my institute.<br />
-**Coding Experience:** I started my Open Source experience at Google Code-In with Sugar Labs. I participated twice and completed only a handful of tasks as I always used to have other commitments in December. But this tiny experience taught me all about IRC, Github, PRs, CI. I also solved a beginner bug for Mozilla. My serious coding contributions are towards the astronomy codes mentioned in the previous section and writing a [software system](https://github.com/cheekujodhpur/ipho2015) for International Physics Olympiad held in India last year. I encourage you to check my [Github](http://github.com/cheekujodhpur) profile also linked above. 
-
 #### University Information
 
 **University**: Indian Institute of Technology, Bombay<br />
@@ -142,7 +135,38 @@ Here are the technical details referenced in my timeline and proposal. <br />
   </tr>
 </table>
 
+**Possible Extensions**: <br />
+<ul>
+  <li>There are always newer methods coming up in the literature. I have highlighted some of them which I won't be implementing but writing skeletal structures and pseudo code which can be implemented as an extension to my project</li>
+  <li>We are very oriented towards crowded stellar fields throughout this project but odd situations such as extended sources with asymmetric PSF and noisy background need to be tested and dealt with.</li>
+</ul>
+
 **Pull Request**: [Pending] https://github.com/astropy/photutils/pull/335<br />
+
+#### Bio
+**About Me:** A 19 year old who loves doing Physics and writing code. I play the Violin in my free time. I also love road trips. <br />
+**Astronomy Experience:** <br />
+<ul>
+<li>I have represented India twice at International Astronomy Olympiads and can brag silver medals.</li>
+<li>Last year, I contributed to selecting and mentoring the Indian team to the Olympiad which won 3 golds and the Best Team Award. </li>
+</ul>
+I would like you to take a look at my Astronomy [Projects](http://cheekujodhpur.github.io/projects):
+<ul>
+<li> Writing an artificial neural network for <a href="http://cheekujodhpur.github.io/projects/machine-learning/astronomy/2012/12/25/estimating-photometric-redshifts/">calculating photometric redshifts</a></li>
+<li>Primarily a data analysis and fitting project, <a href="http://cheekujodhpur.github.io/projects/high-energy-astrophysics/data-analysis/2013/12/25/norma-x1/">An X-Ray Study of Black Hole Candidate X Norma X-1</a></li>
+<li>My most recent Astronomy project which introduced me to photutils where I had to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report <a href="http://cheekujodhpur.github.io/media/nius-2015.pdf">here</a>. </li>
+<li>I also gave a talk on CCD Photometry this semester catering to the Astronomy Club in my institute.</li>
+</ul>
+
+**Coding Experience:** <br />
+<ul>
+  <li><a href="https://github.com/cheekujodhpur/ganit">ganit</a>: C++ code for a symbolic computation parser, does minimal stuff. Wrote in high school as my CS project.</li>
+  <li>Started my Open Source experience at Google Code-In with Sugar Labs. I participated twice and completed only a handful of tasks as I always used to have other commitments in December. But this tiny experience taught me all about IRC, Github, PRs, CI. My first merged PR: <a href="https://github.com/sugarlabs/sugar/pull/145">Shows path instead of activity name</a></li>
+  <li>Solved a <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1045751">beginner bug</a> for Mozilla. </li>
+  <li>Wrote a <a href="https://github.com/cheekujodhpur/ipho2015">software system</a> for International Physics Olympiad held in India last year. </li>
+  <li><a href="https://github.com/alankarkotwal/radio-dipole-anisotropy">Radio Dipole Anisotropy</a>: We were trying to find anisotropy in the universe with respect to distribution of radio sources in NRAO survey. This was my first bit of FORTRAN code.</li>
+  <li>I've done some commercial web development: <a href="https://www.grandimagazzinibomboniere.it/">https://www.grandimagazzinibomboniere.it/</a>; wrote this e-commerce website from scratch.</li>
+</ul>
 
 ## References
 <span id="ref1">[1]</span>: <a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a><br />
