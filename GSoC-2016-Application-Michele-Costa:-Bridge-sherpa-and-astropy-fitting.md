@@ -40,9 +40,9 @@ Goals:
 
 Proposal Detailed Description:
 
-`astropy.modeling` currently has a set of fitters these are classes which are comprised of an optimizer and a statistic function currently only the least-squares statistic is available and the optimizers are currently limited. Sherpa on the other hand has larger choice of optimizers and a fit statistics. Sherpa has a `Fit` class which can be used as a template of how to pass parameters to sherpa's optimizers however it will need to be modified to allow astropy type models. The statistics all have the same construction so should fit into a modified fitter class with relative ease. We will then use the sherpa test's to check the new code is working correctly.
+`astropy.modeling` currently has a set of fitters these are classes which are comprised of an optimizer and a statistic functions. Currently only the least-squares statistic is available and the optimizers are limited. Sherpa on the other hand has larger choice of optimizers and a fit statistics. Sherpa has a `Fit` class which can be used as a template of how to pass parameters to sherpa's optimizers however it will need to be modified to allow astropy type models. The statistics all have the same construction so should fit into a modified fitter class with relative ease. We will then use the models which occur in both sherpa and astropy to check the new code is working correctly.
 
-Sherpa has many more models than currently within astropy however there usage is very different as is there stucture. One of the nicest features of astropy models is that mathematical operations to create composite models. Sherpa models would be required allow this if they are to work together.
+Sherpa has many more models than currently within astropy however there usage is very different as is there structure. A common usage of both models is that mathematical operations can be used to create compound models which act as a single model. If they are to work together some form of wrapper is required to allow sherpa models to act like astropy models.
 
 Timeline:
 
@@ -61,17 +61,17 @@ Timeline:
     27 June - 3 July:
         Fit statistic: Continued
     4 July - 10 July:
-        Fitter & Statistic: Testing
+        Fitter & Statistic: Testing, Documentation & Tutorial
     11 July - 17 July:
         Sherpa Models to astropy models: Start making an interface so Sherpa models work like astropy models
     18 July - 24 July:
-        Sherpa Composite models: Allow mathematical operations to produce composite models.
+        Sherpa Composite models: Allow mathematical operations to produce compound models.
     25 July - 31 July:
-        Sherpa Composite models: Continued
+        Sherpa Composite models: Make compound models with a mix of sherpa and astropy models behave as expected such as allowing inter model constraints.
     1 August - 7 August:
         Final Testing and Clean up
     8 August - 14 August:
-        Documentation & Tutorial
+        Models: Documentation & Tutorial
     15 August - 23 August: Final week
 
 
