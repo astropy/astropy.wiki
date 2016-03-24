@@ -11,6 +11,11 @@ OpenAstronomy/AstroPy
 **Homepage**: http://cheekujodhpur.github.io<br />
 **Blog**: http://cheekujodhpur.github.io/gsoc <br />
 
+#### Bio
+**Experience directly relevant to proposal:** A lot of challenges become easier for me as I have used AstroPy extensively in my projects. Please take a look at my Astro [Projects](http://cheekujodhpur.github.io/projects).
+
+I used photutils in December 2015 to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
+
 #### University Information
 
 **University**: Indian Institute of Technology, Bombay<br />
@@ -23,7 +28,7 @@ OpenAstronomy/AstroPy
 **Title**: [AstroPy] Implement PSF photometry for fitting several overlapping objects at once<br />
 **Abstract**: There are several ways to do photometry and the package currently implements aperture photometry (just add up all the flux in an image in some some area) and single source point-spread-function (PSF) fitting (fit a function such as a Gaussian to the image). In many situations, sources may overlap in the image, e.g. when observing a dense star cluster, so that we need to fit many functions at once. However, the simple brute-force approach “just fit a model with hundreds of parameters” if there are hundreds of stars usually fails.
 
-The popular standard DAOPHOT splits the sources into subgroups to reduce the number of parameters. In this project, I try to implement this algorithm within AstroPy Photutils and then look at how other more modern astronomy codes tackle this problem. Speed critical parts would be jitted or coded in Cython. I plan to do elaborate testing at every stage to compare performance both in terms of quality of fits and speed.
+The popular standard DAOPHOT splits the sources into subgroups to reduce the number of parameters. In this project, I try to implement this algorithm at least and a proposed modification based on Barnes-Hut tree [<a href="#ref2">2</a>] and then look at how other more modern astronomy codes tackle this problem. Speed critical parts would be jitted or coded in Cython. I plan to do elaborate testing at every stage to compare performance both in terms of quality of fits and speed.
 
 I want to be less ambitious and first perfect a system which works at par with an established code before looking at modern alternatives.
 
@@ -56,7 +61,7 @@ Here are the technical details referenced in my timeline and proposal. <br />
   <tr>
     <td>May 9-<br />May 13</td>
     <td>The Secret Ingredient</td>
-    <td>photutils has sufficient capability to detect sources but the problem lies in fitting for overlapped sources. We naively try to fit at all positions we have in our list but that may not work best. My test results from previous week should describe the problems better. I am guessing there are issues with quality of the fits rather than this being a computational cost problem alone. <br />This week, I will try to write pseudo-code for how DAOPHOT fits for overlapped sources; splitting them into subgroups to reduce the number of free parameters.</td>
+    <td>My test results from previous week should describe the problems with photutils naive fitting approach better. I am guessing there are issues with quality of the fits rather than this being a computational cost problem alone. <br />This week, I will try to implement the naive DAOPHOT GROUP algorithm this week. Most importantly, I will write the pseudo code for my modified approach to GROUP as mentioned.</td>
   </tr>
   <tr>
     <td>May 16-<br />May 20</td>
@@ -66,7 +71,7 @@ Here are the technical details referenced in my timeline and proposal. <br />
   <tr>
     <td>May 23-<br />May 27</td>
     <td>Strike #1</td>
-    <td>Implement the DAOPHOT algorithm for fitting multiple sources in Python</td>
+    <td>Implement the modified DAOPHOT algorithm for fitting multiple sources in Python</td>
   </tr>
   <tr>
     <td>May 30-June 3</td>
@@ -76,7 +81,7 @@ Here are the technical details referenced in my timeline and proposal. <br />
   <tr>
     <td>June 6-June 10</td>
     <td>Testing the prototype</td>
-    <td>I will run performance tests whose nature I have already mentioned in the second week, to compare how my code works against the DAOPHOT standard. In the ideal scenario, there should be a difference in speed but the quality of fitting ought to be identical. If we're deviating from the ideal scenario, I will have to find the cause and fix it. In either case, I will also identify the speed critical parts of the code.</td>
+    <td>I will run performance tests whose nature I have already mentioned in the second week, to compare how my code works against the DAOPHOT standard. In the ideal scenario, there should be a difference in speed but the quality of fitting ought to be identical or better. If we're deviating from the ideal scenario, I will have to find the cause and fix it. In either case, I will also identify the speed critical parts of the code.</td>
   </tr>
   <tr>
     <td>June 13-June 17</td>
@@ -135,10 +140,7 @@ Here are the technical details referenced in my timeline and proposal. <br />
   </tr>
 </table>
 
-**Pull Request**: https://github.com/astropy/photutils/pull/335<br />
-**Additional Information**: A lot of challenges become easier for me as I have used AstroPy extensively in my projects. Please take a look at my Astro [Projects](http://cheekujodhpur.github.io/projects).
-
-I used photutils in December 2015 to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
+**Pull Request**: [Pending] https://github.com/astropy/photutils/pull/335<br />
 
 ## References
 <span id="ref1">[1]</span>: <a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a><br />
