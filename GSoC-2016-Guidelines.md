@@ -60,20 +60,19 @@ deadline).
 of your progress.
 
 7. **Start working on your application**. If you would like us to give feedback
-on your application, please create a new page on this wiki with the name ``GSoC
-2016 Application <Your Name>:<Project Name>`` and link to this page from the
-[GSoC 2016 Applications](GSoC-2016-Student-Applications) page. Please follow
+on your application, submit a *draft* of your proposal to the [Google Summer of
+Code](https://summerofcode.withgoogle.com/) site.  We suggest you follow
 the [Python organization
 template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2015). This
 [student
 guide](http://en.flossmanuals.net/GSoCStudentGuide/ch008_writing-a-proposal/)
 and [Sympy Application
 Template](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Template)
-also provides some additional advice on preparing your application.
+also provides some additional advice on preparing your application. Let your potential mentors
+know once you have done this so they can give it a look over.
 
 8. **Submit your application** via the [Google Summer of
-Code](https://summerofcode.withgoogle.com/) site! Let your potential mentors
-know once you have done this so they can give it a final look over.
+Code](https://summerofcode.withgoogle.com/) site! 
 
 ### Recommendations
 
