@@ -28,3 +28,5 @@ To add an entry, use the following Markdown syntax:
 [Anchit Jain: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Anchit-Jain:Implement-Public-API-for-ERFA)
 
 [Bhautik Mavani: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Bhautik-Mavani:-Implement-Public-API-for-ERFA)
+
+[Zé: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Ze:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
