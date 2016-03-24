@@ -29,4 +29,4 @@ To add an entry, use the following Markdown syntax:
 
 [Bhautik Mavani: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Bhautik-Mavani:-Implement-Public-API-for-ERFA)
 
-[Zé: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Ze:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
+[Zé: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Z%C3%A9:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
