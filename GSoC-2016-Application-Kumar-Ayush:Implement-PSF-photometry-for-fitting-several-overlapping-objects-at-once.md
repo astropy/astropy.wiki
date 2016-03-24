@@ -12,9 +12,11 @@ OpenAstronomy/AstroPy
 **Blog**: http://cheekujodhpur.github.io/gsoc <br />
 
 #### Bio
-**Experience directly relevant to proposal:** A lot of challenges become easier for me as I have used AstroPy extensively in my projects. Please take a look at my Astro [Projects](http://cheekujodhpur.github.io/projects).
-
-I used photutils in December 2015 to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
+**About Me:** A 19 yo who loves doing Physics and writing code. I play the Violin in my free time. I also love road trips. I am a Convener for the Web n Coding Club in my institute.<br />
+**Astronomy Experience:** I have represented India twice at International Astronomy Olympiads and can brag silver medals. Last year, I contributed to selecting and mentoring the Indian team to the Olympiad which won 3 golds and the Best Team Award. 
+<br />Apart from this, I would like you to take a look at my Astronomy [Projects](http://cheekujodhpur.github.io/projects). One of them involved writing a neural network for calculating photometric redshifts and the most recent one made me well acquainted with photutils where I had to study variable star populations and microlensing events in globular clusters. The relevant code for this is documented in the appendix of our report [here](http://cheekujodhpur.github.io/media/nius-2015.pdf).
+<br />I also gave a talk on CCD Photometry this semester catering to the Astronomy Club in my institute.<br />
+**Coding Experience:** I started my Open Source experience at Google Code-In with Sugar Labs. I participated twice and completed only a handful of tasks as I always used to have other commitments in December. But this tiny experience taught me all about IRC, Github, PRs, CI. I also solved a beginner bug for Mozilla. My serious coding contributions are towards the astronomy codes mentioned in the previous section and writing a [software system](https://github.com/cheekujodhpur/ipho2015) for International Physics Olympiad held in India last year. I encourage you to check my [Github](http://github.com/cheekujodhpur) profile also linked above. 
 
 #### University Information
 
