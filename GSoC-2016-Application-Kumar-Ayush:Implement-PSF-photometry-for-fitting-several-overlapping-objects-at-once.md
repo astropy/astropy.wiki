@@ -99,18 +99,18 @@ This project includes looking at other astronomy codes to see how they tackle th
   </tr>
   <tr>
     <td>July 18-<br />July 22</td>
-    <td></td>
-    <td></td>
+    <td>What's new in town?</td>
+    <td>There are several other packages for PSF fitting such as T-PHOT and PYGFIT. Modern literature holds claims into advanced machine learning and statistical methods such as Artifical Neural Networks and [RJMCMC](https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo). I can compare performances of these packages versus my code for a variety of odd situations such as asymmetric fitting and noisy background.</td>
   </tr>
   <tr>
     <td>July 25-<br />July 29</td>
-    <td></td>
-    <td></td>
+    <td>Doing something about it</td>
+    <td>Write object classes and skeletal structures which can incorporate some of these new ideas easily into our current framework. I can then open feature request issues. I do not plan to get even close to completing. integrating these fancier methods into photutils but I believe opening up a path and taking a step is important</td>
   </tr>
   <tr>
     <td>August 1-<br />August 5</td>
-    <td></td>
-    <td></td>
+    <td>Roughed Up Strikes/Buffer</td>
+    <td>I have no major task for the previous two weeks, so I can buffer this week to fix issues if they arise form the community within that time. I will write as much code as possible for newer methods from literature as mentioned above if the community deems them useful. Again, the aim is to jot down a skeleton which can be filled later.</td>
   </tr>
   <tr>
     <td>August 8-<br />August 12</td>
@@ -120,7 +120,7 @@ This project includes looking at other astronomy codes to see how they tackle th
   <tr>
     <td>August 15-<br />August 23</td>
     <td>Final Blow</td>
-    <td>Correcting lints, improving documentation, checking if all tests and builds work fine. Anyone should be able to use and improve the code without my intervention - those are the ideals I aim to achieve this week.</td>
+    <td>Correcting lints, improving documentation, checking if all tests and builds work fine. Anyone should be able to use and improve the code without my intervention - those are the ideals I aim to achieve this week. 1 day for writing mentor evaluation</td>
   </tr>
   <tr>
     <td>August 24-August 30</td>
