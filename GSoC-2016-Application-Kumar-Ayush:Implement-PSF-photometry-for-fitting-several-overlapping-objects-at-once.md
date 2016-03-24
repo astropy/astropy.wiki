@@ -102,7 +102,7 @@ I want to be less ambitious and first perfect a system which works at par with a
   <tr>
     <td>July 18-<br />July 22</td>
     <td>What's new in town?</td>
-    <td>There are several other packages for PSF fitting such as T-PHOT and PYGFIT. Modern literature holds claims into advanced machine learning and statistical methods such as Artifical Neural Networks and [RJMCMC](https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo). I can compare performances of these packages versus my code for a variety of odd situations such as asymmetric fitting and noisy background.</td>
+    <td>There are several other packages for PSF fitting such as T-PHOT and PYGFIT. Modern literature holds claims into advanced machine learning and statistical methods such as Artifical Neural Networks and <a target="_blank" href="https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo">RJMCMC</a>. I can compare performances of these packages versus my code for a variety of odd situations such as asymmetric fitting and noisy background.</td>
   </tr>
   <tr>
     <td>July 25-<br />July 29</td>
