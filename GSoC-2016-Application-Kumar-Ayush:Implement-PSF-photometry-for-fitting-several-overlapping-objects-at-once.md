@@ -1,28 +1,24 @@
-## Organization
-OpenAstronomy
+#### Organization/Sub Organization
+OpenAstronomy/AstroPy
 
-## Sub Organization
-AstroPy
-
-## Personal Information
+#### Personal Information
 
 **Name**: Kumar Ayush<br />
 **Email**: cheekujodhpur@gmail.com<br />
 **Telephone**: +91 946 88 54691<br />
 **Time zone**: GMT +5:30<br />
-**IRC**: <br />
 **Github username**: cheekujodhpur<br />
 **Homepage**: http://cheekujodhpur.github.io<br />
-**Blog**:
+**Blog**: http://cheekujodhpur.github.io/gsoc <br />
 
-## University Information
+#### University Information
 
 **University**: Indian Institute of Technology, Bombay<br />
 **Major**: Engineering Physics<br />
 **Current Year and Expected Graduation date**: Sophomore, graduating in 2018<br />
 **Degree**: B. Tech
 
-## Project Proposal
+#### Project Proposal
 
 **Title**: [AstroPy] Implement PSF photometry for fitting several overlapping objects at once<br />
 **Abstract**: There are several ways to do photometry and the package currently implements aperture photometry (just add up all the flux in an image in some some area) and single source point-spread-function (PSF) fitting (fit a function such as a Gaussian to the image). In many situations, sources may overlap in the image, e.g. when observing a dense star cluster, so that we need to fit many functions at once. However, the simple brute-force approach “just fit a model with hundreds of parameters” if there are hundreds of stars usually fails.
