@@ -42,13 +42,13 @@ I want to be less ambitious and first perfect a system which works at par with a
   <tr>
     <td>May 2-<br />May 6</td>
     <td>Measuring the mountain</td>
-    <td><a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a> provides a performance comparison for source extraction between DAOPHOT/ALLSTAR and SExtractor. Their emphasis is on the reliability of detection and quality of results in terms of magnitudes and centroids. <br />Inspired by the scientific methods used here, I would run a similar test comparing the performance of photutils and IRAF DAOPHOT/ALLSTAR in crowded stellar fields. It is intentional on my part to talk of 'stars' instead of 'objects' at this stage. 
+    <td><a target="_blank" href="http://arxiv.org/abs/1212.0564">arXiv:1212.0564</a> provides a performance comparison for source extraction between DAOPHOT/ALLSTAR and SExtractor. Their emphasis is on the reliability of detection and quality of results in terms of magnitudes and centroids. <br />They use artifical image simulations from Stuff and SkyMaker which allow us to know exactly the percentage and the type of input sources and their photometric properties. I will test the performance of photutils and IRAF DAOPHOT/ALLSTAR in crowded stellar fields based on photometric depth, residuals between PSF and input magnitudes and several other paramters as described in the reference.
 <br /> You would notice and point out that I am already placing an emphasis on DAOPHOT. Being a part of IRAF, DAOPHOT stands to be the standard among professional astronomers as of now. Before we step into checking what else is available, I believe it is a safer bet to try imitating DAOPHOT's results</td>
   </tr>
   <tr>
     <td>May 9-<br />May 13</td>
     <td>The Secret Ingredient</td>
-    <td>photutils has sufficient capability to detect sources but the problem lies in fitting for overlapped sources. We naively try to fit at all positions we have in our list but that may not work best. My test results from previous week should describe the problems better. I am guessing there are issues with quality of the fits more than this being a computational cost problem. <br />This week, I will try to write pseudo-code for how DAOPHOT fits for overlapped sources; splitting them into subgroups to reduce the number of free parameters.</td>
+    <td>photutils has sufficient capability to detect sources but the problem lies in fitting for overlapped sources. We naively try to fit at all positions we have in our list but that may not work best. My test results from previous week should describe the problems better. I am guessing there are issues with quality of the fits rather than this being a computational cost problem alone. <br />This week, I will try to write pseudo-code for how DAOPHOT fits for overlapped sources; splitting them into subgroups to reduce the number of free parameters.</td>
   </tr>
   <tr>
     <td>May 16-<br />May 20</td>
