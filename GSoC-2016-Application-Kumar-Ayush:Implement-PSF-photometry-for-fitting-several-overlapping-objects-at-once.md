@@ -51,8 +51,8 @@ Here are the technical details referenced in my timeline and proposal. <br />
   </tr>
   <tr>
     <td>April 25-<br />April 29</td>
-    <td><i>End of semester Examinations</i></td>
-    <td>I will have my end semester examinations till April 30. I should spend this time studying for them, but I would want to get familiar with the people who have worked on photutils during my leisure time this week.</td>
+    <td>Bond Formation</td>
+    <td>I would like to get familiar with people who have worked on Photutils during this time, learn more about their preferred coding styles; community bonding.</td>
   </tr>
   <tr>
     <td>May 2-<br />May 6</td>
