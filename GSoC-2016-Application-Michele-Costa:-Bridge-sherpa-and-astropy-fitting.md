@@ -73,7 +73,7 @@ Timeline:
     8 August - 14 August:
         Models: Documentation & Tutorial
     15 August - 23 August: Final week
-
+        Documentation: Work flow documentation for new object orientated scheme.  
 
 Link to new optimizer PR:
     [pull request](https://github.com/astropy/astropy/pull/4702)
