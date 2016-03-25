@@ -30,3 +30,5 @@ To add an entry, use the following Markdown syntax:
 [Bhautik Mavani: Implement Public API for ERFA](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Bhautik-Mavani:-Implement-Public-API-for-ERFA)
 
 [Zé: Implement PSF photometry for fitting several overlapping objects at once](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Z%C3%A9:-Implement-PSF-photometry-for-fitting-several-overlapping-objects-at-once)
+
+[Sharad Mirani: Ephemerides for Solar System Objects in Astropy](https://github.com/astropy/astropy/wiki/GSoC-2016-Proposal---Sharad-Mirani---Ephemerides-for-Solar-System-objects-in-Astropy-along-with-Barycentric-Correction)
