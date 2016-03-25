@@ -1,8 +1,7 @@
 ***
+#Google Summer of Code 2016 Proposal
 
-<center><h1>Google Summer of Code 2016 Proposal<h1></center>
-
-
+***
 ## Personal Details
 
 - Name: Sharad Mirani
@@ -16,6 +15,7 @@
 - CV Link: http://home.iitb.ac.in/~sharad.mirani/CV.pdf
 - Time-zone: IST (UTC+5:30)
 - Primary Language: English
+
 ***
 
 ## University Information
@@ -34,7 +34,7 @@
 __Have you participated previously in GSoC? when? with which project?__ No. This is my first time. 
 
 __Are you also applying to other projects?__
-No. I'm applying only to Astropy, specifically for the Ephemerides and Astroplan projects.
+No. I'm applying only to Astropy.
 
 __Expected working hours:__
 My work will be done mostly in the night. 21:00 to 05:00 (IST) are ideal working times for me. But in general I can sleep and stay awake at any time of the day making it easier for me to work with people from different time zones.
@@ -49,12 +49,12 @@ I am a 20 year old mainly interested in Data Analysis and Astronomy. In my free 
 
 __Astronomy__:
 I have represented India at :
-- International Olympiad on Astronomy and Astrophyics 2011 and 2012 held in Poland and Brazil, respectively, bagging a Gold Medal at each event. In 2011, Team India was also awarded the Silver Medal in the team competition.
+- International Olympiad on Astronomy and Astrophysics 2011 and 2012 held in Poland and Brazil, respectively, bagging a Gold Medal at each event. In 2011, Team India was also awarded the Silver Medal in the team competition.
 - Internation Astronomy Olympiad (Jr.) held in Ukraine where I got a Gold Medal with an International Rank 3.
 
 Owing to this experience, I have served thrice as Student Facilitator for the Orientation-Cum-Selection Camp, handling academic arrangements and evaluation to select the Indian teams for International Astronomy Olympiads. Last year, the Indian team to the IOAA won 3 golds and the Best Team Award.
 
-I have significant knowledge of theoretical astronomy, including astrometry, general relativity, positional astronomy and theoretical astrophysics, including high-energy phenomena, cosmology and so on. I have been working with Astropy for a course project in Astrophyiscs, and am familiar with the basic structure and coding style. I have worked on analyzing high energy spectra and ASM light curves from RXTE for fitting diskbb models to binary X-ray sources. Find the detailed report [here](http://home.iitb.ac.in/~sharad.mirani/RXTE_Report.pdf). I'm currently working on using Fermi and Astrosat CZTI data for detecting and localizing short gamma-ray bursts.
+I have significant knowledge of theoretical astronomy, including astrometry, general relativity, positional astronomy and theoretical astrophysics, including high-energy phenomena, cosmology and so on. I have been working with Astropy for a course project in Astrophysics, and am familiar with the basic structure and coding style. I have worked on analyzing high energy spectra and ASM light curves from RXTE for fitting diskbb models to binary X-ray sources. Find the detailed report [here](http://home.iitb.ac.in/~sharad.mirani/RXTE_Report.pdf). I'm currently working on using Fermi and Astrosat CZTI data for detecting and localizing short gamma-ray bursts.
 
 I have also been an integral part of Krittika - the Astronomy Club of IIT Bombay, leading a team of 5 dedicated members to organize 20 club sessions throughout the year 2014-15.
 
@@ -62,9 +62,10 @@ __Programming__: I have decent programming skills. I know and can code in Python
 
 Unfortunately, I do not have much experience with open source. But in my summer internship at Morgan Stanley - Strats & Modeling Division, I had the perfect experience required for this project. Essentially, I had to replicate and speed up the algorithm of pricing of financial products from C++ to Scala in a huge codebase. Writing tests for all the functions, devoting time to come up with the right API (and even variable names), experience with Git version control and writing the code in a sustainable and manageable manner is something I inculcated very well during this time. 
 
-On the lines of linear programming, I have also done an internship in the Production & Quantitative Methods department of [IIM - A](http://www.iimahd.ernet.in/faculty-and-research/areas-and-groups/production-and-quantitative-methods.html) wherein I formulated & solved a constrained programming problem of survivable networks using IBM-ILOG CPLEX solver. In addition to that, I have a strong background in theoritical basics of optimization as I have been pursuing the wide range of courses as a part of my IEOR Minor.
+On the lines of linear programming, I have also done an internship in the Production & Quantitative Methods department of [IIM - A](http://www.iimahd.ernet.in/faculty-and-research/areas-and-groups/production-and-quantitative-methods.html) wherein I formulated & solved a constrained programming problem of survivable networks using IBM-ILOG CPLEX solver. In addition to that, I have a strong background in theoretical basics of optimization as I have been pursuing the wide range of courses as a part of my Operations Research Minor.
 
 All this being said, I am willing to learn about and implement algorithms that are new to me, and am usually enterprising and enthusiastic about work. I think I will make a good candidate for this project. Also, you can find the details of the projects mentioned above and more in my [CV here](http://home.iitb.ac.in/~sharad.mirani/CV.pdf).
+
 ***
 ## Project Information
 
