@@ -3,4 +3,6 @@ Application [template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemp
 # Sub-organization information
 
 **Organization**: OpenAstronomy
+
 **Sub-org**: Astropy
+
