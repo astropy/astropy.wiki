@@ -68,5 +68,4 @@ Read more about work that I done at the very end of application — I have pushe
 
 # Project Proposal Information
 
-## Proposal Title: 
-> Implement image processing and source detection methods in Gammapy
+## Proposal Title: "Implement image processing and source detection methods in Gammapy"
