@@ -26,7 +26,9 @@ GSoC Blog RSS feed: <http://alcyonegammapy.blogspot.com/feeds/posts/default?alt=
 
 PR links:   
 
-1 <https://github.com/gammapy/gammapy/pull/475>
-2 <https://github.com/gammapy/gammapy/pull/456>
-3 <https://github.com/gammapy/gammapy-extra/pull/31>
+1. <https://github.com/gammapy/gammapy/pull/475>
+
+2. <https://github.com/gammapy/gammapy/pull/456>
+
+3. <https://github.com/gammapy/gammapy-extra/pull/31>
 
