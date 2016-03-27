@@ -22,6 +22,8 @@ To add an entry, use the following Markdown syntax:
 
 [Kushan Joshi: Gamma-sky.net- A web app to explore the gamma ray sky] (https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Kushan-Joshi:Gamma-sky.net:-A-web-app-to-explore-the-gamma-ray-sky)
 
+[Olga Vorokh: Image processing and source detection in Gammapy](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Olga-Vorokh:-Image-processing-and-source-detection-in-Gammapy)
+
 [Mandar Gondhalekar: Ephemerides for Solar System objects in Astropy](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Mandar-Gondhalekar:Ephemerides-for-Solar-System-objects-in-Astropy)
 
 [Manikanta Reddy D: Ephemerides for Solar System objects in Astropy]
