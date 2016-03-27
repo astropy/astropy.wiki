@@ -65,3 +65,7 @@ I am fond of singing and always take part in different concerts. I am the member
 Astronomy is my hobby and for the past several years I have been attending weekly lectures and astronomy news at my local planetarium, playing with stellarium at home and even visiting “belarusian astronomy festival” — local conference on astronomy. So, as you can see, I am very excited about combining data analysis and astronomy. That’s why I have started contributing to Gammapy!
 
 Read more about work that I done at the very end of application — I have pushed three Pull Requests.
+
+# Project Proposal Information
+
+## Proposal Title: > Implement image processing and source detection methods in Gammapy
