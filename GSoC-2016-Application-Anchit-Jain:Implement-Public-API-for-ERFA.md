@@ -44,18 +44,18 @@ I have submitted following patches to ``astropy``
   If this wrapped library is extended to wrap all functions under ERFA and exposed as a public API, this would help astropy to leverage a validated and trusted library to do computational "heavy-lifting" which might also lead to performance improvements.  
   The two major aims of this project are
   1. Create a separate package under ``liberfa`` which would be having 100% coverage for ERFA functions, good test coverage and documentation such that it follows all the guidelines for ``astropy`` affiliated package.
-  2. Use new package in astropy replacing ``_erfa`` and discuss for replacing overlapping code between ``astropy`` python code and ERFA. 
+  2. Use the new package in astropy replacing ``_erfa`` and discuss for replacing overlapping code between ``astropy`` python code and ERFA. 
 
 * ### Deliverables
   1. Working python based ERFA package wrapping original C based ERFA package, strictly adhering to ``astropy`` affiliated package guidelines.
-  2. Use new package replacing ``astropy._erfa`` and discuss for replacing overlapping code between astropy python code and ERFA.
+  2. Removal of ``astropy._erfa`` and use of this new python based ERFA package as external (but bundled) dependency.
 
 * ### Proposal Detailed Description
 
   ERFA is Essential Routines for Fundamental Astronomy which implements high-quality astronomical routines in C.  
 Currently astropy uses ERFA in ``coordinates`` and ``time`` subpackages for some angle utilities, conversions and time conversion, formatting by using ``_erfa`` subpackage.  
 But it has been under discussion in community for a long time ([#3123](https://github.com/astropy/astropy/pull/3123), [#4571](https://github.com/astropy/astropy/pull/4571)) to use ERFA as an external package in ``astropy`` by exposing ERFA as public API. Recently ([#4664](https://github.com/astropy/astropy/pull/4664)) there has been also some discussion to whether replace python code in coordinates subpackage with ERFA code.  
-Therefore exposing ERFA as public API would be beneficial for Astropy.  
+Therefore exposing ERFA as public API would be beneficial for Astropy and the larger scientific Python community.  
 I propose to do the following changes in two phases:  
 
   1. ##### Phase 1(7 weeks) - ERFA as separate package
@@ -65,13 +65,16 @@ I propose to do the following changes in two phases:
 
       1. ###### Extension of wrapping
           * First I would start with Astropy affiliated package template and using the existing ``_erfa`` code in it, to create a new package possibly named ``pyerfa``. Then I intend to extend it(wrapping) to all the remaining sections/subsections such that package could be imported as independent package, and all the ERFA  functions would work without worrying about correctness of the results, just get every ERFA function working.
-          * To increase the wrapping coverage ``erfa_generator.py`` and core templates would need to be updated such that it parses the arguments, their types and function names correctly.  
-            * Argument parser might also need to be modified if argument types couldn’t be parsed correctly.
-            * For ``docstring`` parsing existing docstring parser would need to be modified such that new parts to the docstring could be added not present in original C library.  
+	          * Currently functions under ``CopyExtendExtract`` under ``VectorMatrix`` do give some weird error on wrapping. So my first task would be to parse functions under ``CopyExtendExtract`` correctly.
+	          * Functions under other subsections were getting compiled correctly so next task would be to check that they are parsed correctly i.e. check if they do work and if not correct them.
+	          * Existing ``docstring`` parser would need to be modified such that new parts to the ``docstrings`` could be added which are not present currently in original C library.
+
+
             
       2. ###### Testing of wrappings
           * In this subphase I intend to test rigorously all the new wrappings extended to ensure result correctness following Astropy guidelines for testing.
           * This would involve testing the wrappings under different values of arguments and input types etc. using ``py.test`` module and following Astropy standard for testing.  
+          * Existing C test suite for ERFA (``t_erfa_c.c``) would be ported to Python by automatic conversion in the similar manner, by creating parsing templates for test suite and test suite generator. Parts which couldn’t be ported, would be hand-written. Through this approach we would be having exactly same test suite as of original SOFA/ERFA tests.
           * Overall objective would be to create a test suite having coverage >= 90%.
           
       3. ###### Create name aliases and improve documentation:
@@ -96,10 +99,12 @@ I propose to do the following changes in two phases:
 
 Week | Work
 --- | ---
-**Community bonding period (22 Apr - 22 May)** | Check ``_erfa`` code closely, discuss concrete approach with mentors, read documentation for ``asv``, ``cython`` .
+**Community bonding period (22 Apr - 22 May)** | Check ``astropy._erfa`` and ``liberfa/erfa`` code closely, discuss concrete approach with mentors, read documentation for ``asv``, ``cython`` .
 **Week 1 (23 May - 29 May)** | <ul><li> Setup new repository using ``astropy`` affiliated package guidelines and ``_erfa`` existing code.</li><li>Make this repository work independently without Astropy.</li></ul>
-**Weeks 2-3 (30 May - 12 June)** | <ul><li> Extend to new sections of ERFA.</li><li>Make whole package working.</li></ul>
-**Weeks 4-5 (13 June - 26 June)** | Write tests for the wrappings adhering to astropy standard.
+**Week 2 (30 May - 5 June)** | <ul><li> Extend to ``CopyExtendExtract`` subsection.</li><li>Modify parsing templates.</li></ul>
+**Week 3 (6 June - 12 June)** | <ul><li> Extend to new sections of ERFA.</li><li>Make whole package working.</li></ul>
+**Week 4 (13 June - 19 June)** | Port original test suite(``t_erfa_c.c``) to Python is similar manner (automated like wrapping).
+**Week 5 (20 June - 26 June)** | <ul><li> Convert manually tests which couldn't be converted by automation.</li><li>Ensure good coverage.</li></ul>
 **Weeks 6-7 (27 June - 10 July)** | <ul><li> Create name aliases after discussion with mentors. </li><li>Improve documentation to Astropy standard.</li></ul>
 **Week 8 (11 July - 17 July)** | <ul><li>Use new ERFA python wrappings package.</li><li>Remove existing ``_erfa`` subpackage from ``astropy``.</li></ul>
 **Week 9 (18 July - 24 July )** | Check carefully astropy code, mainly in sections ``coordinates`` and ``time`` where existing python code could be replaced by ERFA function.
