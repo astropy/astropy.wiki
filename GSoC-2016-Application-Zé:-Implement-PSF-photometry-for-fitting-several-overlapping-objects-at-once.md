@@ -40,7 +40,7 @@ _Writing tests and documentation are implicitly included on the proposed timelin
 * Prepare for midterm evaluation. Start to implement and validate at least two recent published PSF photometry algorithms for crowded fields.
 
 ### Week 6
-* I will be attending a conference this week. I will work on Sundays to make up for this.
+* I will be attending a conference from June 28 to June 30. I will work on Sundays to make up for this.
 
 ### Weeks 7-8
 * Implement and validate at least two recent published PSF photometry algorithms for crowded fields (continuation).
