@@ -4,10 +4,9 @@
 **Email** [anchitjain1234@gmail.com](mailto:anchitjain1234@gmail.com)  
 **Github** [anchitjain1234](https://github.com/anchitjain1234)  
 **IRC Nick** anchitjain@freenode   
-**Telephone** +91-8764063808  
 **Time Zone** IST (UTC + 05:30)  
-**GSOC Blog URL** [https://www.anchitja.in/blog/](https://www.anchitja.in/blog/)  
-**Blog RSS feed** [https://www.anchitja.in/blog/feed/](https://www.anchitja.in/blog/feed/)  
+**GSOC Blog URL** [http://www.anchitja.in/blog/](https://www.anchitja.in/blog/)  
+**Blog RSS feed** [http://www.anchitja.in/atom.xml/](http://www.anchitja.in/atom.xml)  
 **University information**
   * **University name** : [Birla Institute of Technology and Science Pilani](http://www.bits-pilani.ac.in/) 
   * **Major** : Computer Science, Economics 
@@ -114,7 +113,6 @@ Week | Work
 # Other Commitments
 
 1. **Do you have any other commitments during the main GSoC time period, May 23rd to August 23rd?**
-    * I would be shifting my home in end of May so I might not be available for a period of 3-4 days, but I would cope up for that in next week. 
     * My end semester examinations would be from 4 May - 15 May, so I would not be able to do much research then.
     * My new semester would be starting from 1 August, this might decrease my productivity, but I would try my best to not let it affect me.
 
@@ -127,12 +125,11 @@ No. This is first time I am applying for GSoC.
 
 # Extra information 
 
-**Link to Resume** [https://www.anchitja.in/about-me/resume](https://www.anchitja.in/about-me/resume)
+**Link to Resume** [http://www.anchitja.in/assets/resume.pdf/](http://www.anchitja.in/assets/resume.pdf/)
 
 **Alternate contacts**
   * **Email** [f2012570@pilani.bits-pilani.ac.in](mailto:f2012570@pilani.bits-pilani.ac.in) 
   * **Facebook** [anchit.jain.1234](https://www.facebook.com/anchit.jain.1234)
   * **Twitter** : [anchitjain1234](https://twitter.com/anchitjain1234) 
-
 
 
