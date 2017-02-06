@@ -37,3 +37,20 @@ Poisson distributions.
 
 ## Ideas list
 
+
+
+### Complete the ds9 region file reader/writer
+
+*Package:* regions
+
+*Suggested Mentor(s):* [Adam Ginsburg](http://github.com/keflavich), [Christoph Deil](http://github.com/cdeil)
+
+*Difficulty:* Beginner to Intermediate
+
+*Astronomy knowledge needed:* none
+
+*Programming skills:* Python
+
+#### Description
+
+ds9 region files are the de facto standard way to specify regions on the sky for many astronomers.  The [regions](https://github.com/astropy/regions) package has been developed to replace the dated [pyregion](https://github.com/astropy/pyregion) module.  To complete the transition, we need a fully operational ds9 reader/writer system, including appropriate metadata.  This project will largely entail writing and modifying a parser and producing the appropriate associated tests.  If there is time, a CASA regions reader/writer will also be developed.
