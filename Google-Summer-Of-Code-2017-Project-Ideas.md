@@ -128,3 +128,24 @@ This project includes:
 - Implement code and test cases. 
 - Test and document the steps above.
 - Update documentation and examples to show the new capabilities.
+
+### 
+
+*Package:* Astropy core (or package name)
+
+*Suggested Mentor(s):* [Adrian Price-Whelan](http://github.com/mhvk), [Erik Tollerud](http://github.com/eteq), YOUR NAME HERE
+
+*Difficulty:* Intermediate to expert
+
+*Astronomy knowledge needed:* Understanding of coordinate transformations, some knowledge of astronomical coordinate systems would be useful
+
+*Programming skills:* Python
+
+#### Description
+
+The coordinates subpackage currently only supports transforming positional coordinates, but it would be useful to develop a consistent framework for also transforming velocities (e.g., proper motion to proper motion, or proper motion to cartesian) with full support for barycentric, galactocentric, and LSR motion. This project could be:
+
+1. working with us to develop a consistent API for handling velocities within coordinates,
+2. developing a trial implementation of an API,
+3. actually doing core development to implement the new features, or
+4. some combination of all of the above.
