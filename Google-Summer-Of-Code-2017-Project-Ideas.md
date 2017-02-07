@@ -100,3 +100,32 @@ This GSoC project thus has the following high-level steps:
 - Get asv up and running regularly in a sustainable way with a maintenance model
   that allows for shared responsibility.
 - Address astropy performance issues based on the prioritized list and asv results.
+
+### Implement Distribution Support for Quantity
+
+*Package:* Astropy core
+
+*Suggested Mentor(s):* No commitments yet
+
+*Difficulty:* Intermediate
+
+*Astronomy knowledge needed:* any area of astronomy where you've seen fits files and coordinate systems
+
+*Programming skills:* Python
+
+#### Description
+
+Here is a common astronomical problem: I have a table with objects on the sky, each of which has a flux and an observation time. I match them with some other photometric  catalog and them compute certain values (e.g. the mass, the age and the accretion rate). I store all that in the table. Astropy offers a lot of classes to make this easier, for example coordinates that know how to transform between different coordinate systems.
+Once I write my publication, I need to store that table as a fits file and print it out to LaTeX. This is where the problem comes: Each of the special objects (coordinates, times, units) has metadata that does not easily fit into the data column.
+
+Astropy grew out of several independent pacakges (pyfits, asciitable) that each did one thing well, but were not very easy to interoperate. Astropy has (mostly) unified the interface, but functionally components still work separately. In this project, you will makes things interoperable. For the example above, you need to develop a protocoll that allows storage of coordinates and times in fits and ascii tables.
+There is some discussion about this in [issue 5625](https://github.com/astropy/astropy/issues/5626).
+
+This project includes:
+
+- Find breaks in the workflow as described in the example above.
+- Define protocols for meta data that make it work between different packages.
+- Solicit feedback from the community on those protocols.
+- Implement code and test cases. 
+- Test and document the steps above.
+- Update documentation and examples to show the new capabilities.
