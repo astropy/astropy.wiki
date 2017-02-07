@@ -34,10 +34,9 @@ distributions. If there is time, this could also involve expanding this system
 to support common analytically-representable distributions such as Gaussian and
 Poisson distributions.
 
+---
 
 ## Ideas list
-
-
 
 ### Complete the ds9 region file reader/writer
 
@@ -101,7 +100,7 @@ This GSoC project thus has the following high-level steps:
   that allows for shared responsibility.
 - Address astropy performance issues based on the prioritized list and asv results.
 
-### Implement Distribution Support for Quantity
+### NAME NEEDED
 
 *Package:* Astropy core
 
@@ -109,7 +108,7 @@ This GSoC project thus has the following high-level steps:
 
 *Difficulty:* Intermediate
 
-*Astronomy knowledge needed:* any area of astronomy where you've seen fits files and coordinate systems
+*Astronomy knowledge needed:* any area of astronomy where you've seen FITS files and coordinate systems
 
 *Programming skills:* Python
 
