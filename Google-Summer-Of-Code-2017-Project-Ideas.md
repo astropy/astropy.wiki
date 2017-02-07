@@ -177,7 +177,7 @@ Astropy's test helper (inside `astropy.tests`) is very useful. I have some packa
 
 *Astronomy knowledge needed:* none, although it might be helpful for understanding some of the datasets
 
-*Programming skills:* Python
+*Programming skills:* Python and basic concept about web queries and APIs
 
 #### Description
 
@@ -188,4 +188,6 @@ The Space Telescope Science Institute maintains a data archive called the Mikuls
 3. Create an astroquery module to actually implement that interface
 4. Add tests to ensure the module works correctly
 5. Generalize that architecture to extend to other imaging data products
-6.(Stretch goal) Add a module to do all the same as the above, but with *spectroscopic* data sets
+6. (Stretch goal) Add a module to do all the same as the above, but with *spectroscopic* data sets
+
+Since this project relies on upstream API development for MAST, the alternative project would be to create astroquery modules of other yet missing Archives. A list of new services that have been suggested by our users [can be found here](https://github.com/astropy/astroquery/issues?q=is%3Aissue+is%3Aopen+label%3A%22New+Service%22) and in [this summary issue](https://github.com/astropy/astroquery/issues/226).
