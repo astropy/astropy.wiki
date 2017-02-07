@@ -156,7 +156,7 @@ The coordinates subpackage currently only supports transforming positional coord
 
 *Suggested Mentor(s):* [Pey Lian Lim](http://github.com/pllim), [Brigitta Sipocz](http://github.com/bsipocz), YOUR NAME HERE
 
-*Difficulty:* Intermediate
+*Difficulty:* Advanced
 
 *Astronomy knowledge needed:* none
 
