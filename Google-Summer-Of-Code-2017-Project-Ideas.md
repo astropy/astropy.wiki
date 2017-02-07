@@ -171,7 +171,7 @@ Astropy's test helper (inside `astropy.tests`) is very useful. I have some packa
 
 *Package:* Astroquery
 
-*Suggested Mentor(s):* [Adam Ginsburg](http://github.com/keflavich), [Erik Tollerud](http://github.com/eteq), [Brigitta Sipocz](http://github.com/bsipocz)
+*Suggested Mentor(s):* [Adam Ginsburg](http://github.com/keflavich), [Erik Tollerud](http://github.com/eteq), [Brigitta Sipocz](http://github.com/bsipocz), [Pey Lian Lim](http://github.com/pllim)
 
 *Difficulty:* Beginner to Intermediate
 
