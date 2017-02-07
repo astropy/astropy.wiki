@@ -100,7 +100,7 @@ This GSoC project thus has the following high-level steps:
   that allows for shared responsibility.
 - Address astropy performance issues based on the prioritized list and asv results.
 
-### Improve Unified I/O for Astronomy Workflow
+### Seamless Combination of SkyCoord, Table, WCS, and FITS
 
 *Package:* Astropy core
 
