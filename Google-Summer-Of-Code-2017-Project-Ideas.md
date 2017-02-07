@@ -129,7 +129,7 @@ This project includes:
 - Test and document the steps above.
 - Update documentation and examples to show the new capabilities.
 
-### 
+### Implement framework for handling velocities and velocity transforms in astropy.coordinates
 
 *Package:* Astropy core (or package name)
 
