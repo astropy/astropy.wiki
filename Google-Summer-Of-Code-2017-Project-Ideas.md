@@ -131,7 +131,7 @@ This project includes:
 
 ### Implement framework for handling velocities and velocity transforms in astropy.coordinates
 
-*Package:* Astropy core (or package name)
+*Package:* Astropy core
 
 *Suggested Mentor(s):* [Adrian Price-Whelan](http://github.com/mhvk), [Erik Tollerud](http://github.com/eteq), YOUR NAME HERE
 
