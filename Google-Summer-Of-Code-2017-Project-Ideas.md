@@ -154,7 +154,7 @@ The coordinates subpackage currently only supports transforming positional coord
 
 *Package:* Astropy core
 
-*Suggested Mentor(s):* [Pey Lian Lim](http://github.com/pllim), YOUR NAME HERE
+*Suggested Mentor(s):* [Pey Lian Lim](http://github.com/pllim), [Brigitta Sipocz](http://github.com/bsipocz), YOUR NAME HERE
 
 *Difficulty:* Intermediate
 
