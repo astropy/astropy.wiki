@@ -165,3 +165,27 @@ The coordinates subpackage currently only supports transforming positional coord
 #### Description
 
 Astropy's test helper (inside `astropy.tests`) is very useful. I have some packages that does not want to use `astropy-helpers` submodule nor Astropy's package template, but could use its test helper very much. It seems natural to extract the test helper into a new package on its own, so any developer can take advantage of its extra `pytest` features (e.g., remote data, doctest, etc). Currently, the test helper uses other utility functions from `astropy.utils` and Astropy logging. Ideally, this new package would be a complete standalone. This project would be to explore ways to re-package Astropy test helper as a standalone package that is not dependent on Astropy, and make it happen.
+
+
+### Implement a module to access Space Telescope datasets from the MAST
+
+*Package:* Astroquery
+
+*Suggested Mentor(s):* [Adam Ginsburg](http://github.com/keflavich), [Erik Tollerud](http://github.com/eteq), [Brigitta Sipocz](http://github.com/bsipocz)
+
+*Difficulty:* Beginner to Intermediate
+
+*Astronomy knowledge needed:* none, although it might be helpful for understanding some of the datasets
+
+*Programming skills:* Python
+
+#### Description
+
+The Space Telescope Science Institute maintains a data archive called the Mikulski Archive for Space Telescopes (MAST).  This archive holds data from many NASA astronomy missions, most notably images from the Hubble Space Telescope.  Currently the only way to access this archive is through the [MAST web site](https://archive.stsci.edu/).  In the coming months, however, the MAST group intends to document the web APIs the MAST web site uses.  With those APIs in place, it will be possible to implement a Python module to access MAST datasets. [astroquery](http://astroquery.readthedocs.io/), an astropy affiliated package, is the ideal place to put such a module, as it already has a lot of the frameworks and tools to make this sort of module possible and easy to use.  So the aim of this project will be to implement just such a module.  A *possible* set of milestones in this project might be:
+
+1. Research/understand the MAST API sufficiently to determine who the following goal can be achieved.
+2. Determine the best interface to download Hubble Space Telescope ACS imaging
+3. Create an astroquery module to actually implement that interface
+4. Add tests to ensure the module works correctly
+5. Generalize that architecture to extend to other imaging data products
+6.(Stretch goal) Add a module to do all the same as the above, but with *spectroscopic* data sets
