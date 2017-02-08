@@ -245,4 +245,4 @@ Last summer's astroplan GSoC student began implementing a module for [scheduling
 1. Profile astroplan's rise/set functions and identify hotspots in the `SkyCoord` object
 2. Make efficiency improvements wherever possible with the findings of step 1
 3. Design/implement an API for accessing simple trigonometric rise/set calculations within astroplan's schedulers (this is where some observational astronomy experience would be handy)
-4. Test improved astroplan against some target use cases. We'd like to generate schedules for thousands of targets in <1 hour, like those required by the [LCOGT](https://lco.global) operators. 
+4. Test improved astroplan against some target use cases. We'd like to generate schedules for thousands of targets in a reasonable amounts of time, like those required by the [LCOGT](https://lco.global) operators. 
