@@ -225,3 +225,23 @@ In addition, these Jupyter notebooks will be developed:
 
 Preliminary development of this project is already underway, so some of the specific deliverables might have changed by the beginning of the summer of code.
 
+
+### Pedal to the metal: profiling and optimizing observation scheduling
+
+*Package:* Astropy core and astroplan
+
+*Suggested Mentor(s):* [Brett Morris](http://github.com/bmorris3)
+
+*Difficulty:* Intermediate
+
+*Astronomy knowledge needed:* none
+
+*Programming skills:* Python
+
+#### Description
+
+Last summer's astroplan GSoC student began implementing a module for [scheduling astronomical observations](http://astroplan.readthedocs.io/en/latest/tutorials/scheduling.html). These scheduling operations require many calls to basic coordinate calculations – e.g. when does this target rise/set? – which can be optimized at several places within astropy core in the [`SkyCoord`](http://docs.astropy.org/en/stable/api/astropy.coordinates.SkyCoord.html) object and within the astroplan package to speed up astroplan's schedulers. Some goals of this project are to: 
+
+1. Profile astroplan's rise/set functions and identify hotspots in the `SkyCoord` object
+2. Make efficiency improvements wherever possible with the findings of step 1
+3. Design/implement an API for accessing simple trigonometric rise/set calculations within astroplan's schedulers
