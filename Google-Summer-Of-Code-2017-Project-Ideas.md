@@ -226,7 +226,7 @@ In addition, these Jupyter notebooks will be developed:
 Preliminary development of this project is already underway, so some of the specific deliverables might have changed by the beginning of the summer of code.
 
 
-### Pedal to the metal: profiling and optimizing observation scheduling
+### Pedal to the metal: profiling and speeding up observation scheduling with astroplan
 
 *Package:* Astropy core and astroplan
 
@@ -234,7 +234,7 @@ Preliminary development of this project is already underway, so some of the spec
 
 *Difficulty:* Intermediate
 
-*Astronomy knowledge needed:* none
+*Astronomy knowledge needed:* none, although might be helpful if optimization API changes are needed
 
 *Programming skills:* Python
 
@@ -244,5 +244,5 @@ Last summer's astroplan GSoC student began implementing a module for [scheduling
 
 1. Profile astroplan's rise/set functions and identify hotspots in the `SkyCoord` object
 2. Make efficiency improvements wherever possible with the findings of step 1
-3. Design/implement an API for accessing simple trigonometric rise/set calculations within astroplan's schedulers
-4. Test improved astroplan against some target use cases (LCOGT)
+3. Design/implement an API for accessing simple trigonometric rise/set calculations within astroplan's schedulers (this is where some observational astronomy experience would be handy)
+4. Test improved astroplan against some target use cases. We'd like to generate schedules for thousands of targets in <1 hour, like those required by the [LCOGT](https://lco.global) operators. 
