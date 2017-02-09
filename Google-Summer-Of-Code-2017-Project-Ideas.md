@@ -230,7 +230,7 @@ Preliminary development of this project is already underway, so some of the spec
 
 *Package:* Astropy core and astroplan
 
-*Suggested Mentor(s):* [Brett Morris](http://github.com/bmorris3)
+*Suggested Mentor(s):* [Brett Morris](http://github.com/bmorris3), [Stuart Littlefair](https://github.com/stuartlittlefair)
 
 *Difficulty:* Intermediate
 
