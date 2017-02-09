@@ -1,5 +1,8 @@
 # Project ideas
 
+NOTE: the project ideas as of Feb 9, 17:00 UTC have been moved to the OpenAstronomy page at http://openastronomy.org/gsoc/gsoc2017/  - if you want to modify the ideas, please go to that page's github repo at https://github.com/OpenAstronomy/openastronomy.github.io.
+
+
 Welcome to the project ideas page for the Astropy project!  This page is a repository to collect ideas related to be both the [core Astropy package](http://astropy.readthedocs.io/en/stable/index.html) along with [affiliated packages](http://www.astropy.org/affiliated/).
 
 Astropy will be participating in the Google Summer of Code 2017 under the [OpenAstronomy organization](http://openastronomy.org).  Strong project ideas and good mentor support are needed to make a strong org application to GSoC for OpenAstronomy.
