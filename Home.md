@@ -23,7 +23,7 @@ The Astropy Project is a community effort to develop a single core package for A
 
 ### GSoC 2017
 
-* [GSoC 2017 Guidelines](wiki/GSoC-2017-Guidelines) - read these first!
+* [GSoC 2017 Guidelines](wiki/GSoC-2017-Guidelines) - read this first and follow the instructions!
 * [GSoC 2017 Project Ideas](http://openastronomy.org/gsoc/gsoc2017) (then search for `astropy` projects)
 
 ### GSoC 2016
