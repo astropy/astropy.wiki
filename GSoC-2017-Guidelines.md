@@ -33,8 +33,8 @@ idea and show a good understanding of it when you contact the Astropy
 developers. What matters is not how hard the project is, but how well matched
 you are to the project.
 
-3. **Join our GSoC applications mailing list,
-[astropy-gsoc-applications](http://groups.google.com/group/astropy-gsoc-applications), introduce yourself,
+3. **Send mail to our GSoC applications mailing list astropy-gsoc-applications@googlegroups.com, 
+introduce yourself,
 and let us know of your interest**, so that we can pair you up with two
 prospective mentors to help you prepare your application.
 
