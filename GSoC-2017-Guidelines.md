@@ -25,7 +25,7 @@ If you are interested in participating, follow these steps:
 to understand better how the program works and whether you are eligible to
 participate.
 
-2. **Take a look at the [Astropy ideas
+2. **Take a look at the [OpenAstronomy ideas
 list](http://openastronomy.org/gsoc/gsoc2017), search on `astropy` projects,
 and pick a project that matches your skills and interest**. You will increase
 your chances of being selected if you familiarize yourself with the project
