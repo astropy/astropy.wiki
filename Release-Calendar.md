@@ -14,9 +14,9 @@ v1.1 Release | September 24, 2015 | December 11, 2015
 v1.2 Feature Freeze | May 13, 2016 | May 13, 2016
 v1.2 Release Candidate | June 3, 2016 | June 10, 2016
 v1.2 Release | June 10, 2016 | June 19, 2016
-v1.3 Feature Freeze | December 2, 2016 |
-v1.3 Release Candidate | December 9, 2016 |
-v1.3 Release | December 16, 2016 |
+v1.3 Feature Freeze | December 2, 2016 | December 7, 2016
+v1.3 Release Candidate | December 9, 2016 | December 13, 2016
+v1.3 Release | December 16, 2016 | December 23, 2016
 v2.0 Release | June 2017 |
 v3.0 Release | December 2017 |
 v3.1 Release | June 2018 |
