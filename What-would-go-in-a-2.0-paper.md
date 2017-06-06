@@ -36,7 +36,7 @@ Options:
 
 ## What to we want people to cite?
 
-The [first astropy papaer](http://adsabs.harvard.edu/abs/2013A%26A...558A..33A) has over 200 citations and counting. In that sense it does a good job of giving academic credit to the early contributors, but not to the new contributors. 
+The [first astropy paper](http://adsabs.harvard.edu/abs/2013A%26A...558A..33A) has over ~~200~~670 citations and counting. In that sense it does a good job of giving academic credit to the early contributors, but not to the new contributors. 
 Do we want one highly cited paper or dilute the citations?
 Options are:
 
