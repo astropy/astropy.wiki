@@ -1,7 +1,7 @@
 ## Overall goals of the paper, in no specific order:
 
 - Discuss implementation details, tests with other implementations, show robustness, referring to externals tests such as comparison of PINT (which relies on `Time`) with standard pulsar timing package tempo2
-[hamogu: To me seems to be a **very** important point, because this data-driven approach to software quality is still quite rare in astronomy. It would give a reference for the quality of a package only for astropy users, but for the somparison packages as well.] 
+[hamogu: To me seems to be a **very** important point, because this data-driven approach to software quality is still quite rare in astronomy. It would give a reference for the quality of a package not only for astropy users, but for the comparison packages as well.] We've done this type of comparison with different packages both for time and coordinates and to my knowlegde we might well be the first team to run the comparison over such a large number of packages using all sorts of languages.
 - Give update of new capabilities (enhancements of Quantity, modelling, Tables with time and coordinate columns, etc.) [MHvK: seems slightly premature]
 - Show how astropy fits in a larger ecosystem (VO work, fits files, ...) [???]
 
@@ -22,6 +22,9 @@
 - The astropy-helpers framework for affiliated packages
 - Organizational challenges and how we surmounted them (or didn't...)
 - Would it be worth referring to any specific research that has used Astropy in a particularly interesting way?
+- wcsaxes for plotting
+- bolometric mags in units
+- major additions to statistics subpackage
 
 ## Who will be the authors?
 Options:
