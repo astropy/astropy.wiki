@@ -67,3 +67,29 @@ to try and avoid the citation dilation issue. Though I think we should
 think about what is more important - having one paper with 500 citations
 or five papers with 100 citations - the latter does a lot more for most
 people's h-index. 
+
+### A. Price-Whelan
+
+A somewhat radical idea would be to have 3 papers, possibly with
+different author lists:
+
+(1) Devoted to discussing new features since the last release,
+identifying areas that have seen the most growth and identifying areas
+that need support from the community going forward. Being honest about
+critical subpackages that need support and maintainers with evidence
+of their impact might be useful for future funding proposals? It would
+at least provide a place to cite for justifying the need for money and
+people,
+
+(2) What we have learned about the development model? I think this is
+sufficiently important that it warrants its own paper. I'm sure many
+of you have great ideas for what could go in a paper like this.
+
+(3) Astropy-helpers, the affiliated package template, and affiliated
+packages. Discuss the broader ecosystem and highlight success stories.
+Not as sure about what would go in this paper, but I think it is a big
+enough topic.
+
+Of course, these could all be stuffed in a single paper as sections,
+but I think Astropy is mature and impactful enough to deserve a paper
+series.
