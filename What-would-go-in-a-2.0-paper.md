@@ -5,26 +5,27 @@
 - Give update of new capabilities (enhancements of Quantity, modelling, Tables with time and coordinate columns, etc.) [MHvK: seems slightly premature]
 - Show how astropy fits in a larger ecosystem (VO work, fits files, ...) [???]
 
+
 ## Ideas, in no specific order 
 (not all of these need to make it into the paper):
 
 - Modeling
 - SAMP
-- Cone search
+- ~Cone search~ deprecated  in v2.0 as moved out to astroquery
 - Upgrades to units/quantity (including using Numpy arrays)
 - Table grouping
 - New coordinate framework
 - Convolution
 - Coordinate benchmarks
 - Brief discussion of the ambiguities of Galactic coordinates. (As part of a push to standardize?)
-- statistics
-- Analytic functions
-- The astropy-helpers framework for affiliated packages
+- ~Analytic functions~ in the process of being moved into modeling
+- The astropy-helpers framework and the package template for (affiliated) packages
 - Organizational challenges and how we surmounted them (or didn't...)
 - Would it be worth referring to any specific research that has used Astropy in a particularly interesting way?
-- wcsaxes for plotting
+- wcsaxes and other functionality from visualization for plotting
 - bolometric mags in units
 - major additions to statistics subpackage
+- versioning of constants (pending it gets into v2.0)
 
 ## Who will be the authors?
 Options:
