@@ -18,6 +18,7 @@
 - Convolution
 - Coordinate benchmarks
 - Brief discussion of the ambiguities of Galactic coordinates. (As part of a push to standardize?)
+- Implementation of the Galactocentric coordinate frame
 - ~Analytic functions~ in the process of being moved into modeling
 - The astropy-helpers framework and the package template for (affiliated) packages
 - Organizational challenges and how we surmounted them (or didn't...)
