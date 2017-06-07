@@ -2,7 +2,7 @@
 
 - Discuss implementation details, tests with other implementations, show robustness, referring to externals tests such as comparison of PINT (which relies on `Time`) with standard pulsar timing package tempo2
 [hamogu: To me seems to be a **very** important point, because this data-driven approach to software quality is still quite rare in astronomy. It would give a reference for the quality of a package not only for astropy users, but for the comparison packages as well.] We've done this type of comparison with different packages both for time and coordinates and to my knowlegde we might well be the first team to run the comparison over such a large number of packages using all sorts of languages.
-- Give update of new capabilities (enhancements of Quantity, modelling, Tables with time and coordinate columns, etc.) [MHvK: seems slightly premature]
+- Give update of new capabilities (enhancements of Quantity, modelling, Tables with time and coordinate columns, etc.)
 - Show how astropy fits in a larger ecosystem (VO work, fits files, ...) [???]
 
 
@@ -12,9 +12,14 @@
 - Modeling
 - SAMP
 - ~Cone search~ deprecated  in v2.0 as moved out to astroquery
-- Upgrades to units/quantity (including using Numpy arrays)
-- Table grouping
-- New coordinate framework
+- Upgrades to units/quantity (including logarithmic units and [bolometric] magnitudes,
+  speed up with numpy 1.13; interaction with numpy arrays)
+- Table grouping; new QTable
+- Groundwork between making different classes behave more similarly: ShapedLikeNDArray for shape
+  manipulation, DataInfo property for allowing something to be part of a Table.
+- New coordinate framework, including proper motions;
+- Inclusion of JPL ephemerides in SkyCoord transformations, barycentric corrections.
+- Use of Representations for vector algebra.
 - Convolution
 - Coordinate benchmarks
 - Brief discussion of the ambiguities of Galactic coordinates. (As part of a push to standardize?)
@@ -24,15 +29,19 @@
 - Organizational challenges and how we surmounted them (or didn't...)
 - Would it be worth referring to any specific research that has used Astropy in a particularly interesting way?
 - wcsaxes and other functionality from visualization for plotting
-- bolometric mags in units
-- major additions to statistics subpackage
+- major additions to statistics subpackage (e.g., Lomb-Scargle)
 - versioning of constants (pending it gets into v2.0)
+- difficulty of dealing with poor design choices (arguably units on columns, fixing default unit of angles
+  in SkyCoord)
+- difficulty of deciding where general use ends and a "handy feature for some" starts, i.e., how to
+  refuse PRs and how to deal with the maintenance burden.
+- update on testing and documentation framework.
 
 ## Who will be the authors?
 Options:
 
 - All contributors ever.
-- All contributors after 2013 (paper I).
+- All contributors after 2013 (paper I). [MHvK: prefer this option; earlier contributors get credit via Paper I]
 
 ## What to we want people to cite?
 
@@ -40,7 +49,7 @@ The [first astropy paper](http://adsabs.harvard.edu/abs/2013A%26A...558A..33A) h
 Do we want one highly cited paper or dilute the citations?
 Options are:
 
-- Ask people to cite only the most recent paper. [hamogu: My preferred option. Simple. Paper I has enough citations to be important. Gives credit to recent contributors.]
+- Ask people to cite only the most recent paper. [hamogu: My preferred option. Simple. Paper I has enough citations to be important. Gives credit to recent contributors. MHvK: agreed.]
 - Ask people to cite all papers. (Fine for now, gets messy in 2025 when we have paper VI).
 - Ask people to cite paper I  and the most recent.
 
