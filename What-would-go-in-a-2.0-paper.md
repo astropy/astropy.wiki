@@ -1,7 +1,7 @@
 
 ***
 Outdated: The article is now written on [authorea](https://www.authorea.com/users/1327/articles/179789).
-The draft is open for reading and commenting by all.Contact hamogu (hguenther at mit dot edu) for edit permissions and he'll add you.
+The draft is open for reading and commenting by all.Contact hamogu (hgunther at mit dot edu) for edit permissions and he'll add you.
 
 ***
 
