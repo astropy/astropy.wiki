@@ -1,3 +1,11 @@
+
+***
+Outdated: The article is now written on [authorea](https://www.authorea.com/users/1327/articles/179789).
+The draft is open for reading and commenting by all.Contact hamogu (hguenther at mit dot edu) for edit permissions and he'll add you.
+
+***
+
+
 ## Overall goals of the paper, in no specific order:
 
 - Discuss implementation details, tests with other implementations, show robustness, referring to externals tests such as comparison of PINT (which relies on `Time`) with standard pulsar timing package tempo2
@@ -102,3 +110,4 @@ enough topic.
 Of course, these could all be stuffed in a single paper as sections,
 but I think Astropy is mature and impactful enough to deserve a paper
 series.
+***
