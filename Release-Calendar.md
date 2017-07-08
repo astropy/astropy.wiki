@@ -17,9 +17,10 @@ v1.2 Release | June 10, 2016 | June 19, 2016
 v1.3 Feature Freeze | December 2, 2016 | December 7, 2016
 v1.3 Release Candidate | December 9, 2016 | December 13, 2016
 v1.3 Release | December 16, 2016 | December 23, 2016
-v2.0 Feature Freeze | June 16th, 2017 |
-v2.0 Release | June 30th, 2017 |
-v3.0 Release | December 2017 |
+v2.0 Feature Freeze | June 16th, 2017 | June 27th, 2017
+v2.0 Release | June 30th, 2017 | July 7th, 2017
+v3.0 Feature Freeze | December 22nd, 2017 |
+v3.0 Release | January 4th, 2017 |
 v3.1 Release | June 2018 |
 v3.2 Release | December 2018 |
 v3.3 Release | June 2019 |
