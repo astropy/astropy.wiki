@@ -57,8 +57,6 @@ To avoid duplication of effort if you intend to work on implementing a new model
 * [king2d](http://pythonhosted.org/Astropysics/coremods/models.html#astropysics.models.King2DrModel)
 * [lorentz2d](http://cxc.cfa.harvard.edu/sherpa/ahelp/lorentz2d.html)
 * [poisson](http://cxc.cfa.harvard.edu/sherpa/ahelp/poisson.html)
-* [schechter](http://cxc.cfa.harvard.edu/sherpa/ahelp/schechter.html) - note: [documentation PR](https://github.com/astropy/astropy/pull/6366)
-* [shell2d](http://gammalib.sourceforge.net/doxygen/classGModelRadialShell.html)
 * Curved power law. In [sherpa](http://cxc.cfa.harvard.edu/sherpa/ahelp/logparabola.html) and [GammaLib](http://gammalib.sourceforge.net/doxygen/classGModelSpectralLogParabola.html#details)
 
 * [bremsstrahlung](http://cxc.cfa.harvard.edu/sherpa/ahelp/bremsstrahlung.html)
