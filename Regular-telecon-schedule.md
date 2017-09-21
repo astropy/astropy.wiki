@@ -6,7 +6,7 @@ For reference, see the [Release Calendar](wiki/Release-Calendar)
 
 ## Future meetings
 
-### 2017-10-20 — [15:00 UTC](http://bit.ly/2xqWEhk)
+### 2017-10-20 — [15:00 UTC](http://bit.ly/2xqJQaJ)
 
 _Focus:_ v2.0 paper
 
