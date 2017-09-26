@@ -15,7 +15,7 @@ _Other agenda items:_
 
 ### (TBD) ~2017-12-08
 
-_Focus:_ _Check-in before v3.0 feature freeze (_needs doodle_)
+_Focus:_ Check-in before v3.0 feature freeze (_needs doodle_)
 
 _Other agenda items:_
 - ...
