@@ -8,8 +8,7 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2017-12-08 — [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=15&min=0&sec=0&p1=179&p2=136&p3=111&p4=83)
-
+### 2017-12-08 — time TBD
 _Note: plan for a 2 hour telecon_
 
 _Focus:_ 
