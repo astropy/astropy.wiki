@@ -2,13 +2,13 @@ We plan to have regular, general check-in telecons for the Astropy project, roug
 
 For reference, see the [Release Calendar](https://github.com/astropy/astropy/wiki/Release-Calendar)
 
+[Minutes and running notes for all meetings](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
+
 # Rough schedule
 
 ## Future meetings
 
 ### 2017-12-08 — [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=15&min=0&sec=0&p1=179&p2=136&p3=111&p4=83)
-
-[Minutes](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
 
 _Note: plan for a 2 hour telecon_
 
