@@ -6,21 +6,18 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2017-10-20 — [15:00 UTC](http://bit.ly/2xqJQaJ)
-
-_Focus:_ v2.0 paper
-
-_Other agenda items:_
-- ...
-
 ### 2017-12-08 — [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=15&min=0&sec=0&p1=179&p2=136&p3=111&p4=83)
 
+[Minutes](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
+
+_Note: plan for a 2 hour telecon_
+
 _Focus:_ 
-* Check-in before v3.0 feature freeze
 * Wrapping up the v2.0 paper
+* Check-in before v3.0 feature freeze
 
 _Other agenda items:_
-- <Edit me and add here!>
+- __no time for other items this month - sorry!__
 
 ### (TBD) ~2018-01-19
 
@@ -51,3 +48,7 @@ _Other agenda items:_
 - ...
     
 ## Past meetings
+
+### 2017-10-20 — [15:00 UTC](http://bit.ly/2xqJQaJ)
+
+_Focus:_ v2.0 paper
