@@ -13,12 +13,14 @@ _Focus:_ v2.0 paper
 _Other agenda items:_
 - ...
 
-### (TBD) ~2017-12-08
+### 2017-12-08 — [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=15&min=0&sec=0&p1=179&p2=136&p3=111&p4=83)
 
-_Focus:_ Check-in before v3.0 feature freeze (_needs doodle_)
+_Focus:_ 
+* Check-in before v3.0 feature freeze
+* Wrapping up the v2.0 paper
 
 _Other agenda items:_
-- ...
+- <Edit me and add here!>
 
 ### (TBD) ~2018-01-19
 
