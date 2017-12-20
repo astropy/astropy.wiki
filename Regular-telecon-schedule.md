@@ -26,6 +26,7 @@ _Other agenda items:_
 _Focus:_ Feature planning v3.1
 
 _Other agenda items:_
+- GSoC ideas (org deadline 23 Jan)
 - ...
 
 ### (TBD) ~2018-03-02
