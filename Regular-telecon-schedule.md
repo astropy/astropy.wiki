@@ -8,19 +8,6 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2017-12-08 — [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=14&min=0&sec=0&p1=179&p2=234&p3=136&p4=111&p5=83)
-
-[Join here with BlueJeans](https://bluejeans.com/785908714)
-
-_Note: plan for a 2 hour telecon_
-
-_Focus:_ 
-* Wrapping up the v2.0 paper
-* Check-in before v3.0 feature freeze
-
-_Other agenda items:_
-- __no time for other items this month - sorry!__
-
 ### (TBD) ~2018-01-19
 
 _Focus:_ Feature planning v3.1
@@ -51,6 +38,19 @@ _Other agenda items:_
 - ...
     
 ## Past meetings
+
+### 2017-12-08 — [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=12&day=8&hour=14&min=0&sec=0&p1=179&p2=234&p3=136&p4=111&p5=83)
+
+[Join here with BlueJeans](https://bluejeans.com/785908714)
+
+_Note: plan for a 2 hour telecon_
+
+_Focus:_ 
+* Wrapping up the v2.0 paper
+* Check-in before v3.0 feature freeze
+
+_Other agenda items:_
+- __no time for other items this month - sorry!__
 
 ### 2017-10-20 — [15:00 UTC](http://bit.ly/2xqJQaJ)
 
