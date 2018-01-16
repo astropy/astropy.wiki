@@ -8,7 +8,7 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2018-01-22
+### ~2018-01-29
 
 _Focus:_ Feature planning v3.1
 
