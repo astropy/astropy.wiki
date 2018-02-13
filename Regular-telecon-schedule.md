@@ -8,13 +8,13 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### ~2018-01-29
+### ~2018-02-16
 
 _Focus:_ Feature planning v3.1
 
 _Other agenda items:_
-- GSoC ideas (org deadline 23 Jan)
-- ...
+- New release schedule
+- GSoC
 
 ### (TBD) ~2018-03-02
 
