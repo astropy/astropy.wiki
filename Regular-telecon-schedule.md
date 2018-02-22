@@ -16,6 +16,14 @@ _Other agenda items:_
 - New release schedule
 - GSoC
 
+Connect here: https://bluejeans.com/839124792
+
+Or, via phone:
+* +1.408.740.7256 (United States)
+* +1.888.240.2560 (US Toll Free)
+* +1.408.317.9253 (Alternate number)
+* Meeting ID: 839 124 792
+
 ### (TBD) ~2018-03-20
 
 _Focus:_ _unscheduled_
