@@ -38,7 +38,7 @@ introduce yourself,
 and let us know of your interest**, so that we can pair you up with two
 prospective mentors to help you prepare your application.
 
-4. **Fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSd-d3pfwx9VQ27mR9p4sP9k4TFuRDLZFZHV_7syf9aDCiVa7Q/viewform?c=0&w=1)** as it makes it easier for us
+4. **Fill out [this form]()** as it makes it easier for us
 to keep track of your interest (note that this does not replace getting in
 touch with the mailing list)
 
