@@ -8,7 +8,7 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2018-03-20 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=30&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
+### 2018-03-30 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=30&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
 _Focus:_ v3.1
 
