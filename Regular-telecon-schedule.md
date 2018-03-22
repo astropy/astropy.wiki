@@ -14,6 +14,7 @@ _Focus:_ v3.1
 
 _Other agenda items:_
 - GSOC
+- NSF Grant Proposal
 
 ### (TBD) ~2018-05-04
 
