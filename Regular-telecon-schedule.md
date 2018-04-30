@@ -8,14 +8,6 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2018-03-30 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=30&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
-
-_Focus:_ v3.1
-
-_Other agenda items:_
-- GSOC
-- NSF Grant Proposal
-
 ### (TBD) ~2018-05-04
 
 _Focus:_ Check-in at end of Python in Astronomy 2018 (30 April–4 May)
@@ -31,6 +23,14 @@ _Other agenda items:_
 - ...
     
 ## Past meetings
+
+### 2018-03-30 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=30&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
+
+_Focus:_ v3.1
+
+_Other agenda items:_
+- GSOC
+- NSF Grant Proposal
 
 ### 2018-02-23 [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=02&day=23&hour=15&min=0&sec=0&p1=179&p2=234&p3=136&p4=111&p5=83)
 
