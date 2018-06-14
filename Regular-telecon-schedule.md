@@ -8,16 +8,9 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### (TBD) ~2018-05-04
+### (TBD) ~2018-06-22
 
-_Focus:_ Check-in at end of Python in Astronomy 2018 (30 April–4 May)
-
-_Other agenda items:_
-- ...
-
-### (TBD) ~2018-06-15
-
-_Focus:_ Check-in before v3.1 feature freeze (_needs doodle_)
+_Focus:_ 
 
 _Other agenda items:_
 - ...
