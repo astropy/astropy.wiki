@@ -8,7 +8,7 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### (TBD) ~2018-06-22
+### 2018-06-22 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=6&day=22&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
 _Focus:_ 
 
