@@ -10,6 +10,23 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ### 2018-06-22 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=6&day=22&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
+_Connection info:_
+
+To join the Meeting:
+https://bluejeans.com/783549521
+
+To join via Room System:
+Video Conferencing System: bjn.vc -or-199.48.152.152
+Meeting ID : 783549521
+
+To join via phone :
+1)  Dial:
++1.408.740.7256 (United States)
++1.888.240.2560 (US Toll Free)
++1.408.317.9253 (Alternate number)
+(see all numbers - http://bluejeans.com/numbers)
+2)  Enter Conference ID : 783549521
+
 _Focus:_ 
 
 _Other agenda items:_
