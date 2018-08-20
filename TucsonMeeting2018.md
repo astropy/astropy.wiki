@@ -1,5 +1,5 @@
 # Date
-3-7 December 3-7, 2018 
+3-7 December, 2018 
 
 # Location
 NOAO, Tucson, AZ. 
