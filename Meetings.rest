@@ -1,5 +1,11 @@
-* [[CfA Meeting, 12-14 October 2011 | CfAMeeting2011]] - [[Agenda | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]] - [[Minutes | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
+* [[Tucson Meeting, 2018 | TucsonMeeting2018]]
+* [[New York Meeting, 18-22 September 2017 | NewYorkMeeting2017]]
+
+
+* [[Yale Meeting, 7-8 October 2013 | YaleMeeting2013]]
+
 
 * [[STScI Meeting, 9-10 October 2012 | STScIMeeting2012]] - [[Minutes | https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2012]]
 
-* [[Yale Meeting, 7-8 October 2013 | YaleMeeting2013]]
+
+* [[CfA Meeting, 12-14 October 2011 | CfAMeeting2011]] - [[Agenda | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]] - [[Minutes | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
