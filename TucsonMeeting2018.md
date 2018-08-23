@@ -1,3 +1,21 @@
+* [Logistics](#logistics)
+    * [Lodging](#lodging)
+* [Remote Participation](#remote)
+    * [Slack](#slack)
+* [Agenda](#agenda)
+    * [Monday: Dec 3, 2018](#mon)
+    * [Tuesday: Dec 4, 2018](#tue)
+    * [Wednesday: Dec 5, 2018](#wed)
+    * [Thursday: Dec 6, 2018 (Sprint)](#thu)
+    * [Friday: Dec 7, 2018 (Sprint)](#fri)
+    * [Breakout Planning](#breakout)
+* [Code of Conduct](#coc)
+* [SOC](#soc)
+* [LOC](#loc)
+
+
+<a name="logistics"/>
+
 # Logistics
 Event: Winter 2018 Astropy Coordination Meeting\
 Hosts: NOAO, Gemini, and LSST\
@@ -9,6 +27,8 @@ Directions from hotel to the conference room via Google Map: https://goo.gl/maps
 Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (TUS). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
 
 
+<a name="lodging"/>
+
 ## Lodging
 [Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Stay tuned for booking instructions*
 
@@ -16,7 +36,15 @@ Conference rate: 93 USD, plus 12.05% and 4 USD bed tax
 
 Note that conference rate has limited rooms available. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson).
 
+
+<a name="remote"/>
+
 # Remote Participation
+
+TBD
+
+
+<a name="slack"/>
 
 ## Slack
 
@@ -29,19 +57,34 @@ Other non-meeting specific channels are also available for use in the workspace.
 
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
 
+
+<a name="agenda"/>
+
 # Agenda
+
+
+<a name="mon"/>
 
 ## Monday: Dec 3, 2018
 
 TBD
 
+
+<a name="tue"/>
+
 ## Tuesday: Dec 4, 2018
 
 TBD
 
+
+<a name="wed"/>
+
 ## Wednesday: Dec 5, 2018
 
 TBD
+
+
+<a name="thu"/>
 
 ## Thursday: Dec 6, 2018 (Sprint)
 
@@ -49,23 +92,38 @@ TBD
 
 TBD
 
+
+<a name="fri"/>
+
 ## Friday: Dec 7, 2018 (Sprint)
 
 *Note: Concurrent with Jupyter workshop*
 
 TBD
 
+
+<a name="breakout"/>
+
 ## Breakout Planning
 
 https://github.com/orgs/astropy/projects/2
 
+
+<a name="coc"/>
+
 # Code of Conduct
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
+
+
+<a name="soc"/>
 
 # SOC
 * Pey Lian Lim (STScI)
 * Steve Crawford (STScI)
 * Kelle Cruz (CUNY Hunter College & AMNH)
+
+
+<a name="loc"/>
 
 # LOC
 * Mia Hartman (NOAO)
