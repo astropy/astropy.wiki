@@ -30,7 +30,10 @@ Other non-meeting specific channels are also available for use in the workspace.
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
 
 # Agenda
-TBD
+
+## Breakout Planning
+
+https://github.com/orgs/astropy/projects/2
 
 # Code of Conduct
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
