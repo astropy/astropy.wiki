@@ -36,4 +36,4 @@ TBD
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
 # SOC
-Pey-Lian Lim, Steve Crawford, Kelle Cruz
+Pey Lian Lim, Steve Crawford, Kelle Cruz
