@@ -31,6 +31,30 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Agenda
 
+## Monday: Dec 3, 2018
+
+TBD
+
+## Tuesday: Dec 4, 2018
+
+TBD
+
+## Wednesday: Dec 5, 2018
+
+TBD
+
+## Thursday: Dec 6, 2018 (Sprint)
+
+*Note: Concurrent with Jupyter workshop*
+
+TBD
+
+## Friday: Dec 7, 2018 (Sprint)
+
+*Note: Concurrent with Jupyter workshop*
+
+TBD
+
 ## Breakout Planning
 
 https://github.com/orgs/astropy/projects/2
