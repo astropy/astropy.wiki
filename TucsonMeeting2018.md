@@ -20,7 +20,8 @@
 Event: Winter 2018 Astropy Coordination Meeting\
 Hosts: NOAO, Gemini, and LSST\
 Dates: December 3-7, 2018\
-Venue: NOAO, Tucson, AZ, USA
+Venue: NOAO, Tucson, AZ, USA\
+Timezone: Mountain Standard Time (GMT-7) 
 
 Directions from hotel to the conference room via Google Map: https://goo.gl/maps/1fPbab72Sku
 
