@@ -38,7 +38,7 @@ This meeting will be governed by the [Astropy Code of Conduct](http://www.astrop
 # SOC
 * Pey Lian Lim (STScI)
 * Steve Crawford (STScI)
-* Kelle Cruz
+* Kelle Cruz (CUNY Hunter College & AMNH)
 
 # LOC
 * Mia Hartman (NOAO)
