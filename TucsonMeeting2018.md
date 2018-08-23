@@ -63,6 +63,7 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Agenda
 
+Crowd-source meeting notes: *Link TBA*
 
 <a name="mon"/>
 
