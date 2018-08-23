@@ -6,10 +6,15 @@ Venue: NOAO, Tucson, AZ, USA
 
 Directions from hotel to the conference room via Google Map: https://goo.gl/maps/1fPbab72Sku
 
+Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (TUS). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
+
 
 ## Lodging
-[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/)\
-Stay tuned for booking instructions
+[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Stay tuned for booking instructions*
+
+Conference rate: 93 USD, plus 12.05% and 4 USD bed tax
+
+Note that conference rate has limited rooms available. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson).
 
 # Remote Participation
 
