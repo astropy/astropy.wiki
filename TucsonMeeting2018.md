@@ -1,5 +1,6 @@
 * [Logistics](#logistics)
     * [Lodging](#lodging)
+    * [Mailing List](#maillist)
 * [Remote Participation](#remote)
     * [Slack](#slack)
 * [Agenda](#agenda)
@@ -36,6 +37,12 @@ Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (T
 Conference rate: 93 USD, plus 12.05% and 4 USD bed tax
 
 Note that conference rate has limited rooms available. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson).
+
+
+<a name="maillist"/>
+
+## Mailing List
+Google Group: `astropymeeting2018`
 
 
 <a name="remote"/>
