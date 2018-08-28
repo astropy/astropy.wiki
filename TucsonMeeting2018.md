@@ -111,8 +111,15 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 <span/> | <span/>
 --- | ---
-9:00 AM | Breakfast, maybe
+8:00 AM | Breakfast, maybe
 ... | ...
+10:00 AM | Coffee
+... | ...
+12:00 PM | Mmm lunch
+... | ...
+3:00 PM | Coffee
+... | Breakout session
+6:00 PM | Dinner time
 
 
 <a name="tue"/>
@@ -124,6 +131,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
+... | Breakout session
 
 
 <a name="wed"/>
@@ -135,6 +143,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
+... | Breakout session
 
 
 <a name="thu"/>
