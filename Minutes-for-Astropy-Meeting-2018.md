@@ -1,1 +1,1 @@
-A clean summary of https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing would go here. Stay tuned!
+A clean summary of [main meeting document](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing) would go here. Stay tuned!
