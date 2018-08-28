@@ -117,7 +117,7 @@ These people intend to be physically present for the meeting (ordered alphabetic
 * Adrian Price-Whelan (Princeton University)
 * Thomas Robitaille (Aperio Software Ltd.)
 * David Shupe (Caltech/IPAC)
-* Brigitta Sipocz
+* Brigitta Sipocz (DIRAC Institute, University of Washington)
 * Megan Sosey (STScI)
 * Erik Tollerud (STScI)
 * Benjamin Weaver (NOAO)
