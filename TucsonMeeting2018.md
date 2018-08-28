@@ -1,3 +1,5 @@
+# Winter 2018 Astropy Coordination Meeting
+
 * [Logistics](#logistics)
     * [Mailing List](#maillist)
     * [Lodging](#lodging)
@@ -19,7 +21,6 @@
 <a name="logistics"/>
 
 # Logistics
-**Event:** Winter 2018 Astropy Coordination Meeting\
 **Hosts:** NOAO, Gemini, and LSST\
 **Dates:** December 3-7, 2018\
 **Venue:** NOAO, Tucson, AZ, USA\
@@ -27,7 +28,7 @@
 
 Directions from hotel to the conference room via Google Map: https://goo.gl/maps/1fPbab72Sku
 
-Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (TUS). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
+Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (**TUS**). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
 
 
 <a name="maillist"/>
@@ -52,13 +53,13 @@ Note that group rate has limited rooms available. Please let the SOC know if the
 
 NOAO -- *More details to follow later...*
 
-Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access cards to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist desk to obtain the access card.
+Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
 <a name="remote"/>
 
 # Remote Participation
 
-TBD
+*Details to follow later...*
 
 
 <a name="slack"/>
