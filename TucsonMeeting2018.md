@@ -92,7 +92,7 @@ Meeting topics can be [suggested via this Google doc](https://docs.google.com/do
 
 Breakout planning: https://github.com/orgs/astropy/projects/2
 
-Crowd-source meeting notes: *Link TBA*
+[Crowd-source meeting notes](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 
 <a name="sun"/>
