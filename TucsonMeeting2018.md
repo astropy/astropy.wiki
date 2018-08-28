@@ -6,6 +6,7 @@
     * [Meeting Location](#meetingloc)
 * [Remote Participation](#remote)
     * [Slack](#slack)
+* [Attendees](#attendees)
 * [Agenda](#agenda)
     * [Sunday: Dec 2, 2018 (Pre-meeting)](#sun)
     * [Monday: Dec 3, 2018](#mon)
@@ -74,6 +75,13 @@ To join Astropy Slack workspace: http://joinslack.astropy.org/
 Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2018-...` for ease of discoverability.
 
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
+
+
+<a name="attendees"/>
+
+# Attendees
+
+*TBA*
 
 
 <a name="agenda"/>
