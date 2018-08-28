@@ -88,11 +88,11 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Agenda
 
-Meeting topics can be [suggested via this Google doc](https://docs.google.com/document/d/1fGCFe7skPG7fxBCVeEYrALJnia_ZdecjMULPReW_nxs/edit?usp=sharing).
-
-Crowd-source meeting notes: *Link TBA*
+Meeting topics can be [suggested via this Google doc](https://docs.google.com/document/d/1fGCFe7skPG7fxBCVeEYrALJnia_ZdecjMULPReW_nxs/edit?usp=sharing). Please check first to see if your topic is already listed. Please be concise and include links to GitHub issues or PRs, if applicable. Due to limited time slots, not all topics could be scheduled, unfortunately. Some might require parallel breakout discussions, which would be scheduled during the meeting.
 
 Breakout planning: https://github.com/orgs/astropy/projects/2
+
+Crowd-source meeting notes: *Link TBA*
 
 
 <a name="sun"/>
