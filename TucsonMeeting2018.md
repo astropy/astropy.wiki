@@ -243,6 +243,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 # Code of Conduct
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
+Please report violations to any member of the SOC or [Ombudsperson](http://www.astropy.org/team.html#Ombudsperson).
+
 [(Back to top)](#top)
 
 
