@@ -41,6 +41,9 @@ Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (*
 ## Mailing List
 Google Group: `astropymeeting2018`
 
+Please contact SOC if you need an invite.
+
+
 [(Back to top)](#top)
 
 
