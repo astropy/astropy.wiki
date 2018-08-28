@@ -32,11 +32,9 @@ Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (T
 <a name="lodging"/>
 
 ## Lodging
-[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Check mailing list for booking instructions.*
+[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Book with group rate for "NOAO Meeting" [here](http://www.marriott.com/meeting-event-hotels/group-corporate-travel/groupCorp.mi?resLinkData=NOAO%20Meeting%5ETUSMP%60NOANOAA%7CNOANOAB%7CNOANOAC%6093.00%60USD%60false%605%6012/2/18%6012/8/18%6011/4/18&app=resvlink&stop_mobi=yes)* (93 USD, plus 12.05% and 4 USD bed tax).
 
-Conference rate: 93 USD, plus 12.05% and 4 USD bed tax
-
-Note that conference rate has limited rooms available. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson).
+Note that conference rate has limited rooms available. Please let the SOC know if there is a need for more rooms to be available under this rate. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson), so if you are eligible for government rate, you may not need the conference rate.
 
 
 <a name="maillist"/>
