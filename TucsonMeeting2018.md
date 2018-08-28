@@ -99,7 +99,8 @@ Breakout planning: https://github.com/orgs/astropy/projects/2
 
 ## Sunday: Dec 2, 2018 (Pre-meeting)
 
-If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄 \
+If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄
+
 *We will update this section if there is some official pre-meeting event...*
 
 
@@ -166,7 +167,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
-12:00 - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*)
+12:00 - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Speaker 1: Topic 1* <br/> *Speaker 2: Topic 2*
 ... | ...
 
 
