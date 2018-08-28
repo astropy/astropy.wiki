@@ -94,6 +94,7 @@ Breakout planning: https://github.com/orgs/astropy/projects/2
 
 [Crowd-source meeting notes](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
+After the meeting, the crowd-source meeting notes would be used as a basis for [formal meeting minutes](https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2018).
 
 <a name="sun"/>
 
