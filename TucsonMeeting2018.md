@@ -32,7 +32,7 @@ Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (T
 <a name="lodging"/>
 
 ## Lodging
-[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Stay tuned for booking instructions*
+[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Check mailing list for booking instructions.*
 
 Conference rate: 93 USD, plus 12.05% and 4 USD bed tax
 
