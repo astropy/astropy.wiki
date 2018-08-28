@@ -99,6 +99,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 ## Monday: Dec 3, 2018
 
+*Focus: Astropy core package*
+
 <span/> | <span/>
 --- | ---
 9:00 AM | Breakfast, maybe
@@ -109,6 +111,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 ## Tuesday: Dec 4, 2018
 
+*Focus: Astropy ecosystem*
+
 <span/> | <span/>
 --- | ---
 ... | ...
@@ -117,6 +121,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <a name="wed"/>
 
 ## Wednesday: Dec 5, 2018
+
+*Focus: Community*
 
 <span/> | <span/>
 --- | ---
