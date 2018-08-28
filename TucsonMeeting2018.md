@@ -7,6 +7,7 @@
 * [Remote Participation](#remote)
     * [Slack](#slack)
 * [Agenda](#agenda)
+    * [Sunday: Dec 2, 2018 (Pre-meeting)](#sun)
     * [Monday: Dec 3, 2018](#mon)
     * [Tuesday: Dec 4, 2018](#tue)
     * [Wednesday: Dec 5, 2018](#wed)
@@ -84,6 +85,15 @@ Meeting topics suggestions: *Link TBA*
 Crowd-source meeting notes: *Link TBA*
 
 Breakout planning: https://github.com/orgs/astropy/projects/2
+
+
+<a name="sun"/>
+
+## Sunday: Dec 2, 2018 (Pre-meeting)
+
+If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄 \
+*We will update this section if there is some official pre-meeting event...*
+
 
 <a name="mon"/>
 
