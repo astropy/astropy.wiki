@@ -1,6 +1,7 @@
 * [Logistics](#logistics)
-    * [Lodging](#lodging)
     * [Mailing List](#maillist)
+    * [Lodging](#lodging)
+    * [Meeting Location](#meetingloc)
 * [Remote Participation](#remote)
     * [Slack](#slack)
 * [Agenda](#agenda)
@@ -18,15 +19,21 @@
 <a name="logistics"/>
 
 # Logistics
-Event: Winter 2018 Astropy Coordination Meeting\
-Hosts: NOAO, Gemini, and LSST\
-Dates: December 3-7, 2018\
-Venue: NOAO, Tucson, AZ, USA\
-Timezone: Mountain Standard Time (GMT-7) 
+**Event:** Winter 2018 Astropy Coordination Meeting\
+**Hosts:** NOAO, Gemini, and LSST\
+**Dates:** December 3-7, 2018\
+**Venue:** NOAO, Tucson, AZ, USA\
+**Timezone:** Mountain Standard Time (GMT-7) 
 
 Directions from hotel to the conference room via Google Map: https://goo.gl/maps/1fPbab72Sku
 
 Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (TUS). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
+
+
+<a name="maillist"/>
+
+## Mailing List
+Google Group: `astropymeeting2018`
 
 
 <a name="lodging"/>
@@ -39,11 +46,13 @@ If you cannot make it, you must cancel your hotel booking at least 24 hours befo
 Note that group rate has limited rooms available. Please let the SOC know if there is a need for more rooms to be available under this rate. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson), so if you are eligible for government rate, you may not need the group rate.
 
 
-<a name="maillist"/>
+<a name="meetingloc"/>
 
-## Mailing List
-Google Group: `astropymeeting2018`
+## Meeting Location
 
+NOAO -- *More details to follow later...*
+
+Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access cards to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist desk to obtain the access card.
 
 <a name="remote"/>
 
