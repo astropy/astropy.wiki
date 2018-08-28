@@ -89,21 +89,28 @@ Breakout planning: https://github.com/orgs/astropy/projects/2
 
 ## Monday: Dec 3, 2018
 
-TBD
+<span/> | <span/>
+--- | ---
+9:00 AM | Breakfast, maybe
+... | ...
 
 
 <a name="tue"/>
 
 ## Tuesday: Dec 4, 2018
 
-TBD
+<span/> | <span/>
+--- | ---
+... | ...
 
 
 <a name="wed"/>
 
 ## Wednesday: Dec 5, 2018
 
-TBD
+<span/> | <span/>
+--- | ---
+... | ...
 
 
 <a name="thu"/>
@@ -112,7 +119,9 @@ TBD
 
 *Note: Concurrent with Jupyter workshop*
 
-TBD
+<span/> | <span/>
+--- | ---
+... | Hacky hack hack
 
 
 <a name="fri"/>
@@ -121,7 +130,11 @@ TBD
 
 *Note: Concurrent with Jupyter workshop*
 
-TBD
+<span/> | <span/>
+--- | ---
+... | ...
+12:00 - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) (Astropy)
+... | ...
 
 
 <a name="coc"/>
