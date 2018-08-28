@@ -12,7 +12,6 @@
     * [Wednesday: Dec 5, 2018](#wed)
     * [Thursday: Dec 6, 2018 (Sprint)](#thu)
     * [Friday: Dec 7, 2018 (Sprint)](#fri)
-    * [Breakout Planning](#breakout)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 * [LOC](#loc)
@@ -80,7 +79,11 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Agenda
 
+Meeting topics suggestions: *Link TBA*
+
 Crowd-source meeting notes: *Link TBA*
+
+Breakout planning: https://github.com/orgs/astropy/projects/2
 
 <a name="mon"/>
 
@@ -119,13 +122,6 @@ TBD
 *Note: Concurrent with Jupyter workshop*
 
 TBD
-
-
-<a name="breakout"/>
-
-## Breakout Planning
-
-https://github.com/orgs/astropy/projects/2
 
 
 <a name="coc"/>
