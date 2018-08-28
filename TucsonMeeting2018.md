@@ -88,7 +88,7 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Agenda
 
-Meeting topics suggestions: *Link TBA*
+Meeting topics can be [suggested via this Google doc](https://docs.google.com/document/d/1fGCFe7skPG7fxBCVeEYrALJnia_ZdecjMULPReW_nxs/edit?usp=sharing).
 
 Crowd-source meeting notes: *Link TBA*
 
