@@ -81,7 +81,38 @@ Slack only keeps last 10k messages, so it is not a place to keep permanent recor
 
 # Attendees
 
-*TBA*
+These people intend to be physically present for the meeting (ordered alphabetically by last name):
+
+* Tom Aldcroft (Harvard/Smithsonian Center for Astrophysics)
+* Lia Corrales (University of Michigan)
+* Matthew Craig (Minnesota State University Moorhead)
+* Steven Crawford (STScI)
+* Kelle Cruz (CUNY Hunter College)
+* Nadia Dencheva (STScI)
+* Adam Ginsburg (NRAO)
+* Perry Greenfield (STScI)
+* Tim Jenness (LSST)
+* Kathleen Labrie (Gemini Observatory)
+* Pey Lian Lim (STScI)
+* Stuart Mumford (The University of Sheffield)
+* Robert Nikutta (NOAO)
+* Adrian Price-Whelan (Princeton University)
+* Thomas Robitaille (Aperio Software Ltd.)
+* David Shupe (Caltech/IPAC)
+* Brigitta Sipocz
+* Megan Sosey (STScI)
+* Erik Tollerud (STScI)
+* Benjamin Weaver (NOAO)
+
+These people would like to attend via video-conference (ordered alphabetically by last name):
+
+* Matteo Bachetti (INAF-Osservatorio Astronomico di Cagliari)
+* Larry Bradley (STScI)
+* Simon Conseil (CRAL, Univ Lyon1, CNRS)
+* John Parejko (University of Washington)
+* Ole Streicher (AIP Potsdam)
+* Joanna Thomas-Osip (Gemini Observatory)
+* James Turner (Gemini Observatory)
 
 
 <a name="agenda"/>
