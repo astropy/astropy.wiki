@@ -1,3 +1,5 @@
+<a name="top"/>
+
 # Winter 2018 Astropy Coordination Meeting
 
 * [Logistics](#logistics)
@@ -31,11 +33,15 @@ Directions from hotel to the conference room via Google Map: https://goo.gl/maps
 
 Nearest airport is [Tucson International Airport](https://www.flytucson.com/) (**TUS**). Uber etc. cost about 15 USD from TUS to campus/downtown. Ride share pick-up point is curb-side on the upper level (arrivals are at the lower level). Once outside the terminal, walk to the right until the pick up point.
 
+[(Back to top)](#top)
+
 
 <a name="maillist"/>
 
 ## Mailing List
 Google Group: `astropymeeting2018`
+
+[(Back to top)](#top)
 
 
 <a name="lodging"/>
@@ -47,6 +53,8 @@ If you cannot make it, you must cancel your hotel booking at least 24 hours befo
 
 Note that group rate has limited rooms available. Please let the SOC know if there is a need for more rooms to be available under this rate. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson), so if you are eligible for government rate, you may not need the group rate.
 
+[(Back to top)](#top)
+
 
 <a name="meetingloc"/>
 
@@ -56,11 +64,16 @@ NOAO -- *More details to follow later...*
 
 Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
+[(Back to top)](#top)
+
+
 <a name="remote"/>
 
 # Remote Participation
 
 *Details to follow later...*
+
+[(Back to top)](#top)
 
 
 <a name="slack"/>
@@ -75,6 +88,8 @@ To join Astropy Slack workspace: http://joinslack.astropy.org/
 Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2018-...` for ease of discoverability.
 
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
+
+[(Back to top)](#top)
 
 
 <a name="attendees"/>
@@ -114,6 +129,8 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Joanna Thomas-Osip (Gemini Observatory)
 * James Turner (Gemini Observatory)
 
+[(Back to top)](#top)
+
 
 <a name="agenda"/>
 
@@ -127,6 +144,9 @@ Breakout planning: https://github.com/orgs/astropy/projects/2
 
 After the meeting, the crowd-source meeting notes would be used as a basis for [formal meeting minutes](https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2018).
 
+[(Back to top)](#top)
+
+
 <a name="sun"/>
 
 ## Sunday: Dec 2, 2018 (Pre-meeting)
@@ -134,6 +154,8 @@ After the meeting, the crowd-source meeting notes would be used as a basis for [
 If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄
 
 *We will update this section if there is some official pre-meeting event...*
+
+[(Back to top)](#top)
 
 
 <a name="mon"/>
@@ -154,6 +176,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 ... | Breakout session
 6:00 PM | Dinner time
 
+[(Back to top)](#top)
+
 
 <a name="tue"/>
 
@@ -165,6 +189,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 --- | ---
 ... | ...
 ... | Breakout session
+
+[(Back to top)](#top)
 
 
 <a name="wed"/>
@@ -178,6 +204,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 ... | ...
 ... | Breakout session
 
+[(Back to top)](#top)
+
 
 <a name="thu"/>
 
@@ -188,6 +216,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | Hacky hack hack
+
+[(Back to top)](#top)
 
 
 <a name="fri"/>
@@ -202,11 +232,15 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 12:00 - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Speaker 1: Topic 1* <br/> *Speaker 2: Topic 2*
 ... | ...
 
+[(Back to top)](#top)
+
 
 <a name="coc"/>
 
 # Code of Conduct
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
+
+[(Back to top)](#top)
 
 
 <a name="soc"/>
@@ -215,6 +249,8 @@ This meeting will be governed by the [Astropy Code of Conduct](http://www.astrop
 * Pey Lian Lim (STScI)
 * Steve Crawford (STScI)
 * Kelle Cruz (CUNY Hunter College & AMNH)
+
+[(Back to top)](#top)
 
 
 <a name="loc"/>
@@ -225,3 +261,5 @@ This meeting will be governed by the [Astropy Code of Conduct](http://www.astrop
 * Robert Nikutta (NOAO)
 * Leanne Guy (LSST)
 * Joanna Thomas-Osip (Gemini)
+
+[(Back to top)](#top)
