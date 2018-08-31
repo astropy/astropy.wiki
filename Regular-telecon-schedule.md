@@ -4,35 +4,22 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 [Minutes and running notes for all meetings](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
 
-# Rough schedule
-
 ## Future meetings
 
-### 2018-06-22 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=6&day=22&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
+### 2018-09-21 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=9&day=21&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
 _Connection info:_
 
-To join the Meeting:
-https://bluejeans.com/783549521
+To join the Meeting: TBD
 
-To join via Room System:
-Video Conferencing System: bjn.vc -or-199.48.152.152
-Meeting ID : 783549521
-
-To join via phone :
-1)  Dial:
-+1.408.740.7256 (United States)
-+1.888.240.2560 (US Toll Free)
-+1.408.317.9253 (Alternate number)
-(see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 783549521
-
-_Focus:_ 
+_Focus:_ Performance survey discussion
 
 _Other agenda items:_
-- ...
+- <add items here!>
     
 ## Past meetings
+
+### 2018-06-22 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=6&day=22&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
 ### 2018-03-30 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=30&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
