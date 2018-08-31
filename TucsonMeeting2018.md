@@ -127,6 +127,7 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Matteo Bachetti (INAF-Osservatorio Astronomico di Cagliari)
 * Larry Bradley (STScI)
 * Simon Conseil (CRAL, Univ Lyon1, CNRS)
+* Scott Gehlot
 * John Parejko (University of Washington)
 * Ole Streicher (AIP Potsdam)
 * Joanna Thomas-Osip (Gemini Observatory)
