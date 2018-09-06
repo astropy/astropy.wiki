@@ -128,6 +128,7 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Larry Bradley (STScI)
 * Simon Conseil (CRAL, Univ Lyon1, CNRS)
 * Scott Gehlot
+* Eric Jeschke (NAOJ)
 * John Parejko (University of Washington)
 * Ole Streicher (AIP Potsdam)
 * Joanna Thomas-Osip (Gemini Observatory)
