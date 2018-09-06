@@ -3,3 +3,6 @@ The aim of this page is to keep track of API 'regrets' - things that we would li
 ### QTable vs Table
 
 The QTable class was introduced because table columns with units act like quantities most of the time but not always, and we wanted to have a table class where columns with units are actually quantities and act like that by default. In an ideal world, Table would now behave that way, but we didn't want to break existing scripts that relied on the existing Table behavior at the time.
+
+### TableColumns could be list like
+If it was a list-like object, we would get things like iter for free. See [discussion in #3805](https://github.com/astropy/astropy/issues/3805).
