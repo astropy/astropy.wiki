@@ -6,3 +6,6 @@ The QTable class was introduced because table columns with units act like quanti
 
 ### TableColumns could be list like
 If it was a list-like object, we would get things like iter for free. See [discussion in #3805](https://github.com/astropy/astropy/issues/3805).
+
+### Ordering convention for Cutout2D is inconsistent
+The position is expected as (x, y) and the size as (y, x). See [#7414](https://github.com/astropy/astropy/issues/7414).
