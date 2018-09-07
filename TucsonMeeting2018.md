@@ -127,6 +127,8 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Matteo Bachetti (INAF-Osservatorio Astronomico di Cagliari)
 * Larry Bradley (STScI)
 * Simon Conseil (CRAL, Univ Lyon1, CNRS)
+* Daniel D'Avella (STScI)
+* Nicholas Earl (STScI)
 * Scott Gehlot
 * Eric Jeschke (NAOJ)
 * John Parejko (University of Washington)
