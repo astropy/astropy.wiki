@@ -107,6 +107,7 @@ These people intend to be physically present for the meeting (ordered alphabetic
 * Steven Crawford (STScI)
 * Kelle Cruz (CUNY Hunter College)
 * Nadia Dencheva (STScI)
+* Nicholas Earl (STScI)
 * Adam Ginsburg (NRAO)
 * Perry Greenfield (STScI)
 * Tim Jenness (LSST)
@@ -128,7 +129,6 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Larry Bradley (STScI)
 * Simon Conseil (CRAL, Univ Lyon1, CNRS)
 * Daniel D'Avella (STScI)
-* Nicholas Earl (STScI)
 * Scott Gehlot
 * Eric Jeschke (NAOJ)
 * John Parejko (University of Washington)
