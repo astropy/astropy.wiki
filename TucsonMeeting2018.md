@@ -92,6 +92,8 @@ Other non-meeting specific channels are also available for use in the workspace.
 
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
 
+You can also join using matrix [#meeting2018-logistics](https://chat.openastronomy.org/#/room/#astropy_meeting2018-logistics:openastronomy.org) and [#meeting2018-social](https://chat.openastronomy.org/#/room/#astropy_meeting2018-social:openastronomy.org). There is no limit to the history matrix keeps :wink: 
+
 [(Back to top)](#top)
 
 
