@@ -92,7 +92,7 @@ Other non-meeting specific channels are also available for use in the workspace.
 
 Slack only keeps last 10k messages, so it is not a place to keep permanent records.
 
-You can also join using matrix [#meeting2018-logistics](https://chat.openastronomy.org/#/room/#astropy_meeting2018-logistics:openastronomy.org) and [#meeting2018-social](https://chat.openastronomy.org/#/room/#astropy_meeting2018-social:openastronomy.org). There is no limit to the history matrix keeps :wink: 
+You can also join using `matrix`, i.e., [#meeting2018-logistics](https://chat.openastronomy.org/#/room/#astropy_meeting2018-logistics:openastronomy.org) and [#meeting2018-social](https://chat.openastronomy.org/#/room/#astropy_meeting2018-social:openastronomy.org). There is no limit to the history `matrix` keeps. :wink: 
 
 [(Back to top)](#top)
 
@@ -225,6 +225,10 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | Hacky hack hack
+3:15 PM - 3:30 PM | Colloquium coffee break (see below)
+3:30 PM - 4:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks) (*Steward Observatory N210*) <br/> *Dr. Adrian Price-Whelan: Science!*
+4:30 PM - 5:00 PM | Colloquium light refreshments (see above)
+... | ...
 
 [(Back to top)](#top)
 
@@ -238,7 +242,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
-12:00 - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Speaker 1: Topic 1* <br/> *Speaker 2: Topic 2*
+12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Speaker 1: Topic 1* <br/> *Speaker 2: Topic 2*
 ... | ...
 
 [(Back to top)](#top)
