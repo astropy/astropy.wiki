@@ -243,7 +243,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
-12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Speaker 1: Topic 1* <br/> *Speaker 2: Topic 2*
+12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Dr. Brigitta Sipocz: TBD* <br/> *Speaker 2: Topic 2*
 ... | ...
 
 [(Back to top)](#top)
