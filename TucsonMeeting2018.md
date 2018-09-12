@@ -117,6 +117,7 @@ These people intend to be physically present for the meeting (ordered alphabetic
 * Pey Lian Lim (STScI)
 * Stuart Mumford (The University of Sheffield)
 * Robert Nikutta (NOAO)
+* Timothy Pickering (MMT Observatory)
 * Adrian Price-Whelan (Princeton University)
 * Thomas Robitaille (Aperio Software Ltd.)
 * David Shupe (Caltech/IPAC)
