@@ -91,6 +91,8 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 403 N 6th Ave #135, Tucson, AZ 85705 (2 blocks from street car line on 4th ave)
 * [Exo Coffee](https://exocoffee.com/) -- Coffee and breakfast, free/good WiFi, only open until 6 PM Sun-Wed, but until 11 PM Thurs-Sat. Back "bar" area bookable for groups/events. 
     * 403 N 6th Ave, Tucson, AZ 85705 (adjacent to tap & bottle)
+* [Borderlands Brewing Company](http://borderlandsbrewing.com/) -- Craft beer and snacks with food trucks on weekends and deli sandwiches for purchase most nights. Can have food delivered. Lots of room for groups. Host venue for Tucson's Astronomy on Tap series.
+    * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from street car on 4th ave; just around corner and across tracks from Tap & Bottle and Exo)
 * [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
     * 228 E 6th St, Tucson, AZ 85705 (1 block from street car line on 4th ave)
 * [Ermanos](http://www.ermanosbrew.com/) -- Large selection of wine and craft beer, good food, have seen groups use tasting room in back as collaborative working space, good free WiFi.
