@@ -6,6 +6,7 @@
     * [Mailing List](#maillist)
     * [Lodging](#lodging)
     * [Meeting Location](#meetingloc)
+    * [Local Restaurants](#localrestaurants)
 * [Remote Participation](#remote)
     * [Slack](#slack)
 * [Attendees](#attendees)
@@ -66,6 +67,24 @@ Note that group rate has limited rooms available. Please let the SOC know if the
 NOAO -- *More details to follow later...*
 
 Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
+
+[(Back to top)](#top)
+
+
+<a name="localrestaurants"/>
+
+## Local Restaurants
+
+*Disclaimer: Organizers are not liable for anything that happens at these places nor the food quality. These are mere suggestions by the locals that we hope will be helpful in case you are undecided on where to go for food outside of the meeting venue.*
+
+* [1702](http://www.1702az.com/) -- Self-proclaimed "Tucson’s Beer and Pizza Mecca." Comment from a local, "Their 'one slice of pizza' slices are really big." Free WiFi.
+    * 1702 E Speedway Blvd, Tucson, AZ 85719
+* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Brewery. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
+    * 115 E Broadway Blvd, Tucson, AZ 85701
+* [Series 19](https://series-19.com/) -- Alcohol + appetizers.
+    * 13 N Stone Ave, Tucson, AZ 85701
+* [Ten55 Brewery & Sausage House](https://www.1055brewing.com/) -- Craft beers + sausages. Free WiFi.
+    * 110 E Congress St., Tucson, AZ (downtown)
 
 [(Back to top)](#top)
 
