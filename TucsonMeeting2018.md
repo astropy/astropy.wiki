@@ -103,18 +103,18 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 444 E University Blvd, Tucson, AZ 85705
 
 Other notable options within easy walk of NOAO:
-    * Miss Saigon -- Good vietnamese
-    * Trident Grill -- Decent beer selection, good pub grub
-    * Greek House -- Greek fast food next door to 1702
+* Miss Saigon -- Good vietnamese
+* Trident Grill -- Decent beer selection, good pub grub
+* Greek House -- Greek fast food next door to 1702
 
 Notable options within easy walk of Marriott:
-    * Kababeque -- Indian style kebabs and curries
-    * Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
-    * No Anchovies -- Pizza and beer. Can be packed with students.
-    * Sinbad's -- Mediterranean fare and hookah lounge
-    * Saigon Pho -- Not quite as good as Miss Saigon, but very convenient to hotel
-    * Scented Leaf -- If you are into tea, go here!
-    * Various chains...
+* Kababeque -- Indian style kebabs and curries
+* Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
+* No Anchovies -- Pizza and beer. Can be packed with students.
+* Sinbad's -- Mediterranean fare and hookah lounge
+* Saigon Pho -- Not quite as good as Miss Saigon, but very convenient to hotel
+* Scented Leaf -- If you are into tea, go here!
+* Various chains...
 
 [(Back to top)](#top)
 
