@@ -132,6 +132,8 @@ Notable options within easy walk from Marriott:
 * Scented Leaf -- If you are into tea, go here!
 * Various chains...
 
+Tucson is, of course, a mecca for Mexican food with too many good options to list. Check out this guide to [Tucson's 23 miles of Mexican food](https://www.visittucson.org/listing-categories/best-23-miles-mexican-food) for ideas where to go. La Indita, BOCA, and Martin's are within walking distance of the Marriott. There are also several downtown options on that list that are easily accessible via street car.
+
 [(Back to top)](#top)
 
 
