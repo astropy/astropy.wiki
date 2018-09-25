@@ -79,7 +79,7 @@ Please be advised that the organizers need to know that you are attending on-sit
 
 * [1702](http://www.1702az.com/) -- Self-proclaimed "Tucson’s Beer and Pizza Mecca." Comment from a local, "Their 'one slice of pizza' slices are really big." Free WiFi.
     * 1702 E Speedway Blvd, Tucson, AZ 85719
-* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Brewery. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
+* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Brewery + popcorns. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner". Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
     * 115 E Broadway Blvd, Tucson, AZ 85701
 * [Series 19](https://series-19.com/) -- Alcohol + appetizers.
     * 13 N Stone Ave, Tucson, AZ 85701
