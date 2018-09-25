@@ -88,19 +88,19 @@ Please be advised that the organizers need to know that you are attending on-sit
 * [Ten55 Brewery & Sausage House](https://www.1055brewing.com/) -- Craft beers + sausages. Free WiFi.
     * 110 E Congress St., Tucson, AZ (downtown, on street car line)
 * [Tap & Bottle](https://www.thetapandbottle.com/) -- Craft beer, wine, snacks, and bottle shop for takeaway drinks. Rotating food trucks most evenings, can bring own food or have it delivered. Free WiFi and large communal table. 
-    * 403 N 6th Ave #135, Tucson, AZ 85705 (2 blocks from street car line on 4th ave)
+    * 403 N 6th Ave #135, Tucson, AZ 85705 (2 blocks from 4th ave street car line)
 * [Exo Coffee](https://exocoffee.com/) -- Coffee and breakfast, free/good WiFi, only open until 6 PM Sun-Wed, but until 11 PM Thurs-Sat. Back "bar" area bookable for groups/events. 
     * 403 N 6th Ave, Tucson, AZ 85705 (adjacent to tap & bottle)
 * [Borderlands Brewing Company](http://borderlandsbrewing.com/) -- Craft beer and snacks with food trucks on weekends and deli sandwiches for purchase most nights. Can have food delivered. Lots of room for groups. Host venue for Tucson's Astronomy on Tap series. Free Wifi (and you get coupon for beer when you first use it).
-    * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from street car on 4th ave; just around corner and across tracks from Tap & Bottle and Exo)
+    * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from 4th ave street car line; just around corner and across tracks from Tap & Bottle and Exo)
 * [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
-    * 228 E 6th St, Tucson, AZ 85705 (1 block from street car line on 4th ave)
+    * 228 E 6th St, Tucson, AZ 85705 (1 block from 4th ave street car line)
 * [Ermanos](http://www.ermanosbrew.com/) -- Large selection of wine and craft beer, good food, have seen groups use tasting room in back as collaborative working space, good free WiFi.
     * 220 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
 * [Bentley's](http://www.bentleyscoffeehouse.com/) -- Long-time Tucson/UA institution for coffee, tea, and lunch. Free WiFi.
     * 1730 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO at other end of strip mall from 1702)
 * [Time Market](http://www.timemarket.xyz/) -- Grocery store/bar/coffee shop/pizza all in one place. On streetcar line and walking distance from Marriott. WiFi untested.
-    * 444 E University Blvd, Tucson, AZ 85705
+    * 444 E University Blvd, Tucson, AZ 85705 (4 blocks W of Marriott at a street car stop)
 
 Other notable options within easy walk from NOAO:
 * Miss Saigon -- Good vietnamese
