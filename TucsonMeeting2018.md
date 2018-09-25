@@ -89,6 +89,8 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 110 E Pennington St, Tucson, AZ 85701 (1 block from street car stop)
 * [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
     * 228 E 6th St, Tucson, AZ 85705 (1 block from 4th ave street car line)
+* [Downtown Kitchen & Cocktails](http://downtownkitchen.com/) -- Modern Southwest & world-influenced cuisine, and excellent cocktails.   This is another reason why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
+    * 135 S 6th Ave, Tucson, AZ 85701 (street car stops are close by)
 * [El Charro Cafe](https://www.elcharrocafe.com/) -- One of Tucson's most famous Mexican restaurants.  Can be touristy, but usually not bad on weeknights.  Can accommodate larger parties.  A good place to try [carne seca](https://en.wikipedia.org/wiki/Carne_seca).
     * 311 N Court Ave, Tucson, AZ 85705 (about 3-4 blocks from Borderlands)
 * [Ermanos](http://www.ermanosbrew.com/) -- Large selection of wine and craft beer, good food, have seen groups use tasting room in back as collaborative working space, good free WiFi.
