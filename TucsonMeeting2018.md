@@ -81,7 +81,7 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 1702 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO)
 * [Gentle Ben's](http://www.gentlebens.com/) -- Tucson's original brewpub. Decent pub food and beer; usually packed with students, but lots of room upstairs and outside. WiFi untested.
     * 865 E University Blvd, Tucson, AZ 85719 (1 block S of Marriott)
-* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Brewery + popcorns. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner" or have food delivered. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
+* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Craft beer + popcorn. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner" or have food delivered. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
     * 115 E Broadway Blvd, Tucson, AZ 85701 (1 block off street car line from campus)
 * [Series 19](https://series-19.com/) -- Alcohol + appetizers. Specializes in Arizona-made craft spirits. WiFi untested.
     * 13 N Stone Ave, Tucson, AZ 85701 (downtown, on street car line)
@@ -102,12 +102,12 @@ Please be advised that the organizers need to know that you are attending on-sit
 * [Time Market](http://www.timemarket.xyz/) -- Grocery store/bar/coffee shop/pizza all in one place. On streetcar line and walking distance from Marriott. WiFi untested.
     * 444 E University Blvd, Tucson, AZ 85705
 
-Other notable options within easy walk of NOAO:
+Other notable options within easy walk from NOAO:
 * Miss Saigon -- Good vietnamese
 * Trident Grill -- Decent beer selection, good pub grub
 * Greek House -- Greek fast food next door to 1702
 
-Notable options within easy walk of Marriott:
+Notable options within easy walk from Marriott:
 * Kababeque -- Indian style kebabs and curries
 * Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
 * No Anchovies -- Pizza and beer. Can be packed with students.
