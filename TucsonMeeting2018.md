@@ -81,8 +81,12 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 1702 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO)
 * [Bentley's](http://www.bentleyscoffeehouse.com/) -- Long-time Tucson/UA institution for coffee, tea, and lunch. Free WiFi.
     * 1730 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO at other end of strip mall from 1702)
+* [Boca Tacos y Tequila](https://bocatacos.com/) -- Tacos & Tequila, just like it says on the tin.
+    * 533 N 4th Ave, Tucson, AZ 85705 (street car stop 1 block away)
 * [Borderlands Brewing Company](http://borderlandsbrewing.com/) -- Craft beer and snacks with food trucks on weekends and deli sandwiches for purchase most nights. Can have food delivered. Lots of room for groups. Host venue for Tucson's Astronomy on Tap series. Free Wifi (and you get coupon for beer when you first use it).
     * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from 4th ave street car line; just around corner and across tracks from Tap & Bottle and Exo)
+* [Cafe Poca Cosa](https://cafepocacosatucson.com/) -- Very high-end Mexican Restaurant.  Make a reservation!  This is one of the reasons why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
+    * 110 E Pennington St, Tucson, AZ 85701 (1 block from street car stop)
 * [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
     * 228 E 6th St, Tucson, AZ 85705 (1 block from 4th ave street car line)
 * [El Charro Cafe](https://www.elcharrocafe.com/) -- One of Tucson's most famous Mexican restaurants.  Can be touristy, but usually not bad on weeknights.  Can accommodate larger parties.  A good place to try [carne seca](https://en.wikipedia.org/wiki/Carne_seca).
@@ -97,6 +101,8 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 201 N Court Ave, Tucson, AZ 85701 (close to El Charro, short walk from downtown street car stops)
 * [La Indita](https://lainditarestauranttucson.com/6842) -- Mexican food with Tohono O'Odham influence. Very good and very cheap.
     * 622 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
+* [Martin's Comida Chingona](https://martinscomida.com/42271) -- Excellent Mexican standards with a very funky decor.  Not open every day of the week, check hours in advance.
+    * 557 N 4th Ave, Tucson, AZ 85705 (street car stop one block away)
 * [Penca](http://www.pencarestaurante.com/) -- For very high-end Mexican cuisine and cocktails.  Specializes in Mexico City cuisine.
     * 50 E Broadway Blvd, Tucson, AZ 85701 (street car stops very close by)
 * [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Craft beer + popcorn. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner" or have food delivered. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
