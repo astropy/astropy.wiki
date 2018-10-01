@@ -119,17 +119,17 @@ Please be advised that the organizers need to know that you are attending on-sit
     * 444 E University Blvd, Tucson, AZ 85705 (4 blocks W of Marriott at a street car stop)
 
 Other notable options within easy walk from NOAO:
-* Miss Saigon -- Good vietnamese
-* Trident Grill -- Decent beer selection, good pub grub
 * Greek House -- Greek fast food next door to 1702
+* Miss Saigon -- Good Vietnamese cuisine
+* Trident Grill -- Decent beer selection, good pub grub
 
 Notable options within easy walk from Marriott:
-* Kababeque -- Indian style kebabs and curries
 * Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
+* Kababeque -- Indian style kebabs and curries
 * No Anchovies -- Pizza and beer. Can be packed with students.
-* Sinbad's -- Mediterranean fare and hookah lounge
 * Saigon Pho -- Not quite as good as Miss Saigon, but very convenient to hotel
 * Scented Leaf -- If you are into tea, go here!
+* Sinbad's -- Mediterranean fare and hookah lounge
 * Various chains...
 
 Tucson is, of course, a mecca for Mexican food with too many good options to list. Check out this guide to [Tucson's 23 miles of Mexican food](https://www.visittucson.org/listing-categories/best-23-miles-mexican-food) for ideas where to go. La Indita, BOCA, and Martin's are within walking distance of the Marriott. There are also several downtown options on that list that are easily accessible via street car.
