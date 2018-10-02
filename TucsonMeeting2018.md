@@ -245,6 +245,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 --- | ---
 8:00 AM | Breakfast
 9:00 AM | Status of Astropy Core Package
+9:30 AM | ...
 10:00 AM | Coffee
 ... | ...
 12:00 PM | Mmm lunch
@@ -266,6 +267,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 --- | ---
 8:00 AM | Breakfast
 9:00 AM | Status of Astropy Ecosystem
+9:30 AM | ...
 ... | Breakout session
 
 [(Back to top)](#top)
@@ -281,6 +283,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 --- | ---
 8:00 AM | Breakfast
 9:00 AM | Status of Astropy Project in the Community
+9:30 AM | ...
 ... | Breakout session
 
 [(Back to top)](#top)
