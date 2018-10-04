@@ -6,7 +6,7 @@ For reference, see the [Release Calendar](https://github.com/astropy/astropy/wik
 
 ## Future meetings
 
-### 2018-09-21 - [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=9&day=21&hour=14&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
+### 2018-10-05 - [15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=10&day=5&hour=15&min=0&sec=0&p1=179&p2=136&p3=234&p4=83)
 
 _Connection info:_
 
