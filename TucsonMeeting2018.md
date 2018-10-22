@@ -293,8 +293,6 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 ## Thursday: Dec 6, 2018 (Sprint)
 
-*Note: Concurrent with Jupyter workshop*
-
 <span/> | <span/>
 --- | ---
 ... | Hacky hack hack
@@ -309,8 +307,6 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <a name="fri"/>
 
 ## Friday: Dec 7, 2018 (Sprint)
-
-*Note: Concurrent with Jupyter workshop*
 
 <span/> | <span/>
 --- | ---
