@@ -269,6 +269,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 9:00 AM | Status of Astropy Ecosystem
 9:30 AM | ...
 ... | Breakout session
+5:30 PM | Must vacate main conference room
 
 [(Back to top)](#top)
 
