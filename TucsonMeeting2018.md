@@ -179,6 +179,7 @@ These people intend to be physically present for the meeting (ordered alphabetic
 * Nicholas Earl (STScI)
 * Adam Ginsburg (NRAO)
 * Perry Greenfield (STScI)
+* Leanne Guy (LSST)
 * Tim Jenness (LSST)
 * Kathleen Labrie (Gemini Observatory)
 * Pey Lian Lim (STScI)
