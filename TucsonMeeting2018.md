@@ -299,7 +299,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 --- | ---
 ... | Hacky hack hack
 3:15 PM - 3:30 PM | Colloquium coffee break (see below)
-3:30 PM - 4:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks) (*Steward Observatory N210*) <br/> *Dr. Adrian Price-Whelan: Science! Gaia!*
+3:30 PM - 4:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks) (*Steward Observatory N210*) <br/> *Adrian Price-Whelan: Science! Gaia!*
 4:30 PM - 5:00 PM | Colloquium light refreshments (see above)
 5:00 PM - 11:00 PM | Dinner + hack at [1702](http://www.1702az.com/)
 
@@ -313,7 +313,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 <span/> | <span/>
 --- | ---
 ... | ...
-12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Brigitta Sipocz: TBD* <br/> *Speaker 2: Topic 2*
+12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Brigitta Sipocz: TBD* <br/> *Kelle Cruz: Collaborations in the Extreme: The Rise of Open Code Development in the Scientific Community*
 ... | ...
 
 [(Back to top)](#top)
