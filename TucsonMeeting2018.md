@@ -269,6 +269,9 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 8:00 AM | Breakfast
 9:00 AM | Status of Astropy Ecosystem
 9:30 AM | ...
+12:00 PM | Nom Nom Nom Lunch
+1:00 PM | Mirror Lab tour (limited spots)
+2:00 PM | ...
 ... | Breakout session
 5:30 PM | Must vacate main conference room
 
