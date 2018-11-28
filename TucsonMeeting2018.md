@@ -68,6 +68,8 @@ NOAO Main Conference Room (no. 180), which is the largest meeting room in the si
 
 Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
+For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC).
+
 [(Back to top)](#top)
 
 
@@ -331,6 +333,8 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
 Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
+
+In addition to Astropy Code of Conduct, AURA also has its own code of conduct to be followed, which all visitors must sign off on. This form will be available at the beginning of the meeting and need to be signed by all attendees and then returned to Mia Hartman by EOB on Monday (Dec 3, 2018).
 
 [(Back to top)](#top)
 
