@@ -68,7 +68,7 @@ NOAO Main Conference Room (No. 180), which is the largest meeting room in the si
 
 Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N. Cherry Ave.** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
-For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC).
+For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC). There is paid campus parking at 2nd St and Highland Ave or free/paid street parking around the campus. For more info, see [UA Parking and Transportation Services](https://parking.arizona.edu/).
 
 The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.  If you are staying at the Marriott, the Main Gate streetcar stop is one block away.
 
