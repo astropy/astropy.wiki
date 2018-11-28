@@ -145,7 +145,16 @@ Tucson is, of course, a mecca for Mexican food with too many good options to lis
 
 # Remote Participation
 
-*Details to follow later...*
+NOAO will be using Bluejeans: https://bluejeans.com/314269791/8746
+
+Phone Dial-in
+* +1.408.740.7256 (US (San Jose))
+* +1.888.240.2560 (US Toll Free)
+* +1.408.317.9253 (US (Primary, San Jose))
+
+Global Numbers: http://bluejeans.com/numbers
+
+Meeting ID: 314 269 791
 
 [(Back to top)](#top)
 
