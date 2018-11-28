@@ -64,11 +64,13 @@ Note that group rate has limited rooms available. Please let the SOC know if the
 
 ## Meeting Location
 
-NOAO Main Conference Room (no. 180), which is the largest meeting room in the single-building, single-floor building (i.e., impossible to miss). *Breakout rooms details to follow later...*
+NOAO Main Conference Room (No. 180), which is the largest meeting room in the single-building, single-floor building (*i.e.*, impossible to miss). *Breakout rooms details to follow later...*
 
-Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
+Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N. Cherry Ave.** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
 For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC).
+
+The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.
 
 [(Back to top)](#top)
 
