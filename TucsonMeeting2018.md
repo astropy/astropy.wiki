@@ -50,7 +50,7 @@ Please contact SOC if you need an invite.
 <a name="lodging"/>
 
 ## Lodging
-[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Book with group rate for "NOAO Meeting" [here](http://www.marriott.com/meeting-event-hotels/group-corporate-travel/groupCorp.mi?resLinkData=NOAO%20Meeting%5ETUSMP%60NOANOAA%7CNOANOAB%7CNOANOAC%6093.00%60USD%60false%605%6012/2/18%6012/8/18%6011/4/18&app=resvlink&stop_mobi=yes)* (93 USD, plus 12.05% and 4 USD bed tax).
+[Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Group rate is 93 USD, plus 12.05% and 4 USD bed tax. Booking deadline has passed.*
 
 If you cannot make it, you must cancel your hotel booking at least 24 hours before the first night of your reservation or you will be billed for the first night of your stay on the credit card you used to hold your reservation. The group block will be held until **Nov 4, 2018** (i.e., group rate is unavailable after that date).
 
