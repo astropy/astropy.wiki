@@ -283,7 +283,7 @@ Time | Topic | Speakers  | Chair
 12:00 PM | Lunch
 1:00 PM | Mirror Lab tour 
 1:30 PM | 
-2:00 PM | Infrastructure | Birgitta Sipocz |  Adam Ginsburg
+2:00 PM | Infrastructure | Brigitta Sipocz |  Adam Ginsburg
 2:30 PM | Tutorials |  Lia Corrales
 3:00 PM | Tea
 3:30 PM | Lightning Talks  |  | Thomas Robitaille 
