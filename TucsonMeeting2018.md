@@ -64,9 +64,21 @@ Note that group rate has limited rooms available. Please let the SOC know if the
 
 ## Meeting Location
 
-NOAO Main Conference Room (no. 180), which is the largest meeting room in the single-building, single-floor building (i.e., impossible to miss). *Breakout rooms details to follow later...*
+NOAO Main Conference Room (no. 180), which is the largest meeting room in the single-building, single-floor building (i.e., impossible to miss).
 
 Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
+
+Available breakout rooms:
+
+* Main conference room (the most popular session should be held here)
+* B54 (in basement)
+* SOCR (in basement)
+* SCR Scientific Conference Room (main level, by lobby)
+* DKIST (upper level)
+
+"Quiet room" (for people needing to make phone calls, attend telecons, etc):
+
+* Visitor Office 78B (main level)
 
 [(Back to top)](#top)
 
