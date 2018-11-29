@@ -296,12 +296,15 @@ Time | Topic | Speakers   |  Chair | Room
 
 ## Friday: Dec 7, 2018 (Sprint)
 
+In conjunction with Data Lab hack session from 2 PM to 4 PM.
+
 Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
 8:00 AM | Breakfast | - | - | Main
 9:00 AM | Hacky hack hack | - | - | Breakout rooms
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Hacky hack hack | - | - | Breakout rooms
+11:45 AM | Clear room for Lunch Talks | - | - | Main
 12:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/): Astropy | Brigitta Sipocz, Kelle Cruz | Robert Nikutta | Main
 1:00 PM | Hacky hack hack | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
