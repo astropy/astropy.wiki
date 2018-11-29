@@ -80,6 +80,10 @@ Available breakout rooms:
 
 * Visitor Office 78B (main level)
 
+For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC). There is paid campus parking at 2nd St and Highland Ave or free/paid street parking around the campus. For more info, see [UA Parking and Transportation Services](https://parking.arizona.edu/).
+
+The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.  If you are staying at the Marriott, the Main Gate streetcar stop is one block away.
+
 [(Back to top)](#top)
 
 
@@ -153,7 +157,16 @@ Tucson is, of course, a mecca for Mexican food with too many good options to lis
 
 # Remote Participation
 
-*Details to follow later...*
+NOAO will be using Bluejeans: https://bluejeans.com/314269791/8746
+
+Phone Dial-in
+* +1.408.740.7256 (US (San Jose))
+* +1.888.240.2560 (US Toll Free)
+* +1.408.317.9253 (US (Primary, San Jose))
+
+Global Numbers: http://bluejeans.com/numbers
+
+Meeting ID: 314 269 791
 
 [(Back to top)](#top)
 
@@ -367,6 +380,8 @@ Time | Topic | Speakers   |  Chair
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
 Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
+
+In addition to Astropy Code of Conduct, AURA also has its own code of conduct to be followed, which all visitors must sign off on. This form will be available at the beginning of the meeting and need to be signed by all attendees and then returned to Mia Hartman by EOB on Monday (Dec 3, 2018).
 
 [(Back to top)](#top)
 
