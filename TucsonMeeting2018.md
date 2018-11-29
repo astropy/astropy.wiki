@@ -303,7 +303,7 @@ Time | Topic | Speakers   |  Chair
 -----|--------|-----------| ------
 8:00 AM | Breakfast
 9:00 AM | Status of Astropy Project in the Community | Kelle Cruz |  Adrian Price-Whelan 
-9:30 AM | Collaboration with LSST/NCAO/AURA/Astropy | Tim Jeness |
+9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness |
 10:00 AM | 
 10:30 AM | Tea
 11:00 AM | Science Platforms and Visualization |   | Matt Craig
