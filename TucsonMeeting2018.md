@@ -237,7 +237,7 @@ Time | Topic | Speakers  | Chair | Room
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Spectroscopy  | Nick Earl |  Adam Ginsburg | Main
 12:00 PM | Lunch | - | - | Main
-1:00 PM | Mirror Lab tour<br/>(limited spots) | - | Robert Nikutta | ???
+1:00 PM | Mirror Lab tour | - | Robert Nikutta | Main
 2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
 3:00 PM | Coffee/tea break | - | - | Main
@@ -261,7 +261,7 @@ Time | Topic | Speakers   |  Chair | Room
 9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness | Adrian Price-Whelan | Main
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Science Platforms and Visualization | ??? | Matt Craig | Main
-12:00 PM | Lunch | - | - | Main
+12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Future Missions | ??? | ??? | ??? 
