@@ -213,7 +213,7 @@ Time | Topic | Speakers  | Chair | Room
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
 11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
-12:00 PM | Lunch | - | - | Main
+12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
