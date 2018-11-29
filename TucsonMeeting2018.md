@@ -242,7 +242,7 @@ Time | Topic | Speakers  | Chair | Room
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Lightning Talks  | Various | Thomas Robitaille | Main
-4:00 PM | Affiliated Packages  | ??? | Thomas Robitaille | ???
+4:00 PM | Affiliated Packages  | ??? | Thomas Robitaille | Main
 5:30 PM | Must vacate main conference room | - | - | -
 
 [(Back to top)](#top)
@@ -266,7 +266,7 @@ Time | Topic | Speakers   |  Chair | Room
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Future Missions | ??? | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
-4:30 PM | Wrap-up | Pey-Lin Liam | ??? | Main
+4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
 6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
