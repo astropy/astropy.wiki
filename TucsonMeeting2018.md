@@ -207,7 +207,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 Time | Topic | Speakers  | Chair | Room
 -----|--------|-----------|---- | ----
 8:00 AM | Breakfast | - | - | Main
-9:00 AM | Introduction and Introductions | - | Pey Lian Lim | Main
+9:00 AM | Introduction and Introductions | Various | Pey Lian Lim | Main
 9:30 AM | Status of Astropy Project | Tom Aldcroft | Pey Lian Lim | Main
 10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
 10:30 AM | Coffee/tea break | - | - | Main
@@ -215,6 +215,7 @@ Time | Topic | Speakers  | Chair | Room
 11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Breakout rooms
+2:30 PM | Breakout summary | Various | Kelle Cruz | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
 4:30 PM | White Papers | Adrian Price-Whelan | Steve Crawford | Main
@@ -238,7 +239,7 @@ Time | Topic | Speakers  | Chair | Room
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Spectroscopy  | Nick Earl |  Adam Ginsburg | Main
 12:00 PM | Lunch | - | - | Main
-1:00 PM | Mirror Lab tour<br/>(limited spots) | - | Robert Nikutta | -
+1:00 PM | Mirror Lab tour<br/>(limited spots) | - | Robert Nikutta | ???
 2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
 3:00 PM | Coffee/tea break | - | - | Main
@@ -255,22 +256,20 @@ Time | Topic | Speakers  | Chair | Room
 
 *Focus: Community*
 
-Time | Topic | Speakers   |  Chair
------|--------|-----------| ------
-8:00 AM | Breakfast
-9:00 AM | Status of Astropy Project in the Community | Kelle Cruz |  Adrian Price-Whelan 
-9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness |
-10:00 AM | 
-10:30 AM | Tea
-11:00 AM | Science Platforms and Visualization |   | Matt Craig
-11:30 AM |    | 
-12:00 PM | Lunch
-1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537)
-2:00 PM | 
-3:00 PM | Tea
-3:30 PM | Future Missions |   |  
-4:00 PM | Hack Day Planning |  |
-4:30 PM | Wrap-up |  |
+Time | Topic | Speakers   |  Chair | Room
+-----|--------|-----------| ------ | ----
+8:00 AM | Breakfast | - | - | Main
+9:00 AM | Status of Astropy Project in the Community | Kelle Cruz | Adrian Price-Whelan | Main
+9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness | Adrian Price-Whelan | Main
+10:30 AM | Coffee/tea break | - | - | Main
+11:00 AM | Science Platforms and Visualization | ??? | Matt Craig | Main
+12:00 PM | Lunch | - | - | Main
+1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
+3:00 PM | Coffee/tea break | - | - | Main
+3:30 PM | Future Missions | ??? | ??? | ??? 
+4:00 PM | Hack Day Planning | - | ??? | Main
+4:30 PM | Wrap-up | ??? | ??? | Main
+6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
 
@@ -279,11 +278,16 @@ Time | Topic | Speakers   |  Chair
 
 ## Thursday: Dec 6, 2018 (Sprint)
 
-<span/> | <span/>
---- | ---
-... | Hacky hack hack
-3:15 PM - 3:30 PM | Colloquium coffee break (see below)
-3:30 PM - 4:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks) (*Steward Observatory N210*) <br/> *Adrian Price-Whelan: Science! Gaia!*
+Time | Topic | Speakers   |  Chair | Room
+-----|--------|-----------| ------ | ----
+8:00 AM | Breakfast | - | - | Main
+9:00 AM | Hacky hack hack | - | - | Breakout rooms
+10:30 AM | Coffee/tea break | - | - | Main
+11:00 AM | Hacky hack hack | - | - | Breakout rooms
+12:00 PM | Lunch | - | - | Main
+1:00 PM | Hacky hack hack | - | - | Breakout rooms
+3:00 PM | Coffee/tea break | - | - | Main
+3:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks): *Science! Gaia!* | Adrian Price-Whelan | - | Steward Observatory N210
 4:30 PM - 5:00 PM | Colloquium light refreshments (see above)
 5:00 PM - 11:00 PM | Dinner + hack at [1702](http://www.1702az.com/)
 
@@ -294,11 +298,18 @@ Time | Topic | Speakers   |  Chair
 
 ## Friday: Dec 7, 2018 (Sprint)
 
-<span/> | <span/>
---- | ---
-... | ...
-12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Brigitta Sipocz: TBD* <br/> *Kelle Cruz: Collaborations in the Extreme: The Rise of Open Code Development in the Scientific Community*
-... | ...
+Time | Topic | Speakers   |  Chair | Room
+-----|--------|-----------| ------ | ----
+8:00 AM | Breakfast | - | - | Main
+9:00 AM | Hacky hack hack | - | - | Breakout rooms
+10:30 AM | Coffee/tea break | - | - | Main
+11:00 AM | Hacky hack hack | - | - | Breakout rooms
+12:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/): Astropy | Brigitta Sipocz, Kelle Cruz | Robert Nikutta | Main
+1:00 PM | Hacky hack hack | - | - | Breakout rooms
+3:00 PM | Coffee/tea break | - | - | Main
+3:30 PM | Hacky hack hack | - | - | Breakout rooms
+5:00 PM | Hack summary and wrap-up | Various | ??? | Main
+6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
 
