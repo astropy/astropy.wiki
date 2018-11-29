@@ -194,8 +194,6 @@ From Monday to Friday, all breakfasts, breaks, and lunches are provided. There i
 
 If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄
 
-*We will update this section if there is some official pre-meeting event...*
-
 [(Back to top)](#top)
 
 
@@ -209,17 +207,17 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 Time | Topic | Speakers  | Chair | Room
 -----|--------|-----------|---- | ----
 8:00 AM | Breakfast | - | - | Main
-9:00 AM | Introduction and Introductions | - |  Pey Lian Lim | "
-9:30 AM | Status of Astropy Project | Tom Aldcroft | " | "
-10:00 AM | State of the Core packages | Core Maintainers | " | "
-10:30 AM | Coffee/tea break | - | - | "
-11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | "
-11:30 AM | Unyt and units | David Shupe | " | "
-12:00 PM | Lunch | - | - | "
+9:00 AM | Introduction and Introductions | - | Pey Lian Lim | Main
+9:30 AM | Status of Astropy Project | Tom Aldcroft | Pey Lian Lim | Main
+10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
+10:30 AM | Coffee/tea break | - | - | Main
+11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
+11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
+12:00 PM | Lunch | - | - | Main
 1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
-4:30 PM | White Papers | Adrian Price-Whelan | " | Main
+4:30 PM | White Papers | Adrian Price-Whelan | Steve Crawford | Main
 6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
