@@ -70,10 +70,10 @@ Please be advised that the organizers need to know that you are attending on-sit
 Available breakout rooms:
 
 * Main conference room (the most popular session should be held here)
-* B54 (in basement)
-* SOCR (in basement)
-* SCR Scientific Conference Room (main level, by lobby)
-* DKIST (upper level)
+* B54 (in basement) -- 15 participants (12 chairs around modular tables and 3 side chairs)
+* SOCR (in basement) -- 6 participants (5 chairs around table and 1 side chair)
+* SCR Scientific Conference Room (main level, by lobby) -- 15 participants (8 chairs around table and 7 side chairs)
+* DKIST (upper level) -- 14 participants (10 chairs around table and 4 side chairs)
 
 "Quiet room" (for people needing to make phone calls, attend telecons, etc):
 
