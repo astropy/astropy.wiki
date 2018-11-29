@@ -229,24 +229,22 @@ Time | Topic | Speakers  | Chair | Room
 
 *Focus: Astropy ecosystem*
 
-Time | Topic | Speakers  | Chair
------|--------|-----------| ------
-8:00 AM | Breakfast
-9:00 AM | Status of Astropy Ecosystem | Thomas Robitaille |  Erik Tollerud
-9:30 AM | Recruiting new developers |  Nadia Dencheva   |
-10:00 AM |  Making the project more inclusive | Steve Crawford |
-10:30 AM | Tea 
-11:00 AM | Spectroscopy   | Nick Earl |  Adam Ginsburg
-11:30 AM |
-12:00 PM | Lunch
-1:00 PM | Mirror Lab tour 
-1:30 PM | 
-2:00 PM | Infrastructure | Brigitta Sipocz |  Adam Ginsburg
-2:30 PM | Tutorials |  Lia Corrales
-3:00 PM | Tea
-3:30 PM | Lightning Talks  |  | Thomas Robitaille 
-4:00 PM | Affiliated Packages  |  |
-5:30 PM | Must vacate main conference room
+Time | Topic | Speakers  | Chair | Room
+-----|--------|-----------| ------ | ----
+8:00 AM | Breakfast | - | - | Main
+9:00 AM | Status of Astropy Ecosystem | Thomas Robitaille | Erik Tollerud | Main
+9:30 AM | Recruiting new developers |  Nadia Dencheva | Erik Tollerud | Main
+10:00 AM |  Making the project more inclusive | Steve Crawford | Erik Tollerud | Main
+10:30 AM | Coffee/tea break | - | - | Main
+11:00 AM | Spectroscopy  | Nick Earl |  Adam Ginsburg | Main
+12:00 PM | Lunch | - | - | Main
+1:00 PM | Mirror Lab tour<br/>(limited spots) | - | Robert Nikutta | -
+2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
+2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
+3:00 PM | Coffee/tea break | - | - | Main
+3:30 PM | Lightning Talks  | Various | Thomas Robitaille | Main
+4:00 PM | Affiliated Packages  | ??? | Thomas Robitaille | ???
+5:30 PM | Must vacate main conference room | - | - | -
 
 [(Back to top)](#top)
 
