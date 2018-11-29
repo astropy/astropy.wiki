@@ -53,7 +53,7 @@ Please contact SOC if you need an invite.
 ## Lodging
 [Tucson Marriott University Park](https://www.marriott.com/hotels/travel/tusmp-tucson-marriott-university-park/) -- *Book with group rate for "NOAO Meeting" [here](http://www.marriott.com/meeting-event-hotels/group-corporate-travel/groupCorp.mi?resLinkData=NOAO%20Meeting%5ETUSMP%60NOANOAA%7CNOANOAB%7CNOANOAC%6093.00%60USD%60false%605%6012/2/18%6012/8/18%6011/4/18&app=resvlink&stop_mobi=yes)* (93 USD, plus 12.05% and 4 USD bed tax).
 
-If you cannot make it, you must cancel your hotel booking at least 24 hours before the first night of your reservation or you will be billed for the first night of your stay on the credit card you used to hold your reservation. The group block will be held until **Nov 4, 2018** (*i.e.*, group rate is unavailable after that date).
+If you cannot make it, you must cancel your hotel booking at least 24 hours before the first night of your reservation or you will be billed for the first night of your stay on the credit card you used to hold your reservation. The group block will be held until **Nov 4, 2018** (i.e., group rate is unavailable after that date).
 
 Note that group rate has limited rooms available. Please let the SOC know if there is a need for more rooms to be available under this rate. The rate is similar to the [FY2019 US Government rate for lodging in Tucson](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=AZ&fiscal_year=2019&zip=&city=tucson), so if you are eligible for government rate, you may not need the group rate.
 
@@ -64,13 +64,9 @@ Note that group rate has limited rooms available. Please let the SOC know if the
 
 ## Meeting Location
 
-NOAO Main Conference Room (No. 180), which is the largest meeting room in the single-building, single-floor building (*i.e.*, impossible to miss). *Breakout rooms details to follow later...*
+NOAO Main Conference Room (no. 180), which is the largest meeting room in the single-building, single-floor building (i.e., impossible to miss). *Breakout rooms details to follow later...*
 
-Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N. Cherry Ave.** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
-
-For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC). There is paid campus parking at 2nd St and Highland Ave or free/paid street parking around the campus. For more info, see [UA Parking and Transportation Services](https://parking.arizona.edu/).
-
-The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.  If you are staying at the Marriott, the Main Gate streetcar stop is one block away.
+Please be advised that the organizers need to know that you are attending on-site well in advance in order to provide you with proper access card to the facility. On the first day, enter through the **950 N Cherry Ave** entrance and sign in with Ms. Maria Benfante at the receptionist's desk to obtain an access card. You must return the card at the end of the meeting.
 
 [(Back to top)](#top)
 
@@ -145,16 +141,7 @@ Tucson is, of course, a mecca for Mexican food with too many good options to lis
 
 # Remote Participation
 
-NOAO will be using Bluejeans: https://bluejeans.com/314269791/8746
-
-Phone Dial-in
-* +1.408.740.7256 (US (San Jose))
-* +1.888.240.2560 (US Toll Free)
-* +1.408.317.9253 (US (Primary, San Jose))
-
-Global Numbers: http://bluejeans.com/numbers
-
-Meeting ID: 314 269 791
+*Details to follow later...*
 
 [(Back to top)](#top)
 
@@ -258,18 +245,22 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 *Focus: Astropy core package*
 
-<span/> | <span/>
---- | ---
-8:00 AM | Breakfast
-9:00 AM | Status of Astropy Core Package
-9:30 AM | ...
-10:00 AM | Coffee
-... | ...
-12:00 PM | Mmm lunch
-... | ...
-3:00 PM | Coffee
-... | Breakout session
-6:00 PM | Dinner time
+
+Time | Topic | Speakers  | Chair
+-----|--------|-----------|----
+8:00 AM | Breakfast | -
+9:00 AM | Introduction and Introductions | - |  Pey-Lian Lim
+9:30 AM | Status of Astropy Project | Tom Aldcroft 
+10:00 AM | State of the Core packages | Core Maintainers
+10:30 AM | Tea |
+11:00 AM | Review of 3.1 release -- how well did we do? | Nadia Dencheva | Kelle Cruz
+11:30 AM | Unyt and units | David Shupe
+12:00 PM | Lunch |
+1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | 
+3:00 PM | Coffee |
+3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford
+4:30 PM | White Papers | Adrian Price-Whelan 
+6:00 PM | Dinner time |
 
 [(Back to top)](#top)
 
@@ -280,15 +271,23 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 *Focus: Astropy ecosystem*
 
-<span/> | <span/>
---- | ---
+Time | Topic | Speakers  | Chair
+-----|--------|-----------| ------
 8:00 AM | Breakfast
-9:00 AM | Status of Astropy Ecosystem
-9:30 AM | ...
-12:00 PM | Nom Nom Nom Lunch
-1:00 PM | Mirror Lab tour (limited spots)
-2:00 PM | ...
-... | Breakout session
+9:00 AM | Status of Astropy Ecosystem | Thomas Robitaille |  Erik Tollerud
+9:30 AM | Recruiting new developers |  Nadia Dencheva   |
+10:00 AM |  Making the project more inclusive | Steve Crawford |
+10:30 AM | Tea 
+11:00 AM | Spectroscopy   | Nick Earl |  Adam Ginsburg
+11:30 AM |
+12:00 PM | Lunch
+1:00 PM | Mirror Lab tour 
+1:30 PM | 
+2:00 PM | Infrastructure | Birgitta Sipocz |  Adam Ginsburg
+2:30 PM | Tutorials |  Lia Corrales
+3:00 PM | Tea
+3:30 PM | Lightning Talks  |  | Thomas Robitaille 
+4:00 PM | Affiliated Packages  |  |
 5:30 PM | Must vacate main conference room
 
 [(Back to top)](#top)
@@ -300,12 +299,22 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 
 *Focus: Community*
 
-<span/> | <span/>
---- | ---
+Time | Topic | Speakers   |  Chair
+-----|--------|-----------| ------
 8:00 AM | Breakfast
-9:00 AM | Status of Astropy Project in the Community
-9:30 AM | ...
-... | Breakout session
+9:00 AM | Status of Astropy Project in the Community | Kelle Cruz |  Adrian Price-Whelan 
+9:30 AM | Collaboration with LSST/NCAO/AURA/Astropy | Tim Jeness |
+10:00 AM | 
+10:30 AM | Tea
+11:00 AM | Science Platforms and Visualization |   | Matt Craig
+11:30 AM |    | 
+12:00 PM | Lunch
+1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537)
+2:00 PM | 
+3:00 PM | Tea
+3:30 PM | Future Missions |   |  
+4:00 PM | Hack Day Planning |  |
+4:30 PM | Wrap-up |  |
 
 [(Back to top)](#top)
 
@@ -344,8 +353,6 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
 Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
-
-In addition to Astropy Code of Conduct, AURA also has its own code of conduct to be followed, which all visitors must sign off on. This form will be available at the beginning of the meeting and need to be signed by all attendees and then returned to Mia Hartman by EOB on Monday (Dec 3, 2018).
 
 [(Back to top)](#top)
 
