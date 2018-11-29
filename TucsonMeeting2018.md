@@ -231,11 +231,13 @@ These people would like to attend via video-conference (ordered alphabetically b
 
 Meeting topics can be [suggested via this Google doc](https://docs.google.com/document/d/1fGCFe7skPG7fxBCVeEYrALJnia_ZdecjMULPReW_nxs/edit?usp=sharing). Please check first to see if your topic is already listed. Please be concise and include links to GitHub issues or PRs, if applicable. Due to limited time slots, not all topics could be scheduled, unfortunately. Some might require parallel breakout discussions, which would be scheduled during the meeting.
 
-Breakout planning: https://github.com/orgs/astropy/projects/2
+Breakout planning: https://github.com/orgs/astropy/projects/2 (Breakout rooms will be assigned on the spot based on topics and interest.)
 
 [Crowd-source meeting notes](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 After the meeting, the crowd-source meeting notes would be used as a basis for [formal meeting minutes](https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2018).
+
+From Monday to Friday, all breakfasts, breaks, and lunches are provided. There is also the employee lounge (Advantage Market) if you want to pay for additional snacks or drinks outside of catered food. For dinner, see [local restaurants](#localrestaurants) if you need ideas.
 
 [(Back to top)](#top)
 
@@ -258,21 +260,21 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 *Focus: Astropy core package*
 
 
-Time | Topic | Speakers  | Chair
------|--------|-----------|----
-8:00 AM | Breakfast | -
-9:00 AM | Introduction and Introductions | - |  Pey Lian Lim
-9:30 AM | Status of Astropy Project | Tom Aldcroft 
-10:00 AM | State of the Core packages | Core Maintainers
-10:30 AM | Tea |
-11:00 AM | Review of 3.1 release -- how well did we do? | Nadia Dencheva | Kelle Cruz
-11:30 AM | Unyt and units | David Shupe
-12:00 PM | Lunch |
-1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | 
-3:00 PM | Coffee |
-3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford
-4:30 PM | White Papers | Adrian Price-Whelan 
-6:00 PM | Dinner time |
+Time | Topic | Speakers  | Chair | Room
+-----|--------|-----------|---- | ----
+8:00 AM | Breakfast | - | - | Main
+9:00 AM | Introduction and Introductions | - |  Pey Lian Lim | "
+9:30 AM | Status of Astropy Project | Tom Aldcroft | " | "
+10:00 AM | State of the Core packages | Core Maintainers | " | "
+10:30 AM | Coffee/tea break | - | - | "
+11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | "
+11:30 AM | Unyt and units | David Shupe | " | "
+12:00 PM | Lunch | - | - | "
+1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Breakout rooms
+3:00 PM | Coffee/tea break | - | - | Main
+3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
+4:30 PM | White Papers | Adrian Price-Whelan | " | Main
+6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
 
