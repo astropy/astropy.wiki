@@ -6,7 +6,6 @@
     * [Mailing List](#maillist)
     * [Lodging](#lodging)
     * [Meeting Location](#meetingloc)
-    * [Local Restaurants](#localrestaurants)
 * [Remote Participation](#remote)
     * [Slack](#slack)
 * [Attendees](#attendees)
@@ -17,10 +16,10 @@
     * [Wednesday: Dec 5, 2018](#wed)
     * [Thursday: Dec 6, 2018 (Sprint)](#thu)
     * [Friday: Dec 7, 2018 (Sprint)](#fri)
+* [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 * [LOC](#loc)
-
 
 <a name="logistics"/>
 
@@ -83,72 +82,6 @@ Available breakout rooms:
 For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC). There is paid campus parking at 2nd St and Highland Ave or free/paid street parking around the campus. For more info, see [UA Parking and Transportation Services](https://parking.arizona.edu/).
 
 The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.  If you are staying at the Marriott, the Main Gate streetcar stop is one block away.
-
-[(Back to top)](#top)
-
-
-<a name="localrestaurants"/>
-
-## Local Restaurants
-
-*Disclaimer: Organizers are not liable for anything that happens at these places nor the food quality. These are mere suggestions by the locals that we hope will be helpful in case you are undecided on where to go for food outside of the meeting venue.*
-
-* [1702](http://www.1702az.com/) -- Self-proclaimed "Tucson’s Beer and Pizza Mecca." Comment from a local, "Their 'one slice of pizza' slices are really big." Free WiFi.
-    * 1702 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO)
-* [Bentley's](http://www.bentleyscoffeehouse.com/) -- Long-time Tucson/UA institution for coffee, tea, and lunch. Free WiFi.
-    * 1730 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO at other end of strip mall from 1702)
-* [Boca Tacos y Tequila](https://bocatacos.com/) -- Tacos & Tequila, just like it says on the tin.
-    * 533 N 4th Ave, Tucson, AZ 85705 (street car stop 1 block away)
-* [Borderlands Brewing Company](http://borderlandsbrewing.com/) -- Craft beer and snacks with food trucks on weekends and deli sandwiches for purchase most nights. Can have food delivered. Lots of room for groups. Host venue for Tucson's Astronomy on Tap series. Free Wifi (and you get coupon for beer when you first use it).
-    * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from 4th ave street car line; just around corner and across tracks from Tap & Bottle and Exo)
-* [Cafe Poca Cosa](https://cafepocacosatucson.com/) -- Very high-end Mexican Restaurant.  Make a reservation!  This is one of the reasons why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
-    * 110 E Pennington St, Tucson, AZ 85701 (1 block from street car stop)
-* [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
-    * 228 E 6th St, Tucson, AZ 85705 (1 block from 4th ave street car line)
-* [Downtown Kitchen & Cocktails](http://downtownkitchen.com/) -- Modern Southwest & world-influenced cuisine, and excellent cocktails.   This is another reason why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
-    * 135 S 6th Ave, Tucson, AZ 85701 (street car stops are close by)
-* [El Charro Cafe](https://www.elcharrocafe.com/) -- One of Tucson's most famous Mexican restaurants.  Can be touristy, but usually not bad on weeknights.  Can accommodate larger parties.  A good place to try [carne seca](https://en.wikipedia.org/wiki/Carne_seca).
-    * 311 N Court Ave, Tucson, AZ 85705 (about 3-4 blocks from Borderlands)
-* [Ermanos](http://www.ermanosbrew.com/) -- Large selection of wine and craft beer, good food, have seen groups use tasting room in back as collaborative working space, good free WiFi.
-    * 220 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
-* [Exo Coffee](https://exocoffee.com/) -- Coffee and breakfast, free/good WiFi, only open until 6 PM Sun-Wed, but until 11 PM Thurs-Sat. Back "bar" area bookable for groups/events. 
-    * 403 N 6th Ave, Tucson, AZ 85705 (adjacent to Tap & Bottle)
-* [Gentle Ben's](http://www.gentlebens.com/) -- Tucson's original brewpub. Decent pub food and beer; usually packed with students, but lots of room upstairs and outside. WiFi untested.
-    * 865 E University Blvd, Tucson, AZ 85719 (1 block S of Marriott)
-* [La Cocina](http://lacocinatucson.com/) -- Mexican restaurant in a courtyard space that usually has live music.  Cool shops nearby as well as the Dusty Monk Pub.
-    * 201 N Court Ave, Tucson, AZ 85701 (close to El Charro, short walk from downtown street car stops)
-* [La Indita](https://lainditarestauranttucson.com/6842) -- Mexican food with Tohono O'Odham influence. Very good and very cheap.
-    * 622 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
-* [Martin's Comida Chingona](https://martinscomida.com/42271) -- Excellent Mexican standards with a very funky decor.  Not open every day of the week, check hours in advance.
-    * 557 N 4th Ave, Tucson, AZ 85705 (street car stop one block away)
-* [Penca](http://www.pencarestaurante.com/) -- For very high-end Mexican cuisine and cocktails.  Specializes in Mexico City cuisine.
-    * 50 E Broadway Blvd, Tucson, AZ 85701 (street car stops very close by)
-* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Craft beer + popcorn. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner" or have food delivered. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
-    * 115 E Broadway Blvd, Tucson, AZ 85701 (1 block off street car line from campus)
-* [Series 19](https://series-19.com/) -- Alcohol + appetizers. Specializes in Arizona-made craft spirits. WiFi untested.
-    * 13 N Stone Ave, Tucson, AZ 85701 (downtown, on street car line)
-* [Tap & Bottle](https://www.thetapandbottle.com/) -- Craft beer, wine, snacks, and bottle shop for takeaway drinks. Rotating food trucks most evenings, can bring own food or have it delivered. Free WiFi and large communal table. 
-    * 403 N 6th Ave #135, Tucson, AZ 85705 (2 blocks from 4th ave street car line)
-* [Ten55 Brewery & Sausage House](https://www.1055brewing.com/) -- Craft beers + sausages. Free WiFi.
-    * 110 E Congress St., Tucson, AZ (downtown, on street car line)
-* [Time Market](http://www.timemarket.xyz/) -- Grocery store/bar/coffee shop/pizza all in one place. On streetcar line and walking distance from Marriott. WiFi untested.
-    * 444 E University Blvd, Tucson, AZ 85705 (4 blocks W of Marriott at a street car stop)
-
-Other notable options within easy walk from NOAO:
-* Greek House -- Greek fast food next door to 1702
-* Miss Saigon -- Good Vietnamese cuisine
-* Trident Grill -- Decent beer selection, good pub grub
-
-Notable options within easy walk from Marriott:
-* Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
-* Kababeque -- Indian style kebabs and curries
-* No Anchovies -- Pizza and beer. Can be packed with students.
-* Saigon Pho -- Not quite as good as Miss Saigon, but very convenient to hotel
-* Scented Leaf -- If you are into tea, go here!
-* Sinbad's -- Mediterranean fare and hookah lounge
-* Various chains...
-
-Tucson is, of course, a mecca for Mexican food with too many good options to list. Check out this guide to [Tucson's 23 miles of Mexican food](https://www.visittucson.org/listing-categories/best-23-miles-mexican-food) for ideas where to go. La Indita, BOCA, and Martin's are within walking distance of the Marriott. There are also several downtown options on that list that are easily accessible via street car.
 
 [(Back to top)](#top)
 
@@ -370,6 +303,72 @@ Time | Topic | Speakers   |  Chair
 ... | ...
 12:00 PM - 1:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/) -- Astropy (*NOAO-Tucson Main Conference Room at 950 N. Cherry Ave*) <br/> *Brigitta Sipocz: TBD* <br/> *Kelle Cruz: Collaborations in the Extreme: The Rise of Open Code Development in the Scientific Community*
 ... | ...
+
+[(Back to top)](#top)
+
+
+<a name="localrestaurants"/>
+
+# Local Restaurants
+
+*Disclaimer: Organizers are not liable for anything that happens at these places nor the food quality. These are mere suggestions by the locals that we hope will be helpful in case you are undecided on where to go for food outside of the meeting venue.*
+
+* [1702](http://www.1702az.com/) -- Self-proclaimed "Tucson’s Beer and Pizza Mecca." Comment from a local, "Their 'one slice of pizza' slices are really big." Free WiFi.
+    * 1702 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO)
+* [Bentley's](http://www.bentleyscoffeehouse.com/) -- Long-time Tucson/UA institution for coffee, tea, and lunch. Free WiFi.
+    * 1730 E Speedway Blvd, Tucson, AZ 85719 (2 blocks N of NOAO at other end of strip mall from 1702)
+* [Boca Tacos y Tequila](https://bocatacos.com/) -- Tacos & Tequila, just like it says on the tin.
+    * 533 N 4th Ave, Tucson, AZ 85705 (street car stop 1 block away)
+* [Borderlands Brewing Company](http://borderlandsbrewing.com/) -- Craft beer and snacks with food trucks on weekends and deli sandwiches for purchase most nights. Can have food delivered. Lots of room for groups. Host venue for Tucson's Astronomy on Tap series. Free Wifi (and you get coupon for beer when you first use it).
+    * 119 E Toole Ave, Tucson, AZ 85701 (3 blocks from 4th ave street car line; just around corner and across tracks from Tap & Bottle and Exo)
+* [Cafe Poca Cosa](https://cafepocacosatucson.com/) -- Very high-end Mexican Restaurant.  Make a reservation!  This is one of the reasons why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
+    * 110 E Pennington St, Tucson, AZ 85701 (1 block from street car stop)
+* [Crooked Tooth Brewing](https://www.facebook.com/crookedtoothbrewing/) -- Craft beer, great space, food trucks most Wed-Sun and can have food delivered any time. WiFi untested.
+    * 228 E 6th St, Tucson, AZ 85705 (1 block from 4th ave street car line)
+* [Downtown Kitchen & Cocktails](http://downtownkitchen.com/) -- Modern Southwest & world-influenced cuisine, and excellent cocktails.   This is another reason why Tucson is a [UNESCO World City of Gastronomy](https://www.tucsonaz.gov/integrated-planning/tucson-unesco-city-gastronomy).
+    * 135 S 6th Ave, Tucson, AZ 85701 (street car stops are close by)
+* [El Charro Cafe](https://www.elcharrocafe.com/) -- One of Tucson's most famous Mexican restaurants.  Can be touristy, but usually not bad on weeknights.  Can accommodate larger parties.  A good place to try [carne seca](https://en.wikipedia.org/wiki/Carne_seca).
+    * 311 N Court Ave, Tucson, AZ 85705 (about 3-4 blocks from Borderlands)
+* [Ermanos](http://www.ermanosbrew.com/) -- Large selection of wine and craft beer, good food, have seen groups use tasting room in back as collaborative working space, good free WiFi.
+    * 220 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
+* [Exo Coffee](https://exocoffee.com/) -- Coffee and breakfast, free/good WiFi, only open until 6 PM Sun-Wed, but until 11 PM Thurs-Sat. Back "bar" area bookable for groups/events. 
+    * 403 N 6th Ave, Tucson, AZ 85705 (adjacent to Tap & Bottle)
+* [Gentle Ben's](http://www.gentlebens.com/) -- Tucson's original brewpub. Decent pub food and beer; usually packed with students, but lots of room upstairs and outside. WiFi untested.
+    * 865 E University Blvd, Tucson, AZ 85719 (1 block S of Marriott)
+* [La Cocina](http://lacocinatucson.com/) -- Mexican restaurant in a courtyard space that usually has live music.  Cool shops nearby as well as the Dusty Monk Pub.
+    * 201 N Court Ave, Tucson, AZ 85701 (close to El Charro, short walk from downtown street car stops)
+* [La Indita](https://lainditarestauranttucson.com/6842) -- Mexican food with Tohono O'Odham influence. Very good and very cheap.
+    * 622 N 4th Ave, Tucson, AZ 85705 (street car stop at front door)
+* [Martin's Comida Chingona](https://martinscomida.com/42271) -- Excellent Mexican standards with a very funky decor.  Not open every day of the week, check hours in advance.
+    * 557 N 4th Ave, Tucson, AZ 85705 (street car stop one block away)
+* [Penca](http://www.pencarestaurante.com/) -- For very high-end Mexican cuisine and cocktails.  Specializes in Mexico City cuisine.
+    * 50 E Broadway Blvd, Tucson, AZ 85701 (street car stops very close by)
+* [Pueblo Vida Brewing Co](http://www.pueblovidabrewing.com/) -- Craft beer + popcorn. Can bring in food from, say, [Johnny Gibson's Downtown Market](https://www.gibsonsmarket.com/) from "around the corner" or have food delivered. Comment from a local, "[The atmosphere is] quite mellow and has a big communal table." Free WiFi.
+    * 115 E Broadway Blvd, Tucson, AZ 85701 (1 block off street car line from campus)
+* [Series 19](https://series-19.com/) -- Alcohol + appetizers. Specializes in Arizona-made craft spirits. WiFi untested.
+    * 13 N Stone Ave, Tucson, AZ 85701 (downtown, on street car line)
+* [Tap & Bottle](https://www.thetapandbottle.com/) -- Craft beer, wine, snacks, and bottle shop for takeaway drinks. Rotating food trucks most evenings, can bring own food or have it delivered. Free WiFi and large communal table. 
+    * 403 N 6th Ave #135, Tucson, AZ 85705 (2 blocks from 4th ave street car line)
+* [Ten55 Brewery & Sausage House](https://www.1055brewing.com/) -- Craft beers + sausages. Free WiFi.
+    * 110 E Congress St., Tucson, AZ (downtown, on street car line)
+* [Time Market](http://www.timemarket.xyz/) -- Grocery store/bar/coffee shop/pizza all in one place. On streetcar line and walking distance from Marriott. WiFi untested.
+    * 444 E University Blvd, Tucson, AZ 85705 (4 blocks W of Marriott at a street car stop)
+
+Other notable options within easy walk from NOAO:
+* Greek House -- Greek fast food next door to 1702
+* Miss Saigon -- Good Vietnamese cuisine
+* Trident Grill -- Decent beer selection, good pub grub
+
+Notable options within easy walk from Marriott:
+* Frog & Firkin -- Thick pizza and good beer selection. Can be packed with students.
+* Kababeque -- Indian style kebabs and curries
+* No Anchovies -- Pizza and beer. Can be packed with students.
+* Saigon Pho -- Not quite as good as Miss Saigon, but very convenient to hotel
+* Scented Leaf -- If you are into tea, go here!
+* Sinbad's -- Mediterranean fare and hookah lounge
+* Various chains...
+
+Tucson is, of course, a mecca for Mexican food with too many good options to list. Check out this guide to [Tucson's 23 miles of Mexican food](https://www.visittucson.org/listing-categories/best-23-miles-mexican-food) for ideas where to go. La Indita, BOCA, and Martin's are within walking distance of the Marriott. There are also several downtown options on that list that are easily accessible via street car.
 
 [(Back to top)](#top)
 
