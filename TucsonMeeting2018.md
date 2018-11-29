@@ -249,7 +249,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 Time | Topic | Speakers  | Chair
 -----|--------|-----------|----
 8:00 AM | Breakfast | -
-9:00 AM | Introduction and Introductions | - |  Pey-Lian Lim
+9:00 AM | Introduction and Introductions | - |  Pey Lian Lim
 9:30 AM | Status of Astropy Project | Tom Aldcroft 
 10:00 AM | State of the Core packages | Core Maintainers
 10:30 AM | Tea |
