@@ -260,13 +260,13 @@ Time | Topic | Speakers   |  Chair | Room
 9:00 AM | Status of Astropy Project in the Community | Kelle Cruz | Adrian Price-Whelan | Main
 9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness | Adrian Price-Whelan | Main
 10:30 AM | Coffee/tea break | - | - | Main
-11:00 AM | Science Platforms and Visualization | ??? | Matt Craig | Main
+11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
-3:30 PM | Future Missions | ??? | ??? | ??? 
+3:30 PM | Future Missions | ??? | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
-4:30 PM | Wrap-up | ??? | ??? | Main
+4:30 PM | Wrap-up | Pey-Lin Liam | ??? | Main
 6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
