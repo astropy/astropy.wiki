@@ -206,7 +206,7 @@ Time | Topic | Speakers  | Chair | Room
 -----|--------|-----------|---- | ----
 8:00 AM | Breakfast | - | - | Main
 9:00 AM | Introduction and Introductions | Various | Pey Lian Lim | Main
-9:30 AM | Status of Astropy Project | Tom Aldcroft | Pey Lian Lim | Main
+9:30 AM | Status of Astropy Core Package | Tom Aldcroft | Pey Lian Lim | Main
 10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
