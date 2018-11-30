@@ -235,7 +235,8 @@ Time | Topic | Speakers  | Chair | Room
 9:30 AM | Recruiting new developers |  Nadia Dencheva | Erik Tollerud | Main
 10:00 AM |  Making the project more inclusive | Steve Crawford | Erik Tollerud | Main
 10:30 AM | Coffee/tea break | - | - | Main
-11:00 AM | Spectroscopy  | Nick Earl |  Adam Ginsburg | Main
+11:00 AM | Spectroscopy  | Nick Earl | Adam Ginsburg | Main
+11:30 AM | Testing | Brigitta Sipocz | Adam Ginsburg | Main
 12:00 PM | Lunch | - | - | Main
 1:00 PM | Mirror Lab tour | - | Robert Nikutta | Main
 2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
