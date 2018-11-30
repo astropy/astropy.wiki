@@ -218,6 +218,7 @@ Time | Topic | Speakers  | Chair | Room
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
 4:30 PM | White Papers | Adrian Price-Whelan | Steve Crawford | Main
+5:00 PM | ??? | ??? | ??? | Main
 6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
@@ -270,6 +271,7 @@ Time | Topic | Speakers   |  Chair | Room
 3:30 PM | Future Missions | ??? | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
 4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
+5:00 PM | ??? | ??? | ??? | Main
 6:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
