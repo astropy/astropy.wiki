@@ -299,8 +299,9 @@ Time | Topic | Speakers   |  Chair | Room
 1:00 PM | Hacky hack hack | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | [SO/NOAO Joint Colloquium Series Talks](https://www.as.arizona.edu/scientific-talks): *Science! Gaia!* | Adrian Price-Whelan | - | Steward Observatory N210
-4:30 PM - 5:00 PM | Colloquium light refreshments (see above) | - | - | Steward Observatory N210
-5:00 PM - 11:00 PM | Dinner + hack | - | - | [1702](http://www.1702az.com/) (Reserved for 25)
+4:30 PM | Colloquium light refreshments (see above) | - | - | Steward Observatory N210
+5:00 PM | Free time | - | - | -
+7:00 PM - 11:00 PM | Dinner + hack | - | - | [1702](http://www.1702az.com/) (Reserved for 25)
 
 [(Back to top)](#top)
 
