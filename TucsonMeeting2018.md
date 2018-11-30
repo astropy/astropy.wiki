@@ -162,6 +162,7 @@ These people would like to attend via video-conference (ordered alphabetically b
 * Scott Gehlot
 * Eric Jeschke (NAOJ)
 * John Parejko (University of Washington)
+* Chris Simpson (Gemini Observatory)
 * Ole Streicher (AIP Potsdam)
 * Joanna Thomas-Osip (Gemini Observatory)
 * James Turner (Gemini Observatory)
