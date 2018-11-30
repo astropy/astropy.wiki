@@ -79,6 +79,14 @@ Available breakout rooms:
 
 * Visitor Office 78B (main level)
 
+Date | Main | B54 (b) | SOCR (b) | SCR (m) | DKIST (u) | 78B (m)
+--- | --- | --- | --- | --- | --- | ---
+Mon, Dec 3 | 8AM-5PM | 12PM-2:30PM | - | 12PM-2:30PM | 12PM-2:30PM | 7AM-6PM 
+Tue, Dec 4 | 8AM-5PM | - | - | - | - | 7AM-6PM
+Wed, Dec 5 | 8AM-5PM | 12PM-2:30PM | - | 12PM-2:30PM | 12PM-2:30PM | 7AM-6PM
+Thu, Dec 6 | 8AM-5PM | - | 8AM-3:30PM | - | 8AM-3:30PM | 7AM-6PM
+Fri, Dec 7 | 8AM-5PM | - | 8AM-4:30PM | 8AM-4:30PM | - | 7AM-6PM
+
 For those driving in, there is no onsite parking unless you have medical disability (and if you do and need onsite parking, please contact LOC). There is paid campus parking at 2nd St and Highland Ave or free/paid street parking around the campus. For more info, see [UA Parking and Transportation Services](https://parking.arizona.edu/). The NOAO facility is at the Cherry Avenue stop on the [Sun Link](http://sunlinkstreetcar.com/) streetcar line.  If you are staying at the Marriott, the Main Gate streetcar stop is one block away.
 
 [(Back to top)](#top)
