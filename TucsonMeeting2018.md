@@ -206,7 +206,7 @@ If people arrive early and wish to hang out, there is always the `#meeting2018-s
 Time | Topic | Speakers  | Chair | Room
 -----|--------|-----------|---- | ----
 8:00 AM | Breakfast | - | - | Main
-9:00 AM | Introduction and Introductions | Various | Pey Lian Lim | Main
+9:00 AM | Introduction and Introductions<br/>(Breakout voting logistics) | Various | Pey Lian Lim | Main
 9:30 AM | Status of Astropy Core Package | Tom Aldcroft | Pey Lian Lim | Main
 10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
