@@ -218,8 +218,7 @@ Time | Topic | Speakers  | Chair | Room
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
 4:30 PM | White Papers | Adrian Price-Whelan | Steve Crawford | Main
-5:00 PM | ??? | ??? | ??? | Main
-6:00 PM | Adjourn for dinner | - | - | -
+5:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
 
@@ -246,7 +245,7 @@ Time | Topic | Speakers  | Chair | Room
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Lightning Talks  | Various | Thomas Robitaille | Main
 4:00 PM | Affiliated Packages  | ??? | Thomas Robitaille | Main
-5:30 PM | Must vacate main conference room | - | - | -
+5:00 PM | Adjourn for dinner<br>(Must vacate room by 5:30 PM regardless) | - | - | -
 
 [(Back to top)](#top)
 
@@ -271,8 +270,7 @@ Time | Topic | Speakers   |  Chair | Room
 3:30 PM | Future Missions | ??? | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
 4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
-5:00 PM | ??? | ??? | ??? | Main
-6:00 PM | Adjourn for dinner | - | - | -
+5:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
 
@@ -314,8 +312,8 @@ Time | Topic | Speakers   |  Chair | Room
 1:00 PM | Hacky hack hack | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Hacky hack hack | - | - | Breakout rooms
-5:00 PM | Hack summary and wrap-up | Various | ??? | Main
-6:00 PM | Adjourn for dinner | - | - | -
+4:30 PM | Hack summary and wrap-up | Various | ??? | Main
+5:00 PM | Adjourn for dinner<br>(Have a safe trip home!) | - | - | -
 
 [(Back to top)](#top)
 
