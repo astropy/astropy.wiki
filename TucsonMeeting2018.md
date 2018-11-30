@@ -208,7 +208,7 @@ Time | Topic | Speakers  | Chair | Room
 9:00 AM | Introduction and Introductions | Various | Pey Lian Lim | Main
 9:30 AM | Status of Astropy Core Package | Tom Aldcroft | Pey Lian Lim | Main
 10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
-10:30 AM | Coffee/tea break | - | - | Main
+10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
 11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
@@ -260,7 +260,7 @@ Time | Topic | Speakers   |  Chair | Room
 8:00 AM | Breakfast | - | - | Main
 9:00 AM | Status of Astropy Project in the Community | Kelle Cruz | Adrian Price-Whelan | Main
 9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness | Adrian Price-Whelan | Main
-10:30 AM | Coffee/tea break | - | - | Main
+10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
