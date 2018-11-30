@@ -279,7 +279,7 @@ Time | Topic | Speakers   |  Chair | Room
 4:00 PM | Hack Day Planning | - | ??? | Main
 4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
 5:00 PM | Adjourn for dinner | - | - | -
-7:30 PM | Astronomy on Tap <br/> (show up earlier for good seats) | - | - | [Borderlands Brewing Company](http://borderlandsbrewing.com/)
+7:00 PM | Astronomy on Tap <br/> (show up early for good seats) | - | - | [Borderlands Brewing Company](https://www.facebook.com/events/2186979008238161/)
 
 [(Back to top)](#top)
 
