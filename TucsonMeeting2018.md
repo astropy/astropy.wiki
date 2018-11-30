@@ -238,7 +238,7 @@ Time | Topic | Speakers  | Chair | Room
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Spectroscopy  | Nick Earl | Adam Ginsburg | Main
 11:30 AM | Testing | Brigitta Sipocz | Adam Ginsburg | Main
-12:00 PM | Lunch | - | - | Main
+12:00 PM | Lunch<br/>(Lightning talks reminder) | - | - | Main
 1:00 PM | Mirror Lab tour | - | Robert Nikutta | Main
 2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
