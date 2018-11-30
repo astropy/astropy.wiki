@@ -265,6 +265,7 @@ Time | Topic | Speakers   |  Chair | Room
 11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
+2:30 PM | Breakout summary | Various | Matt Craig | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Future Missions | ??? | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
