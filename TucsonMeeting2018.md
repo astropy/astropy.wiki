@@ -213,7 +213,7 @@ Time | Topic | Speakers  | Chair | Room
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
 11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
-1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Breakout rooms
+1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Main, B54, SCR, DKIST
 2:30 PM | Breakout summary | Various | Kelle Cruz | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
@@ -264,7 +264,7 @@ Time | Topic | Speakers   |  Chair | Room
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
-1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Breakout rooms
+1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Main, B54, SCR, DKIST
 2:30 PM | Breakout summary | Various | Matt Craig | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Future Missions | ??? | ??? | Main
@@ -278,6 +278,8 @@ Time | Topic | Speakers   |  Chair | Room
 <a name="thu"/>
 
 ## Thursday: Dec 6, 2018 (Sprint)
+
+Breakout rooms available for this day: Main, SOCR, DKIST
 
 Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
@@ -298,6 +300,8 @@ Time | Topic | Speakers   |  Chair | Room
 <a name="fri"/>
 
 ## Friday: Dec 7, 2018 (Sprint)
+
+Breakout rooms available for this day: Main, SOCR, SCR
 
 In conjunction with Data Lab hack session from 2 PM to 4 PM.
 
