@@ -201,6 +201,8 @@ From Monday to Friday, all breakfasts, breaks, and lunches are provided. There i
 
 If people arrive early and wish to hang out, there is always the `#meeting2018-social` Slack channel. 😄
 
+One recommendation is to meet at Gentle Ben's, 865 East University Boulevard, next door to the Marriott, which has craft beer & good food.  But check the Slack channel for detailed updates.
+
 [(Back to top)](#top)
 
 
