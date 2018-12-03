@@ -223,8 +223,9 @@ Time | Topic | Speakers  | Chair | Room
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
 11:30 AM | Unyt and units | David Shupe, Erik Tollerud | Kelle Cruz | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
-1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Main, B54, SCR, DKIST
-2:30 PM | Breakout summary | Various | Kelle Cruz | Main
+1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) Session 1 | - | - | Main, B54, SCR, DKIST
+1:55 PM | Monday Breakout Session 2 | - | - | Main, B54, SCR, DKIST
+2:45 PM | Breakout summary | Various | Kelle Cruz | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
 4:30 PM | [White Papers](http://bit.ly/astro2020astropy) | Adrian Price-Whelan | Steve Crawford | Main
@@ -249,7 +250,7 @@ Time | Topic | Speakers  | Chair | Room
 11:00 AM | Spectroscopy  | Nick Earl | Adam Ginsburg | Main
 11:30 AM | Testing | Brigitta Sipocz | Adam Ginsburg | Main
 12:00 PM | Lunch<br/>(Lightning talks reminder) | - | - | Main
-1:00 PM | Mirror Lab tour | - | Robert Nikutta | Main
+12:45 PM (sharp!) | Mirror Lab tour | - | Robert Nikutta | Main
 2:00 PM | Infrastructure | Brigitta Sipocz | Adam Ginsburg | Main
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
 3:00 PM | Coffee/tea break | - | - | Main
@@ -274,10 +275,11 @@ Time | Topic | Speakers   |  Chair | Room
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
-1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) | - | - | Main, B54, SCR, DKIST
-2:30 PM | Breakout summary | Various | Matt Craig | Main
+1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) Session 1 | - | - | Main, B54, SCR, DKIST
+1:55 PM | Wednesday Breakout Session 2 | - | - | Main, B54, SCR, DKIST
+2:45 PM | Breakout summary | Various | Matt Craig | Main
 3:00 PM | Coffee/tea break | - | - | Main
-3:30 PM | Future Missions | ??? | ??? | Main
+3:30 PM | Future Missions | Kelle Cruz | ??? | Main
 4:00 PM | Hack Day Planning | - | ??? | Main
 4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
 5:00 PM | Adjourn for dinner | - | - | -
