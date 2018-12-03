@@ -297,7 +297,7 @@ Breakout rooms available for this day: Main, SOCR, DKIST
 Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
 8:00 AM | Breakfast | - | - | Main
-9:00 AM | Hacky hack hack | - | - | Breakout rooms
+9:00 AM | Hacky hack hack | - | - | Breakout rooms (Main, SOCR, DKIST)
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Hacky hack hack | - | - | Breakout rooms
 12:00 PM | Lunch | - | - | Main
@@ -322,7 +322,7 @@ In conjunction with Data Lab hack session from 2 PM to 4 PM.
 Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
 8:00 AM | Breakfast | - | - | Main
-9:00 AM | Hacky hack hack | - | - | Breakout rooms
+9:00 AM | Hacky hack hack | - | - | Breakout rooms (Main, SOCR, SCR)
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Hacky hack hack | - | - | Breakout rooms
 11:45 AM | Clear main room for Lunch Talks and grab lunch | - | - | Patio
