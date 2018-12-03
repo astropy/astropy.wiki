@@ -221,7 +221,7 @@ Time | Topic | Speakers  | Chair | Room
 10:00 AM | State of the Core packages | Core Maintainers | Pey Lian Lim | Main
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Review of 3.1 release -- How well did we do? | Nadia Dencheva | Kelle Cruz | Main
-11:30 AM | Unyt and units | David Shupe | Kelle Cruz | Main
+11:30 AM | Unyt and units | David Shupe, Erik Tollerud | Kelle Cruz | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) | - | - | Main, B54, SCR, DKIST
 2:30 PM | Breakout summary | Various | Kelle Cruz | Main
