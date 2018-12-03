@@ -227,7 +227,7 @@ Time | Topic | Speakers  | Chair | Room
 2:30 PM | Breakout summary | Various | Kelle Cruz | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
-4:30 PM | White Papers | Adrian Price-Whelan | Steve Crawford | Main
+4:30 PM | [White Papers](http://bit.ly/astro2020astropy) | Adrian Price-Whelan | Steve Crawford | Main
 5:00 PM | Adjourn for dinner | - | - | -
 
 [(Back to top)](#top)
