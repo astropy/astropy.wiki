@@ -225,7 +225,7 @@ Time | Topic | Speakers  | Chair | Room
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Monday Breakout](https://github.com/orgs/astropy/projects/2#column-3273532) Session 1 | - | - | Main, B54, SCR, DKIST
 1:55 PM | Monday Breakout Session 2 | - | - | Main, B54, SCR, DKIST
-2:45 PM | Breakout summary | Various | Kelle Cruz | Main
+2:45 PM | Breakout summary | Various | Steve Crawford | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Astropy Governance | Erik Tollerud | Steve Crawford | Main
 4:30 PM | [White Papers](http://bit.ly/astro2020astropy) | Adrian Price-Whelan | Steve Crawford | Main
