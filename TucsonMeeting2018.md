@@ -255,7 +255,7 @@ Time | Topic | Speakers  | Chair | Room
 2:30 PM | Tutorials | Lia Corrales | Adam Ginsburg | Main
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Lightning Talks  | Various | Thomas Robitaille | Main
-4:00 PM | Affiliated Packages  | ??? | Thomas Robitaille | Main
+4:00 PM | Affiliated Packages  | - | Thomas Robitaille | Main
 5:00 PM | Adjourn for dinner<br>(Must vacate room by 5:30 PM regardless) | - | - | -
 
 [(Back to top)](#top)
