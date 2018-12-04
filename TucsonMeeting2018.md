@@ -279,10 +279,10 @@ Time | Topic | Speakers   |  Chair | Room
 1:55 PM | Wednesday Breakout Session 2 | - | - | Main, B54, SCR, DKIST
 2:45 PM | Breakout summary | Various | Matt Craig | Main
 3:00 PM | Coffee/tea break | - | - | Main
-3:30 PM | Future Missions | Kelle Cruz |  | Main
-3:50 PM | Goals for 2019 | Steve Crawford | 
-4:20 PM | Hack Day Planning | All | | Main
-4:40 PM | Wrap-up | Pey Lian Lim |  | Main
+3:30 PM | Future Missions | Kelle Cruz | Brigitta Sipocz  | Main
+3:50 PM | Goals for 2019 | Steve Crawford | Brigitta Sipocz  |
+4:20 PM | Hack Day Planning | All | Brigitta Sipocz | Main
+4:40 PM | Wrap-up | Pey Lian Lim |  Brigitta Sipocz | Main
 5:00 PM | Adjourn for dinner | - | - | -
 7:00 PM | [Astronomy on Tap](https://astronomyontap.org/locations/tucson-az/)<br/>(show up early for good seats) | - | - | [Borderlands Brewing Company](https://www.facebook.com/events/2186979008238161/)
 
