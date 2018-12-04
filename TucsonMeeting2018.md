@@ -271,17 +271,18 @@ Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
 8:00 AM | Breakfast | - | - | Main
 9:00 AM | Status of Astropy Project in the Community | Kelle Cruz | Adrian Price-Whelan | Main
-9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness | Adrian Price-Whelan | Main
+9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness, Kathleen Labrie  | Adrian Price-Whelan | Main
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
-11:00 AM | Science Platforms and Visualization | Stephanie Juneau | Matt Craig | Main
+11:00 AM | Science Platforms and Visualization | Stephanie Juneau, Megan Sosey, David Shupe | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
 1:00 PM | [Wednesday Breakout ](https://github.com/orgs/astropy/projects/2#column-3273537) Session 1 | - | - | Main, B54, SCR, DKIST
 1:55 PM | Wednesday Breakout Session 2 | - | - | Main, B54, SCR, DKIST
 2:45 PM | Breakout summary | Various | Matt Craig | Main
 3:00 PM | Coffee/tea break | - | - | Main
-3:30 PM | Future Missions | Kelle Cruz | ??? | Main
-4:00 PM | Hack Day Planning | - | ??? | Main
-4:30 PM | Wrap-up | Pey Lian Lim | ??? | Main
+3:30 PM | Future Missions | Kelle Cruz |  | Main
+3:50 PM | Goals for 2019 | Steve Crawford | 
+4:20 PM | Hack Day Planning | All | | Main
+4:40 PM | Wrap-up | Pey Lian Lim |  | Main
 5:00 PM | Adjourn for dinner | - | - | -
 7:00 PM | [Astronomy on Tap](https://astronomyontap.org/locations/tucson-az/)<br/>(show up early for good seats) | - | - | [Borderlands Brewing Company](https://www.facebook.com/events/2186979008238161/)
 
