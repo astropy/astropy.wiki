@@ -96,7 +96,7 @@ For those driving in, there is no onsite parking unless you have medical disabil
 
 # Remote Participation
 
-NOAO will be using Bluejeans: https://bluejeans.com/314269791/8746
+NOAO will be using Bluejeans: https://bluejeans.com/314269791
 
 Phone Dial-in
 * +1.408.740.7256 (US (San Jose))
