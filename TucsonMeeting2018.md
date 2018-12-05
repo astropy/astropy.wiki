@@ -271,7 +271,7 @@ Time | Topic | Speakers   |  Chair | Room
 -----|--------|-----------| ------ | ----
 8:00 AM | Breakfast | - | - | Main
 9:00 AM | Status of Astropy Project in the Community | Kelle Cruz | Adrian Price-Whelan | Main
-9:30 AM | Collaboration with LSST/NCOA/AURA/Astropy | Tim Jenness, Kathleen Labrie  | Adrian Price-Whelan | Main
+9:30 AM | Collaboration with LSST/Gemini/DKIST/Astropy | Tim Jenness, Kathleen Labrie, Stuart Mumford | Adrian Price-Whelan | Main
 10:30 AM | Coffee/tea break<br/>(Breakout voting begins) | - | - | Main
 11:00 AM | Science Platforms and Visualization | Stephanie Juneau, Megan Sosey, David Shupe, Erik Tollerud, Matt Craig | Matt Craig | Main
 12:00 PM | Lunch<br/>(Breakout room assignments) | - | - | Main
