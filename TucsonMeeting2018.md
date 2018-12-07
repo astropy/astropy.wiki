@@ -327,12 +327,12 @@ Time | Topic | Speakers   |  Chair | Room
 10:30 AM | Coffee/tea break | - | - | Main
 11:00 AM | Hacky hack hack | - | - | Breakout rooms
 11:30 AM | Thank Robert and Mia | - | Pey Lian Lim | Main
-11:45 AM | Clear main room for Lunch Talks and grab lunch | - | - | Patio
+11:45 AM | Grab lunch, prep for Lunch Talks | - | - | Main
 12:00 PM | [Friday Scientific Lunch Talks](https://www.noao.edu/meet_coll/ongoing/Sci/): Astropy | Brigitta Sipocz, Kelle Cruz + Lia Corrales | Robert Nikutta | Main
 1:00 PM | Hacky hack hack | - | - | Breakout rooms
 3:00 PM | Coffee/tea break | - | - | Main
 3:30 PM | Hacky hack hack | - | - | Breakout rooms
-4:30 PM | Hack summary and wrap-up | Various | ??? | Main
+4:30 PM | Hack summary and wrap-up | Various | Pey Lian Lim | Main
 5:00 PM | Adjourn for dinner<br>(Have a safe trip home!) | - | - | -
 
 [(Back to top)](#top)
