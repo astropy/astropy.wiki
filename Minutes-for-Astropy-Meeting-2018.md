@@ -73,7 +73,7 @@ since 2013, mentoring 2-7 students per summer.
 
 Sustainability remains an open issue, as top 15 contributors were responsible
 for 85% of the commits and 80% of the comments. Several subpackages (i.e.,
-`cosmology`, `io.ascii`, `io.misc`, `io.fits`, `io.votable`, `modeling, `samp`,
+`cosmology`, `io.ascii`, `io.misc`, `io.fits`, `io.votable`, `modeling`, `samp`,
 `stats`, `table`, `time`, and `wcs`) were in need of help. For a complicated
 subpackage such as `io.fits`, it was particularly difficult to find a lead
 maintainer without institution support. Perhaps ASDF would replace FITS but
