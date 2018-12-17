@@ -98,7 +98,7 @@ The lack of adherence to feature freeze deadline led to extra burden on the
 release manager. Some ideas to improve the process were discussed, including
 but not limited to separating "feature" and "code" freezes.
 
-### Unyt and units
+### unyt and units
 
 Despite the success, Astropy still had work to be done. Among them was
 consolidating `units` subpackage with `unyt`, which originated from the `yt`
