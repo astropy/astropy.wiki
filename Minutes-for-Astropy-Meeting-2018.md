@@ -57,7 +57,69 @@ sprint days are not included):
 
 ## Monday (Dec 3, 2018)
 
-The focus for this day was the Astropy core package.
+*The focus for this day was the Astropy core package.*
+
+### Status of Astropy Core Package
+
+Tom Aldcroft presented the status of the Astropy core package to start off
+relevant discussions. This was followed by subpackage maintainers providing
+updates to their respective subpackages. There had been great progress since
+the last meeting; e.g., dropping Python 2 support in 3.0, implementing APE 14
+for WCS, velocities in coordinates, new `uncertainty` subpackage, and
+performance enhancements in 3.1. Furthermore, citation of Astropy in other
+works was increasing rapidly, partly a reflection of community and journal
+standards. On the Google Summer of Code (GSoC) side, Astropy had been active
+since 2013, mentoring 2-7 students per summer.
+
+Sustainability remains an open issue, as top 15 contributors were responsible
+for 85% of the commits and 80% of the comments. Several subpackages (i.e.,
+`cosmology`, `io.ascii`, `io.misc`, `io.fits`, `io.votable`, `modeling, `samp`,
+`stats`, `table`, `time`, and `wcs`) were in need of help. For a complicated
+subpackage such as `io.fits`, it was particularly difficult to find a lead
+maintainer without institution support. Perhaps ASDF would replace FITS but
+not in the near future. Meanwhile, `io.misc` should probably have at least
+one maintainer per format (e.g., HDF5 and ASDF).
+There was also a need for more people on the team with broader knowledge of the
+code base; i.e., contributors who are comfortable with reviewing code that
+is not "theirs." In addition, there was desire to expand the team of core
+contributors, more so than one-time contributors.
+
+### Release of 3.1: How Did We Do?
+
+Nadia Dencheva presented a post-3.1 release analysis. The release, which
+happened during the meeting, involved 250 pull requests (34 were related to
+performance enhancements) and 107 contributors (60 of which were new).
+There were some significant speed-ups and new benchmarks
+(e.g., `convolution`, `coordinates`, `stats`, and `units`). However, not all
+concerns from the performance survey were addressed (e.g., `io.ascii`,
+`io.fits`, `modeling`, and `table`).
+
+The lack of adherence to feature freeze deadline led to extra burden on the
+release manager. Some ideas to improve the process were discussed, including
+but not limited to separating "feature" and "code" freezes.
+
+### Unyt and units
+
+Despite the success, Astropy still had work to be done. Among them was
+consolidating `units` subpackage with `unyt`, which originated from the `yt`
+project. David Shupe led this discussion, along with Erik Tollerud and
+Marten van Kerkwijk. Astropy's `units` subpackage is not very accessible
+outside the astronomy community, yet there were reasons to not replace it
+altogether with `unyt` (e.g., overhead of refactoring with little performance
+gain and reliance on `sympy`).
+
+Therefore, it was deemed beneficial to instead implement an interoperability
+layer between them. Such a project, albeit experimental, could possibly be
+funded by NUMFocus or GSoC. Marten was to spearhead this effort, starting
+with [#8213](https://github.com/astropy/astropy/pull/8213).
+
+There was also a `Coord` package by LSST DESC, which duplicated
+functionality of `coordinates` subpackage; This was brought up but not
+discussed in great detail.
+
+### Breakout Session: NDData
+
+*To be written...*
 
 ## Tuesday (Dec 4, 2018)
 
