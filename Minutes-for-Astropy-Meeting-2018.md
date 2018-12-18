@@ -110,7 +110,7 @@ gain and reliance on `sympy`).
 
 Therefore, it was deemed beneficial to instead implement an interoperability
 layer between them. Such a project, albeit experimental, could possibly be
-funded by NUMFocus or GSoC. Marten was to spearhead this effort, starting
+funded by NumFOCUS or GSoC. Marten was to spearhead this effort, starting
 with [#8213](https://github.com/astropy/astropy/pull/8213).
 
 There was also a `Coord` package by LSST DESC, which duplicated
