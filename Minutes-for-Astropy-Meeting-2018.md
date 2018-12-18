@@ -117,9 +117,95 @@ There was also a `Coord` package by LSST DESC, which duplicated
 functionality of `coordinates` subpackage; This was brought up but not
 discussed in great detail.
 
-### Breakout Session: NDData
+### Breakout Sessions
 
-*To be written...*
+**NDData:** Currently, it had container classes (e.g., `NDData`, `NDDataArray`,
+and `CCDData`) and three uncertainty classes. Enhancements such as APE 11,
+pixel origin, bit plane/mask operations, and memory mapping were discussed.
+Gemini Observatory had adopted ``NDDataRef`` for their DRAGONS and `astrodata`
+packages. Handling of large data cubes, including relevant packages such as
+MPDAF and `spectral-cube`, was also discussed with the conversation being
+continued on Astropy Slack's `#cubes` channel.
+
+**pandas and table:** Better interoperability between `pandas` and the `table`
+subpackage was desired to leverage other developer efforts and to reduce
+duplication of functionality. Completely replacing `table` with `pandas` was
+currently not feasible due to differences in masking, etc. Thomas Robitaille
+would submit feature requests to `pandas` in the hope that it would be possible
+to rely on them more in the future. Meanwhile, Tom Aldcroft would improve
+interoperability via [#8247](https://github.com/astropy/astropy/pull/8247).
+Kelle Cruz would ask for a small grant from NumFOCUS to fund more related work.
+
+**ASDF and FITS:** STScI no longer had resources to maintain `io.fits` unless
+it was a critical and necessary fix. DKIST had adopted ASDF usage; using FITS
+was merely because it was a requirement. Regardless of format, there was a
+desire for C/C++ library as well as Python. Performance and common API were
+also discussed. STScI would commit resources to assist with ASDF usage.
+
+**coordinates:** Documentation and API enhancements were discussed. There
+was a desire for easier to discover documentation. It was agreed to prioritize
+[programmatic leap second support](https://github.com/astropy/astropy/issues/5783)
+and hence addressing a related issue regarding ERFA library. Concerns regarding
+network calls by `EarthLocation` and IERS in batch jobs were also raised.
+
+**modeling:** Perry Greenfield's pull request to refactor the `modeling`
+subpackage was discussed. It would disable combining model classes and only
+allow combining instances. There was a suggestion to make `Model.parameters`
+private. Fitting and serializing compound models with quantities and
+equivalencies were desired and should be easier to implement after this
+refactoring.
+
+**Time series:** APE 9 and `astropy-timeseries` were discussed. AAS wanted more
+interactive figures, so this would be a priority. A goal was to make it easy
+to do from Astropy.
+
+### Astropy Governance
+
+Erik Tollerud gave a talk detailing Astropy's governance structure, followed by
+discussions. Coordinating committee (CoCo) remained the top-most governing
+body, followed by ombudsperson, core team, and coordinated package maintainers.
+Astropy still followed a consensus model and mostly funded by NumFOCUS.
+Following Guido's retirement from the CPython project, Astropy submitted its
+governance structure to [PEP 8002](https://www.python.org/dev/peps/pep-8002/)
+for consideration.
+
+Roadmap was deemed necessary for big-picture planning and securing funding.
+An example was presented for `astropy-timeseries`, which was funded by AAS.
+The roadmap needed to state Astropy's direction in the next few years and
+any plans for future papers. Several funding options were discussed, with
+emphasis on sustainability. Funding proposals would be distributed to core
+maintainers' mailing list for review.
+
+It was decided, by concensus made while CoCo was temporarily removed from the
+room, that the current CoCo was doing a good job. However, there was still a
+need to define a "step down" procedure and to revise the governance structure
+to scale with the project; Writing down the current structure would help
+identify weak spots.
+
+The effectiveness of lead/deputy roles were called into question.
+Some current subpackage maintainers wished to step down from their roles but
+there was no one to fill their shoes. Meanwhile, some were named in the roles
+but were not active. Furthermore, people not listed in those roles were
+reluctant to review pull requests. Last but not least, not all roles were
+created equal but such inequality was not reflected on Astropy's webpage.
+Some suggestions to remove or rename roles were voiced.
+
+There was unanimous concensus to better recognize first-time contributors by
+highlighting their names in release announcements, similar to what SunPy did.
+More thoughts were needed on how to better recognize significant contributions.
+
+### Software White Papers
+
+Adrian Price-Whelan led the discussion on writing white papers for
+the Astro2020 decadal survey, covering years of 2022-2032, in anticipation of
+calls for "State of the Profession" and "Project" topics. Fiona Harrison and
+Rob Kennicutt had been named chairs for the panel. Papers would be due on
+February 18, 2019.
+
+The papers would champion for open source software (OSS), related
+infrastructure, and training/education/career development. Ideas were solicited
+for different software needs, recommendations, funding paths, and dispelling
+common misconceptions regarding OSS, among other things.
 
 ## Tuesday (Dec 4, 2018)
 
