@@ -211,6 +211,39 @@ common misconceptions regarding OSS, among other things.
 
 *The focus for this day was the Astropy ecosystem.*
 
+### Status of Astropy Ecosystem
+
+Thomas Robitaille presented a talk on the status of the Astropy ecosystem
+beyond the core package, which included infrastructure, tutorials, and
+affiliated packages (coordinated or otherwise). The ecosystem now contained
+41 affiliated packages. Their review process was revamped.
+
+There was a need to trim tools that were no longer suitable for the project
+(e.g., [UserEcho](https://astropy.userecho.com/)). A new place was needed for
+feature requests currently in UserEcho, preferably the same place as the
+roadmap, with link from tutorials website. Astropy had since abandoned Gitter
+and IRC, focusing instead on Slack and its Matrix bridge.
+
+As for infrastructure, `astropy-helpers` was in need of refactoring;
+but meanwhile, it was at least better documented.
+Some code (e.g., documentation and test helpers) was broken out into separate
+packages for ease of maintenance. A generic portion of `astropy-bot` was also
+broken off into `baldrick` in the Open Astronomy GitHub organization for wider
+use.
+
+A mechanism for distributing infrastructure updates besides
+`astropy-helpers` to relevant package was needed; This was an overhead that
+came with having an ecosystem. Even with this in place, some package
+maintainers might not desire such updates. Proper tagging of Astropy package
+template was also requested.
+
+Last but not least, Lia Corrales successfully led the tutorials effort,
+including a GSoC project to redesign the tutorials website.
+
+### Recruiting New Developers
+
+*To be written...*
+
 ## Wednesday (Dec 5, 2018)
 
 *The focus for this day was Astropy and the astronomy community.*
