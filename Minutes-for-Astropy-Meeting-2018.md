@@ -209,11 +209,11 @@ common misconceptions regarding OSS, among other things.
 
 ## Tuesday (Dec 4, 2018)
 
-The focus for this day was the Astropy ecosystem.
+*The focus for this day was the Astropy ecosystem.*
 
 ## Wednesday (Dec 5, 2018)
 
-The focus for this day was Astropy and the astronomy community.
+*The focus for this day was Astropy and the astronomy community.*
 
 # Sprints
 
