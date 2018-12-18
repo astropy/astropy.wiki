@@ -2,7 +2,7 @@
 
 This is a summary of
 [main meeting document](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing)
-for Astropy Coordination Meeting at NOAO in Tucson, AZ, which ran from
+for [Astropy Coordination Meeting at NOAO in Tucson, AZ](https://github.com/astropy/astropy/wiki/TucsonMeeting2018), which ran from
 December 3-7, 2018. The meeting was generously hosted by NOAO, Gemini, and LSST.
 
 There following people, ordered alphabetically by last name, were present
