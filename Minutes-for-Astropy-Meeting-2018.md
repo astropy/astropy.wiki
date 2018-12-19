@@ -1,11 +1,15 @@
+<a name="top"/>
+
 **(DRAFT ONLY: WORK IN PROGRESS)**
 
 This is a summary of
 [main meeting document](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing)
 for [Astropy Coordination Meeting at NOAO in Tucson, AZ](https://github.com/astropy/astropy/wiki/TucsonMeeting2018), which ran from
 December 3-7, 2018. The meeting was generously hosted by NOAO, Gemini, and LSST.
+This meeting was bound by [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html)
+and [AURA Code of Conduct](https://policies.aura-astronomy.org/B/B25%29%20B-XXV-Standards%20of%20Workplace%20Conduct.pdf).
 
-There following people, ordered alphabetically by last name, were present
+The following people, ordered alphabetically by last name, were present
 at least partly throughout the meeting (people who only showed up during
 sprint days are not included):
 
@@ -53,11 +57,48 @@ sprint days are not included):
 * Marten van Kerkwijk (University of Toronto; remote)
 * Ben Weaver (NOAO)
 
+Agenda summary:
+
+* [Main Meeting](#mainmeeting)
+    * [Monday (Dec 3, 2018)](#monday)
+        * [Status of Astropy Core Package](#corestatus)
+        * [Release of 3.1: How Did We Do?](#release31)
+        * [unyt and units](#unytunit)
+        * [Breakout Sessions](#monbreakouts)
+        * [Astropy Governance](#astropygov)
+        * [Software White Papers](#softwhitepapers)
+    * [Tuesday (Dec 4, 2018)](#tuesday)
+        * [Status of Astropy Ecosystem](#ecostatus)
+        * [Recruiting New Developers](#recruiting)
+        * [Making the Project More Inclusive](#inclusivity)
+        * [Spectroscopy](#spectroscopy)
+        * [Testing](#testing)
+        * [Infrastructure](#infrastructure)
+        * [Tutorials](#tutorials)
+        * [Lightning Talks](#tuelightning)
+        * [Affiliated Packages](#affilpkgs)
+    * [Wednesday (Dec 5, 2018)](#wednesday)
+        * [Status of Astropy Project in the Community](#commstatus)
+        * [Collaboration with LSST/Gemini/DKIST/Astropy](#collaborgs)
+        * [Science Platforms and Visualization](#scienceplatviz)
+        * [Breakout Sessions](#wedbreakouts)
+        * [Future Missions](#futuremissions)
+        * [Goals for 2019](#goals2019)
+* [Sprints](#thufrisprints)
+
+[(Back to top)](#top)
+
+<a name="mainmeeting"/>
+
 # Main Meeting
+
+<a name="monday"/>
 
 ## Monday (Dec 3, 2018)
 
 *The focus for this day was the Astropy core package.*
+
+<a name="corestatus"/>
 
 ### Status of Astropy Core Package
 
@@ -84,6 +125,10 @@ code base; i.e., contributors who are comfortable with reviewing code that
 is not "theirs." In addition, there was desire to expand the team of core
 contributors, more so than one-time contributors.
 
+[(Back to top)](#top)
+
+<a name="release31"/>
+
 ### Release of 3.1: How Did We Do?
 
 Nadia Dencheva presented a post-3.1 release analysis. The release, which
@@ -97,6 +142,10 @@ concerns from the performance survey were addressed (e.g., `io.ascii`,
 The lack of adherence to feature freeze deadline led to extra burden on the
 release manager. Some ideas to improve the process were discussed, including
 but not limited to separating "feature" and "code" freezes.
+
+[(Back to top)](#top)
+
+<a name="unytunit"/>
 
 ### unyt and units
 
@@ -116,6 +165,10 @@ with [#8213](https://github.com/astropy/astropy/pull/8213).
 There was also a `Coord` package by LSST DESC, which duplicated
 functionality of `coordinates` subpackage; This was brought up but not
 discussed in great detail.
+
+[(Back to top)](#top)
+
+<a name="monbreakouts"/>
 
 ### Breakout Sessions
 
@@ -145,8 +198,10 @@ also discussed. STScI would commit resources to assist with ASDF usage.
 **coordinates:** Documentation and API enhancements were discussed. There
 was a desire for easier to discover documentation. It was agreed to prioritize
 [programmatic leap second support](https://github.com/astropy/astropy/issues/5783)
-and hence addressing a related issue regarding ERFA library. Concerns regarding
-network calls by `EarthLocation` and IERS in batch jobs were also raised.
+and hence addressing a related issue regarding implementing a new and separate
+Python bindings to ERFA library, which is then bundled with Astropy. Concerns
+regarding network calls by `EarthLocation` and IERS in batch jobs were also
+raised.
 
 **modeling:** Perry Greenfield's pull request to refactor the `modeling`
 subpackage was discussed. It would disable combining model classes and only
@@ -158,6 +213,10 @@ refactoring.
 **Time series:** APE 9 and `astropy-timeseries` were discussed. AAS wanted more
 interactive figures, so this would be a priority. A goal was to make it easy
 to do from Astropy.
+
+[(Back to top)](#top)
+
+<a name="astropygov"/>
 
 ### Astropy Governance
 
@@ -194,6 +253,10 @@ There was unanimous concensus to better recognize first-time contributors by
 highlighting their names in release announcements, similar to what SunPy did.
 More thoughts were needed on how to better recognize significant contributions.
 
+[(Back to top)](#top)
+
+<a name="softwhitepapers"/>
+
 ### Software White Papers
 
 Adrian Price-Whelan led the discussion on writing white papers for
@@ -207,9 +270,15 @@ infrastructure, and training/education/career development. Ideas were solicited
 for different software needs, recommendations, funding paths, and dispelling
 common misconceptions regarding OSS, among other things.
 
+[(Back to top)](#top)
+
+<a name="tuesday"/>
+
 ## Tuesday (Dec 4, 2018)
 
 *The focus for this day was the Astropy ecosystem.*
+
+<a name="ecostatus"/>
 
 ### Status of Astropy Ecosystem
 
@@ -240,13 +309,129 @@ template was also requested.
 Last but not least, Lia Corrales successfully led the tutorials effort,
 including a GSoC project to redesign the tutorials website.
 
+[(Back to top)](#top)
+
+<a name="recruiting"/>
+
 ### Recruiting New Developers
 
 *To be written...*
 
+[(Back to top)](#top)
+
+<a name="inclusivity"/>
+
+### Making the Project More Inclusive
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="spectroscopy"/>
+
+### Spectroscopy
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="testing"/>
+
+### Testing
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="infrastructure"/>
+
+### Infrastructure
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="tutorials"/>
+
+### Tutorials
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="tuelightning"/>
+
+### Lightning Talks
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="affilpkgs"/>
+
+### Affiliated Packages
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="wednesday"/>
+
 ## Wednesday (Dec 5, 2018)
 
 *The focus for this day was Astropy and the astronomy community.*
+
+[(Back to top)](#top)
+
+<a name="commstatus"/>
+
+### Status of Astropy Project in the Community
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="collaborgs"/>
+
+### Collaboration with LSST/Gemini/DKIST/Astropy
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="scienceplatviz"/>
+
+### Science Platforms and Visualization
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="wedbreakouts"/>
+
+### Breakout Sessions
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="futuremissions"/>
+
+### Future Missions
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="goals2019"/>
+
+### Goals for 2019
+
+*To be written...*
+
+[(Back to top)](#top)
+
+<a name="thufrisprints"/>
 
 # Sprints
 
@@ -260,3 +445,5 @@ A Community Python Ecosystem for Astronomy".
 Adrian Price-Whelan also gave a colloquium titled
 "The Dynamic Milky Way in the Gaia Era" across the street at Steward
 Observatory.
+
+[(Back to top)](#top)
