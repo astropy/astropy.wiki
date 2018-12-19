@@ -429,9 +429,19 @@ suggestions included `git lfs` (limitation with free version), Zenodo
 
 ### Tutorials
 
-Lia Corrales...
-
-*To be written...*
+Lia Corrales presented a talk on the history and status of Astropy tutorials.
+Tutorials were useful in testing a user's workflow, finding bugs, identifying
+missing features, and testing effectiveness of existing documentation.
+The effort ramped up after obtaining funding and after a targeted workshop at
+University of Wisconsin–Madison. Currently, there were 16 tutorials and
+growing. Telecons were held every Tuesday. Planning was done with GitHub
+project board. Furthermore, funding was secured to pay for a copy editor.
+During GSoC 2018, Manan Agrawal helped revamp and launch
+[learn.astropy.org](https://astropy-tutorials.readthedocs.io/en/latest/).
+Ensuing discussion included usage of Google Colaboratory in new tutorial
+development, testing the notebooks, and long-term goals. Kelle Cruz and
+Erik Tollerud did a related fact-finding survey and would distribute the
+results when available.
 
 [(Back to top)](#top)
 
