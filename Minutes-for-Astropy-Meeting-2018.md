@@ -409,9 +409,16 @@ included trying out Azure pipeline and Travis CI with Docker.
 
 ### Infrastructure
 
-*To be written...*
-
-Brigitta Sipocz...
+Brigitta Sipocz also led the discussion on the Astropy infrastructure.
+There was a concensus to remove tools that were no longer necessary to
+reduce maintenance burden. There was also desire to rid of `astropy-helpers` as
+a `git submodule` and either reducing it into a single file or gettig rid of it
+altogether. There was a need for a visible place to announce known CI issues
+(e.g., `pytest` such-and-such broke this-and-that); Suggestions included
+pinning annoucements on Astropy Slack's `ci-issues` channel and informing
+some sort of GitHub Team. A better remote data solution was also needed;
+suggestions included `git lfs` (limitation with free version), Zenodo
+(very flaky), and Dropbox/Box (not free).
 
 [(Back to top)](#top)
 
