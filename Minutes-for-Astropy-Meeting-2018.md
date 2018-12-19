@@ -381,9 +381,27 @@ examples of complete workflows.
 
 ### Testing
 
-*To be written...*
+Brigitta Sipocz led the discussions on testing in Astropy, with a focus on
+possible enhancements that would increase productivity.
 
-Brigitta Sipocz...
+It was agreed upon that we should use nightly builds provided by our
+dependencies (e.g., Numpy, SciPy, and Matplotlib) for more robust testing
+against upstream changes and faster continuous integration (CI) turnaround.
+The switch to using `tox` was also discussed and reception was generally
+favorable. This also led to discussion on the desire of refactoring of
+Astropy's test runner and getting rid of `setup.py test` command altogether.
+
+An improved [CI dashboard](http://www.astropy.org/astropy-dashboard/status.html)
+was desired, particularly for testing downstream affiliated packages against
+development version of Astropy core (`astropy-dev`). This is to avoid finding
+bugs too late, especially after a major release. Perhaps `astropy-bot` could
+even open issues downstream if something in `astropy-dev` broke the affected
+packages.
+
+Stuart Mumford suggested retiring `pytest-remotedata` and switching to
+`pytest-socket`, to which Dan D'Avella seconded. There was concern about
+overhead and possibility of the latter being abandoned. Other ideas raised
+included trying out Azure pipeline and Travis CI with Docker.
 
 [(Back to top)](#top)
 
