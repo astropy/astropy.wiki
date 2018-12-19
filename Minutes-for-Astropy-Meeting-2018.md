@@ -349,7 +349,7 @@ led the ensuing discussion. In the recent
 the word "inclusive" was removed from its title based on referee feedback.
 Astropy had since established contact with NumFOCUS DISC program as a
 follow-up. Currently, as ranked by
-[Inequality of underrepresnted groups in PyData leadership](http://nbviewer.jupyter.org/github/scopatz/nf-project-inequality/blob/9b83df3090c9b9b1b953d2905d428b71165ce607/nf-project-inequality.ipynb),
+[inequality of underrepresnted groups in PyData leadership](http://nbviewer.jupyter.org/github/scopatz/nf-project-inequality/blob/9b83df3090c9b9b1b953d2905d428b71165ce607/nf-project-inequality.ipynb),
 Astropy was not doing so badly as it was ranked 8th in equality out of 24.
 Still, there was work to be done.
 
