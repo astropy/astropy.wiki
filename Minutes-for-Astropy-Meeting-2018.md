@@ -317,6 +317,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Nadia Dencheva presented...
+
 [(Back to top)](#top)
 
 <a name="inclusivity"/>
@@ -324,6 +326,8 @@ including a GSoC project to redesign the tutorials website.
 ### Making the Project More Inclusive
 
 *To be written...*
+
+Steve Crawford...
 
 [(Back to top)](#top)
 
@@ -333,6 +337,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Nick Earl...
+
 [(Back to top)](#top)
 
 <a name="testing"/>
@@ -340,6 +346,8 @@ including a GSoC project to redesign the tutorials website.
 ### Testing
 
 *To be written...*
+
+Brigitta Sipocz...
 
 [(Back to top)](#top)
 
@@ -349,11 +357,15 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Brigitta Sipocz...
+
 [(Back to top)](#top)
 
 <a name="tutorials"/>
 
 ### Tutorials
+
+Lia Corrales...
 
 *To be written...*
 
@@ -373,6 +385,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Thomas Robitaille led the discussions on...
+
 [(Back to top)](#top)
 
 <a name="wednesday"/>
@@ -389,6 +403,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Kelle Cruz...
+
 [(Back to top)](#top)
 
 <a name="collaborgs"/>
@@ -397,6 +413,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Tim Jenness, Kathleen Labrie, and Stuart Mumford...
+
 [(Back to top)](#top)
 
 <a name="scienceplatviz"/>
@@ -404,6 +422,8 @@ including a GSoC project to redesign the tutorials website.
 ### Science Platforms and Visualization
 
 *To be written...*
+
+Stephanie Juneau, Megan Sosey, David Shupe, Erik Tollerud, and Matt Craig...
 
 [(Back to top)](#top)
 
@@ -421,6 +441,8 @@ including a GSoC project to redesign the tutorials website.
 
 *To be written...*
 
+Kelle Cruz...
+
 [(Back to top)](#top)
 
 <a name="goals2019"/>
@@ -428,6 +450,8 @@ including a GSoC project to redesign the tutorials website.
 ### Goals for 2019
 
 *To be written...*
+
+Steve Crawford...
 
 [(Back to top)](#top)
 
