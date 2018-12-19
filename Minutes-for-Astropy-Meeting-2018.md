@@ -413,7 +413,10 @@ Brigitta Sipocz also led the discussion on the Astropy infrastructure.
 There was a concensus to remove tools that were no longer necessary to
 reduce maintenance burden. There was also desire to rid of `astropy-helpers` as
 a `git submodule` and either reducing it into a single file or gettig rid of it
-altogether. There was a need for a visible place to announce known CI issues
+altogether. Dan D'Avella mentioned that `pyproject.toml` could be used to
+ensure dependencies were installed before `setup.py` was run, thus replacing
+parts of `astropy-helpers`.
+There was a need for a visible place to announce known CI issues
 (e.g., `pytest` such-and-such broke this-and-that); Suggestions included
 pinning annoucements on Astropy Slack's `ci-issues` channel and informing
 some sort of GitHub Team. A better remote data solution was also needed;
