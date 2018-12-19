@@ -367,9 +367,13 @@ for better understanding of our own unconcious biases.
 
 ### Spectroscopy
 
-*To be written...*
-
-Nick Earl...
+Nick Earl gave an update on `specutils` package. It was abandoned for a while
+but now undergoing active development and currently included features such as
+region operations, analysis functions, spectral arithmetic, spectral fitting,
+and line finding. Future enhancements would include stellar population models
+in fitting and support interpolation into new wavelength grids.
+Binned spectra was not yet supported. Its developers were soliciting more
+examples of complete workflows.
 
 [(Back to top)](#top)
 
