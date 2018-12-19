@@ -449,7 +449,11 @@ results when available.
 
 ### Lightning Talks
 
-*To be written...*
+* "Spectroscopy: Automated wavelength calibration" by Chris Simpson
+* "Instant Messaging" by Stuart Mumford
+* "Astroquery update" by Adam Ginsburg and Brigitta Sipocz
+* "Astrodata" by Kathleen Labrie
+* "Ginga demo that loads ASDF and ASDF-in-FITS" by Pey Lian Lim
 
 [(Back to top)](#top)
 
