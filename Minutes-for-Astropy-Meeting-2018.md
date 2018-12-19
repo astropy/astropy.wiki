@@ -315,9 +315,27 @@ including a GSoC project to redesign the tutorials website.
 
 ### Recruiting New Developers
 
-*To be written...*
+Nadia Dencheva presented status of current contributors and led the discussion
+on ways to recruit new developers. Conferences such as SciPy, PyCon, and
+ADASS might be good venue for recruitment. Workshops also provided opportunity
+for users to become contributors. GSoC remained a hit-or-miss recruiting venue
+as the summer students stopped being contributors as they went on to different
+career paths. The best result still came from institutions or managers giving
+dedicated time to developers to work on the Astropy project. The challenge to
+convince Director-level management to provide developer time remained.
 
-Nadia Dencheva presented...
+There was a need for "road warriors" to attend the aforementioned conferences
+as part of the recruiting effort. In spite of Astropy's rising recognition
+(e.g., Megan Sosey was thanked at PyCon for the project), some road blocks
+remained (e.g., Astropy workshop proposal was not accepted for ADASS 2018).
+There was also concern that sprints might not be the best way to recruit and
+retain the "top 15" contributors. The current contributors got involved in the
+project for various reasons; e.g., needed something for work/research, GSoC,
+Python in Astronomy, and interest in OSS.
+
+CoCo made an action item to look into ways to identify potential talents and
+recruit them. Perhaps improving the process for first-time contributors would
+also help in this regard.
 
 [(Back to top)](#top)
 
