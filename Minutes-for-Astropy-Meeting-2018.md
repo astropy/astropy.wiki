@@ -343,9 +343,23 @@ also help in this regard.
 
 ### Making the Project More Inclusive
 
-*To be written...*
+Steve Crawford presented a talk about inclusivity in the Astropy project and
+led the ensuing discussion. In the recent
+[Astropy 2.0 paper (Astropy Collaboration, 2018)](http://adsabs.harvard.edu/abs/2018AJ....156..123T),
+the word "inclusive" was removed from its title based on referee feedback.
+Astropy had since established contact with NumFOCUS DISC program as a
+follow-up. Currently, as ranked by
+[Inequality of underrepresnted groups in PyData leadership](http://nbviewer.jupyter.org/github/scopatz/nf-project-inequality/blob/9b83df3090c9b9b1b953d2905d428b71165ce607/nf-project-inequality.ipynb),
+Astropy was not doing so badly as it was ranked 8th in equality out of 24.
+Still, there was work to be done.
 
-Steve Crawford...
+One suggestion was to translate Astropy webpages to other languages using
+available resources such as [Weblate](https://weblate.org/en/). In addition,
+the recruitment process could also expand to underrepresented groups; e.g.,
+from the LSSTC Data Science Fellows pool. Meanwhile, current maintainers were
+encouraged to take
+[implicit bias tests](https://implicit.harvard.edu/implicit/takeatest.html)
+for better understanding of our own unconcious biases.
 
 [(Back to top)](#top)
 
