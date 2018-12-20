@@ -1,5 +1,7 @@
 <a name="top"/>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2444684.svg)](https://doi.org/10.5281/zenodo.2444684)
+
 This is a summary written by [Pey Lian Lim](https://github.com/pllim) based on the
 [main meeting document](https://docs.google.com/document/d/1E5XvHvSQp3TvDtRjcU6W9SQRMA3YeRwgyJz13d-0OvY/edit?usp=sharing)
 for [Astropy Coordination Meeting at NOAO in Tucson, AZ](https://github.com/astropy/astropy/wiki/TucsonMeeting2018), which ran from
