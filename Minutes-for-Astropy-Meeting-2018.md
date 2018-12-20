@@ -720,7 +720,8 @@ as a whole.
 Astropy 3.2:
 
 * Move periodogram from `stats` to `timeseries`.
-* Implement WCS with spectral properties and time properties (APE 14):
+* Implement WCS with spectral properties and time properties
+  ([APE 14](https://github.com/astropy/astropy-APEs/blob/master/APE14.rst)):
     * `SpectralQuantity`?
     * Wrap `wcslib` 6.2 with `Time` functionality.
 * Implement CODATA 2017 constants and the new definition of SI units
