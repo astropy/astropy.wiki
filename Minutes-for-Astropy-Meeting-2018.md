@@ -602,9 +602,39 @@ the community perception that contributing to OSS was not a waste of time.
 
 ### Science Platforms and Visualization
 
-*To be written...*
+Stephanie Juneau gave a talk on the [NOAO Data Lab](https://datalab.noao.edu).
+Given that the data size and complexity were growing, their mission was to
+bring their users to the data rather than the other way around.
+Their science platform had access to extensive range of surveys from NOAO
+facilities. They provided large catalogs, pixel data, virtual storage,
+visualization, and compute processing.
 
-Stephanie Juneau, Megan Sosey, David Shupe, Erik Tollerud, and Matt Craig...
+Meanwhile, Megan Sosey talked about STScI tools. Various data analysis and
+visualization packages existed for HST and JWST (e.g., `imexam` and `stginga`).
+HST public data had been made available on Amazon Web Services (AWS).
+WFIRST planned on using JupyterLab.
+
+David Shupe gave a demo on Firefly, which had a JupyterLab extension and a
+Python client as well. The former could display both images and tables.
+It could be wrapped by `ipywidgets` to be used in JupyterLab too. All its
+widgets and tabs were linked by default (e.g., point selection in one
+component was reflected in others). LSST was interested in collaborating to
+develop simple Python interface that was display backend agnostic
+(one already existed for displayed its `afw` image objects). Erik Tollerud
+brought up `astrowidgets` as a possibility in such collaboration. There was a
+need for resources for new users on which tools to use.
+
+Erik Tollerud provided a demo if `glue-jupyter`, which allowed interfacing
+with Glue in a Jupyter notebook. It involved the study of the Pleiades star
+cluster using Gaia data.
+
+Matt Craig gave a demo on `astrowidgets` with Ginga backend in a Jupyter
+notebook used in an undergraduate observational astronomy course. A subset
+of image processing and photometry materials was showcased.
+
+Science platforms, especially the hosted ones, were also especially useful
+for workshops and tutorials. The source materials there were tested and known
+to work, much unlike the unpredictability of participants' own machines.
 
 [(Back to top)](#top)
 
