@@ -699,9 +699,12 @@ I/O of various file formats, including special cases.
 
 ### Future Missions
 
-*To be written...*
-
-Kelle Cruz...
+Kelle Cruz led the discussion on future astronomy missions.
+Several missions were identified, namely Euclid, SKA, ngVLA, PLATO, WFIRST,
+TMT/GMT, Keck, Mauna Kea Spectroscopic Explorer, and SDSS-V. The goal was to
+reach out to these or other missions, dispel misconceptions (e.g., regarding
+OSS), and make connections. Those with contacts already were tasked with
+reaching out right away. 
 
 [(Back to top)](#top)
 
