@@ -461,9 +461,41 @@ results when available.
 
 ### Affiliated Packages
 
-*To be written...*
+Thomas Robitaille led the discussions on Astropy affiliated packages.
+CoCo had been reviewing outstanding applications, with three left to be done.
+Steve Crawford and Erik Tollerud would approach Arfon Smith in regards to
+incorporating JOSS reviews as part of the application. Astropy could provide
+JOSS with an editor and a list of possible reviewers.
 
-Thomas Robitaille led the discussions on...
+The discussion then moved on to when to merge affiliated packages destined for
+the core package. Merging them would ease the installation process for users,
+while not merging would reduce CI complications. There was also the question on
+whether `cosmology` and `samp` really belonged in the core. Criteria used to
+determine whether a package is ready to be merged: Stable, useful, and received
+positive user feedback. `Spectrum1D` class (in `specutils`), GWCS, `regions`,
+and `timeseries` needed more development before they were ready for the core.
+There was no objection against moving `astropy-healpix` into the core.
+On the other hand, `astroscrappy`, `astroquery`, `ccdproc`, `imexam`,
+`photutils`, and `spectral-cube` would not be merged for their own reasons.
+
+Coordinated packages (e.g., `astroplan`, `astroquery`, `ccdproc`, `photutils`,
+and `reproject`) needed a mention in the main Astropy documentation for more
+exposure. "Coordinated" was a special category of affiliated that was
+actively maintained by the Astropy project itself.
+There was a need to better understand how users discover a functionality
+(e.g., which package to use); Kathleen Labrie volunteered to be a "normal user"
+in this regard and would provide feedback.
+
+In the review of an affiliated package, requirements were assessed and each
+given a color-coded status, from red (worst) to green (best). Going from red to
+green was straight-forward because package maintainers would proactively
+pursue it. However, there was no procedure to re-assess, say, an abandoned
+package, and changing the status from green to red. This should not be another
+burden to Astropy maintainers, but rather should be automated (e.g., check if
+pull requests were getting merged, CI was passing, or date of last commit was
+recent, and then ping the maintainers). Where automation could not be done,
+perhaps we could rely on dashboard or user feedback. There was a suggestion to
+solicit JOSS for ideas on addressing this as well.
 
 [(Back to top)](#top)
 
