@@ -9,6 +9,8 @@ December 3-7, 2018. The meeting was generously hosted by NOAO, Gemini, and LSST.
 This meeting was bound by [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html)
 and [AURA Code of Conduct](https://policies.aura-astronomy.org/B/B25%29%20B-XXV-Standards%20of%20Workplace%20Conduct.pdf).
 
+[[Jump to agenda summary]](#agenda_toc)
+
 The following people, ordered alphabetically by last name, were present
 at least partly throughout the meeting (people who only showed up during
 sprint days are not included):
@@ -56,6 +58,8 @@ sprint days are not included):
 * James Turner (Gemini Observatory; remote)
 * Marten van Kerkwijk (University of Toronto; remote)
 * Ben Weaver (NOAO)
+
+<a name="agenda_toc"/>
 
 Agenda summary:
 
