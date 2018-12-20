@@ -511,9 +511,44 @@ solicit JOSS for ideas on addressing this as well.
 
 ### Status of Astropy Project in the Community
 
-*To be written...*
+Kelle Cruz presented a talk on the status of the Astropy project in the
+astronomy community. Over the years, this project had grown to be highly
+regarded and well respected. Criticism such as "rude" or "snobby" was no longer
+an issue, though it was unclear whether the same message was now delivered
+differently ("too smart"). Some areas to be improved were the venues for users
+to get help and the barriers to becoming a contributor. For the latter,
+perhaps improving developer instructions or following up on comments on
+[this Twitter thread](https://twitter.com/astrocrawford/status/1069998007796416514).
+Most contributors were volunteers. It was still unclear on where to focus the
+recruiting effort.
 
-Kelle Cruz...
+On the social media, Facebook's "Python Users in Astronomy" group remained
+very popular with over 2500 active users per month. In order to increase
+inclusivity, Facebook group users would be encouraged to post in native
+language. Given its popularity, scraping data for metrics and analysis on the
+project was also suggested. Meanwhile, Twitter (`@astropy`) was also popular
+with over 2500 followers. Unfortunately, the Twitter account was abandoned
+and needed a new lead, for which Matt Craig volunteered. An idea to increase
+Twitter usage was to have a bot to use that account to do Astropy paper
+citation announcements. Even with Facebook and Twitter, users from some
+countries (e.g., China) were still excluded due to political interference.
+Astropy blog or newsletter could also be another way to disseminate
+information.
+
+On GitHub, existing maintainers were doing a great job providing pull request
+reviews, with some help from `astropy-bot`. Despite that, faster turnaround
+time was still desired but not feasible given the volunteer nature of the
+project. There was a need for mentorship of new contributors.
+
+In terms of physical presence, project members could attend conferences and
+present posters, which would require grant money. For instance, Brigitta Sipocz
+planned to present a talk on `astroquery` at Winter AAS 2019. Departmental or
+institution visits to give talks or workshops could be possible as well
+(also required money). Astropy apparels were also a good way to advertise the
+project, whether an "earned" (for maintainers and workshop teachers) or
+a "bought" version. Apparels were available for sale at
+[Astropy Logo store](https://astropy.logosoftwear.com/) and
+[NumFOCUS store](https://shop.spreadshirt.com/numfocus/astropy+official+logo?q=I1018776747).
 
 [(Back to top)](#top)
 
