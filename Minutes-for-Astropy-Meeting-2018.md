@@ -556,9 +556,45 @@ a "bought" version. Apparels were available for sale at
 
 ### Collaboration with LSST/Gemini/DKIST/Astropy
 
-*To be written...*
+Tim Jenness, Kathleen Labrie, and Stuart Mumford talked about collaboration
+between Astropy and LSST, Gemini Observatory, and DKIST, respectively.
 
-Tim Jenness, Kathleen Labrie, and Stuart Mumford...
+LSST published a proceeding on
+[Investigating interoperability of the LSST data management software stack with Astropy](https://www.lsst.org/scientists/publications/investigating-interoperability-lsst-data-management-software-stack-astropy)
+back in 2016. Two years later, the biggest challenge was interfacing between
+Python (Astropy) and C/C++ (LSST). For instance, LSST used only ICRS
+coordinates frame internally in its C++ layer and had user-facing code to
+convert to other frames using Astropy. Other Astropy components used included
+`Quantity`/`units` (a lot), `table`, `time`, `nddata`, and `pytest-openfiles`.
+There was work in progress to interface between GWCS and its own WCS.
+Some LSST products like
+[astro_metadata_translator](https://github.com/lsst/astro_metadata_translator)
+and Generic Data Butler might apply for affiliated status in the future.
+While LSST was using Astropy in a significant way, they could not justify
+committing developer time to the project unless the work directly impacted
+LSST, which remained mostly in C++. While they could encourage their staff to
+use science time on the project, they had no direct oversight on how that time
+was actually spent. Perhaps once LSST had a need for science platforms, they
+could be more involved in Astropy but that remained to be seen.
+
+DESI also used Astropy but remained with the LTS release (Astropy 2.x) instead
+of upgrading due to growing pains from switching from Astropy 1.0 to 2.0.
+They mentioned desire for better documentation on how to catch up with
+Astropy's changes (both code and infrastructure). A suggestion was given back
+to them to test against `astropy-dev` in their CI.
+
+*Unfortunately, no notes were taken regarding inputs from Gemini Observatory
+and DKIST, though it was known that the latter used Astropy widely and even
+adopted ASDF.*
+
+STScI was actively committing resources into sustaining the Astropy project
+(e.g., hiring maintainers and allocating developer time). A question was raised
+on whether other institutions present at the meeting would follow suit
+(e.g., offering contracts to maintainers). Gemini Observatory had done so in
+the past in their campaign to switch from PyRAF to Python. Unfortunately,
+it was unclear how they could fold this into a project manager's budget.
+NOAO Data Lab could involve their students but their hurdle was in changing
+the community perception that contributing to OSS was not a waste of time.
 
 [(Back to top)](#top)
 
