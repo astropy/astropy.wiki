@@ -646,7 +646,52 @@ to work, much unlike the unpredictability of participants' own machines.
 
 ### Breakout Sessions
 
-*To be written...*
+**Roles:** There was concensus to retain the lead/deputy roles. However, there
+needed to be a mechanism for assessing them in a realistic timeframe. It was
+better to have a role unfilled than to fill it with someone without
+commitment. A decision was made to solicit feedback from core maintainers
+every 6 months (a month after release) via Google form. Core maintainers
+mailing list would be kept in sync with the website listing. A new mentorship
+program for new maintainer onboarding was proposed. For unfilled roles,
+applications could be solicited from Astropy developers mailing list.
+Applicants, if not qualified, would have to be trained/mentored prior to be
+offered a deputy role. The website's "want to step down" footnote would be
+removed; names currently in that category would be automatically moved from
+lead to deputy role, with the former becoming unfilled. Roles for
+"Distribution" would be removed. CoCo would develop a strategy to obtain
+institutional support, especially the non-US based ones, for FITS and WCS
+lead roles.
+
+**Data cubes/specutils:** Cube-related use cases, spectral slicing, spectral
+coordinates, binning, and WCS were discussed. Considerations were given to
+moving/merging `spectral-region` to `astropy-region`. MPDAF and PySynphot
+functionalities that could be useful were also looked into.
+
+**GWCS:** Discussions on producing an interoperable model for AST and GWCS.
+A common format would make external support (e.g., Aladin) possible. STC-2
+would be used as a shared vocabulary, with IVOA open to changes if necessary.
+Decisions were still needed regarding format (YAML or JSON), keywords, and
+spectroscopy support. Contacts were established for further communications
+after this meeting.
+
+**Infrastructure:** In terms of parallelization, Dask integration would be
+given higher priority than OpenMP, with the latter as a last resort option.
+Usage of `tox` should move ahead as an experiment. Other items to be discussed
+beyond this meeting were lined up in the
+[infrastructure project board](https://github.com/orgs/astropy/projects/3).
+*p.s. Too much time was spent in figuring out how to show emojis in the
+board column titles...*
+
+**Spectroscopic data reductions:** Existing reduction tools were listed by
+each participating institution. Discussion included the possibility of
+combining effort, moving common code up to `specreduce` or `specutils`, WCS,
+and data containers.
+
+**Tutorial content:** A series of action items for tutorials were
+accomplished, including website, job advertisement, documentation, and
+infrastructure. General topics desired were identified, namely spectroscopy
+(`specutils`), image processing (e.g., regions and filtering FITS files), and
+I/O of various file formats, including special cases.
 
 [(Back to top)](#top)
 
