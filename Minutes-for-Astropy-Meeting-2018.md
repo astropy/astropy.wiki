@@ -790,14 +790,20 @@ Astropy project:
 # Sprints
 
 Sprint were held on Thursday and Friday (Dec 6-7, 2018).
+Many topics were suggested, involving tasks from across the Astropy project.
+During this time, Astropy 3.1, Astroquery 0.3.9, and Specviz 0.6.1 were all
+released. Besides those, proof-of-concepts were tested out, pull requests
+were made, and plane/train tickets were bought. A small debate regarding
+line-length vs. alphabetical order preference for system package imports
+happened without clear resolution. The sprints ended with screening of an
+episode of Black Adder (*"I have a cunning plan!"*).
 
-Lia Corrales gave an NOAO lunch talk titled "Collaborations in the Extreme:
-The Rise of Open Code Development in the Scientific Community" on behalf of
-Kelle Crus. Meanwhile, Brigitta Sipocz also talked about "The Astropy Project:
-A Community Python Ecosystem for Astronomy".
-
-Adrian Price-Whelan also gave a colloquium titled
-"The Dynamic Milky Way in the Gaia Era" across the street at Steward
-Observatory.
+Last but not least, Lia Corrales gave an NOAO lunch talk titled
+"Collaborations in the Extreme: The Rise of Open Code Development
+in the Scientific Community" on behalf of Kelle Cruz. This was followed by
+Brigitta Sipocz, who talked about "The Astropy Project: A Community
+Python Ecosystem for Astronomy". Meanwhile, Adrian Price-Whelan gave a
+colloquium titled "The Dynamic Milky Way in the Gaia Era" across the
+street at Steward Observatory.
 
 [(Back to top)](#top)
