@@ -544,7 +544,7 @@ project. There was a need for mentorship of new contributors.
 
 In terms of physical presence, project members could attend conferences and
 present posters, which would require grant money. For instance, Brigitta Sipocz
-planned to present a talk on `astroquery` at Winter AAS 2019. Departmental or
+planned to present a talk on Astroquery at Winter AAS 2019. Departmental or
 institution visits to give talks or workshops could be possible as well
 (also required money). Astropy apparels were also a good way to advertise the
 project, whether an "earned" (for maintainers and workshop teachers) or
