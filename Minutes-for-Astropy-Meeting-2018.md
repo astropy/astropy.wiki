@@ -712,9 +712,75 @@ reaching out right away.
 
 ### Goals for 2019
 
-*To be written...*
+Steve Crawford led the discussion on release goals for Astropy 3.2
+(April 2019) and Astropy 4.0 (October 2019). The latter would be the new LTS,
+replacing the 2.x series. Then, we moved on to goals for the Astropy project
+as a whole.
 
-Steve Crawford...
+Astropy 3.2:
+
+* Move periodogram from `stats` to `timeseries`.
+* Implement WCS with spectral properties and time properties (APE 14):
+    * `SpectralQuantity`?
+    * Wrap `wcslib` 6.2 with `Time` functionality.
+* Implement CODATA 2017 constants and the new definition of SI units
+  ([#8155](https://github.com/astropy/astropy/issues/8155)).
+* Enable easier usage of non-default constants
+  ([#6948](https://github.com/astropy/astropy/issues/6948)).
+* Interoperability with the `unyt` package.
+* Implement `NDData` pixel origin
+  ([#8242](https://github.com/astropy/astropy/issues/8242)).
+* Implement names in `nddata` bitplanes.
+* Address `coordinates` performance issues.
+* Address issues on ERFA usage.
+* Add support for leap seconds (affects both `coordinates` and `time`).
+* Add `WAV-TAB` support for FITS WCS.
+* Emit deprecation warning for combining *classes* in `modeling`.
+* Improve documentation for unified I/O, like when typing `table.read`
+  ([#8255](https://github.com/astropy/astropy/pull/8255)).
+* Add final Planck numbers to `cosmology`
+  ([#8111](https://github.com/astropy/astropy/pull/8111)).
+* Clean-up of `convolution` corner cases
+  ([#8122](https://github.com/astropy/astropy/pull/8122)).
+* Add support for APE 14 in `WCSAxes`.
+* Remove deprecated `pytest_plugin.py`
+  ([#7786](https://github.com/astropy/astropy/pull/7786)),
+  but only after opening PR updates for packages using the template.
+* Caching of the sites for `EarthLocation`
+  ([#7653](https://github.com/astropy/astropy/issues/7653)).
+
+Astropy 4.0:
+
+* Bump up minimum versions for dependencies (Python, Numpy, etc).
+* Revamp `astropy-helpers`.
+* Remove other tools from Astropy ecosystem that are no longer necessary
+  (e.g., [pytest-remotedata](https://github.com/astropy/pytest-remotedata/issues/36)).
+* Remove unused and unnecessary imports (subpackage maintainers need to
+  look in their respective subpackages).
+* Splitting out ERFA.
+* Refactor `modeling` subpackage
+  ([#7945](https://github.com/astropy/astropy/pull/7945)).
+* Change `representations` usage to emit exceptions instead of warnings.
+* Move `Spectrum1D` to core (possibly could also be in by 3.2).
+
+Astropy project:
+
+* Improve first-time contributor experience.
+* Interoperate/merge with broader Python ecosystem units packages.
+* Create a roadmap for `uncertainties`.
+* Identify leadership for FITS, WCS, and `cosmology`.
+* Recruit more maintainers.
+* Create a long-term roadmap for the core package.
+* Improve governance documentation.
+* Hold regular sprints/office hours.
+* Hold pre-release in-person sprints?
+* Make an official release of the tutorials pages.
+* Continue to hold monthly developer telecons.
+* Engage with large institutions and missions.
+* Write an Astro2020 white paper.
+* Improve language inclusion.
+* Continue to seek support from private and public funding sources.
+* Increase international participation.
 
 [(Back to top)](#top)
 
