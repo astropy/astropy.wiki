@@ -1,8 +1,8 @@
 Minutes for AstroPy Meeting 2012
 ================================
 
-The following minutes were taken by [[Thomas Robitaille |
-https://github.com/astrofrog]]. Please report any issues/mistakes to
+The following minutes were taken by `Thomas Robitaille <https://github.com/astrofrog>`_.
+Please report any issues/mistakes to
 thomas.robitaille@gmail.com.
 
 The following people were present locally:
