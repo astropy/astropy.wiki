@@ -38,7 +38,7 @@ introduce yourself,
 and let us know of your interest**, so that we can pair you up with two
 prospective mentors to help you prepare your application.
 
-4. **Fill out [this form](https://goo.gl/forms/eg5EfY9zAqMF3hKj1)** as it makes it easier for us
+4. **Fill out [this form](https://docs.google.com/forms/d/1hXxqV1OHQjyd2WG_wbhsadpabuziESQT2S2UWVJEaMI/viewform)** as it makes it easier for us
 to keep track of your interest (note that this does not replace getting in
 touch with the mailing list)
 
@@ -60,8 +60,10 @@ deadline).
 on your application, submit a *draft* of your proposal to the [Google Summer of
 Code](https://summerofcode.withgoogle.com/) site.  We suggest you follow
 the [Python organization
-template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2015)
-and [SymPy Application
+template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2015). This
+[student
+guide](http://en.flossmanuals.net/GSoCStudentGuide/ch008_writing-a-proposal/)
+and [Sympy Application
 Template](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Template)
 also provides some additional advice on preparing your application. Let your potential mentors
 know once you have done this so they can give it a look over.
@@ -83,7 +85,7 @@ examples in the documentation, to get a better idea of what it can do.
 
 3. **Familiarize yourself with the development guidelines for Astropy**. The
 [developer
-documentation](http://docs.astropy.org/en/latest/#developer-documentation)
+documentation](http://docs.astropy.org/en/stable/#developer-documentation)
 contains a lot of information on using git (including rebasing), how to write
 tests, documentation, etc. The more understanding of the workflow you can
 demonstrate, the better your chances.
