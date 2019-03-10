@@ -55,3 +55,19 @@ Using direct column attribute access instead of `info` makes a huge difference, 
 ```
 
 Though pandas column slice is also slow (compared to numpy), about the 90 usec (similar to time for slicing a 25-column DataFrame).
+
+## Row
+
+A limiting factor in creating a Row is determining the table length, which in turn comes down to getting the length for at least one column.  It turns out that `OrderedDict` is very slow for returning a `values()` `dictview` compared to `dict`:
+```
+In [46]: timeit t.columns.values()
+1.3 µs ± 28.3 ns per loop (mean ± std. dev. of 7 runs, 1000000 loops each)
+
+In [47]: t_asdict = dict(t)
+
+In [48]: timeit t_asdict.values()
+90.7 ns ± 0.795 ns per loop (mean ± std. dev. of 7 runs, 10000000 loops each)
+
+In [51]: len(t.columns)
+Out[51]: 25
+```
