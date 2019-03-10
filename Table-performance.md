@@ -38,43 +38,7 @@ This makes table slicing time scale with the number of columns.
 
 The time to slice a pandas DataFrame is roughly independent of the number of columns, about 80-90 usec.  They are presumably using some sort of stride / slice object which references the original DataFrame.
 
-Using direct column attribute access instead of `info` makes a huge difference:
-```
---- a/astropy/table/table.py
-+++ b/astropy/table/table.py
-@@ -794,18 +794,26 @@ class Table:
-         if self.meta:
-             table.meta = self.meta.copy()  # Shallow copy for slice
-         table.primary_key = self.primary_key
--        cols = self.columns.values()
- 
-         newcols = []
--        for col in cols:
--            col.info._copy_indices = self._copy_indices
-+        for col in self.columns.values():
-+            # col.info._copy_indices = self._copy_indices
-             newcol = col[slice_]
--            if col.info.indices:
-+            if False and col.info.indices:
-                 newcol = col.info.slice_indices(newcol, slice_, len(col))
-             newcols.append(newcol)
--            col.info._copy_indices = True
-+            # col.info._copy_indices = True
-+
-+        columns = table.TableColumns((name, newcol) for name, newcol
-+                                     in zip(self.columns, newcols))
-+
-+        for col in newcols:
-+            col.parent_table = table
-+            if table.masked and not hasattr(col, 'mask'):
-+                col.mask = FalseArray(col.shape)
-+
-+        table.columns = columns
- 
--        self._make_table_from_cols(table, newcols)
-         return table
-```
-
+Using direct column attribute access instead of `info` makes a huge difference, see [#8493](https://github.com/astropy/astropy/pull/8493)
 
 ## Column slice
 
