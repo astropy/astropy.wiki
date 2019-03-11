@@ -4,6 +4,11 @@ This is a home for thoughts and results on table performance.  It is intended
 to capture ideas quickly without being polished.  Eventually some of these
 will turn into code and/or performance tips.
 
+Performance-related PRs:
+- [Row #8494](https://github.com/astropy/astropy/pull/8494)
+- [Table slicing #8493](https://github.com/astropy/astropy/pull/8493)
+- [Table meta #8404](https://github.com/astropy/astropy/pull/8404)
+
 ## Meta impacts performance and there is (was) too much deepcopying
 
 This is addressed to some extent in [#8404](https://github.com/astropy/astropy/pull/8404)
@@ -57,6 +62,8 @@ Using direct column attribute access instead of `info` makes a huge difference, 
 Though pandas column slice is also slow (compared to numpy), about the 90 usec (similar to time for slicing a 25-column DataFrame).
 
 ## Row
+
+See [#8494](https://github.com/astropy/astropy/pull/8494)
 
 A limiting factor in creating a Row is determining the table length, which in turn comes down to getting the length for at least one column.  It turns out that `OrderedDict` is very slow for returning a `values()` `dictview` compared to `dict`:
 ```
