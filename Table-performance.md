@@ -1,5 +1,3 @@
-# Table performance
-
 This is a home for thoughts and results on table performance.  It is intended
 to capture ideas quickly without being polished.  Eventually some of these
 will turn into code and/or performance tips.
