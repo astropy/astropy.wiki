@@ -15,6 +15,8 @@ This is addressed to some extent in [#8404](https://github.com/astropy/astropy/p
 
 More than half the time required to slice a table is spent in `DataInfo` just getting / setting attributes.  It is being fancy about managing attributes (e.g. allowing for attributes to live on parent, checking for allowed attributes), but this is all time consuming.
 
+MHvK: one option to speed it up is to remove `__getattr__`; instead, one would have properties for attributes that live on the parent. These could be auto-generated from `_parent_attrs` using a metaclass.
+
 **Astropy 3.1**
 ```
 >>> tb = t['b']
