@@ -4,7 +4,9 @@ Event | Scheduled Date | Actual Date
 ----- | -------------- | -----------
 v4.0 Feature Freeze | October 25, 2019 |
 v3.2 Feature Freeze | April 19, 2019 |
-v3.1 Release | October 26, 2018 | Dec 6, 2018
+v3.1 Release |  | Dec 6, 2018
+v3.1 Release Candidate|  | November 15, 2018
+v3.1 Feature Freeze | October 26, 2018 | October 28, 2018
 v3.0 Release | January 4, 2018 | February 19, 2018
 v3.0 Release Candidate | December 29, 2017 | January 1, 2018
 v3.0 Feature Freeze | December 22, 2017 | December 24, 2017
