@@ -5,11 +5,7 @@
 **[Running notes](https://docs.google.com/document/d/1pO0giLKGEle5rJeyxhc33rIARY_e_naLiYprScROP84/edit?usp=sharing)**
 
 * [Logistics](#logistics)
-    * [Mailing List](#maillist)
-    * [Lodging](#lodging)
-    * [Meeting Location](#meetingloc)
 * [Remote Participation](#remote)
-    * [Slack](#slack)
 * [Attendees](#attendees)
 * [Agenda](#agenda)
     * [Sunday: Dec 8, 2019 (Pre-meeting)](#sun)
