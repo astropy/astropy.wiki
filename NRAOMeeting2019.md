@@ -39,9 +39,7 @@ Travel information TBA.
 <a name="maillist"/>
 
 ## Mailing List
-Google Group: `astropymeeting2019`
-
-Please contact SOC if you need an invite.
+Google Group: [astropymeeting2019](https://groups.google.com/forum/#!forum/astropymeeting2019)
 
 
 [(Back to top)](#top)
