@@ -2,6 +2,8 @@
 
 # Winter 2019 Astropy Coordination Meeting
 
+**[Running notes](https://docs.google.com/document/d/1pO0giLKGEle5rJeyxhc33rIARY_e_naLiYprScROP84/edit?usp=sharing)**
+
 * [Logistics](#logistics)
     * [Mailing List](#maillist)
     * [Lodging](#lodging)
