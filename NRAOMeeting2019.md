@@ -30,26 +30,16 @@
 
 Travel information TBA.
 
-[(Back to top)](#top)
-
-
 <a name="maillist"/>
 
 ## Mailing List
 Google Group: [astropymeeting2019](https://groups.google.com/forum/#!forum/astropymeeting2019)
-
-
-[(Back to top)](#top)
-
 
 <a name="lodging"/>
 
 ## Lodging
 
 TBA
-
-[(Back to top)](#top)
-
 
 <a name="meetingloc"/>
 
@@ -65,17 +55,11 @@ Available breakout rooms:
 
 * TBA
 
-[(Back to top)](#top)
-
-
 <a name="remote"/>
 
 # Remote Participation
 
 TBA
-
-[(Back to top)](#top)
-
 
 <a name="slack"/>
 
@@ -92,17 +76,11 @@ Slack only keeps the last 10k messages, so it is not a place to keep permanent r
 
 You can also join using `matrix`, i.e., [#meeting2019-logistics](https://chat.openastronomy.org/#/room/#astropy_meeting2019-logistics:openastronomy.org) and [#meeting2019-social](https://chat.openastronomy.org/#/room/#astropy_meeting2019-social:openastronomy.org). 
 
-[(Back to top)](#top)
-
-
 <a name="attendees"/>
 
 # Attendees
 
 TBA
-
-[(Back to top)](#top)
-
 
 <a name="agenda"/>
 
