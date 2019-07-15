@@ -120,7 +120,7 @@ TBA
 
 <a name="sun"/>
 
-## Schedule by dat
+## Schedule by day
 
 TBA
 
