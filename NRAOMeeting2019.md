@@ -67,14 +67,13 @@ TBA
 
 To join Astropy Slack workspace: http://joinslack.astropy.org/
 
-`#meeting2019-logistics`\
-`#meeting2019-social`
+`#meeting2019`
 
 Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2019-...` for ease of discoverability.
 
 Slack only keeps the last 10k messages, so it is not a place to keep permanent records.
 
-You can also join using `matrix`, i.e., [#meeting2019-logistics](https://chat.openastronomy.org/#/room/#astropy_meeting2019-logistics:openastronomy.org) and [#meeting2019-social](https://chat.openastronomy.org/#/room/#astropy_meeting2019-social:openastronomy.org). 
+You can also join using `matrix`, but you'll have to ask Stuart M. 
 
 <a name="attendees"/>
 
