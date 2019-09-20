@@ -9,6 +9,7 @@ The Astropy Coordination meeting will be held in Socorro, New Mexico at the Nati
 ### Lodging
 
 ### Meeting Location
+Socorro, NM
 
 ## Remote Participation
 
