@@ -28,7 +28,8 @@
 **Timezone:** Mountain Standard Time (GMT-7)\
 **[Running notes](https://docs.google.com/document/d/1pO0giLKGEle5rJeyxhc33rIARY_e_naLiYprScROP84/edit?usp=sharing)**
 
-Travel information TBA.
+Travel information:
+Fly to Albuquerque airport ("Sunport", ABQ) and drive about 1 hour to Socorro, NM.  Taxis are extremely expensive and there are no taxis or ride share services available in Socorro in general.  Renting a car or sharing a rental car is the best way to get around.
 
 <a name="maillist"/>
 
