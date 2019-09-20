@@ -47,6 +47,8 @@ TBA
 
 DSOC Auditorium, [DSOC](https://www.google.com/maps/place/Array+Operations+Center+(AOC)/@34.0696204,-106.909335,17z/data=!3m1!4b1!4m5!3m4!1s0x8721ca86cad1544b:0xbbc68b5a04e0ea3f!8m2!3d34.0696204!4d-106.9071463) 1003 Lopezville Rd, Socorro, NM 87801
 
+The [Very Large Array](https://public.nrao.edu/visit/very-large-array/) is not far and is worth visiting.  We will have a group visit to the site on (tentatively) Friday morning.
+
 Available breakout rooms:
 
 * TBA
