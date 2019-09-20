@@ -1,3 +1,4 @@
+* [[Socorro Meeting, 2019 | SocorroMeeting2019]]
 * [[Tucson Meeting, 2018 | TucsonMeeting2018]] - [[Minutes | https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2018]]
 * [[New York Meeting, 18-22 September 2017 | NewYorkMeeting2017]]
 * [[Yale Meeting, 7-8 October 2013 | YaleMeeting2013]]
