@@ -1,5 +1,7 @@
 # Winter 2019 Astropy Coordination Meeting
 
+The Astropy Coordination meeting will be held in Socorro, New Mexico at the National Radio Telescope Facility from 9 December to 13 December 2019.   
+
 ## Logistics
 
 ### Mailing List
