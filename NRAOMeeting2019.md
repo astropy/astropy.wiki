@@ -40,9 +40,9 @@ Google Group: [astropymeeting2019](https://groups.google.com/forum/#!forum/astro
 
 ## Lodging
 
-[Visitor Information](https://science.nrao.edu/about/socorro/dsoc/)  (intended primarily for science visitors)
+We have a room block at the Best Western in Socorro checking in Dec. 8 and checking out Dec. 13. We have 25 rooms at the gov’t rate. To book a room in this block, please call (575) 838-0556 (don't use the online web page!). The group name is NRAO-Astrophy (yes...). This  block will expire on November 21 so please book enough in advance! two weeks prior to the arrival date. It is a short drive or a ~25-30 minute walk from the Best Western to the DSOC.
 
-Any hotel in Socorro is probably fine.  All hotels in Socorro are within about a 20-40m walk from the DSOC. 
+[Visitor Information](https://science.nrao.edu/about/socorro/dsoc/)  (intended primarily for science visitors)
 
 <a name="meetingloc"/>
 
