@@ -39,7 +39,9 @@ Google Group: [astropymeeting2019](https://groups.google.com/forum/#!forum/astro
 
 ## Lodging
 
-TBA
+[Visitor Information](https://science.nrao.edu/about/socorro/dsoc/)  (intended primarily for science visitors)
+
+Any hotel in Socorro is probably fine.  All hotels in Socorro are within about a 20-40m walk from the DSOC. 
 
 <a name="meetingloc"/>
 
