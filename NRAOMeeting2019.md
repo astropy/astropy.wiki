@@ -110,10 +110,8 @@ TBA
 
 # Local Restaurants
 
+Adam's recommendations:
 * Bodega (American, bar - best restaurant in town)
-* Capitol Bar (Bar - no food)
-* China Best (Chinese buffet)
-* Desert Diamond (Mexican)
 * Don Juan's (lunch-only)
 * El-Camino (24h diner - good hacking spot)
 * El-Sombrero (Mexican)
@@ -121,10 +119,21 @@ TBA
 * Jackson Ranch (steakhouse)
 * La Pasadita (lunch only, cash only)
 * M-Mountain Manzanares Coffee (espresso, lunch only)
-* M-Mountain Golf Cafe (lunch only)
 * Socorro Springs Brew Pub (pizza, American)
 * Sofia's (breakfast burritos, Mexican)
 * Yo Mama Grill (sandwiches, dishes)
+
+Other options:
+* Capitol Bar (Bar - no food)
+* China Best (Chinese buffet)
+* Desert Diamond (Mexican)
+* M-Mountain Golf Cafe (lunch only)
+
+Chains:
+* Dominos Pizza
+* McDonalds
+* Blake's Lottaburger (NM Chain)
+* Sonic
 
 
 [(Back to top)](#top)
