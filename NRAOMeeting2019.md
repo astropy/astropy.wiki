@@ -92,7 +92,7 @@ TBA
 
 The rough daily schedule will be morning talks and discussion, afternoon hacking each day. Each day has a theme (see below).
 
-[Crowd-source meeting notes](TODO) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+[Crowd-source meeting notes](https://docs.google.com/document/d/1pO0giLKGEle5rJeyxhc33rIARY_e_naLiYprScROP84/edit) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 [(Back to top)](#top)
 
