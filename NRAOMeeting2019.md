@@ -90,7 +90,7 @@ TBA
 
 # Agenda
 
-TBA
+The rough daily schedule will be morning talks and discussion, afternoon hacking each day. Each day has a theme (see below).
 
 [Crowd-source meeting notes](TODO) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
@@ -101,7 +101,20 @@ TBA
 
 ## Schedule by day
 
-TBA
+### Monday
+**_Theme:_** Status of the Astropy project and core package
+
+### Tuesday
+**_Theme:_** Infrastructure
+
+### Wednesday
+**_Theme:_** Astropy+CASA
+
+### Thursday
+**_Theme:_** Affiliated packages and roadmap
+
+### Friday
+**_Theme:_** Hacking
 
 [(Back to top)](#top)
 
