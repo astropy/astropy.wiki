@@ -23,7 +23,7 @@
 
 # Logistics
 **Hosts:** NRAO\
-**Dates:** December 9-13, 2018\
+**Dates:** December 9–13, 2019\
 **Venue:** NRAO, Socorro, NM, USA\
 **Timezone:** Mountain Standard Time (GMT-7)\
 **[Running notes](https://docs.google.com/document/d/1pO0giLKGEle5rJeyxhc33rIARY_e_naLiYprScROP84/edit?usp=sharing)**
