@@ -12,7 +12,7 @@
     * [Monday: Dec 9, 2019](#mon)
     * [Tuesday: Dec 10, 2019](#tue)
     * [Wednesday: Dec 11, 2019](#wed)
-    * [Thursday: Dec 12, 2019 (Sprint)](#thu)
+    * [Thursday: Dec 12, 2019](#thu)
     * [Friday: Dec 13, 2019 (Sprint)](#fri)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
