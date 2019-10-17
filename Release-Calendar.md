@@ -1,7 +1,7 @@
 The general scheme for Astropy's releases is detailed in [APE2](https://github.com/astropy/astropy-APEs/blob/master/APE2.rst) - this calendar has the planned dates for the next few upcoming milestones and releases in reverse chronological order.
 
-Event                  | Scheduled Date | Actual Date (Branching for feature freeze)
----------------------- | -------------- | ------------------------------------------
+Event                  | Scheduled Date | Actual Date / <br> Branching for FF
+---------------------- | -------------- | -----------
 v4.0 Release           |                |
 v4.0 Release Candidate |                | 
 v4.0 Feature Freeze    | 2019-10-15     |
