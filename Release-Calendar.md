@@ -2,8 +2,12 @@ The general scheme for Astropy's releases is detailed in [APE2](https://github.c
 
 Event | Scheduled Date | Actual Date
 ----- | -------------- | -----------
+v4.0 Release |  |
+v4.0 Release Candidate|  | 
 v4.0 Feature Freeze | October 25, 2019 |
-v3.2 Feature Freeze | April 19, 2019 |
+v3.2 Release |  | Jun 10, 2019
+v3.2 Release Candidate|  | May 6, 2019
+v3.2 Feature Freeze | Apr 19, 2019 |
 v3.1 Release |  | Dec 6, 2018
 v3.1 Release Candidate|  | November 15, 2018
 v3.1 Feature Freeze | October 26, 2018 | October 28, 2018
