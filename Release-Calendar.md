@@ -4,7 +4,7 @@ Event                  | Scheduled Date | Actual Date / <br> Branching for FF
 ---------------------- | -------------- | -----------
 v4.0 Release           |                |
 v4.0 Release Candidate |                | 
-v4.0 Feature Freeze    | 2019-10-15     |
+v4.0 Feature Freeze    | 2019-10-25     |
 v3.2 Release           |                | 2019-06-10
 v3.2 Release Candidate |                | 2019-05-06
 v3.2 Feature Freeze    | 2019-04-19     | 2019-04-24
