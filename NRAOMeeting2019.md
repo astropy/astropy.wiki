@@ -167,6 +167,8 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 # SOC
 * Steve Crawford (STScI)
 * Adrian Price-Whelan (Flatiron)
+* Nick Earl (STScI)
+* Adam Ginsburg (NRAO -> Florida)
 
 [(Back to top)](#top)
 
