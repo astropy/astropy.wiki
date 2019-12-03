@@ -84,32 +84,32 @@ You can also join using `matrix`, here: https://chat.openastronomy.org/#/room/#a
 
 # Attendees
 
-Aarya Patil (remote)
-Adam Ginsburg
-Adrian Price-Whelan
-Axel Donath (remote)
-Benjamin Alan Weaver
-Brigitta Sipocz
-Bruno Merín (remote)
-Christine Banek (remote)
-David Shupe
-Erik Tollerud
-John Parejko (remote)
-Kelle Cruz
-Matt Craig 
-Matteo Bachetti (remote)
-Nadia Dencheva
-Nicholas Earl
-Nicholas Earl
-Perry Greenfield
-Pey Lian Lim
-Siddhartha Sen (remote)
-Simon Conseil (remote)
-Steve Crawford
-Stuart Mumford
-Thomas Robitaille
-Tom Aldcroft
-Tom Donaldson
+* Aarya Patil (remote)
+* Adam Ginsburg
+* Adrian Price-Whelan
+* Axel Donath (remote)
+* Benjamin Alan Weaver
+* Brigitta Sipocz
+* Bruno Merín (remote)
+* Christine Banek (remote)
+* David Shupe
+* Erik Tollerud
+* John Parejko (remote)
+* Kelle Cruz
+* Matt Craig 
+* Matteo Bachetti (remote)
+* Nadia Dencheva
+* Nicholas Earl
+* Nicholas Earl
+* Perry Greenfield
+* Pey Lian Lim
+* Siddhartha Sen (remote)
+* Simon Conseil (remote)
+* Steve Crawford
+* Stuart Mumford
+* Thomas Robitaille
+* Tom Aldcroft
+* Tom Donaldson
 
 
 <a name="agenda"/>
