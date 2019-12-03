@@ -100,7 +100,6 @@ You can also join using `matrix`, here: https://chat.openastronomy.org/#/room/#a
 * Matteo Bachetti (remote)
 * Nadia Dencheva
 * Nicholas Earl
-* Nicholas Earl
 * Perry Greenfield
 * Pey Lian Lim
 * Siddhartha Sen (remote)
