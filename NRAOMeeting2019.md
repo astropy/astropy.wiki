@@ -64,7 +64,14 @@ Available breakout rooms:
 
 # Remote Participation
 
-TBA
+Non-NRAO callers using web browser (Mac/Win only): https://video-meetme.nrao.edu/228109
+
+Calling via NRAO system/software: Dial 228109
+
+Calling via non-NRAO video system: Dial 228109@nrao.edu
+
+Calling via telephone (only): Dial +1 434-817-6468, 228109#
+
 
 <a name="slack"/>
 
