@@ -135,7 +135,7 @@ The rough daily schedule will be morning talks and discussion, afternoon hacking
 
 ### Sunday (pre-meeting social)
 
-Meet at [Bodega Burger Co. (the lounge section)](https://goo.gl/maps/QiLU99QR9chfuPPR8) any time after 5:00, but message on Slack to coordinate.
+Meet at [Bodega Burger Co. (the lounge section)](https://goo.gl/maps/QiLU99QR9chfuPPR8) any time after 5:00, but message on Slack to coordinate. There are pool tables!
 
 ### Monday
 **_Theme:_** Status of the Astropy project and core package
