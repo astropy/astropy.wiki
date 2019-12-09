@@ -54,11 +54,7 @@ The [Very Large Array](https://public.nrao.edu/visit/very-large-array/) (VLA) is
 
 Available breakout rooms:
 
-* TBA
-
-"Quiet room" (for people needing to make phone calls, attend telecons, etc):
-
-* TBA
+* Room 220 (available 12–5:00 PM)
 
 <a name="remote"/>
 
