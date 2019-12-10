@@ -63,7 +63,9 @@ Available breakout rooms:
 UPDATE: we are now using Zoom:
 
 https://ufl.zoom.us/j/7026837926
+
 Meeting ID: 702 683 7926
+
 Find your local number: https://ufl.zoom.us/u/abE0Vt3RfI
 
 
