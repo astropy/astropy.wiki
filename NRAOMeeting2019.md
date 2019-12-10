@@ -60,13 +60,11 @@ Available breakout rooms:
 
 # Remote Participation
 
-Non-NRAO callers using web browser (Mac/Win only): https://video-meetme.nrao.edu/228109
+UPDATE: we are now using Zoom:
 
-Calling via NRAO system/software: Dial 228109
-
-Calling via non-NRAO video system: Dial 228109@nrao.edu
-
-Calling via telephone (only): Dial +1 434-817-6468, 228109#
+https://ufl.zoom.us/j/7026837926
+Meeting ID: 702 683 7926
+Find your local number: https://ufl.zoom.us/u/abE0Vt3RfI
 
 
 <a name="slack"/>
