@@ -39,7 +39,13 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
-|              |                            |            |                             |
+| astropy-healpix |                         |            |                             |
+| astroquery   |                            |            |                             |
+| ccdproc      |                            |            |                             |
+| photutils    |                            |            |                             |
+| regions      |                            |            |                             |
+| reproject    |                            |            |                             |
+| specutils    |                            |            |                             |
 
 ### Testing with affiliated/other downstream packages
 
