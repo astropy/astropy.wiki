@@ -1,0 +1,43 @@
+## Testing of v4.1 Release Candidate(s)
+
+You can install the RC with e.g.:
+
+    pip install astropy==4.1rc1
+
+and test it with (make sure you have [pytest-astropy](https://pypi.org/project/pytest-astropy/) installed):
+
+    python -c "import astropy; astropy.test(remote_data=True)"
+
+This will produce a long sequence of dots and letters indicating the test is running.  At the end you should see something like
+
+```
+=========== 8949 passed, 115 skipped, 73 xfailed, 1 xpassed, 2 pytest-warnings in 476.85 seconds ===========
+```
+
+
+If this shows no failures, you can report it in the table below as a "success", otherwise put it as a "failure" (and if need be you can create an issue in the [astropy issue tracker](https://github.com/astropy/astropy/issues)).
+
+Perhaps more importantly, you can also make sure that your package(s) work properly with this version of astropy (since this is not covered by the test suite).
+
+If you are in a hurry and already have the [astropy git source set up](http://docs.astropy.org/en/latest/development/workflow/development_workflow.html), you can also just checkout the ``v4.1rc1`` tag. Don't forget to fetch the latest changes first (``git fetch --all``).  Note, though, that installing with ``pip`` is preferred, because that's closer to what users will do.
+
+## RC1
+
+### Failures
+
+| Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
+|-------------------------------|-------------------|-----------------|----------|--------------------|
+|                               | x.x.x             |                 |          |                    |
+
+### Successes
+
+| Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
+|-------------------------------|-------------------|-----------------|----------|--------------------|
+|                               | x.x.x             |                 |          |                    |
+
+### Testing with coordinated/affiliated/other downstream packages
+
+| Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
+|--------------|----------------------------|------------|-----------------------------|
+|              |                            |            |                             |
+
