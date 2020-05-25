@@ -35,7 +35,13 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 |                               | x.x.x             |                 |          |                    |
 
-### Testing with coordinated/affiliated/other downstream packages
+### Testing with coordinated packages
+
+| Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
+|--------------|----------------------------|------------|-----------------------------|
+|              |                            |            |                             |
+
+### Testing with affiliated/other downstream packages
 
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
