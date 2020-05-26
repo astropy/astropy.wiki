@@ -46,7 +46,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
-| astropy-healpix |                         |            |                             |
+| astropy-healpix | pllim                   | yea        | [astropy-healpix#144](https://github.com/astropy/astropy-healpix/pull/144) |
 | astroquery   |                            |            |                             |
 | ccdproc      |                            |            |                             |
 | photutils    |                            |            |                             |
