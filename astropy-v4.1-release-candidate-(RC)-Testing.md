@@ -31,6 +31,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Derek Homeier                 | 3.7.7             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
 | Derek Homeier                 | 3.8.3             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401), [#10402](https://github.com/astropy/astropy/issues/10402) | `open_files` fail in `visualization` |
 | Adric Riedel                  | 3.7.7             | macOS 10.13.6   |          | 14695 passed, 224 skipped, 55 xfailed, 45 warnings in 418.61s (0:06:58) |
+| eteq                         | 3.7.7              | Win10/WSL2(build 19041.264) + Ubuntu 18.04 | [#10403](https://github.com/astropy/astropy/issues/10403) |  | 
 
 ### Successes
 
