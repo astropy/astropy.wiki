@@ -30,7 +30,6 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Derek Homeier                 | 3.6.10            | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
 | Derek Homeier                 | 3.7.7             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
 | Derek Homeier                 | 3.8.3             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401), [#10402](https://github.com/astropy/astropy/issues/10402) | `open_files` fail in `visualization` |
-| Adric Riedel                  | 3.7.7             | macOS 10.13.6   |          | 14695 passed, 224 skipped, 55 xfailed, 45 warnings in 418.61s (0:06:58) |
 | eteq                         | 3.7.7              | Win10/WSL2(build 19041.264) + Ubuntu 18.04 | [#10403](https://github.com/astropy/astropy/issues/10403) | 1 failed, 14228 passed, 374 skipped, 54 xfailed, 24 warnings in 236.27s (0:03:56) | 
 
 ### Successes
@@ -38,6 +37,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | je-miralles                   | 3.6.10            | macOS 10.14.6   |          |                    |
+| Adric Riedel                  | 3.7.7             | macOS 10.13.6   |          | 14695 passed, 224 skipped, 55 xfailed, 45 warnings in 418.61s (0:06:58) |
 | eteq                          | 3.8.2             | macOS 10.11.6   |          | 14245 passed, 365 skipped, 53 xfailed, 25 warnings in 456.84s (0:07:36) |
 
 ### Testing with coordinated packages
