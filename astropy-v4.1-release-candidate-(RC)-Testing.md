@@ -36,6 +36,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | je-miralles                   | 3.6.10            | macOS 10.14.6   |          |                    |
+| eteq                          | 3.8.2             | macOS 10.11.16  |          |                    |
 
 ### Testing with coordinated packages
 
