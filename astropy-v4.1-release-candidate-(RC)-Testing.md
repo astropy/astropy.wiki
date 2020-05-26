@@ -59,8 +59,10 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
 | asdf         | eslavich                   | yea        | Tests pass with 2.6.0, master.  Saw expected failures with 2.5.2.|
+| ndcube       | Cadair                     | nay        | [#10399](https://github.com/astropy/astropy/issues/10399) |
 | synphot      | pllim                      | yea        | [synphot_refactor#269](https://github.com/spacetelescope/synphot_refactor/pull/269) |
 | stsynphot    | pllim                      | yea        | [stsynphot_refactor#113](https://github.com/spacetelescope/stsynphot_refactor/pull/113) |
 | ginga        | pllim                      | yea        | [ginga#843](https://github.com/ejeschke/ginga/pull/843) |
 | stginga      | pllim                      | yea        | [stginga#187](https://github.com/spacetelescope/stginga/pull/187) |
-| ndcube       | Cadair                     | nay        | [#10399](https://github.com/astropy/astropy/issues/10399) |
+| acstools     | pllim                      | yea        | [acstools#128](https://github.com/spacetelescope/acstools/pull/128) |
+| stsci.tools  | pllim                      | yea        | [stsci.tools#122](https://github.com/spacetelescope/stsci.tools/pull/122) |
