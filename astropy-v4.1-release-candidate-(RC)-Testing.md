@@ -57,4 +57,5 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
 | asdf         | eslavich                   | yea        | Tests pass with 2.6.0, master.  Saw expected failures with 2.5.2.|
-|              |                            |            |                             |
+| synphot      | pllim                      | yea        | [synphot_refactor#269](https://github.com/spacetelescope/synphot_refactor/pull/269) |
+| stsynphot    | pllim                      | yea        | [stsynphot_refactor#113](https://github.com/spacetelescope/stsynphot_refactor/pull/113) |
