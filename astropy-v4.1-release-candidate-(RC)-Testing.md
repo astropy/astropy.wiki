@@ -63,3 +63,4 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | stsynphot    | pllim                      | yea        | [stsynphot_refactor#113](https://github.com/spacetelescope/stsynphot_refactor/pull/113) |
 | ginga        | pllim                      | yea        | [ginga#843](https://github.com/ejeschke/ginga/pull/843) |
 | stginga      | pllim                      | yea        | [stginga#187](https://github.com/spacetelescope/stginga/pull/187) |
+| ndcube       | Cadair                     | nay        | [#10399](https://github.com/astropy/astropy/issues/10399) |
