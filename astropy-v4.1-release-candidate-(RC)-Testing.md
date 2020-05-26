@@ -33,7 +33,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
-|                               | x.x.x             |                 |          |                    |
+| je-miralles                   | 3.6.10            | macOS 10.14.6   |          |                    |
 
 ### Testing with coordinated packages
 
