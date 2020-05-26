@@ -27,7 +27,9 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
-|                               | x.x.x             |                 |          |                    |
+| Derek Homeier                 | 3.6.10            | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
+| Derek Homeier                 | 3.7.7             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
+| Derek Homeier                 | 3.8.3             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401), [#10402](https://github.com/astropy/astropy/issues/10402) | `open_files` fail in `visualization` |
 
 ### Successes
 
@@ -53,4 +55,3 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |--------------|----------------------------|------------|-----------------------------|
 | asdf         | eslavich                   | yea        | Tests pass with 2.6.0, master.  Saw expected failures with 2.5.2.|
 |              |                            |            |                             |
-
