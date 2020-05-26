@@ -66,3 +66,4 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | stginga      | pllim                      | yea        | [stginga#187](https://github.com/spacetelescope/stginga/pull/187) |
 | acstools     | pllim                      | yea        | [acstools#128](https://github.com/spacetelescope/acstools/pull/128) |
 | stsci.tools  | pllim                      | yea        | [stsci.tools#122](https://github.com/spacetelescope/stsci.tools/pull/122) |
+| reftools     | pllim                      | yea        | [reftools#38](https://github.com/spacetelescope/reftools/pull/38) |
