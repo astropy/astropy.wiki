@@ -68,4 +68,5 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | stsci.tools  | pllim                      | yea        | [stsci.tools#122](https://github.com/spacetelescope/stsci.tools/pull/122) |
 | reftools     | pllim                      | yea        | [reftools#38](https://github.com/spacetelescope/reftools/pull/38) |
 | gwcs         | nden                       | yea        | [gwcs#308](https://github.com/spacetelescope/gwcs/pull/308) |
-| stwcs.       | nden                       | yea        | [stwcs#123](https://github.com/spacetelescope/stwcs/pull/123) |
+| stwcs        | nden                       | yea        | [stwcs#123](https://github.com/spacetelescope/stwcs/pull/123) |
+| jwst         | jdavies-st                 | nea        | [jwst#4980](https://github.com/spacetelescope/jwst/pull/4980) [#10384](https://github.com/astropy/astropy/pull/10384) missing from v4.1rc1 |
