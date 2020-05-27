@@ -52,7 +52,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | photutils    |                            |            |                             |
 | regions      |                            |            |                             |
 | reproject    |                            |            |                             |
-| specutils    |                            |            |                             |
+| specutils    | nmearl                     | yea        | [travis](https://travis-ci.org/github/astropy/specutils/jobs/691417574)                   |
 
 ### Testing with affiliated/other downstream packages
 
