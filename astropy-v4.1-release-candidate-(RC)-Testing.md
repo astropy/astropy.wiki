@@ -21,6 +21,10 @@ Perhaps more importantly, you can also make sure that your package(s) work prope
 
 If you are in a hurry and already have the [astropy git source set up](http://docs.astropy.org/en/latest/development/workflow/development_workflow.html), you can also just checkout the ``v4.1rc1`` tag. Don't forget to fetch the latest changes first (``git fetch --all``).  Note, though, that installing with ``pip`` is preferred, because that's closer to what users will do.
 
+## RC2
+
+TBA
+
 ## RC1
 
 ### Failures
