@@ -50,7 +50,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | astroquery   | pllim                      | yea | [astroquery#1724](https://github.com/astropy/astroquery/pull/1724) |
 | ccdproc      | pllim                      | yea        | [ccdproc#734](https://github.com/astropy/ccdproc/pull/734) |
 | photutils    | pllim                      | (in progress) | [photutils#1045](https://github.com/astropy/photutils/pull/1045) |
-| regions      |                            |            |                             |
+| regions      | pllim                      | (in progress) | [regions#319](https://github.com/astropy/regions/pull/319) |
 | reproject    |                            |            |                             |
 | specutils    | nmearl                     | yea        | [travis](https://travis-ci.org/github/astropy/specutils/jobs/691417574)                   |
 
