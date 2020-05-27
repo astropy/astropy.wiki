@@ -51,7 +51,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | ccdproc      | pllim                      | yea        | [ccdproc#734](https://github.com/astropy/ccdproc/pull/734) |
 | photutils    | pllim                      | (in progress) | [photutils#1045](https://github.com/astropy/photutils/pull/1045) |
 | regions      | pllim                      | (in progress) | [regions#319](https://github.com/astropy/regions/pull/319) |
-| reproject    | pllim                      | (in progress) | [reproject#233](https://github.com/astropy/reproject/pull/233) |
+| reproject    | pllim                      | (need maintainer to review) | [reproject#233](https://github.com/astropy/reproject/pull/233) |
 | specutils    | nmearl                     | yea        | [travis](https://travis-ci.org/github/astropy/specutils/jobs/691417574)                   |
 
 ### Testing with affiliated/other downstream packages
