@@ -67,3 +67,5 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | acstools     | pllim                      | yea        | [acstools#128](https://github.com/spacetelescope/acstools/pull/128) |
 | stsci.tools  | pllim                      | yea        | [stsci.tools#122](https://github.com/spacetelescope/stsci.tools/pull/122) |
 | reftools     | pllim                      | yea        | [reftools#38](https://github.com/spacetelescope/reftools/pull/38) |
+| gwcs         | nden                       | yea        | [gwcs#308](https://github.com/spacetelescope/gwcs/pull/308) |
+| stwcs.       | nden                       | yea        | [stwcs#123](https://github.com/spacetelescope/stwcs/pull/123) |
