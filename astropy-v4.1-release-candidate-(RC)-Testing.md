@@ -48,7 +48,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |--------------|----------------------------|------------|-----------------------------|
 | astropy-healpix | pllim                   | yea        | [astropy-healpix#144](https://github.com/astropy/astropy-healpix/pull/144) |
 | astroquery   | pllim                      | yea | [astroquery#1724](https://github.com/astropy/astroquery/pull/1724) |
-| ccdproc      |                            |            |                             |
+| ccdproc      | pllim                      | yea        | [ccdproc#734](https://github.com/astropy/ccdproc/pull/734) |
 | photutils    |                            |            |                             |
 | regions      |                            |            |                             |
 | reproject    |                            |            |                             |
