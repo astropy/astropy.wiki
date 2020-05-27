@@ -49,7 +49,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | astropy-healpix | pllim                   | yea        | [astropy-healpix#144](https://github.com/astropy/astropy-healpix/pull/144) |
 | astroquery   | pllim                      | yea | [astroquery#1724](https://github.com/astropy/astroquery/pull/1724) |
 | ccdproc      | pllim                      | yea        | [ccdproc#734](https://github.com/astropy/ccdproc/pull/734) |
-| photutils    |                            |            |                             |
+| photutils    | pllim                      | (in progress) | [photutils#1045](https://github.com/astropy/photutils/pull/1045) |
 | regions      |                            |            |                             |
 | reproject    |                            |            |                             |
 | specutils    | nmearl                     | yea        | [travis](https://travis-ci.org/github/astropy/specutils/jobs/691417574)                   |
