@@ -35,6 +35,8 @@ TBA
 | Derek Homeier                 | 3.7.7             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401) | `open_files` fail in `visualization` |
 | Derek Homeier                 | 3.8.3             | macOS 10.12.6   | [#9700](https://github.com/astropy/astropy/issues/9700), [#10401](https://github.com/astropy/astropy/issues/10401), [#10402](https://github.com/astropy/astropy/issues/10402) | `open_files` fail in `visualization` |
 | eteq                         | 3.7.7              | Win10/WSL2(build 19041.264) + Ubuntu 18.04 | [#10403](https://github.com/astropy/astropy/issues/10403) | 1 failed, 14228 passed, 374 skipped, 54 xfailed, 24 warnings in 236.27s (0:03:56) | 
+| larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 1 failed, 13188 passed, 927 skipped, 56 xfailed, 19 warnings in 649.94s (0:10:49) -- FAILED .venvs/ap41/lib/python3.8/site-packages/astropy/coordinates/tests/test_name_resolve.py::test_name_resolve_cache |
+
 
 ### Successes
 
@@ -45,7 +47,6 @@ TBA
 | eteq                          | 3.8.2             | macOS 10.11.6   |          | 14245 passed, 365 skipped, 53 xfailed, 25 warnings in 456.84s (0:07:36) |
 | pllim                         | 3.7.7             | RHEL 7.7 (Maipo) |         | 14236 passed, 368 skipped, 53 xfailed, 27 warnings in 242.38s (0:04:02) |
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
-| larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 12995 passed, 1122 skipped, 55 xfailed, 14 warnings in 455.92s | 
 
 ### Testing with coordinated packages
 
