@@ -45,6 +45,7 @@ TBA
 | eteq                          | 3.8.2             | macOS 10.11.6   |          | 14245 passed, 365 skipped, 53 xfailed, 25 warnings in 456.84s (0:07:36) |
 | pllim                         | 3.7.7             | RHEL 7.7 (Maipo) |         | 14236 passed, 368 skipped, 53 xfailed, 27 warnings in 242.38s (0:04:02) |
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
+| larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 12995 passed, 1122 skipped, 55 xfailed, 14 warnings in 455.92s | 
 
 ### Testing with coordinated packages
 
