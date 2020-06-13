@@ -38,7 +38,7 @@ TBA
 | eteq                         | 3.7.7              | Win10/WSL2(build 19041.264) + Ubuntu 18.04 | [#10403](https://github.com/astropy/astropy/issues/10403) | 1 failed, 14228 passed, 374 skipped, 54 xfailed, 24 warnings in 236.27s (0:03:56) | 
 | larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 1 failed, 13188 passed, 927 skipped, 56 xfailed, 19 warnings in 649.94s (0:10:49) -- FAILED .venvs/ap41/lib/python3.8/site-packages/astropy/coordinates/tests/test_name_resolve.py::test_name_resolve_cache |
 | rosteen                       | 3.8.3             | macOS 10.14.6 |[#10413](https://github.com/astropy/astropy/issues/10413)| 57 failed, 14693 passed, 154 skipped, 55 xfailed, 25 warnings in 445.85s (0:07:25) | 
-| olebole                       | 3.8.3             | Debian sid    | [#10487](https://github.com/astropy/astropy/issues/10487) | `test_wtbarr_print` fails. With wcslib 7.3, I get a number of wcs related errors which seem already fixed in master.
+| olebole                       | 3.8.3             | Debian sid    | [#10487](https://github.com/astropy/astropy/issues/10487) | `test_wtbarr_print` fails. With wcslib 7.3, I get a number of wcs related errors which are however fixed in master.
 
 
 ### Successes
@@ -51,7 +51,7 @@ TBA
 | pllim                         | 3.7.7             | RHEL 7.7 (Maipo) |         | 14236 passed, 368 skipped, 53 xfailed, 27 warnings in 242.38s (0:04:02) |
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
 | rosteen                       | 3.8.3 (clean conda env)| macOS 10.14.6 || 13182 passed, 934 skipped, 56 xfailed, 17 warnings in 295.40s (0:04:55) | 
-
+| olebole                       | 3.8.3              | Debian sid     |          | except [#10487](https://github.com/astropy/astropy/issues/10487); also on arm32/64bit, s390x, i386, ppc64(le+be), riscv64, m68k |
 ### Testing with coordinated packages
 
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
