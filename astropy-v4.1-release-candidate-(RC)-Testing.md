@@ -52,6 +52,8 @@ TBA
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
 | rosteen                       | 3.8.3 (clean conda env)| macOS 10.14.6 || 13182 passed, 934 skipped, 56 xfailed, 17 warnings in 295.40s (0:04:55) | 
 | olebole                       | 3.8.3              | Debian sid     |          | except [#10487](https://github.com/astropy/astropy/issues/10487); also on arm32/64bit, s390x, i386, ppc64(le+be), riscv64, m68k |
+| bnavigator                    | 3.8.3             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc) || 14861 passed, 387 skipped, 54 xfailed in 675.15s (0:11:15) on x86_64 with bundled libs except erfa and ignored pytest asdf deprecation warnings.
+
 ### Testing with coordinated packages
 
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
