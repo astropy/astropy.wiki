@@ -39,7 +39,7 @@ TBA
 | larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 1 failed, 13188 passed, 927 skipped, 56 xfailed, 19 warnings in 649.94s (0:10:49) -- FAILED .venvs/ap41/lib/python3.8/site-packages/astropy/coordinates/tests/test_name_resolve.py::test_name_resolve_cache |
 | rosteen                       | 3.8.3             | macOS 10.14.6 |[#10413](https://github.com/astropy/astropy/issues/10413)| 57 failed, 14693 passed, 154 skipped, 55 xfailed, 25 warnings in 445.85s (0:07:25) | 
 | olebole                       | 3.8.3             | Debian sid    | [#10487](https://github.com/astropy/astropy/issues/10487) | `test_wtbarr_print` fails. With wcslib 7.3, I get a number of wcs related errors which are however fixed in master.
-
+| bnavigator                    | 3.8.3             | openSUSE Build Service (Tumbleweed) | [#10534](https://github.com/astropy/astropy/issues/10534) | Using system `cfitsio` or `wcslib` causes extensions to not find numpy headers. Need to exclude `PytestDeprecationWarning` for `AsdfSchemaFile` with `pytest-5.4.3`, `asdf-2.6.0`
 
 ### Successes
 
