@@ -40,6 +40,7 @@ TBA
 | rosteen                       | 3.8.3             | macOS 10.14.6 |[#10413](https://github.com/astropy/astropy/issues/10413)| 57 failed, 14693 passed, 154 skipped, 55 xfailed, 25 warnings in 445.85s (0:07:25) | 
 | olebole                       | 3.8.3             | Debian sid    | [#10487](https://github.com/astropy/astropy/issues/10487) | `test_wtbarr_print` fails. With wcslib 7.3, I get a number of wcs related errors which are however fixed in master.
 | bnavigator                    | 3.8.3             | openSUSE Build Service (Tumbleweed) | [#10534](https://github.com/astropy/astropy/issues/10534) | Using system `cfitsio` or `wcslib` causes extensions to not find numpy headers. Need to exclude `PytestDeprecationWarning` for `AsdfSchemaFile` with `pytest-5.4.3`, `asdf-2.6.0`
+| bnavigator                    | 3.8.3             | openSUSE Build Service (Tumbleweed) | [#10537](https://github.com/astropy/astropy/issues/10537) | `test_spectral_cube` fails on i586 because of float position
 
 ### Successes
 
