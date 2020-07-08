@@ -39,8 +39,8 @@ TBA
 | larrybradley                  | 3.8.2             | macOS 10.13.6 |            | 1 failed, 13188 passed, 927 skipped, 56 xfailed, 19 warnings in 649.94s (0:10:49) -- FAILED .venvs/ap41/lib/python3.8/site-packages/astropy/coordinates/tests/test_name_resolve.py::test_name_resolve_cache |
 | rosteen                       | 3.8.3             | macOS 10.14.6 |[#10413](https://github.com/astropy/astropy/issues/10413)| 57 failed, 14693 passed, 154 skipped, 55 xfailed, 25 warnings in 445.85s (0:07:25) | 
 | olebole                       | 3.8.3             | Debian sid    | [#10487](https://github.com/astropy/astropy/issues/10487) | `test_wtbarr_print` fails. With wcslib 7.3, I get a number of wcs related errors which are however fixed in master.
-| bnavigator                    | 3.8.3             | openSUSE Build Service (Tumbleweed) | [#10534](https://github.com/astropy/astropy/issues/10534) | Using system `cfitsio` or `wcslib` causes extensions to not find numpy headers. Need to exclude `PytestDeprecationWarning` for `AsdfSchemaFile` with `pytest-5.4.3`, `asdf-2.6.0`
-| bnavigator                    | 3.8.3             | openSUSE Build Service (Tumbleweed) | [#10537](https://github.com/astropy/astropy/issues/10537) | `test_spectral_cube` fails on i586 because of float position
+| bnavigator                    | 3.8.3             | [openSUSE Build Service (TW)](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc)| ~[#10397](https://github.com/astropy/astropy/issues/10397)~, [#10487](https://github.com/astropy/astropy/issues/10487), ~[#10534](https://github.com/astropy/astropy/issues/10534)~, [#10537](https://github.com/astropy/astropy/issues/10537) | Issues related to unbundling libraries. Need to exclude `PytestDeprecationWarning` for `AsdfSchema*` with `pytest-5.4.3` and `asdf-2.6.0`. Applied PRs: [#10329](https://github.com/astropy/astropy/issues/10329) (rebased), [#10433](https://github.com/astropy/astropy/issues/10433) (the non cextern part), [#10440](https://github.com/astropy/astropy/issues/10440), [#10538](https://github.com/astropy/astropy/issues/10538), [#10541](https://github.com/astropy/astropy/issues/10541)
+
 
 ### Successes
 
@@ -53,7 +53,7 @@ TBA
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
 | rosteen                       | 3.8.3 (clean conda env)| macOS 10.14.6 || 13182 passed, 934 skipped, 56 xfailed, 17 warnings in 295.40s (0:04:55) | 
 | olebole                       | 3.8.3              | Debian sid     |          | except [#10487](https://github.com/astropy/astropy/issues/10487); also on arm32/64bit, s390x, i386, ppc64(le+be), riscv64, m68k |
-| bnavigator                    | 3.8.3             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc) || 14861 passed, 387 skipped, 54 xfailed in 675.15s (0:11:15) on x86_64 with bundled libs except erfa and ignored pytest asdf deprecation warnings.
+| bnavigator                    | 3.8.3             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc) || 14861 passed, 387 skipped, 54 xfailed in 675.15s (0:11:15) on x86_64 with bundled libs and ignored pytest asdf deprecation warnings.
 
 ### Testing with coordinated packages
 
