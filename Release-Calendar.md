@@ -6,8 +6,8 @@ v4.2 Release           |                |
 v4.2 Release Candidate |                |
 v4.2 Feature Freeze    | 2020-10-23     |
 v4.1 Release           |                |
-v4.1 Release Candidate |                |
-v4.1 Feature Freeze    | 2020-04-24     |
+v4.1 Release Candidate |                | 2020-05-25
+v4.1 Feature Freeze    | 2020-04-24     | 2020-04-24
 v4.0 Release           |                | 2019-12-16
 v4.0 Release Candidate |                | 2019-11-18
 v4.0 Feature Freeze    | 2019-10-25     | 2019-11-10
