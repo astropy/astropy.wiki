@@ -27,13 +27,13 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
-| bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
+| bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
 
 ### Successes
 
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
-| bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc) on 64-bit platforms |  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
+| bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 64-bit platforms |  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
 ## RC1
 
 ### Failures
@@ -60,7 +60,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | pllim                         | 3.7.1             | Windows-10-10.0.18362-SP0 || 14341 passed, 195 skipped, 184 xfailed, 67 warnings in 519.84s (0:08:39) | 
 | rosteen                       | 3.8.3 (clean conda env)| macOS 10.14.6 || 13182 passed, 934 skipped, 56 xfailed, 17 warnings in 295.40s (0:04:55) | 
 | olebole                       | 3.8.3              | Debian sid     |          | except [#10487](https://github.com/astropy/astropy/issues/10487); also on arm32/64bit, s390x, i386, ppc64(le+be), riscv64, m68k |
-| bnavigator                    | 3.8.3             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc)| ~[#10397](https://github.com/astropy/astropy/issues/10397)~, ~[#10487](https://github.com/astropy/astropy/issues/10487)~, ~[#10534](https://github.com/astropy/astropy/issues/10534)~, ~[#10537](https://github.com/astropy/astropy/issues/10537)~ | With bundled libraries: <br /> 14861 passed, 387 skipped, 54 xfailed in 675.15s (0:11:15)<br /> With unbundled libraries and applied PRs [#10329](https://github.com/astropy/astropy/issues/10329) (rebased), [#10433](https://github.com/astropy/astropy/issues/10433), [#10440](https://github.com/astropy/astropy/issues/10440), [#10538](https://github.com/astropy/astropy/issues/10538), [#10541](https://github.com/astropy/astropy/issues/10541), [#10545](https://github.com/astropy/astropy/issues/10545): <br /> 14861 passed, 387 skipped, 54 xfailed in 755.70s (0:12:35)
+| bnavigator                    | 3.8.3             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc?expand=0&rev=2)| ~[#10397](https://github.com/astropy/astropy/issues/10397)~, ~[#10487](https://github.com/astropy/astropy/issues/10487)~, ~[#10534](https://github.com/astropy/astropy/issues/10534)~, ~[#10537](https://github.com/astropy/astropy/issues/10537)~ | With bundled libraries: <br /> 14861 passed, 387 skipped, 54 xfailed in 675.15s (0:11:15)<br /> With unbundled libraries and applied PRs [#10329](https://github.com/astropy/astropy/issues/10329) (rebased), [#10433](https://github.com/astropy/astropy/issues/10433), [#10440](https://github.com/astropy/astropy/issues/10440), [#10538](https://github.com/astropy/astropy/issues/10538), [#10541](https://github.com/astropy/astropy/issues/10541), [#10545](https://github.com/astropy/astropy/issues/10545): <br /> 14861 passed, 387 skipped, 54 xfailed in 755.70s (0:12:35)
 
 ### Testing with coordinated packages
 
