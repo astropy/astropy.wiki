@@ -23,8 +23,11 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 
 ## RC2
 
-TBA
+### Successes
 
+| Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
+|-------------------------------|-------------------|-----------------|----------|--------------------|
+| bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:branches:devel:languages:python:numeric/python-astropy-rc)|  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
 ## RC1
 
 ### Failures
