@@ -43,6 +43,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | @embray                       | 3.6.9             | Ubuntu 18.04.4 x64_64    |                                      | 13425 passed, 960 skipped, 63 xfailed, 3 warnings in 258.23s |
 | @eteq                         | 3.8.2             | Ubuntu 20.04.1 x64_64    |                                      | 14483 passed, 240 skipped, 60 xfailed, 51 warnings in 477.06s  |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | | build success on s390x, amd64, ppc64el, i386 (with tests during build time) |
+| @pllim | 3.8.3 | RHEL 7.8 (Maipo) | | 14899 passed, 103 skipped, 61 xfailed, 53 warnings in 473.43s |
 
 ### Testing with affiliated/other downstream packages
 
