@@ -51,7 +51,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |--------------|----------------------------|------------|-----------------------------|
 | sherpa       | DougBurke                  | yea        | Tests pass with Sherpa master branch, python 3.8.3 |
 | synphot      | @pllim                     | yea        | See [synphot_refactor#283](https://github.com/spacetelescope/synphot_refactor/pull/283) |
-| stsynphot    | @pllim | | |
+| stsynphot    | @pllim | yea | See [stsynphot_refactor#123](https://github.com/spacetelescope/stsynphot_refactor/pull/123) |
 | pysynphot | @pllim | | |
 | ginga | @pllim | | |
 | stginga | @pllim | | |
