@@ -39,6 +39,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Derek Homeier                 | 3.8.5             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14853 passed, 129 skipped, 61 xfailed, 33 warnings |
 | Derek Homeier                 | 3.9.0rc1          | macOS 10.12.6 Fink build |          | built and run, but no pytest |
 | @embray                       | 3.6.9             | Ubuntu 18.04.4 x64_64    |                                      | 13425 passed, 960 skipped, 63 xfailed, 3 warnings in 258.23s |
+| @eteq                         | 3.8.2             | Ubuntu 20.04.1 x64_64    |                                      | 14483 passed, 240 skipped, 60 xfailed, 51 warnings in 477.06s  |
 
 ## RC1
 
