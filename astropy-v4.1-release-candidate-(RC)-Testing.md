@@ -28,7 +28,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
-
+| @olebole                      | 3.8.6rc1          | Debian unstable/testing | [#10675](https://github.com/astropy/astropy/issues/10675), [#10741](https://github.com/astropy/astropy/issues/10741), [#10742](https://github.com/astropy/astropy/issues/10742) | |
 
 ### Successes
 
