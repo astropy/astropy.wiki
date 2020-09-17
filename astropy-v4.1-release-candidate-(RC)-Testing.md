@@ -54,8 +54,8 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | synphot      | @pllim                     | yea        | See [synphot_refactor#283](https://github.com/spacetelescope/synphot_refactor/pull/283) |
 | stsynphot    | @pllim | yea | See [stsynphot_refactor#123](https://github.com/spacetelescope/stsynphot_refactor/pull/123) |
 | pysynphot | @pllim | yea | See [pysynphot#137](https://github.com/spacetelescope/pysynphot/pull/137) |
-| ginga | @pllim | | |
-| stginga | @pllim | | |
+| ginga | @pllim | yea | See [ginga#901](https://github.com/ejeschke/ginga/pull/901) |
+| stginga | @pllim | yea | See [stginga#197](https://github.com/spacetelescope/stginga/pull/197) |
 | acstools | @pllim | | |
 | reftools | @pllim | | |
 | stsci.tools | @pllim | | |
