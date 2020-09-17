@@ -50,6 +50,13 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Package name | name (real or Github)      | yea or nay | Notes, links to travis, etc |
 |--------------|----------------------------|------------|-----------------------------|
 | sherpa       | DougBurke                  | yea        | Tests pass with Sherpa master branch, python 3.8.3 |
+| synphot      | @pllim                     | yea        | See [PR 283](https://github.com/spacetelescope/synphot_refactor/pull/283) |
+| stsynphot    | @pllim | | |
+| pysynphot | @pllim | | |
+| ginga | @pllim | | |
+| acstools | @pllim | | |
+| reftools | @pllim | | |
+| stsci.tools | @pllim | | |
 
 ## RC1
 
