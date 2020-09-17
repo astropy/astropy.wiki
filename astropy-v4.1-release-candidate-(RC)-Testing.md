@@ -2,7 +2,7 @@
 
 You can install the RC with e.g.:
 
-    pip install astropy==4.1rc1
+    pip install astropy==4.1rc2
 
 and test it with (make sure you have [pytest-astropy](https://pypi.org/project/pytest-astropy/) installed, which you can do with ``pip install pytest-astropy``):
 
