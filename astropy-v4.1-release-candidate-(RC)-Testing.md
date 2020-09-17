@@ -28,12 +28,13 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
-| Zé (@mirca)                   | 3.7.4             | macOS 10.15.3   | | 14595 passed, 148 skipped, 59 xfailed, 35 warnings in 492.95s (0:08:12)|
+
 
 ### Successes
 
 | Name (real or Github)         | Python version(s) | OS              | Issue(s) | Notes              | 
 |-------------------------------|-------------------|-----------------|----------|--------------------|
+| Zé (@mirca)                   | 3.7.4             | macOS 10.15.3   | | 14595 passed, 148 skipped, 59 xfailed, 35 warnings in 492.95s (0:08:12)|
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 64-bit platforms |  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
 | Derek Homeier                 | 3.6.12            | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14816 passed, 156 skipped, 61 xfailed, 33 warnings |
 | Derek Homeier                 | 3.7.9             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14842 passed, 134 skipped, 61 xfailed, 34 warnings |
