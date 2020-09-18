@@ -58,6 +58,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | stginga | @pllim | yea | See [stginga#197](https://github.com/spacetelescope/stginga/pull/197) |
 | reftools | @pllim | yea | See [reftools#40](https://github.com/spacetelescope/reftools/pull/40) |
 | stsci.tools | @pllim | yea | See [stsci.tools#124](https://github.com/spacetelescope/stsci.tools/pull/124) |
+| jwst         | @jdavies-st | yea | See [Jenkins build #210 (STScI-only access)](https://plwishmaster.stsci.edu:8081/job/RT/job/jdavies-dev/210) |
 
 ## RC1
 
