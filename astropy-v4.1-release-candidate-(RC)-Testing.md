@@ -29,7 +29,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | [#10675](https://github.com/astropy/astropy/issues/10675), [#10741](https://github.com/astropy/astropy/issues/10741), [#10742](https://github.com/astropy/astropy/issues/10742) | |
-| @pllim | 3.8.5 | Windows 10.0.19041 (Home) | [#9640](https://github.com/astropy/astropy/issues/9640) [#10686](https://github.com/astropy/astropy/issues/10686) [#10747](https://github.com/astropy/astropy/issues/10747) [#10748](https://github.com/astropy/astropy/issues/10748) | 7 failed, 14870 passed, 117 skipped, 69 xfailed, 51 warnings in 564.59s |
+| @pllim | 3.8.5 | Windows 10.0.19041 (Home) | [#9640](https://github.com/astropy/astropy/issues/9640) [#10686](https://github.com/astropy/astropy/issues/10686) [#10747](https://github.com/astropy/astropy/issues/10747) [~#10748~](https://github.com/astropy/astropy/issues/10748) | 7 failed, 14870 passed, 117 skipped, 69 xfailed, 51 warnings in 564.59s |
 
 ### Successes
 
