@@ -119,3 +119,4 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | poliastro    | astrojuanlu                | nay        | [poliastro#1019](https://github.com/poliastro/poliastro/pull/1019) |
 | PINT         | bastianbeischer            | nay        | [#10417](https://github.com/astropy/astropy/issues/10417) |
 | pandeia.engine | ariedel                  | yea        | |
+| gala         | adrn                       | yea        | [gala#183](https://github.com/adrn/gala/pull/183) |
