@@ -59,6 +59,8 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | reftools | @pllim | yea | See [reftools#40](https://github.com/spacetelescope/reftools/pull/40) |
 | stsci.tools | @pllim | yea | See [stsci.tools#124](https://github.com/spacetelescope/stsci.tools/pull/124) |
 | jwst         | @jdavies-st | yea | See [Jenkins build #210 (STScI-only access)](https://plwishmaster.stsci.edu:8081/job/RT/job/jdavies-dev/210) |
+| photutils         | @larrybradley | yea | See [photutils#1078](https://github.com/astropy/photutils/pull/1078) |
+
 
 ## RC1
 
