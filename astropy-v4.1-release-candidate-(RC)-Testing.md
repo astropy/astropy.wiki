@@ -45,6 +45,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | @eteq                         | 3.8.2             | Ubuntu 20.04.1 x64_64    |                                      | 14483 passed, 240 skipped, 60 xfailed, 51 warnings in 477.06s  |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | | build success on s390x, amd64, ppc64el, i386 (with tests during build time) |
 | @pllim | 3.8.3 | RHEL 7.8 (Maipo) | | 14899 passed, 103 skipped, 61 xfailed, 53 warnings in 473.43s |
+| @saimn | 3.8.1 | Archlinux x86_64 | | 15190 passed, 121 skipped, 61 xfailed, 1 warning in 606.10s |
 
 ### Testing with affiliated/other downstream packages
 
