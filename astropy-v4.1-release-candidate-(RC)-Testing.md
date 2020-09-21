@@ -30,6 +30,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | [#10675](https://github.com/astropy/astropy/issues/10675), [#10741](https://github.com/astropy/astropy/issues/10741), [#10742](https://github.com/astropy/astropy/issues/10742) | |
 | @pllim | 3.8.5 | Windows 10.0.19041 (Home) | [#9640](https://github.com/astropy/astropy/issues/9640) [#10686](https://github.com/astropy/astropy/issues/10686) [#10747](https://github.com/astropy/astropy/issues/10747) [~#10748~](https://github.com/astropy/astropy/issues/10748) | 7 failed, 14870 passed, 117 skipped, 69 xfailed, 51 warnings in 564.59s |
+| @ariedel                      | 3.7.7             | MacOS 10.13.6 Anaconda | 2 failures, 14780 passed, 214 skipped, 61 xfailed, 37 warnings in 405.68s. Failures were test_iers_a_dl and test_ftp_tls_auto (both urllib.error.URLError) |
 
 ### Successes
 
@@ -62,9 +63,6 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | jwst         | @jdavies-st | yea | See [Jenkins build #210 (STScI-only access)](https://plwishmaster.stsci.edu:8081/job/RT/job/jdavies-dev/210) |
 | photutils         | @larrybradley | yea | See [photutils#1078](https://github.com/astropy/photutils/pull/1078) |
 | asdf | @eslavich | yea | Test pass with asdf 2.7.1 and master |
-| gwcs | @nden | yea | Test pass with gwcs 0.14 and master|
-| stwcs| @nden | yea | Test pass with stwcs master |
-
 
 ## RC1
 
