@@ -66,6 +66,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | jwst         | @jdavies-st | yea | See [Jenkins build #210 (STScI-only access)](https://plwishmaster.stsci.edu:8081/job/RT/job/jdavies-dev/210) |
 | photutils         | @larrybradley | yea | See [photutils#1078](https://github.com/astropy/photutils/pull/1078) |
 | asdf | @eslavich | yea | Test pass with asdf 2.7.1 and master |
+| galpy | @jobovy | yea(-ish) | [travis#1831](https://travis-ci.org/github/jobovy/galpy/builds/729430074); some failures of coordinate conversion routines at the 1e-9 level, probably just numerical |
 
 ## RC1
 
