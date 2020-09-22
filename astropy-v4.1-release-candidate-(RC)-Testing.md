@@ -67,6 +67,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | photutils         | @larrybradley | yea | See [photutils#1078](https://github.com/astropy/photutils/pull/1078) |
 | asdf | @eslavich | yea | Test pass with asdf 2.7.1 and master |
 | galpy | @jobovy | yea(-ish) | [travis#1831](https://travis-ci.org/github/jobovy/galpy/builds/729430074); some failures of coordinate conversion routines at the 1e-9 level, probably just numerical |
+| gala         | adrn                       | yea        | [gala#183](https://github.com/adrn/gala/pull/183) |
 
 ## RC1
 
@@ -127,4 +128,3 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | poliastro    | astrojuanlu                | nay        | [poliastro#1019](https://github.com/poliastro/poliastro/pull/1019) |
 | PINT         | bastianbeischer            | nay        | [#10417](https://github.com/astropy/astropy/issues/10417) |
 | pandeia.engine | ariedel                  | yea        | |
-| gala         | adrn                       | yea        | [gala#183](https://github.com/adrn/gala/pull/183) |
