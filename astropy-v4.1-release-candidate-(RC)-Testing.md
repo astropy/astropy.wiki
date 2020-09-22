@@ -47,6 +47,9 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | | build success on s390x, amd64, ppc64el, i386 (with tests during build time) |
 | @pllim | 3.8.3 | RHEL 7.8 (Maipo) | | 14899 passed, 103 skipped, 61 xfailed, 53 warnings in 473.43s |
 | @saimn | 3.8.1 | Archlinux x86_64 | | 15190 passed, 121 skipped, 61 xfailed, 1 warning in 606.10s |
+| @eteq | 3.6.12 | Ubuntu 18.04 on WSL2 | | 13251 passed, 931 skipped, 63 xfailed, 26 warnings |
+| @eteq | 3.7.9 | Ubuntu 18.04 on WSL2 | | 13248 passed, 934 skipped, 63 xfailed, 26 warnings |
+| @eteq | 3.8.5 | Ubuntu 18.04 on WSL2 | | 13259 passed, 929 skipped, 63 xfailed, 25 warnings |
 
 ### Testing with affiliated/other downstream packages
 
