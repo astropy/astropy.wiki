@@ -50,6 +50,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | @eteq | 3.6.12 | Ubuntu 18.04 on WSL2 | | 13251 passed, 931 skipped, 63 xfailed, 26 warnings |
 | @eteq | 3.7.9 | Ubuntu 18.04 on WSL2 | | 13248 passed, 934 skipped, 63 xfailed, 26 warnings |
 | @eteq | 3.8.5 | Ubuntu 18.04 on WSL2 | | 13259 passed, 929 skipped, 63 xfailed, 25 warnings |
+| @eslavich | 3.7.9 | Windows-10-10.0.19041-SP0 | | 14862 passed, 126 skipped, 69 xfailed, 54 warnings |
 
 ### Testing with affiliated/other downstream packages
 
