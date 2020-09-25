@@ -38,10 +38,10 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 |-------------------------------|-------------------|-----------------|----------|--------------------|
 | Zé (@mirca)                   | 3.7.4             | macOS 10.15.3   | | 14595 passed, 148 skipped, 59 xfailed, 35 warnings in 492.95s (0:08:12)|
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 64-bit platforms |  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
-| Derek Homeier                 | 3.6.12            | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14816 passed, 156 skipped, 61 xfailed, 33 warnings |
-| Derek Homeier                 | 3.7.9             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14842 passed, 134 skipped, 61 xfailed, 34 warnings |
-| Derek Homeier                 | 3.8.5             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14853 passed, 129 skipped, 61 xfailed, 33 warnings |
-| Derek Homeier                 | 3.9.0rc1          | macOS 10.12.6 Fink build |          | built and run, but no pytest |
+| @dhomeier                 | 3.6.12            | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14816 passed, 156 skipped, 61 xfailed, 33 warnings |
+| @dhomeier                 | 3.7.9             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14842 passed, 134 skipped, 61 xfailed, 34 warnings |
+| @dhomeier                 | 3.8.5, 3.8.6      | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14853 passed, 129 skipped, 61 xfailed, 33 warnings |
+| @dhomeier                 | 3.9.0rc1,rc2      | macOS 10.12.6 Fink build |          | built and run, but no pytest |
 | @embray                       | 3.6.9             | Ubuntu 18.04.4 x64_64    |                                      | 13425 passed, 960 skipped, 63 xfailed, 3 warnings in 258.23s |
 | @eteq                         | 3.8.2             | Ubuntu 20.04.1 x64_64    |                                      | 14483 passed, 240 skipped, 60 xfailed, 51 warnings in 477.06s  |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | | build success on s390x, amd64, ppc64el, i386 (with tests during build time) |
