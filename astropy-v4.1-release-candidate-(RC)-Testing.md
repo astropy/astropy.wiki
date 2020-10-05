@@ -126,6 +126,6 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | gwcs         | nden                       | yea        | [gwcs#308](https://github.com/spacetelescope/gwcs/pull/308) |
 | stwcs        | nden                       | yea        | [stwcs#123](https://github.com/spacetelescope/stwcs/pull/123) |
 | jwst         | jdavies-st                 | nay        | [jwst#4980](https://github.com/spacetelescope/jwst/pull/4980) [#10384](https://github.com/astropy/astropy/pull/10384) missing from v4.1rc1 |
-| poliastro    | astrojuanlu                | nay        | [poliastro#1019](https://github.com/poliastro/poliastro/pull/1019) |
+| poliastro    | astrojuanlu                | yea        | [poliastro#1019](https://github.com/poliastro/poliastro/pull/1019) |
 | PINT         | bastianbeischer            | nay        | [#10417](https://github.com/astropy/astropy/issues/10417) |
 | pandeia.engine | ariedel                  | yea        | |
