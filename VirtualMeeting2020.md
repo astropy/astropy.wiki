@@ -1,0 +1,106 @@
+<a name="top"/>
+
+# Winter 2020 Astropy Coordination Meeting
+
+**Running notes (LINK ME TO GOOGLE DOC)**
+
+* [Logistics](#logistics)
+* [Remote Participation](#remote)
+* [Attendees](#attendees)
+* [Agenda](#agenda)
+    * [DAY OF WEEK 1: MMM DD, 2020](#dayone)
+    * [DAY OF WEEK 2: MMM DD, 2020](#daytwo)
+* [Code of Conduct](#coc)
+* [SOC](#soc)
+
+<a name="logistics"/>
+
+# Logistics
+**Hosts:** Astropy\
+**Dates:** Mon DD-DD, 2020\
+**Venue:** Your own desk\
+**Timezone:** Eastern Time (GMT-5)\
+**Running notes (LINK ME TO GOOGLE DOC)**
+
+<a name="maillist"/>
+
+## Mailing List
+Google Group: [astropymeeting2020](https://groups.google.com/forum/#!forum/astropymeeting2020)
+
+<a name="lodging"/>
+
+## Lodging
+
+Call in from the comfort of your home/office! Internet connection that is strong enough to sustain video calls is required (not included).
+
+<a name="remote"/>
+
+# Remote Participation
+
+TBD (discord?)
+
+<a name="slack"/>
+
+## Slack
+
+To join Astropy Slack workspace: http://joinslack.astropy.org/
+
+Meeting related channels are named `#meeting2020-...`. Search the channels and join the ones you deem necessary. New meeting specific channels can be created as needed, following that naming convention.
+
+Slack is not a place to keep permanent records.
+
+You can also join using `matrix` (ask Stuart Mumford), where the whole history of the room is searchable.
+
+<a name="attendees"/>
+
+# Attendees
+
+**We can remove this section if we do not need to keep such a list for virtual meeting.**
+
+* Name 1
+* Name 2
+
+<a name="agenda"/>
+
+# Agenda
+
+The rough daily schedule TBD. Each day has a theme (see below).
+
+**Crowd-source meeting notes (LINK ME)** is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+
+[(Back to top)](#top)
+
+<a name="dayone"/>
+
+## DAY OF WEEK 1
+
+TBD
+
+[(Back to top)](#top)
+
+<a name="daytwo"/>
+
+## DAY OF WEEK 2
+
+TBD
+
+[(Back to top)](#top)
+
+<a name="coc"/>
+
+# Code of Conduct
+
+This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
+
+Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
+
+[(Back to top)](#top)
+
+<a name="soc"/>
+
+# SOC
+* Matt Craig (Minnesota State University)
+* Adrian Price-Whelan (Flatiron)
+* Pey Lian Lim (STScI)
+
+[(Back to top)](#top)
