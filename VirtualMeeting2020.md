@@ -35,6 +35,8 @@ Call in from the comfort of your home/office! Internet connection that is strong
 
 <a name="remote"/>
 
+[(Back to top)](#top)
+
 # Remote Participation
 
 TBD (discord?)
@@ -51,6 +53,8 @@ Slack is not a place to keep permanent records.
 
 You can also join using `matrix` (ask Stuart Mumford), where the whole history of the room is searchable.
 
+[(Back to top)](#top)
+
 <a name="attendees"/>
 
 # Attendees
@@ -59,6 +63,8 @@ You can also join using `matrix` (ask Stuart Mumford), where the whole history o
 
 * Name 1
 * Name 2
+
+[(Back to top)](#top)
 
 <a name="agenda"/>
 
