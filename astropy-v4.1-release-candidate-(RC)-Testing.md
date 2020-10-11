@@ -30,7 +30,8 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 32-bit platforms | [#10675](https://github.com/astropy/astropy/issues/10675) | |
 | @olebole                      | 3.8.6rc1          | Debian unstable/testing | [#10675](https://github.com/astropy/astropy/issues/10675), [#10741](https://github.com/astropy/astropy/issues/10741), [#10742](https://github.com/astropy/astropy/issues/10742), [#10760](https://github.com/astropy/astropy/pull/10760)| [#10760](https://github.com/astropy/astropy/pull/10760) is a **blocker**. |
 | @pllim | 3.8.5 | Windows 10.0.19041 (Home) | [#9640](https://github.com/astropy/astropy/issues/9640) [~#10686~](https://github.com/astropy/astropy/issues/10686) [#10747](https://github.com/astropy/astropy/issues/10747) [~#10748~](https://github.com/astropy/astropy/issues/10748) [#10754](https://github.com/astropy/astropy/pull/10754)  | 7 failed, 14870 passed, 117 skipped, 69 xfailed, 51 warnings in 564.59s |
-| @ariedel                      | 3.7.7             | MacOS 10.13.6 Anaconda | | 2 failures, 14780 passed, 214 skipped, 61 xfailed, 37 warnings in 405.68s. Failures were test_iers_a_dl and test_ftp_tls_auto (both urllib.error.URLError) |
+| @ariedel                      | 3.7.7             | MacOS 10.13.6 Anaconda | | 2 failures, 14780 passed, 214 skipped, 61 xfailed, 37 warnings in 405.68s. Failures were test_iers_a_dl and test_ftp_tls_auto (both) |
+| @dhomeier                     | 3.9.0             | MacOS 10.14.7 Fink_build | [#10832](https://github.com/astropy/astropy/issues/10832)  | 5 failed, 14743 passed, 230 skipped, 61 xfailed, 39 warnings in 1124.81s - `test_iers_*`, `test_ftp_tls_auto`, `test_api_lookup` all urllib.error.URLError |
 
 ### Successes
 
@@ -40,7 +41,7 @@ If you are in a hurry and already have the [astropy git source set up](http://do
 | bnavigator                    | 3.8.5             | [openSUSE Build Service](https://build.opensuse.org/package/show/home:bnavigator:astropy-rc/python-astropy-rc) on 64-bit platforms |  | With bundled libraries: <br /> 14618 passed, 365 skipped, 60 xfailed, 64 warnings in 326.25 seconds<br /> With unbundled libraries and applied PR [#10329](https://github.com/astropy/astropy/issues/10329) (rebased): <br /> 14595 passed, 366 skipped, 60 xfailed, 64 warnings in 636.04 seconds
 | @dhomeier                 | 3.6.12            | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14816 passed, 156 skipped, 61 xfailed, 33 warnings |
 | @dhomeier                 | 3.7.9             | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14842 passed, 134 skipped, 61 xfailed, 34 warnings |
-| @dhomeier                 | 3.8.5, 3.8.6      | macOS 10.12.6 Fink build | `open_files` fail in `visualization` | 14853 passed, 129 skipped, 61 xfailed, 33 warnings |
+| @dhomeier                 | 3.8.5, 3.8.6      | macOS 10.12.6, 10.14.7 Fink build | `open_files` fail in `visualization`; patched #10760 for pytest 6.1 | 14853 passed, 129 skipped, 61 xfailed, 33 warnings |
 | @dhomeier                 | 3.9.0rc1,rc2      | macOS 10.12.6 Fink build |          | built and run, but no pytest |
 | @embray                       | 3.6.9             | Ubuntu 18.04.4 x64_64    |                                      | 13425 passed, 960 skipped, 63 xfailed, 3 warnings in 258.23s |
 | @eteq                         | 3.8.2             | Ubuntu 20.04.1 x64_64    |                                      | 14483 passed, 240 skipped, 60 xfailed, 51 warnings in 477.06s  |
