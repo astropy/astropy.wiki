@@ -2,7 +2,7 @@
 
 # Winter 2020 Astropy Coordination Meeting
 
-**Running notes (LINK ME TO GOOGLE DOC)**
+**[Running notes](https://docs.google.com/document/d/1l9C4Fl0Nu-KZCiaNd2F1vEAU57_9S06jJImI6e8z9i0/edit?usp=sharing)**
 
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
