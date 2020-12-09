@@ -1,8 +1,10 @@
 <a name="top"/>
 
-# Winter 2020 Astropy Coordination Meeting
+# Winter 2020(ish) Astropy Coordination Meeting
 
 **[Running notes](https://docs.google.com/document/d/1l9C4Fl0Nu-KZCiaNd2F1vEAU57_9S06jJImI6e8z9i0/edit?usp=sharing)**
+
+**[🌟 Suggest topics here 🌟](https://docs.google.com/document/d/1Hw9HY_Ag4ft_NkSAgeUB4Ys_4_EUyz8p9NEXWH2BOGU/edit?usp=sharing)**
 
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
