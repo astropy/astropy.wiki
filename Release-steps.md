@@ -1,3 +1,9 @@
+# Warning
+
+This material is old. Refer to https://docs.astropy.org/en/stable/development/releasing.html for current release procedures.
+
+***
+
 This page documents the steps to releasing a stable version of Astropy
 
 (below are just some random things to remember, feel free to reorder/expand/add)
