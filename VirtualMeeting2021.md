@@ -1,6 +1,6 @@
 <a name="top"/>
 
-# Winter 2020(ish) Astropy Coordination Meeting
+# Spring 2021 Astropy Coordination Meeting
 
 **[Running notes](https://docs.google.com/document/d/1l9C4Fl0Nu-KZCiaNd2F1vEAU57_9S06jJImI6e8z9i0/edit?usp=sharing)**
 
@@ -19,7 +19,7 @@
 
 # Logistics
 **Hosts:** Astropy\
-**Dates:** Mon DD-DD, 2020\
+**Dates:** Mon DD-DD, 2021\
 **Venue:** Your own desk\
 **Timezone:** Eastern Time (GMT-5)\
 **Running notes (LINK ME TO GOOGLE DOC)**
@@ -107,8 +107,11 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 <a name="soc"/>
 
 # SOC
+
 * Matt Craig (Minnesota State University)
 * Adrian Price-Whelan (Flatiron)
 * Pey Lian Lim (STScI)
+* Benjamin Weaver (NOAO)
+* Derek Homeier
 
 [(Back to top)](#top)
