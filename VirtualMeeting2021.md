@@ -10,8 +10,8 @@
 * [Remote Participation](#remote)
 * [Attendees](#attendees)
 * [Agenda](#agenda)
-    * [DAY OF WEEK 1: MMM DD, 2020](#dayone)
-    * [DAY OF WEEK 2: MMM DD, 2020](#daytwo)
+    * [DAY OF WEEK 1: MMM DD, 2021](#dayone)
+    * [DAY OF WEEK 2: MMM DD, 2021](#daytwo)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 
@@ -27,7 +27,7 @@
 <a name="maillist"/>
 
 ## Mailing List
-Google Group: [astropymeeting2020](https://groups.google.com/forum/#!forum/astropymeeting2020)
+Google Group: [astropymeeting2021](https://groups.google.com/g/astropymeeting2021)
 
 <a name="lodging"/>
 
@@ -49,7 +49,7 @@ TBD (discord?)
 
 To join Astropy Slack workspace: http://joinslack.astropy.org/
 
-Meeting related channels are named `#meeting2020-...`. Search the channels and join the ones you deem necessary. New meeting specific channels can be created as needed, following that naming convention.
+Meeting related channels are named `#meeting2021-...`. Search the channels and join the ones you deem necessary. New meeting specific channels can be created as needed, following that naming convention.
 
 Slack is not a place to keep permanent records.
 
