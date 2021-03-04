@@ -112,6 +112,6 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 * Adrian Price-Whelan (Flatiron)
 * Pey Lian Lim (STScI)
 * Benjamin Weaver (NOAO)
-* Derek Homeier
+* Derek Homeier (Förderkreis Planetarium Göttingen)
 
 [(Back to top)](#top)
