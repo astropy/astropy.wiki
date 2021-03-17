@@ -2,16 +2,15 @@
 
 # Spring 2021 Astropy Coordination Meeting
 
-**[Running notes](https://docs.google.com/document/d/1l9C4Fl0Nu-KZCiaNd2F1vEAU57_9S06jJImI6e8z9i0/edit?usp=sharing)**
-
-**[🌟 Suggest topics here 🌟](https://docs.google.com/document/d/1Hw9HY_Ag4ft_NkSAgeUB4Ys_4_EUyz8p9NEXWH2BOGU/edit?usp=sharing)**
-
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
 * [Attendees](#attendees)
 * [Agenda](#agenda)
-    * [DAY OF WEEK 1: MMM DD, 2021](#dayone)
-    * [DAY OF WEEK 2: MMM DD, 2021](#daytwo)
+    * [Monday: March 22, 2021](#dayone)
+    * [Tuesday: March 23, 2021](#daytwo)
+    * [Wednesday: March 24, 2021](#daythree)
+    * [Thursday: March 25, 2021](#dayfour)
+    * [Friday: March 26, 2021](#dayfive)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 
@@ -19,29 +18,18 @@
 
 # Logistics
 **Hosts:** Astropy\
-**Dates:** Mon DD-DD, 2021\
+**Dates:** Mar 22-26, 2021\
 **Venue:** Your own desk\
 **Timezone:** Eastern Time (GMT-5)\
-**Running notes (LINK ME TO GOOGLE DOC)**
-
-<a name="maillist"/>
-
-## Mailing List
-Google Group: [astropymeeting2021](https://groups.google.com/g/astropymeeting2021)
-
-<a name="lodging"/>
-
-## Lodging
-
-Call in from the comfort of your home/office! Internet connection that is strong enough to sustain video calls is required (not included).
-
-<a name="remote"/>
+**Mailing list:** [astropymeeting2021 Google Group](https://groups.google.com/g/astropymeeting2021)
 
 [(Back to top)](#top)
 
+<a name="remote"/>
+
 # Remote Participation
 
-TBD (discord?)
+Zoom link has been provided to participants. If you wish to join but do not have the link, please contact SOC.
 
 <a name="slack"/>
 
@@ -61,10 +49,36 @@ You can also join using `matrix` (ask Stuart Mumford), where the whole history o
 
 # Attendees
 
-**We can remove this section if we do not need to keep such a list for virtual meeting.**
+This list contains the people who expressed desire to join (i.e., "registered") and might not reflect the actual attendance. The listing is alphabetical by last name:
 
-* Name 1
-* Name 2
+* Tom Aldcroft
+* Matteo Bachetti
+* Larry Bradley
+* C. Brasseur
+* Mihai Cara
+* Simon Conseil
+* Nadia Dencheva
+* Tom Donaldson
+* Juan Luis Cano
+* Matt Craig
+* Kelle Cruz
+* Adam Ginsburg
+* Perry Greenfield
+* Moritz Gunther
+* Derek Homeier
+* Marten van Kerkwijk
+* Pey Lian Lim
+* Stuart Littlefair
+* Brett Morris
+* Charles Mudd
+* Stuart Mumford
+* Adrian Price-Whelan
+* Tom Robitaille
+* David Shupe
+* Brigitta Sipocz
+* Ole Streicher
+* Erik Tollerud
+* Benjamin Weaver
 
 [(Back to top)](#top)
 
@@ -74,13 +88,13 @@ You can also join using `matrix` (ask Stuart Mumford), where the whole history o
 
 The rough daily schedule TBD. Each day has a theme (see below).
 
-**Crowd-source meeting notes (LINK ME)** is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+[Crowd-source meeting notes](https://docs.google.com/document/d/1nlL0Iw_BJ6SCoO1UGhgrQXhJz-4ZEDWwTubdybIuQX4/edit?usp=sharing) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 [(Back to top)](#top)
 
 <a name="dayone"/>
 
-## DAY OF WEEK 1
+## Monday: March 22, 2021
 
 TBD
 
@@ -88,7 +102,31 @@ TBD
 
 <a name="daytwo"/>
 
-## DAY OF WEEK 2
+## Tuesday: March 23, 2021
+
+TBD
+
+[(Back to top)](#top)
+
+<a name="daythree"/>
+
+## Wednesday: March 24, 2021
+
+TBD
+
+[(Back to top)](#top)
+
+<a name="dayfour"/>
+
+## Thursday: March 25, 2021
+
+TBD
+
+[(Back to top)](#top)
+
+<a name="dayfive"/>
+
+## Friday: March 26, 2021
 
 TBD
 
