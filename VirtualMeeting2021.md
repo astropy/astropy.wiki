@@ -109,6 +109,7 @@ There is also a [puns score board](https://docs.google.com/document/d/1hexIsPdGR
   * Be patient as we figure out any difficulties that might occur.
 3. Moderator should not be shy to enforce time limits on speakers and sessions. Unfortunately, there is no good way to do this other than interrupting the speaker verbally.
 4. Host and co-host to help people with breakout rooms, as needed.
+5. On the days when this is applicable, moderator needs to remind everyone in breakout rooms to regroup at the end.
 
 [(Back to top)](#top)
 
