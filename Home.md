@@ -1,6 +1,6 @@
 Welcome to the Astropy wiki!
 
-The Astropy Project is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. More information about Astropy is available from our [homepage](http://www.astropy.org), and you can find the documentation at [http://docs.astropy.org/](http://docs.astropy.org/).
+The Astropy Project is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. More information about Astropy is available from our [homepage](https://www.astropy.org), and you can find the documentation at [https://docs.astropy.org/](https://docs.astropy.org/).
 
 ## For users:
 
