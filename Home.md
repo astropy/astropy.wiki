@@ -11,7 +11,7 @@ The Astropy Project is a community effort to develop a single core package for A
 * [Release Calendar](wiki/Release-Calendar)
 * [Regular Telecon Schedule](wiki/Regular-telecon-schedule)
 * Astropy Proposals for Enhancements: [what is it?](wiki/Astropy-Proposals-for-Enhancements), [status](wiki/APE-Overview)
-* [Affiliated package travis-ci test status](travis-ci-test-status)
+* OUTDATED: [Affiliated package travis-ci test status](travis-ci-test-status)
 * [[Meetings | Meetings]]
 * [Continuous Integration](wiki/Continuous-Integration)
 * [Distribution](wiki/Distribution)
