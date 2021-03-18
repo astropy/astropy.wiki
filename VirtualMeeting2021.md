@@ -47,7 +47,7 @@ To join Astropy Slack workspace: http://joinslack.astropy.org/
 
 Meeting related channels are named `#meeting2021-...`. Search the channels and join the ones you deem necessary. New meeting specific channels can be created as needed, following that naming convention.
 
-Slack is not a place to keep permanent records.
+Slack is not a place to keep permanent records, though is more permanent than Zoom chat.
 
 You can also join using `matrix` (ask Stuart Mumford), where the whole history of the room is searchable.
 
