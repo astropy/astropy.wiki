@@ -13,7 +13,7 @@ The Astropy Project is a community effort to develop a single core package for A
 * Astropy Proposals for Enhancements: [what is it?](wiki/Astropy-Proposals-for-Enhancements), [status](wiki/APE-Overview)
 * OUTDATED: [Affiliated package travis-ci test status](travis-ci-test-status)
 * [[Meetings | Meetings]]
-* [Continuous Integration](wiki/Continuous-Integration)
+* OUTDATED: [Continuous Integration](wiki/Continuous-Integration)
 * [Distribution](wiki/Distribution)
 * [Git(hub) tips](wiki/git-hub-tips)
 * OUTDATED: [Python and Numpy versions](wiki/Python-and-Numpy-versions-available-in-various-distros)
