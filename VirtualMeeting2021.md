@@ -105,7 +105,9 @@ There is also a [puns score board](https://docs.google.com/document/d/1hexIsPdGR
 1. Host to make all SOC members co-hosts.
 2. Moderator to remind everyone to:
   * Use "raise hand" ✋ when they need to speak or ask questions.
-  * Mute 🔇 when not speaking.
+  * Mute ❌🎤 when not speaking.
+  * Help out with crowd-source meeting notes.
+  * For fleeting discussions not suitable to be recorded in meeting notes, Slack is preferred over Zoom chat.
   * Be patient as we figure out any difficulties that might occur.
 3. Moderator should not be shy to enforce time limits on speakers and sessions. Unfortunately, there is no good way to do this other than interrupting the speaker verbally.
 4. Host and co-host to help people with breakout rooms, as needed.
