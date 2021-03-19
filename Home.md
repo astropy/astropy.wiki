@@ -4,7 +4,7 @@ The Astropy Project is a community effort to develop a single core package for A
 
 ## For users:
 
-* [Survey on spectral data processing and analysis needs and priorities](wiki/SpectralAnalysisRoadmap)
+* OUTDATED: [Survey on spectral data processing and analysis needs and priorities](wiki/SpectralAnalysisRoadmap)
 
 ## For developers
 
