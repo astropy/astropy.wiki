@@ -127,6 +127,7 @@ Status of core library and affiliated packages:
 * Status `astropy` + affiliated packages (1.5 hours):
   * Introduction to session (Tom Aldcroft) [2 min]
   * High-level project overview (Kelle Cruz) [10 min]
+  * Finance (Finance Committee) [10 min]
   * Core package (Pey Lian Lim) [10 min]
   * Coordinated packages [7 x 4 min]
     * `astroquery` (Clara Brasseur, Adam Ginsburg, Brigitta Sipőcz)
@@ -139,7 +140,6 @@ Status of core library and affiliated packages:
   * Infrastructure (Infrastructure group) [10 min]
   * Learn (Learn group) [10 min]
   * Governance (Erik Tollerud) [10 min]
-  * Finance (Finance Committee) [10 min]
 * Plan breakouts for the next day (0.5 hours).
 * Assign action items due for the next day.
 
