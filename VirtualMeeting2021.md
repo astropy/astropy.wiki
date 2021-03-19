@@ -80,6 +80,7 @@ This list contains the people who expressed desire to join (i.e., "registered") 
 * Brett Morris
 * Charles Mudd
 * Stuart Mumford
+* Ricky O'Steen
 * Adrian Price-Whelan
 * Tom Robitaille
 * David Shupe
