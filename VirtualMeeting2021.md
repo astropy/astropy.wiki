@@ -182,6 +182,8 @@ Social activities today (optional; more info on Slack):
 
 **Moderator:** Benjamin Weaver
 
+**Group photo around 12 pm US Eastern on Zoom before short break.** (More details on Slack.)
+
 Specialized topics:
 
 * Parallel sessions:
