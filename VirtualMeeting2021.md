@@ -171,8 +171,8 @@ More roadmap discussions:
 
 Social activities today (optional; more info on Slack):
 
-* Happy hour on `wonder.me`.
-* Dome tour of Feder Observatory at Minnesota State University Moorhead by Matt Craig on Zoom.
+* 5 pm US Eastern: Happy hour on `wonder.me`.
+* 8 pm US Eastern: Dome tour of Feder Observatory at Minnesota State University Moorhead by Matt Craig on Zoom.
 
 [(Back to top)](#top)
 
