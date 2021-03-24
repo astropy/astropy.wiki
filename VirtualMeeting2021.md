@@ -169,6 +169,11 @@ More roadmap discussions:
 * Roadmap round 2 (2 hours).
 * Assign action items due for the next day.
 
+Social activities today (optional; more info on Slack):
+
+* Happy hour on `wonder.me`.
+* Dome tour of Feder Observatory at Minnesota State University Moorhead by Matt Craig on Zoom.
+
 [(Back to top)](#top)
 
 <a name="dayfour"/>
