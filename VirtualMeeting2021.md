@@ -192,6 +192,10 @@ Specialized topics:
 * Other pressing topics (1 hour) -- If there are no pressing topics, parallel sessions can opt to take over this slot.
 * Regroup and assign action items due for the next day.
 
+Social activities today (optional; more info on Slack):
+
+* 8 pm US Eastern: Happy hour on Zoom.
+
 [(Back to top)](#top)
 
 <a name="dayfive"/>
