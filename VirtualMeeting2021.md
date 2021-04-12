@@ -218,7 +218,7 @@ Laying the ground work towards Block 2:
 
 # Agenda (Block 2)
 
-Dates and agenda items TBD as they depend on outcomes from Block 1. This will happen roughly 5-6 weeks after Block 1 to allow workgroups time to complete action items.
+Block 2 will happen on May 3-4, 2021 from 14:00-16:00 UTC.
 
 [(Back to top)](#top)
 
