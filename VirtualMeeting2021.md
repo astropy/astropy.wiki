@@ -218,7 +218,7 @@ Laying the ground work towards Block 2:
 
 # Agenda (Block 2)
 
-Block 2 will happen on May 3-4, 2021 from 14:00-16:00 UTC.
+Block 2 will happen on May 3-4, 2021 from 15:00-17:00 UTC.
 
 [(Back to top)](#top)
 
