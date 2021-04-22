@@ -7,7 +7,7 @@ v5.0 Release Candidate |                |
 v5.0 Feature Freeze    | 2021-10-29     | 
 v4.3 Release           |                | 
 v4.3 Release Candidate |                | 
-v4.3 Feature Freeze    | 2021-04-23     | 
+v4.3 Feature Freeze    | 2021-04-30     | 
 v4.2 Release           |                | 2020-11-24
 v4.2 Release Candidate |                | 2020-11-06
 v4.2 Feature Freeze    | 2020-10-23     | 2020-10-26
