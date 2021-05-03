@@ -222,6 +222,25 @@ Laying the ground work towards Block 2:
 
 Block 2 will happen on May 3-4, 2021 from 15:00-17:00 UTC.
 
+[Crowd-source meeting notes](https://docs.google.com/document/d/1nlL0Iw_BJ6SCoO1UGhgrQXhJz-4ZEDWwTubdybIuQX4/edit?usp=sharing) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+
+There is also a [puns score board](https://docs.google.com/document/d/1hexIsPdGRGsyYCXtOANYd9Qk0v7uJgWzOdI9X9a_UjY/edit) (no prize for Block 2, just for fun).
+
+☕ **Morning check list for moderators:**
+
+1. Host to make all SOC members co-hosts.
+2. Moderator to remind everyone to:
+  * Use "raise hand" ✋ when they need to speak or ask questions.
+  * Mute ❌🎤 when not speaking.
+  * Help out with crowd-source meeting notes.
+  * For fleeting discussions not suitable to be recorded in meeting notes, Slack is preferred over Zoom chat.
+  * Be patient as we figure out any difficulties that might occur.
+3. Moderator should not be shy to enforce time limits on speakers and sessions. Unfortunately, there is no good way to do this other than interrupting the speaker verbally.
+4. Host and co-host to help people with breakout rooms, as needed.
+5. On the days when this is applicable, moderator needs to remind everyone in breakout rooms to regroup at the end.
+
+[(Back to top)](#top)
+
 <a name="daysix"/>
 
 ## Monday: May 3, 2021
