@@ -19,6 +19,8 @@ Contents:
     * [Thursday: March 25, 2021](#dayfour)
     * [Friday: March 26, 2021](#dayfive)
 * [Agenda (Block2)](#agenda2)
+    * [Monday: May 3, 2021](#daysix)
+    * [Tuesday: May 4, 2021](#dayseven)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 
@@ -219,6 +221,28 @@ Laying the ground work towards Block 2:
 # Agenda (Block 2)
 
 Block 2 will happen on May 3-4, 2021 from 15:00-17:00 UTC.
+
+<a name="daysix"/>
+
+## Monday: May 3, 2021
+
+* Introduction and organization (15 min)
+  * Overview of working group goals from Block 1
+* Working group updates (up to 15 min each)
+  * Roadmap
+  * HPC/Far future
+  * Paper III
+  * Contributor + maintainer development
+  * Governance implementation
+
+[(Back to top)](#top)
+
+<a name="dayseven"/>
+
+## Tuesday: May 4, 2021
+
+* WG breakouts (or code if you want) (60 min)
+* WG action items/summaries (60 min)
 
 [(Back to top)](#top)
 
