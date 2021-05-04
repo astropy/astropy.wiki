@@ -260,9 +260,13 @@ There is also a [puns score board](https://docs.google.com/document/d/1hexIsPdGR
 
 ## Tuesday: May 4, 2021
 
-* WG breakouts (or code if you want) (60 min)
-* WG action items/summaries (60 min)
-* Future online meetings?
+* Very brief updates on Paper 3 and contributor/maintainer doc (5 min)
+* Roadmap feedback/discussion (50 min)
+* Break (5 min)
+* Roadmap discussion/next steps (15 min)
+* HPC/Far future discussion/next steps (if not already covered in Roadmap) (15 min)
+* Other discussion/next steps (10 min)
+* Next coordination meeting (10 min)
 
 [(Back to top)](#top)
 
