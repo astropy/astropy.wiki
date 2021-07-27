@@ -5,7 +5,7 @@ Event                  | Scheduled Date | Actual Date / <br> Branching for FF
 v5.0 Release           |                | 
 v5.0 Release Candidate |                | 
 v5.0 Feature Freeze    | 2021-10-29     | 
-v4.3 Release           |                | 
+v4.3 Release           |                | 2021-07-26
 v4.3 Release Candidate |                | 2021-06-18
 v4.3 Feature Freeze    | 2021-04-30     | 2021-05-03
 v4.2 Release           |                | 2020-11-24
