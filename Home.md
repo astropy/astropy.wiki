@@ -9,7 +9,6 @@ The Astropy Project is a community effort to develop a single core package for A
 ## For developers
 
 * [Release Calendar](wiki/Release-Calendar)
-* [Astropy Project Google Calendar](https://calendar.google.com/calendar/b/0?cid=azM4NjQwaWNucWFzcHNmazZxOGc1YTNkY2NAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 * OUTDATED: [Regular Telecon Schedule](wiki/Regular-telecon-schedule)
 * Astropy Proposals for Enhancements: [what is it?](wiki/Astropy-Proposals-for-Enhancements), [status](wiki/APE-Overview)
 * OUTDATED: [Affiliated package travis-ci test status](travis-ci-test-status)
