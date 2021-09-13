@@ -1,4 +1,4 @@
-We plan to have regular, general check-in telecons for the Astropy project, roughly every other month. These will be (strictly) kept to 1.5 hours, with discussion priority given to the focus item, with other topics raised as time allows.
+We plan to have regular, general check-in telecons for the Astropy project, roughly monthly. These will be (strictly) kept to 1 hour, with discussion priority given to one focus item, with other topics raised as time allows.
 
 For reference, see the [Release Calendar](https://github.com/astropy/astropy/wiki/Release-Calendar)
 
