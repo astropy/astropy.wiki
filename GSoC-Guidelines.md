@@ -52,9 +52,12 @@ and/or
 [effort-low](https://github.com/astropy/astropy/issues?q=is%3Aopen+is%3Aissue+label%3AEffort-low),
 which are better suited to new contributors.  But of course, the harder the
 issue(s) you tackle, the more impressive your application will be. You are
-required to open a pull request for your application to be considered (but it
+required to open at least one pull request for your application to be considered (but it
 does not matter if the pull request is merged or not before the application
-deadline).
+deadline; if you have contributed to astropy in the past, you can also point to 
+your previous pull requests). This requirement is to show that you know how git, github,
+pull requests and reviews work. GSOC is a short program and we want to make sure you are
+ready to start immediately.
 
 6. **Start working on your application**. If you would like us to give feedback
 on your application, submit a *draft* of your proposal to the [Google Summer of
