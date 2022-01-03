@@ -1,7 +1,5 @@
-We plan to have regular, general check-in telecons for the Astropy project, roughly monthly. These will be (strictly) kept to 1 hour, with discussion priority given to one focus item, with other topics raised as time allows.
+We have monthly telecons for developers who contribute to (or are interested in contributing to) the Astropy project. We try to keep these meetings to 1 hour and discuss general issues, initiatives, and ideas relevant to all aspects of the Astropy project. If you are interested in attending, some relevant links are below:
+- [Minutes, running notes, and agenda for all meetings](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
+- The schedule and connection info are announced via email on the [astropy-dev mailing list](http://groups.google.com/group/astropy-dev) and is kept up to date in the Astropy calendar (request access by emailing coordinators@astropy.org)
 
-For reference, see the [Release Calendar](https://github.com/astropy/astropy/wiki/Release-Calendar)
-
-[Minutes, running notes, and agenda for all meetings](https://docs.google.com/document/d/15JSFh3OMF9Iz6ov3q_xxGO_BL8hRnuse4IMUrqEIvcg/edit?usp=sharing)
-
-Schedule and connection info are announced via email on astropy-dev.
+Also potentially useful: [Astropy Core Package Release Calendar](https://github.com/astropy/astropy/wiki/Release-Calendar)
