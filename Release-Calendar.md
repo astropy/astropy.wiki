@@ -2,9 +2,12 @@ The general scheme for Astropy's releases is detailed in [APE2](https://github.c
 
 Event                  | Scheduled Date | Actual Date / <br> Branching for FF
 ---------------------- | -------------- | -----------
+v5.2 Release           |                | 
+v5.2 Release Candidate | 2022-10-28     | 
+v5.2 Feature Freeze    | 2022-10-21     | 
 v5.1 Release           |                | 2022-05-25
-v5.1 Release Candidate | 2022-04-30     | ?
-v5.1 Feature Freeze    | 2022-04-22     | ?
+v5.1 Release Candidate | 2022-04-30     | 2022-04-28
+v5.1 Feature Freeze    | 2022-04-22     | 2022-04-24
 v5.0 Release           |                | 
 v5.0 Release Candidate | 2021-11-05     | 
 v5.0 Feature Freeze    | 2021-10-29     | 
