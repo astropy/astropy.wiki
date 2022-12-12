@@ -8,7 +8,7 @@ v6.0 Feature Freeze    | 2023-10-27     |
 v5.3 Release           |                | 
 v5.3 Release Candidate | 2023-04-28     | 
 v5.3 Feature Freeze    | 2023-04-21     | 
-v5.2 Release           |                | 
+v5.2 Release           |                | 2022-12-12
 v5.2 Release Candidate | 2022-11-04     | 2022-12-01
 v5.2 Feature Freeze    | 2022-10-28     | 2022-11-16
 v5.1 Release           |                | 2022-05-25
