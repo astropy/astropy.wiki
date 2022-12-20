@@ -148,7 +148,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 ## SOC
 * Tom Aldcroft (CfA | Harvard & Smithsonian)
 * Matt Craig (Minnesota State University Moorhead)
-* Wilfred Tyler Gee (Project PANOPTES)
+* Wilfred Tyler Gee (Subaru Telescope)
 * Moritz Günther (MIT)
 * Pey Lian Lim (STScI)
 
