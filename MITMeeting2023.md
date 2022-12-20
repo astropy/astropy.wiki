@@ -71,7 +71,7 @@ Other non-meeting specific channels are also available for use in the workspace.
 
 Slack is not a place to keep permanent records.
 
-You can also join using `matrix`, here: https://chat.openastronomy.org/#/room/#astropy_meeting2019:openastronomy.org where the whole history of the room is searchable.
+You can also join using `matrix` (insert link) where the whole history of the room is searchable.
 
 [(Back to top)](#top)
 
