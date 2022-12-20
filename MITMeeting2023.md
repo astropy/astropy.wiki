@@ -20,7 +20,7 @@
 **Hosts:** MIT\
 **Dates:** TBD, 2023\
 **Venue:** Boston, MA, USA\
-**Timezone:** Eastern Standard Time (GMT-5)\
+**Timezone:** Eastern Standard Time (GMT-5)
 
 Travel information: TBD (Which airport? Which train station? Local public transport options?)
 
