@@ -47,6 +47,12 @@ TBD
 
 Available breakout rooms: TBD
 
+Any COVID-19 protocols?
+
+Any badging logistics?
+
+Any financial assistance logistics?
+
 Maybe a tour to something interesting downstairs?
 
 [(Back to top)](#top)
