@@ -16,7 +16,7 @@
 
 <a name="logistics"/>
 
-# Logistics
+## Logistics
 **Hosts:** MIT\
 **Dates:** TBD, 2023\
 **Venue:** Boston, MA, USA\
@@ -27,21 +27,21 @@ Travel information: TBD (Which airport? Which train station? Local public transp
 
 <a name="maillist"/>
 
-## Mailing List
+### Mailing List
 
 TBD
 
 
 <a name="lodging"/>
 
-## Lodging
+### Lodging
 
 TBD
 
 
 <a name="meetingloc"/>
 
-## Meeting Location
+### Meeting Location
 
 [MIT](https://www.mit.edu/) (exact building TBD)
 
@@ -54,14 +54,14 @@ Maybe a tour to something interesting downstairs?
 
 <a name="remote"/>
 
-# Remote Participation
+## Remote Participation
 
 Dial-in info TBA.
 
 
 <a name="slack"/>
 
-## Slack
+### Slack
 
 To join Astropy Slack workspace: http://joinslack.astropy.org/
 
@@ -78,7 +78,7 @@ You can also join using `matrix`, here: https://chat.openastronomy.org/#/room/#a
 
 <a name="attendees"/>
 
-# Attendees
+## Attendees
 
 * Tom Aldcroft
 * Larry Bradley (remote)
@@ -102,23 +102,23 @@ You can also join using `matrix`, here: https://chat.openastronomy.org/#/room/#a
 
 <a name="agenda"/>
 
-# Agenda
+## Agenda
 
 The rough daily schedule will be morning talks and discussion, afternoon hacking each day. Each day has a theme (see below).
 
 *Crowd-source meeting notes* (insert link) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
-## Day 0 (pre-meeting social)
+### Day 0 (pre-meeting social)
 
 TBD
 
-## Day 1
+### Day 1
 **_Theme:_** TBD
 
-## Day 2
+### Day 2
 **_Theme:_** TBD
 
-## Day 3
+### Day 3
 **_Theme:_** TBD
 
 [(Back to top)](#top)
@@ -126,7 +126,7 @@ TBD
 
 <a name="localrestaurants"/>
 
-# Local Restaurants
+## Local Restaurants
 
 TBA
 
@@ -135,7 +135,7 @@ TBA
 
 <a name="coc"/>
 
-# Code of Conduct
+## Code of Conduct
 This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
 
 Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
@@ -145,7 +145,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 <a name="soc"/>
 
-# SOC
+## SOC
 * Tom Aldcroft (CfA | Harvard & Smithsonian)
 * Matt Craig (Minnesota State University Moorhead)
 * Wilfred Tyler Gee (Project PANOPTES)
@@ -157,7 +157,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 <a name="loc"/>
 
-# LOC
+## LOC
 * Moritz Günther (MIT)
 
 [(Back to top)](#top)
