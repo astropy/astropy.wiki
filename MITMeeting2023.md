@@ -110,6 +110,8 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 
 ## Agenda
 
+Currently ideas are being collected at [astropy-project#255](https://github.com/astropy/astropy-project/issues/255). This section will be updated when ideas have been narrowed down based on popular demand and finalized.
+
 The rough daily schedule will be morning talks and discussion, afternoon hacking each day. Each day has a theme (see below).
 
 *Crowd-source meeting notes* (insert link) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
