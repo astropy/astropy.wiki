@@ -62,9 +62,9 @@ MIT discount available and several local hotels, but information on the discount
 
 ### Meeting Location
 
-MIT, building NE-83, is a little north east of the main MIT campus. See this [google maps link](https://www.google.com/maps/@42.3660181,-71.0919485,17.5z). There is a plaza in front of the building (you can see it in the google maps link) and the entrance is from that plaza. The "Mamaleh's" and "BonMe" are in the same building. Go into the main door and take the elevator to the 5th floor. Card required for access.
+MIT, building NE-83, is a little north east of the main MIT campus. See this [google maps link](https://www.google.com/maps/@42.3660181,-71.0919485,17.5z). There is a plaza in front of the building (you can see it in the google maps link) and the entrance is from that plaza. The entrance is between  "Mamaleh's" and "BonMe", two restaurant in the same building. There is a big "300" right above the front door. Go into the main door and take the elevator to the 5th floor. Card required for access.
 
-Available breakout rooms: several
+Rooms: We will mostly be using the "Great room" and the "Skylight lounge" (connected, but with a removable wall in between). 
 
 Any badging logistics?
 
