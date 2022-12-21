@@ -22,8 +22,27 @@
 **Venue:** Boston, MA, USA\
 **Timezone:** Eastern Standard Time (GMT-5)
 
-Travel information: TBD (Which airport? Which train station? Local public transport options?)
+### Travel to Boston - Air
+Logan Airport (IATA-code: BOS) is served by a large number of US and international airlines. Direct flight are offered to most major US and European airports. Several smaller airports exist in the Greater Boston area, but connecting from there to Boston is usually less convenient.
 
+### Travel to Boston - Train or Bus
+If traveling from the East Coast, Boston is well severed by Amtrak trains from the "Northeast Corridor" (NYC, Baltimore, DC) and by many different bus companies like Greyhoud or Megabus, as well as a number of independent operators from NYC.
+Transport to the Conference Venue
+
+### Transport to MIT
+Public transport in Boston is provided by the[MBTA](http://mbta.com/). From the airport, the "Silver Line" is a bus leaving right outside the Terminal. (Travel starting with the Silver Line from the airport is free, a measure introduced to reduce congestion at the airport terminals.) Stay on the bus to the final stop (South Station) and transfer to the Red Line (inbound to Alewife) for two stops ("Kendall/MIT"). 
+
+Both the [MBTA](http://mbta.com/) and [Google Maps](https://maps.google.com/) offer a journey planner that has up-to-date timetables for all train and bus services in Boston.
+
+A taxi from the airport costs about 50$ (15-20% tip are expected in the US). Taxis prefer cash, but also accept all major credit cards.
+
+Popular US ride and ride-sharing apps like Uber and Lyft operate in Boston and will service (pick-up and drop-off) the Boston Logan Airport. The fees are typically ~$25-35 for single rides but can fluctuate due to the demand at the time. The option to automatically share a ride with other Uber/Lyft users will significantly reduce the price. In order to access these rides, you must install the app on your phone and have access to the internet. Creating an account through the app and registering your credit card is required for service since the drivers will not take cash or credit.
+
+### Getting around in the city
+In recent years, cycling has also become a lot more popular and many new bike lanes have been marked to increase safety, see [Google maps](https://www.google.com/maps/) for a map of bike routes. In particular, there is a very nice bike path along the Charles river. We want to point out two companies for providing bicycles:
+
+    [BLUEbikes](https://www.bluebikes.com/how-it-works) offers a bike share service for $10 per day (including any number of rides < 2 h during a 24 h period) or $20 per month (including any number of trips < 45 min). There are two BLUEbikes docks near/at BU. The bikes are not lightweight, though.
+    [Urban Adventures](http://www.urbanadventours.com/) offer a variety of bikes for rent that they will deliver to your hotel. They are more expensive (for their hybrid city bikes, the listed price is $40 for the first 24-hours and $25 for each additional day, Monday-Friday), but include helmets, locks, bike lights, and flat kits. They also offer city tours.
 
 <a name="maillist"/>
 
