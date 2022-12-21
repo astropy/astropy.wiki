@@ -29,7 +29,7 @@ Logan Airport (IATA-code: BOS) is served by a large number of US and internation
 If traveling from the East Coast, Boston is well served by Amtrak trains from the "Northeast Corridor" (NYC, Baltimore, DC) and by many different bus companies like Greyhoud or Megabus, as well as a number of independent operators from NYC.
 
 ### Transport to MIT
-Public transport in Boston is provided by the[MBTA](http://mbta.com/). From the airport, the "Silver Line" is a bus leaving right outside the Terminal. (Travel starting with the Silver Line from the airport is free, a measure introduced to reduce congestion at the airport terminals.) Stay on the bus to the final stop (South Station) and transfer to the Red Line (inbound to Alewife) for two stops ("Kendall/MIT"). 
+Public transport in Boston is provided by the [MBTA](http://mbta.com/). From the airport, the "Silver Line" is a bus leaving right outside the Terminal. (Travel starting with the Silver Line from the airport is free, a measure introduced to reduce congestion at the airport terminals.) Stay on the bus to the final stop (South Station) and transfer to the Red Line (inbound to Alewife) for two stops ("Kendall/MIT"). 
 
 Both the [MBTA](http://mbta.com/) and [Google Maps](https://maps.google.com/) offer a journey planner that has up-to-date timetables for all train and bus services in Boston.
 
