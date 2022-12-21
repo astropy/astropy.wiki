@@ -26,8 +26,7 @@
 Logan Airport (IATA-code: BOS) is served by a large number of US and international airlines. Direct flight are offered to most major US and European airports. Several smaller airports exist in the Greater Boston area, but connecting from there to Boston is usually less convenient.
 
 ### Travel to Boston - Train or Bus
-If traveling from the East Coast, Boston is well severed by Amtrak trains from the "Northeast Corridor" (NYC, Baltimore, DC) and by many different bus companies like Greyhoud or Megabus, as well as a number of independent operators from NYC.
-Transport to the Conference Venue
+If traveling from the East Coast, Boston is well served by Amtrak trains from the "Northeast Corridor" (NYC, Baltimore, DC) and by many different bus companies like Greyhoud or Megabus, as well as a number of independent operators from NYC.
 
 ### Transport to MIT
 Public transport in Boston is provided by the[MBTA](http://mbta.com/). From the airport, the "Silver Line" is a bus leaving right outside the Terminal. (Travel starting with the Silver Line from the airport is free, a measure introduced to reduce congestion at the airport terminals.) Stay on the bus to the final stop (South Station) and transfer to the Red Line (inbound to Alewife) for two stops ("Kendall/MIT"). 
