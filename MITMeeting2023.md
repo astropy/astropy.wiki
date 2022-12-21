@@ -153,7 +153,14 @@ TBD
 
 ## Local Restaurants
 
-TBA
+Plentiful choice in the area, see
+[map and links](https://www.google.com/maps/@42.3660655,-71.0916728,19z). The list below lists the closet (i.e. < 50 ft) from the venue.
+
+* [Cambridge Brewing Company](https://www.cambridgebrewingcompany.com/): Beer and bar food, burgers, ... Order the beer tower. Great outdoor seating.
+* [Smoke shop](https://thesmokeshopbbq.com/): Meat. Not for vegetarians. Great outdoor seating.
+* [Mamaleh's](http://mamalehs.com/): Jewish deli
+* [Bon Mi](https://bon-me-restaurants.square.site)   : Vietnamese (takeout only, but seat outside on the plaza). Order ahead online to beat lines at lunch time (Select "One Kandell Square" as location for take-out).
+* [State Park](http://www.statepark.is/)
 
 [(Back to top)](#top)
 
