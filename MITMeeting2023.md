@@ -41,8 +41,8 @@ Popular US ride and ride-sharing apps like Uber and Lyft operate in Boston and w
 ### Getting around in the city
 In recent years, cycling has also become a lot more popular and many new bike lanes have been marked to increase safety, see [Google maps](https://www.google.com/maps/) for a map of bike routes. In particular, there is a very nice bike path along the Charles river. We want to point out two companies for providing bicycles:
 
-    [BLUEbikes](https://www.bluebikes.com/how-it-works) offers a bike share service for $10 per day (including any number of rides < 2 h during a 24 h period) or $20 per month (including any number of trips < 45 min). There are two BLUEbikes docks near/at BU. The bikes are not lightweight, though.
-    [Urban Adventures](http://www.urbanadventours.com/) offer a variety of bikes for rent that they will deliver to your hotel. They are more expensive (for their hybrid city bikes, the listed price is $40 for the first 24-hours and $25 for each additional day, Monday-Friday), but include helmets, locks, bike lights, and flat kits. They also offer city tours.
+* [BLUEbikes](https://www.bluebikes.com/how-it-works) offers a bike share service for $10 per day (including any number of rides < 2 h during a 24 h period) or $20 per month (including any number of trips < 45 min). There are two BLUEbikes docks near/at BU. The bikes are not lightweight, though.
+* [Urban Adventures](http://www.urbanadventours.com/) offer a variety of bikes for rent that they will deliver to your hotel. They are more expensive (for their hybrid city bikes, the listed price is $40 for the first 24-hours and $25 for each additional day, Monday-Friday), but include helmets, locks, bike lights, and flat kits. They also offer city tours.
 
 <a name="maillist"/>
 
