@@ -54,7 +54,7 @@ Traffic should be low, so maybe we will just use astropy-dev mailing list but pr
 
 ### Lodging
 
-MIT discount available and several local hotels, but information on the discount codes cannot be posted on a public website and will be distributed to participants by email.
+MIT discount available for several local hotels, but information on the discount codes cannot be posted on a public website and will be distributed to participants by email.
 
 
 <a name="meetingloc"/>
