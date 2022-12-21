@@ -153,7 +153,7 @@ TBD
 ## Local Restaurants
 
 Plentiful choice in the area, see
-[map and links](https://www.google.com/maps/@42.3660655,-71.0916728,19z). The list below lists the closet (i.e. < 50 ft) from the venue.
+[Google Map and the given links there](https://www.google.com/maps/@42.3660655,-71.0916728,19z). The list below lists the closet (i.e., < 50 ft) from the venue.
 
 * [Cambridge Brewing Company](https://www.cambridgebrewingcompany.com/): Beer and bar food, burgers, ... Order the beer tower. Great outdoor seating.
 * [Smoke shop](https://thesmokeshopbbq.com/): Meat. Not for vegetarians. Great outdoor seating.
