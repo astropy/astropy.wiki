@@ -62,11 +62,9 @@ TBD
 
 ### Meeting Location
 
-[MIT](https://www.mit.edu/) (exact building TBD)
+MIT, building NE-83, is a little north east of the main MIT campus. See this [google maps link](https://www.google.com/maps/@42.3660181,-71.0919485,17.5z). There is a plaza in front of the building (you can see it in the google maps link) and the entrance is from that plaza. The "Mamaleh's" and "BonMe" are in the same building. Go into the main door and take the elevator to the 5th floor. Card required for access.
 
-Available breakout rooms: TBD
-
-Any COVID-19 protocols?
+Available breakout rooms: several
 
 Any badging logistics?
 
