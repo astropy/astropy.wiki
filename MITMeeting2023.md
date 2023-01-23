@@ -120,6 +120,7 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 * David Shupe (remote)
 * Ole Streicher (remote)
 * Benjamin Weaver
+* Erik Tollerud
 
 [(Back to top)](#top)
 
