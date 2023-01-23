@@ -121,6 +121,7 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 * Ole Streicher (remote)
 * Benjamin Weaver
 * Erik Tollerud
+* Aarya Patil
 
 [(Back to top)](#top)
 
