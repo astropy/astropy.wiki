@@ -18,7 +18,7 @@
 
 ## Logistics
 **Hosts:** MIT\
-**Dates:** TBD, 2023\
+**Dates:** May 2-4, 2023\
 **Venue:** Boston, MA, USA\
 **Timezone:** Eastern Standard Time (GMT-5)
 
