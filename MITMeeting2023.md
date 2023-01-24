@@ -136,17 +136,17 @@ The rough daily schedule will be morning talks and discussion, afternoon hacking
 
 *Crowd-source meeting notes* (insert link) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
-### Day 0 (pre-meeting social)
+### Day 0: May 1, 2023 (pre-meeting social)
 
 TBD
 
-### Day 1
+### Day 1: May 2, 2023
 **_Theme:_** TBD
 
-### Day 2
+### Day 2: May 3, 2024
 **_Theme:_** TBD
 
-### Day 3
+### Day 3: May 4, 2023
 **_Theme:_** TBD
 
 [(Back to top)](#top)
