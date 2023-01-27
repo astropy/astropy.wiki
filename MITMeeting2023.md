@@ -110,6 +110,7 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 * Simon Conseil (remote)
 * Matt Craig
 * Nadia Dencheva
+* Tom Donaldson
 * Wilfred Tyler Gee
 * Moritz Günther
 * Derek Homeier (remote)
