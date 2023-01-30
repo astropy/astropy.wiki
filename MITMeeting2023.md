@@ -68,7 +68,7 @@ A few suggestions are below:
 
 ### Meeting Location
 
-MIT, building NE-83, is a little northeast of the main MIT campus. See this [Google Maps link](https://www.google.com/maps/@42.3660181,-71.0919485,17.5z). There is a plaza in front of the building (you can see it in the Google Maps link) and the entrance is from that plaza. The entrance is between  "Mamaleh's" and "BonMe", two restaurant in the same building. There is a big "300" right above the front door. Go into the main door and take the elevator to the 5th floor. Card required for access.
+MIT, building NE-83, is a little northeast of the main MIT campus. See this [Google Maps link](https://www.google.com/maps/place/42%C2%B021'58.2%22N+71%C2%B005'26.5%22W/@42.3660181,-71.0919485,17z/data=!4m5!3m4!1s0x0:0x2d06f97ffc3ce2cf!8m2!3d42.3661529!4d-71.0907713). There is a plaza in front of the building (you can see it in the Google Maps link) and the entrance is from that plaza. The entrance is between  "Mamaleh's" and "BonMe", two restaurant in the same building. There is a big "300" right above the front door. Go into the main door and take the elevator to the 5th floor. Card required for access.
 
 Rooms: We will mostly be using the "Great room" and the "Skylight lounge" (connected, but with a removable wall in between). 
 
