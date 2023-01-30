@@ -53,9 +53,16 @@ Traffic should be low, so maybe we will just use astropy-dev mailing list but pr
 <a name="lodging"/>
 
 ### Lodging
+Cambridge has many hotels which tend to be relatively expensive. MIT discount available for several local hotels, but information on the discount codes cannot be posted on a public website and will be distributed to participants by email.
 
-MIT discount available for several local hotels, but information on the discount codes cannot be posted on a public website and will be distributed to participants by email.
+A few suggestions are below:
 
+* Kendall Square is the closest area with hotels; about 5-10 min walk from the meeting location. It sits between MIT's campus and a biotech labs; it has an [MBTA red line](http://mbta.com/) station, bustles during the day and there are restaurants around, plus the city of Boston is just a few minutes of a scenic walk across the Charles river. Hotels in the area include: [Residence Inn by Marriott Boston Cambridge](https://www.marriott.com/en-us/hotels/boscm-residence-inn-boston-cambridge/overview), [Boston Marriott Cambridge
+](https://www.marriott.com/en-us/hotels/boscb-boston-marriott-cambridge/overview), and [The Kendall Hotel](http://kendallhotel.com/).
+
+* Lechmere is an area that currently re-developed around the [new MBTA green line](http://mbta.com/) station; about 15 min walk from the conference location through a residential neighborhood. Both the new development at Lechmere and the established neighborhood around "Cambridge Street" between Lechmere and the meeting location have breakfast places, restaurants, and corner stores to grab something on the way. Hotels in the area include: [Holiday Inn Express & Suites Boston - Cambridge](https://www.ihg.com/holidayinnexpress/hotels/us/en/cambridge/boscb/hoteldetail), [Fairfield Inn & Suites by Marriott Boston Cambridge](https://www.marriott.com/en-us/hotels/bosbg-fairfield-inn-and-suites-boston-cambridge/overview), and [Hampton Inn Boston/Cambridge](https://www.hilton.com/en/hotels/boscbhx-hampton-boston-cambridge). All three are along a highway, but that look is deceptive; as long as you walk 100 ft away form that street to the North there pleasant parks and to the South you get into real residential areas with playgrounds, shops etc.
+
+* Located between the Science Museum and the River, about a 15 min walk from the meeting location: [Kimpton Marlow Hotel](https://www.hotelmarlowe.com), [The Royal Sonesta Boston](https://www.sonesta.com/royal-sonesta/ma/cambridge/royal-sonesta-boston)
 
 <a name="meetingloc"/>
 
