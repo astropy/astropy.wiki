@@ -13,6 +13,9 @@
 * [SOC](#soc)
 * [LOC](#loc)
 
+## Registration form
+
+Fill out [the registration form](https://docs.google.com/forms/d/e/1FAIpQLSdgjdg3TvwidCnGAfh7qbdP-SQ2Mfs8t11Pqzfj7SKZuGN87Q/viewform?usp=sf_link).
 
 <a name="logistics"/>
 
