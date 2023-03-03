@@ -7,7 +7,7 @@
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
 * [Potential Attendees](#attendees)
-* [Registered Attendees](#regsitered)
+* [Registered Attendees](#registered)
 * [Agenda](#agenda)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
