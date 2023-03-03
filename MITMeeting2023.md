@@ -12,6 +12,7 @@
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 * [LOC](#loc)
+* [Registered Attendees](#attendees)
 
 ## Registration form
 
@@ -205,5 +206,31 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## LOC
 * Moritz Günther (MIT)
+
+<a name="attendees"/>
+
+## Registered attendees
+This list is manually updated - you name won't magically appear just because you filled out the registration form. 
+
+Last update: MArch 2nd, 2023
+Attendees are listed in order of registration:
+
+* Kelle Cruz
+* Moritz Günther
+* Hilal Ahmad (remote)
+* Roy Smart (remote)
+* Pey Lian Lim
+* Perry Greenfield (remote)
+* Simon Conseil (remote)
+* Adrian Price-Whelan
+* Sebastian Gurovich (remote)
+* Benjamin A. Weaver
+* Larry Bradley (remote)
+* Laud Bentil (remote)
+* Carlos Henrique Brandt (remote)
+* Erik Tollerud
+* William Jamieson
+
+
 
 [(Back to top)](#top)
