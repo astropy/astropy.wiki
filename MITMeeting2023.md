@@ -6,7 +6,8 @@
 
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
-* [Attendees](#attendees)
+* [Potential Attendees](#attendees)
+* [Registered Attendees](#regsitered)
 * [Agenda](#agenda)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
@@ -113,7 +114,8 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 
 <a name="attendees"/>
 
-## Attendees
+## Expressed interest in attending
+If you are on this list, but not on the list of registered attendees below, please fill out [the registration form](https://docs.google.com/forms/d/e/1FAIpQLSdgjdg3TvwidCnGAfh7qbdP-SQ2Mfs8t11Pqzfj7SKZuGN87Q/viewform?usp=sf_link).
 
 * Tom Aldcroft
 * Larry Bradley (remote)
@@ -137,6 +139,31 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 
 [(Back to top)](#top)
 
+<a name="registered"/>
+
+## Registered attendees
+This list is manually updated - you name won't magically appear just because you filled out the registration form. 
+
+Last update: March 2nd, 2023
+Attendees are listed in order of registration:
+
+* Kelle Cruz
+* Moritz Günther
+* Hilal Ahmad (remote)
+* Roy Smart (remote)
+* Pey Lian Lim
+* Perry Greenfield (remote)
+* Simon Conseil (remote)
+* Adrian Price-Whelan
+* Sebastian Gurovich (remote)
+* Benjamin A. Weaver
+* Larry Bradley (remote)
+* Laud Bentil (remote)
+* Carlos Henrique Brandt (remote)
+* Erik Tollerud
+* William Jamieson
+
+[(Back to top)](#top)
 
 <a name="agenda"/>
 
@@ -207,29 +234,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 ## LOC
 * Moritz Günther (MIT)
 
-<a name="attendees"/>
 
-## Registered attendees
-This list is manually updated - you name won't magically appear just because you filled out the registration form. 
-
-Last update: MArch 2nd, 2023
-Attendees are listed in order of registration:
-
-* Kelle Cruz
-* Moritz Günther
-* Hilal Ahmad (remote)
-* Roy Smart (remote)
-* Pey Lian Lim
-* Perry Greenfield (remote)
-* Simon Conseil (remote)
-* Adrian Price-Whelan
-* Sebastian Gurovich (remote)
-* Benjamin A. Weaver
-* Larry Bradley (remote)
-* Laud Bentil (remote)
-* Carlos Henrique Brandt (remote)
-* Erik Tollerud
-* William Jamieson
 
 
 
