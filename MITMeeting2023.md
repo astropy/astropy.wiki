@@ -79,11 +79,11 @@ Rooms: We will mostly be using the "Great room" and the "Skylight lounge" (conne
 
 WIFI: eduroam and "MIT GUEST" wifi are available. If you institution takes part in "eduroam" and you have the required certificates installed (check your institutions instructions), you can connect with no further setup. Connection through "MIT GUEST" will display a splash page on your browser, where you will have to register with either a valid email address or mobile phone number. 
 
-Any badging logistics?
+Building access: Unfortunately, there is no way for visitor access badges. Call Moritz (617-501-2852) on his cell and he'll come down and let you in.
 
 Any financial assistance logistics?
 
-Maybe a tour to something interesting downstairs?
+The SOC/LOC decided not to pre-plan excursions or tours, but visits might be organized spontaneously.
 
 [(Back to top)](#top)
 
