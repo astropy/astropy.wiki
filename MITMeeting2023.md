@@ -114,28 +114,41 @@ You can also join using `matrix` (insert link) where the whole history of the ro
 
 <a name="attendees"/>
 
-## Expressed interest in attending
-If you are on this list, but not on the list of registered attendees below, please fill out [the registration form](https://docs.google.com/forms/d/e/1FAIpQLSdgjdg3TvwidCnGAfh7qbdP-SQ2Mfs8t11Pqzfj7SKZuGN87Q/viewform?usp=sf_link).
+## Registered attendees
+If you are not on this list, but plan to attend, please fill out [the registration form](https://docs.google.com/forms/d/e/1FAIpQLSdgjdg3TvwidCnGAfh7qbdP-SQ2Mfs8t11Pqzfj7SKZuGN87Q/viewform?usp=sf_link).
 
+* Hilal Ahmad (remote)
 * Tom Aldcroft
+* Laud Bentil (remote)
 * Larry Bradley (remote)
+* Carlos Henrique Brandt (remote)
 * Clara Brasseur (remote)
 * Simon Conseil (remote)
 * Matt Craig
+* Kelle Cruz
 * Nadia Dencheva
 * Tom Donaldson
-* Wilfred Tyler Gee
+* Wilfred Gee (remote)
+* Adam Ginsburg (remote)
+* Perry Greenfield (remote)
 * Moritz Günther
+* Sebastian Gurovich (remote)
 * Derek Homeier (remote)
 * William Jamieson
-* Marten van Kerkwijk (undecided)
+* Bahman Karimi (remote)
+* Marten van Kerkwijk (remote)
 * Pey Lian Lim
-* Adrian Price-Whelan
-* David Shupe (remote)
-* Ole Streicher (remote)
-* Benjamin Weaver
-* Erik Tollerud
+* Stuart Mumford (remote)
 * Aarya Patil
+* Timothy Pickering
+* Adrian Price-Whelan
+* Thomas Robitaille (remote)
+* David Shupe (remote?)
+* Roy Smart (remote)
+* Ole Streicher (remote)
+* Erik Tollerud
+* Eero Vaher (remote)
+* Benjamin Weaver
 
 [(Back to top)](#top)
 
