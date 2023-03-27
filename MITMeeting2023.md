@@ -175,7 +175,7 @@ The rough daily schedule will be morning talks and discussion, afternoon hacking
 
 *Crowd-source meeting notes* (insert link) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
-All times are approximate. This is an informal meeting with a focus on discussion and participant-organized topic setting. The times in the schedule are to be taken a guidelines for people connecting remotely, not a strict time slots and include discussion. So keep talks short! All times in the Eastern day time (local time for in-person attendees).
+All times are approximate. This is an informal meeting with a focus on discussion and participant-organized topic setting. The times in the schedule are to be taken a guidelines for people connecting remotely, not a strict time slots and include discussion. So keep talks short! Coffee breaks will be inserted and flexible times, depending on how the discussion evolves. All times in the Eastern day time (local time for in-person attendees).
 
 ### Day 0: May 1, 2023 (pre-meeting social)
 
@@ -185,14 +185,25 @@ TBD
 * 8:30 am: in-person attendees arrive, coffee, building access
 * 9-10 am: State of Astropy, State of Finance
 * 10-11 am: Roadmap: Annual review and discussion of items
-* 11am -12pm: Discussion: Governance of contracts
-12:
+* 11am-12pm: Discussion: Governance of contracts
+* 12pm-1pm: lunch + voting for afternoon break-out/coding
+* 1pm-5pm:break-out/coding
 
 ### Day 2: May 3, 2024
-
+* 8:30 am: in-person attendees arrive, coffee, building access
+* 9-10 am: State of learn/infrastructure
+* 10-11 am: Rreports from funded projects
+* 11am-12pm: Discussion: Spectroscopy
+* 12pm-1pm: lunch + voting for afternoon break-out/coding
+* 1pm-5pm:break-out/coding
 
 ### Day 3: May 4, 2023
-
+* 8:30 am: in-person attendees arrive, coffee, building access
+* 9-10 am: Report/summary from breakout/discussion/hacks
+* 10-11 am: Future direction of Astropy (astropy, and Astropy) and funding. How do we stay hip? - general discussion on mindset and ideas about community, funding, proposals, not technical roadmap
+* 11am-12pm: Discussion: Tasks for community- / manager engagement
+* 12pm-1pm: lunch + voting for afternoon break-out/coding
+* 1pm-5pm:break-out/coding
 
 [(Back to top)](#top)
 
