@@ -12,7 +12,6 @@
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 * [LOC](#loc)
-* [Registered Attendees](#attendees)
 
 ## Registration form
 
