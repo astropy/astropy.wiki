@@ -139,9 +139,9 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Timothy Pickering
 * Adrian Price-Whelan
 * Thomas Robitaille (remote)
-* David Shupe (remote?)
+* David Shupe (remote)
 * Roy Smart (remote)
-* Ole Streicher (remote)
+* Ole Streicher (remote?)
 * Erik Tollerud
 * Eero Vaher (remote)
 * Benjamin Weaver
