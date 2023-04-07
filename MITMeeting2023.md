@@ -192,6 +192,44 @@ TBD
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
 
+### Possible breakout discussion topics
+
+* Roadmap
+  * Updates for the next year.
+  * Is roadmap even used by Finance Committee wrt how to distribute funds? If not, what needs to change?
+* How does a project get affiliated?
+  * When should one even think about applying?
+  * What is unclear in [Affiliated Package application procedures](https://github.com/astropy/astropy-project/tree/main/affiliated)?
+* What do users want from us?
+  * Frustrations
+  * [Design user survey](https://github.com/astropy/astropy-project/issues/11)
+* [APE 2 (deprecation policy)](https://github.com/astropy/astropy-APEs/pull/20), [APE 21 (no more LTS)](https://github.com/astropy/astropy-APEs/pull/82), and [What is considered a public API?](https://github.com/astropy/astropy/issues/13910) (they are somewhat related and should be discussed together)
+  * Is the new APE for "public API" ready by now?
+* Return to GSOC and/or Seasons of Docs?
+* `astropy.units` and other implementations, see [NEP42](https://numpy.org/neps/nep-0042-new-dtypes.html) and [astropy/astropy#13460](https://github.com/astropy/astropy/issues/13460)
+  * Had been discussed but gotten nowhere. If this a useful discussion?
+  * Might be most useful if `mhvk` is there.
+* Tasks for community-manager wrt community engagement
+* Merge `regions` into `astropy`? (Need `larrybradley` and/or `keflavich`)
+* `ruff`: Do we pause new checks? Do we enforce it? Is it going to stabilize soon? In dev telecon, people voiced losing interest in large number of `ruff` PRs, which is not a good sign.
+* Spectroscopy
+* Governance of contracts
+* Participation issues
+  * How can we better support and encourage Project member's attendance and participation in conferences like ADASS and [EuroScipy 2023](https://www.euroscipy.org/2023/program.html)?
+  * How we can support the rest of the planet that is not in the USA or Europe, particularly large markets like India, China, Japan, etc.?
+
+### Possible hack session topics
+
+* Play with `astropy` on [GitHub Codespaces](https://github.com/features/codespaces).
+  * `taldcroft` had an idea to write simple how-to for people to open quick PRs from Codespaces.
+* `astrowidgets`(need `mwcraig`, `eteq`, and/or `pllim`)
+* [Unleash hypothesis on more tests](https://github.com/astropy/astropy/issues/9017)
+* [Adopt pydata-sphinx-theme](https://github.com/astropy/astropy-sphinx-theme/issues/29)
+* [Can we use sites.json in astrofrog's acknowledgement generator or combine both?](https://github.com/astropy/astropy-data/issues/131) (Need `hamogu`)
+* ReadTheDocs (RTD): We could aggregate the docs for `astropy` and Coordinated Packages using [subprojects](https://docs.readthedocs.io/en/stable/subprojects.html). This way the docs for Coordinates Packages are tightly integrated with `astropy` and easily discoverable. This needs an RTD admin to participate.
+* Affiliated Package reviews: Can we automate some of the criteria checks? This would also help in the re-review because we certainly do not have the resources to manually re-review 40+ existing affiliated packages.
+* Type annotation support for `astropy`.
+
 [(Back to top)](#top)
 
 
