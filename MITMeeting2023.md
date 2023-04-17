@@ -228,6 +228,7 @@ Community:
 * Participation issues
   * How can we better support and encourage Project member's attendance and participation in conferences like ADASS and [EuroScipy 2023](https://www.euroscipy.org/2023/program.html)?
   * How we can support the rest of the planet that is not in the USA or Europe, particularly large markets like India, China, Japan, etc.?
+* Update/revise Code of Conduct
 
 ### Possible hack session topics
 
