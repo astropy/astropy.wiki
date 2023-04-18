@@ -137,7 +137,7 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Stuart Mumford (remote)
 * Aarya Patil
 * Timothy Pickering
-* Adrian Price-Whelan
+* Adrian Price-Whelan (remote)
 * Thomas Robitaille (remote)
 * David Shupe (remote)
 * Roy Smart (remote)
