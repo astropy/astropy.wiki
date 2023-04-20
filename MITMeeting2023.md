@@ -163,7 +163,7 @@ All times are approximate and in US Eastern Time (same as New York City; local t
 
 ### Day 0: May 1, 2023 (pre-meeting social)
 
-TBD
+Coordinate via Astropy Slack #meeting2023-general
 
 ### Day 1: May 2, 2023
 
