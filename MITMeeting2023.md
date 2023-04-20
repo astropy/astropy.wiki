@@ -177,7 +177,7 @@ Coordinate via Astropy Slack #meeting2023-general
 ### Day 2: May 3, 2024
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
-* 09:00 AM - 10:00 AM: State of Learn, State of Infrastructure
+* 09:00 AM - 10:00 AM: State of Infrastructure, State of Learn
 * 10:00 AM - 11:00 AM: Reports from funded projects
 * 11:00 AM - 12:00 PM: Discussion: Spectroscopy
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
@@ -187,8 +187,8 @@ Coordinate via Astropy Slack #meeting2023-general
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: Report/summary from breakout/discussion/hacks
-* 10:00 AM - 11:00 AM: Future direction of Astropy (`astropy` and Astropy) and funding. *How do we stay hip?* General discussion on mindset and ideas about community, funding, proposals, not technical roadmap
-* 11:00 AM - 11:45 PM: Discussion: Tasks for Community Manager (community engagement)
+* 10:00 AM - 10:30 PM: Discussion: Tasks for Community Manager (community engagement)
+* 10:30 AM - 11:45 AM: Future direction of Astropy (`astropy` and Astropy) and funding. *How do we stay hip?* General discussion on mindset and ideas about community, funding, proposals, not technical roadmap
 * 11:45 AM - 12:00 PM: Discussion: location for next year Coordination meeting
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
