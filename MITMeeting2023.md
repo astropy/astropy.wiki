@@ -188,7 +188,8 @@ Coordinate via Astropy Slack #meeting2023-general
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: Report/summary from breakout/discussion/hacks
 * 10:00 AM - 11:00 AM: Future direction of Astropy (`astropy` and Astropy) and funding. *How do we stay hip?* General discussion on mindset and ideas about community, funding, proposals, not technical roadmap
-* 11:00 AM - 12:00 PM: Discussion: Tasks for Community Manager (community engagement)
+* 11:00 AM - 11:45 PM: Discussion: Tasks for Community Manager (community engagement)
+* 11:45 AM - 12:00 PM: Discussion: location for next year Coordination meeting
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
 
