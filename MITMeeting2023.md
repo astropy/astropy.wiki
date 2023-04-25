@@ -101,8 +101,7 @@ To join Astropy Slack workspace: http://joinslack.astropy.org/
 Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2023-...` for ease of discoverability.
 
 Slack is not a place to keep permanent records.
-
-You can also join using `matrix` (insert link) where the whole history of the room is searchable.
+You can also join using `matrix` at [#meeting2023-logistics:openastronomy.org](https://matrix.to/#/%23astropy_meeting2023-logistics%3Aopenastronomy.org?via=cadair.com&via=openastronomy.org&via=matrix.org) or [#meeting2023-general](https://matrix.to/#/%23astropy_meeting2023-general%3Aopenastronomy.org?via=cadair.com&via=openastronomy.org&via=matrix.org) where the whole history of the room is searchable.
 
 [(Back to top)](#top)
 
