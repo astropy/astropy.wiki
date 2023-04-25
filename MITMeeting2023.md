@@ -72,9 +72,9 @@ MIT, building NE-83, is a little northeast of the main MIT campus. See this [Goo
 
 Rooms: We will mostly be using the "Great room" and the "Skylight lounge" (connected, but with a removable wall in between). 
 
-WIFI: Eduroam and "MIT GUEST" wifi are available. If you institution takes part in "eduroam" and you have the required certificates installed (check your institutions instructions), you can connect with no further setup. Connection through "MIT GUEST" will display a splash page on your browser, where you will have to register with either a valid email address or mobile phone number. 
+WIFI: Eduroam and "MIT GUEST" wifi are available. If you institution takes part in Eduroam and you have the required certificates installed (check your institutions instructions), you can connect with no further setup. Connection through "MIT GUEST" will display a splash page on your browser, where you will have to register with either a valid email address or mobile phone number. 
 
-Building access: Unfortunately, there is no way for visitor access badges. Call Moritz (contacts provided to registered on-site participants) and he'll come down and let you in.
+Building access: Unfortunately, there is no way to obtain visitor access badges. Call Moritz (contacts provided to registered on-site participants) and he'll come down and let you in.
 
 Any financial assistance logistics?
 
@@ -96,7 +96,7 @@ Dial-in info sent to registered participants. Please contact SOC if you did not 
 
 To join Astropy Slack workspace: http://joinslack.astropy.org/
 
-`#meeting2023-general`
+`#meeting2023-general` and `#meeting2023-logistics`
 
 Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2023-...` for ease of discoverability.
 
