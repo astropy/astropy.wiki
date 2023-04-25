@@ -72,9 +72,9 @@ MIT, building NE-83, is a little northeast of the main MIT campus. See this [Goo
 
 Rooms: We will mostly be using the "Great room" and the "Skylight lounge" (connected, but with a removable wall in between). 
 
-WIFI: eduroam and "MIT GUEST" wifi are available. If you institution takes part in "eduroam" and you have the required certificates installed (check your institutions instructions), you can connect with no further setup. Connection through "MIT GUEST" will display a splash page on your browser, where you will have to register with either a valid email address or mobile phone number. 
+WIFI: Eduroam and "MIT GUEST" wifi are available. If you institution takes part in "eduroam" and you have the required certificates installed (check your institutions instructions), you can connect with no further setup. Connection through "MIT GUEST" will display a splash page on your browser, where you will have to register with either a valid email address or mobile phone number. 
 
-Building access: Unfortunately, there is no way for visitor access badges. Call Moritz (617-501-2852) on his cell and he'll come down and let you in.
+Building access: Unfortunately, there is no way for visitor access badges. Call Moritz (contacts provided to registered on-site participants) and he'll come down and let you in.
 
 Any financial assistance logistics?
 
