@@ -47,7 +47,7 @@ In recent years, cycling has also become a lot more popular and many new bike la
 
 ### Mailing List
 
-Traffic should be low, so maybe we will just use astropy-dev mailing list but prepend "Coordination Meeting 2023:" before the actual subject line text?
+No dedicated mailing list. If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2023:" before the actual subject line text.
 
 
 <a name="lodging"/>
