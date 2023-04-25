@@ -184,7 +184,7 @@ Coordinate via Astropy Slack #meeting2023-general
 Moderator: Pey Lian Lim
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
-* 09:00 AM - 10:00 AM: State of Astropy (Kelle Cruz), State of Finance (John Swinbank)
+* 09:00 AM - 10:00 AM: Welcome (Moritz Günther), State of Astropy (Kelle Cruz), State of Finance (John Swinbank)
 * 10:00 AM - 11:00 AM: Roadmap: Annual review and discussion of items (Clara Brasseur)
 * 11:00 AM - 12:00 PM: Discussion: Governance of contracts (Moritz Günther)
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
@@ -209,7 +209,7 @@ Moderator: Matt Craig
 * 09:00 AM - 10:00 AM: Report/summary from breakout/discussion/hacks
 * 10:00 AM - 10:30 PM: Discussion: Tasks for Community Manager (Kelle Cruz)
 * 10:30 AM - 11:45 AM: Future direction of Astropy (`astropy` and Astropy) and funding. *How do we stay hip?* General discussion on mindset and ideas about community, funding, proposals, not technical roadmap. (Erik Tollerud)
-* 11:45 AM - 12:00 PM: Discussion: location for next year Coordination meeting
+* 11:45 AM - 12:00 PM: Discussion: Location for next year Coordination meeting
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
 
