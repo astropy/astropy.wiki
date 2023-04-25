@@ -207,6 +207,7 @@ Core:
 
 * [APE 2 (deprecation policy)](https://github.com/astropy/astropy-APEs/pull/20), [APE 21 (no more LTS)](https://github.com/astropy/astropy-APEs/pull/82), and [What is considered a public API?](https://github.com/astropy/astropy/issues/13910) (they are somewhat related and should be discussed together)
   * Is the new APE for "public API" ready by now?
+  * `saimn` is interested in this, so try to make this happen on May 2 or May 4 if possible.
 * `astropy.units` and other implementations, see [NEP42](https://numpy.org/neps/nep-0042-new-dtypes.html) and [astropy/astropy#13460](https://github.com/astropy/astropy/issues/13460)
   * Had been discussed but gotten nowhere. If this a useful discussion?
   * Might be most useful if `mhvk` is there.
@@ -240,6 +241,7 @@ Core:
   * `taldcroft` had an idea to write simple how-to for people to open quick PRs from Codespaces.
 * [Unleash hypothesis on more tests](https://github.com/astropy/astropy/issues/9017)
 * [Adopt pydata-sphinx-theme](https://github.com/astropy/astropy-sphinx-theme/issues/29)
+  * `saimn` is interested in this, so try to make this happen on May 2 or May 4 if possible.
 * Type annotation support for `astropy`.
 
 Coordinated/Affiliated Packages:
