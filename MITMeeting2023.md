@@ -125,13 +125,14 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Tom Donaldson
 * Wilfred Gee (remote)
 * Adam Ginsburg (remote)
+* Steven Gough-Kelly (remote)
 * Perry Greenfield (remote)
 * Moritz Günther
 * Sebastian Gurovich (remote)
 * Derek Homeier (remote)
 * William Jamieson
 * Bahman Karimi (remote)
-* Marten van Kerkwijk (remote)
+* Marten H. van Kerkwijk (remote)
 * Pey Lian Lim
 * Stuart Mumford (remote)
 * Aarya Patil (remote)
@@ -140,6 +141,7 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Thomas Robitaille (remote)
 * David Shupe (remote)
 * Roy Smart (remote)
+* Nathaniel Starkman (?)
 * Ole Streicher (remote?)
 * Erik Tollerud
 * Eero Vaher (remote)
