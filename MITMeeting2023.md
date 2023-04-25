@@ -87,7 +87,7 @@ The SOC/LOC decided not to pre-plan excursions or tours, but visits might be org
 
 ## Remote Participation
 
-Dial-in info TBA.
+Dial-in info sent to registered participants. Please contact SOC if you did not receive it.
 
 
 <a name="slack"/>
