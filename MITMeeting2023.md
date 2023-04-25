@@ -196,7 +196,7 @@ Moderator: Tom Aldcroft
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: State of Infrastructure (Pey Lian Lim), State of Learn (TBD)
-* 10:00 AM - 11:00 AM: Reports from funded projects
+* 10:00 AM - 11:00 AM: Reports from [funded projects](https://github.com/astropy/astropy-project/issues?q=is%3Aissue+is%3Aopen+label%3A%22funding-approved+%F0%9F%92%B5%22)
 * 11:00 AM - 12:00 PM: Discussion: Spectroscopy (Tim Pickering)
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
