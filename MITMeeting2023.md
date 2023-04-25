@@ -123,7 +123,7 @@ You can also join using `matrix` at [#meeting2023-logistics:openastronomy.org](h
 
 ## Attendees
 
-If you are not on this list, but plan to attend, please fill out [the registration form](https://docs.google.com/forms/d/e/1FAIpQLSdgjdg3TvwidCnGAfh7qbdP-SQ2Mfs8t11Pqzfj7SKZuGN87Q/viewform?usp=sf_link).
+If you are not on this list, but plan to attend, please contact SOC.
 
 * Hilal Ahmad (remote)
 * Tom Aldcroft
@@ -167,7 +167,7 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 
 ## Agenda
 
-Currently ideas are being collected at [astropy-project#255](https://github.com/astropy/astropy-project/issues/255).
+Ideas were collected at [astropy-project#255](https://github.com/astropy/astropy-project/issues/255).
 
 The rough daily schedule will be morning talks and discussion, afternoon hacking each day. 
 
