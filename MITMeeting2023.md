@@ -89,6 +89,19 @@ The SOC/LOC decided not to pre-plan excursions or tours, but visits might be org
 
 Dial-in info sent to registered participants. Please contact SOC if you did not receive it.
 
+☕ **Morning check list for moderators:**
+
+1. Host to make all SOC members co-hosts.
+2. Moderator to remind everyone to:
+  * Use "raise hand" ✋ when they need to speak or ask questions.
+  * Mute ❌🎤 when not speaking.
+  * Help out with crowd-source meeting notes.
+  * For fleeting discussions not suitable to be recorded in meeting notes, Slack is preferred over Zoom chat.
+  * Be patient as we figure out any difficulties that might occur.
+3. Moderator should not be shy to enforce time limits on speakers and sessions. Unfortunately, there is no good way to do this other than interrupting the speaker verbally.
+4. Host and co-host to help people with breakout rooms, as needed.
+5. On the days when this is applicable, moderator needs to remind everyone in breakout rooms to regroup at the end.
+
 
 <a name="slack"/>
 
