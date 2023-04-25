@@ -135,7 +135,7 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Marten van Kerkwijk (remote)
 * Pey Lian Lim
 * Stuart Mumford (remote)
-* Aarya Patil
+* Aarya Patil (remote)
 * Timothy Pickering
 * Adrian Price-Whelan (remote)
 * Thomas Robitaille (remote)
