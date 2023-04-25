@@ -76,7 +76,7 @@ WIFI: Eduroam and "MIT GUEST" wifi are available. If you institution takes part 
 
 Building access: Unfortunately, there is no way to obtain visitor access badges. Call Moritz (contacts provided to registered on-site participants) and he'll come down and let you in.
 
-Any financial assistance logistics?
+Request for financial assistance to attend in person could be made to the Astropy Finance Committee.
 
 The SOC/LOC decided not to pre-plan excursions or tours, but visits might be organized spontaneously.
 
