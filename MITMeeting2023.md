@@ -154,7 +154,7 @@ If you are not on this list, but plan to attend, please fill out [the registrati
 * Thomas Robitaille (remote)
 * David Shupe (remote)
 * Roy Smart (remote)
-* Nathaniel Starkman (?)
+* Nathaniel Starkman
 * Ole Streicher (remote?)
 * Erik Tollerud
 * Eero Vaher (remote)
