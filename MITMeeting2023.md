@@ -158,7 +158,7 @@ Currently ideas are being collected at [astropy-project#255](https://github.com/
 
 The rough daily schedule will be morning talks and discussion, afternoon hacking each day. 
 
-*Crowd-source meeting notes* (insert link) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+*Crowd-source meeting notes* (link will be provided) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 All times are approximate and in US Eastern Time (same as New York City; local time for in-person attendees). This is an informal meeting with a focus on discussion and participant-organized topic setting. The times in the schedule are to be taken a guidelines for people connecting remotely, not a strict time slots and include discussion. So keep talks short! Coffee breaks will be inserted and flexible times, depending on how the discussion evolves.
 
@@ -167,6 +167,8 @@ All times are approximate and in US Eastern Time (same as New York City; local t
 Coordinate via Astropy Slack #meeting2023-general
 
 ### Day 1: May 2, 2023
+
+Moderator: Pey Lian Lim
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: State of Astropy (Kelle Cruz), State of Finance (John Swinbank)
@@ -177,6 +179,8 @@ Coordinate via Astropy Slack #meeting2023-general
 
 ### Day 2: May 3, 2024
 
+Moderator: Tom Aldcroft
+
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: State of Infrastructure (Pey Lian Lim), State of Learn (TBD)
 * 10:00 AM - 11:00 AM: Reports from funded projects
@@ -185,6 +189,8 @@ Coordinate via Astropy Slack #meeting2023-general
 * 01:00 PM - 05:00 PM: Break-out/coding
 
 ### Day 3: May 4, 2023
+
+Moderator: Matt Craig
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
 * 09:00 AM - 10:00 AM: Report/summary from breakout/discussion/hacks
