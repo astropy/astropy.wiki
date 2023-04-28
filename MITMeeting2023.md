@@ -238,6 +238,7 @@ Coordinated/Affiliated Packages:
 * How does a project get affiliated?
   * When should one even think about applying?
   * What is unclear in [Affiliated Package application procedures](https://github.com/astropy/astropy-project/tree/main/affiliated)?
+  * What does our Affiliated scheme offer that others like JOSS and [consolidating with pyOpenSci](https://github.com/astropy/astropy-project/issues/334) do not already?
 * Spectroscopy
 
 Community:
