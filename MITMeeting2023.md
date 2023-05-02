@@ -213,6 +213,10 @@ Moderator: Matt Craig
 * 12:00 PM - 01:00 PM: Lunch + voting for afternoon break-out/coding
 * 01:00 PM - 05:00 PM: Break-out/coding
 
+### Running Notes
+
+On Google Docs: https://docs.google.com/document/d/1sBImbw1p4mM3VYWGQJDRbj2N3uqP5Ed_Wfb8BDjJj2o/edit
+
 ### Possible breakout discussion topics
 
 Governance:
