@@ -2,7 +2,7 @@
 
 # Spring 2023 Astropy Coordination Meeting
 
-**Running notes** (insert link)
+[Running notes](https://docs.google.com/document/d/1sBImbw1p4mM3VYWGQJDRbj2N3uqP5Ed_Wfb8BDjJj2o/edit#heading=h.gxzlmunuyjtk)
 
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
