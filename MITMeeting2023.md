@@ -20,7 +20,7 @@
 **Hosts:** MIT\
 **Dates:** May 2-4, 2023\
 **Venue:** Boston, MA, USA\
-**Timezone:** Eastern Standard Time (GMT-5)
+**Timezone:** Eastern Daylight Time (UTC-4), same as New York City
 
 ### Travel to Boston - Air
 Logan Airport (IATA-code: BOS) is served by a large number of US and international airlines. Direct flight are offered to most major US and European airports. Several smaller airports exist in the Greater Boston area, but connecting from there to Boston is usually less convenient.
