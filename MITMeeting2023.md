@@ -206,7 +206,7 @@ Moderator: Tom Aldcroft
 Moderator: Matt Craig
 
 * 08:30 AM - 09:00 AM: In-person attendees arrive, coffee, building access
-* 09:00 AM - 10:00 AM: Report/summary from breakout/discussion/hacks
+* 09:00 AM - 10:00 AM: Changed: Affiliated Packages (from proposed breakout topics)
 * 10:00 AM - 10:30 PM: Discussion: Tasks for Community Manager (Kelle Cruz)
 * 10:30 AM - 11:45 AM: Future direction of Astropy (`astropy` and Astropy) and funding. *How do we stay hip?* General discussion on mindset and ideas about community, funding, proposals, not technical roadmap. (Erik Tollerud)
 * 11:45 AM - 12:00 PM: Discussion: Location for next year Coordination meeting
