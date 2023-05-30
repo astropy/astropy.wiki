@@ -123,7 +123,7 @@ You can also join using `matrix` at [#meeting2023-logistics:openastronomy.org](h
 
 ## Attendees
 
-If you are not on this list, but plan to attend, please contact SOC.
+If you are not on this list, but plan to attend, please contact SOC. *Note: This is the initial sign-up, not a record of actual participation.*
 
 * Hilal Ahmad (remote)
 * Tom Aldcroft
