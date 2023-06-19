@@ -23,11 +23,13 @@
 
 ### Travel to Utrecht
 
+(LOC to fill in details here.)
+
 Amsterdam Airport Schiphol (IATA: AMS), then...?
 
 ### Getting around in the city
 
-LOC to fill in details here.
+(LOC to fill in details here.)
 
 <a name="maillist"/>
 
@@ -40,13 +42,13 @@ No dedicated mailing list. If needed, use the astropy-dev mailing list but prepe
 
 ### Lodging
 
-LOC to fill in details here. Would be nice to know if there are corporate discounts from ASTRON/SURF we can utilize.
+(LOC to fill in details here. Would be nice to know if there are corporate discounts from ASTRON/SURF we can utilize.)
 
 <a name="meetingloc"/>
 
 ### Meeting Location
 
-LOC to fill in details here too.
+(LOC to fill in details here too.)
 
 Rooms: (Fill in what meeting rooms are available and AV options.)
 
