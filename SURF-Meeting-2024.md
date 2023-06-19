@@ -16,9 +16,9 @@
 
 ## Logistics
 
-**Hosts:** ASTRON
-**Dates:** June 10-14, 2024 (tentative)
-**Venue:** SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands
+**Hosts:** ASTRON\
+**Dates:** June 10-14, 2024 (tentative)\
+**Venue:** SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands\
 **Timezone:** Central European Summer Time (GMT+2)
 
 ### Travel to Utrecht
