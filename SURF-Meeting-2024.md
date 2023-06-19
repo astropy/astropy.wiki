@@ -1,1 +1,219 @@
-TBD
+<a name="top"/>
+
+# 2024 Astropy Coordination Meeting
+
+* [Logistics](#logistics)
+* [Remote Participation](#remote)
+* [Attendees](#attendees)
+* [Agenda](#agenda)
+* [Local Restaurants](#localrestaurants)
+* [Code of Conduct](#coc)
+* [SOC](#soc)
+* [LOC](#loc)
+
+
+<a name="logistics"/>
+
+## Logistics
+
+**Hosts:** ASTRON
+**Dates:** June 10-14, 2024 (tentative)
+**Venue:** SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands
+**Timezone:** Central European Summer Time (GMT+2)
+
+### Travel to Utrecht
+
+Amsterdam Airport Schiphol (IATA: AMS), then...?
+
+### Getting around in the city
+
+LOC to fill in details here.
+
+<a name="maillist"/>
+
+### Mailing List
+
+No dedicated mailing list. If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
+
+
+<a name="lodging"/>
+
+### Lodging
+
+LOC to fill in details here. Would be nice to know if there are corporate discounts from ASTRON/SURF we can utilize.
+
+<a name="meetingloc"/>
+
+### Meeting Location
+
+LOC to fill in details here too.
+
+Rooms: (Fill in what meeting rooms are available and AV options.)
+
+WiFi: (Fill in details if possible, even if just a "see the paper on the wall" note.)
+
+Building access: (If special consideration is needed like badging, otherwise delete this.)
+
+[Request for financial assistance](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding) to attend in-person could be made to the Astropy Finance Committee.
+
+Excursion: (If ASTRON has no interest to give in-person participants a tour, then delete this.)
+
+[(Back to top)](#top)
+
+
+<a name="remote"/>
+
+## Remote Participation
+
+(SOC to post dial-in info here.)
+
+☕ **Morning check list for moderators:**
+
+1. Host to make all SOC members co-hosts.
+2. Moderator to remind everyone to:
+  * Use "raise hand" ✋ when they need to speak or ask questions.
+  * Mute ❌🎤 when not speaking.
+  * Help out with crowd-source meeting notes.
+  * For fleeting discussions not suitable to be recorded in meeting notes, Slack is preferred over Zoom chat.
+  * Be patient as we figure out any difficulties that might occur.
+3. Moderator should not be shy to enforce time limits on speakers and sessions. Unfortunately, there is no good way to do this other than interrupting the speaker verbally.
+4. Host and co-host to help people with breakout rooms, as needed.
+5. On the days when this is applicable, moderator needs to remind everyone in breakout rooms to regroup at the end.
+
+
+<a name="slack"/>
+
+### Slack
+
+(SOC to create channels and update this section as needed.)
+
+To join Astropy Slack workspace: http://joinslack.astropy.org/
+
+`#meeting2024-general` and `#meeting2024-logistics`
+
+Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2024-...` for ease of discoverability.
+
+Slack is not a place to keep permanent records.
+You can also join using `matrix` at ...? (SOC should troll Stuart Mumford about this so he fills in the details here.)
+
+[(Back to top)](#top)
+
+
+<a name="attendees"/>
+
+## Attendees
+
+(SOC to fill this in based on sign-up responses, ordered by last name alphabetically.)
+
+If you are not on this list, but plan to attend, please contact SOC. *Note: This is the initial sign-up, not a record of actual participation.*
+
+* ???
+* ???
+
+[(Back to top)](#top)
+
+
+<a name="agenda"/>
+
+## Agenda
+
+(SOC to add details and update as needed.)
+
+Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy-project/issues/349).
+
+*Crowd-source meeting notes* (link will be provided) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+
+### Day 0: June 9, 2024 (pre-meeting social)
+
+???
+
+### Day 1: June 10, 2024
+
+Moderator: ???
+
+(Schedule here.)
+
+### Day 2: June 11, 2024
+
+Moderator: ???
+
+(Schedule here.)
+
+### Day 3: June 12, 2024
+
+Moderator: ???
+
+(Schedule here.)
+
+### Day 4: June 13, 2024
+
+Moderator: ???
+
+(Schedule here.)
+
+### Day 5: June 14, 2024
+
+Moderator: ???
+
+(Schedule here.)
+
+### Possible breakout/hack/sprint topics
+
+(SOC to fill this out based on ideas collected.)
+
+Governance:
+
+* ???
+
+Core:
+
+* ???
+
+Coordinated/Affiliated Packages:
+
+* ???
+
+Community:
+
+* ???
+
+[(Back to top)](#top)
+
+
+<a name="localrestaurants"/>
+
+## Local Restaurants
+
+(LOC to fill this out.)
+
+[(Back to top)](#top)
+
+
+<a name="coc"/>
+
+## Code of Conduct
+
+This meeting will be governed by the [Astropy Code of Conduct](http://www.astropy.org/code_of_conduct.html). Our goal is to keep ours a positive, inclusive, successful, and growing community. We hold our community members, especially our core developers and project leaders, to a high bar of inclusive behavior. 
+
+Please report violations to any member of the SOC or [Ombudsperson](mailto:confidential@astropy.org).
+
+[(Back to top)](#top)
+
+
+<a name="soc"/>
+
+## SOC
+
+* ???
+
+[(Back to top)](#top)
+
+
+<a name="loc"/>
+
+## LOC
+
+* John Swinbank (ASTRON)
+* ???
+
+[(Back to top)](#top)
