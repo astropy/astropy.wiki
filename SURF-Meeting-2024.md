@@ -17,7 +17,7 @@
 ## Logistics
 
 **Hosts:** ASTRON\
-**Dates:** June 10-14, 2024 (tentative)\
+**Dates:** June 10-14, 2024\
 **Venue:** SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands\
 **Timezone:** Central European Summer Time (GMT+2)
 
@@ -216,6 +216,5 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 ## LOC
 
 * John Swinbank (ASTRON)
-* ???
 
 [(Back to top)](#top)
