@@ -206,9 +206,9 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## SOC
 
-* Derek Homeier (insert affiliation here)
-* ???
-* ???
+* Nadia Dencheva (STScI)
+* Derek Homeier (Aperio Software)
+* Nathaniel Starkman (University of Toronto)
 * ???
 * ???
 
