@@ -206,6 +206,10 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## SOC
 
+* Derek Homeier (insert affiliation here)
+* ???
+* ???
+* ???
 * ???
 
 [(Back to top)](#top)
