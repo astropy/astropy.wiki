@@ -208,8 +208,8 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 * Nadia Dencheva (STScI)
 * Derek Homeier (Aperio Software Ltd.)
+* Tim Pickering (MMT Observatory)
 * Nathaniel Starkman (University of Toronto)
-* ???
 * ???
 
 [(Back to top)](#top)
