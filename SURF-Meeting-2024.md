@@ -210,7 +210,6 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 * Derek Homeier (Aperio Software Ltd.)
 * Tim Pickering (MMT Observatory)
 * Nathaniel Starkman (University of Toronto)
-* ???
 
 [(Back to top)](#top)
 
