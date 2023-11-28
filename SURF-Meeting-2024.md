@@ -29,8 +29,10 @@ Utrecht is easily accessibly by air and by rail (and also by car, if that's your
 
 If you are flying, head for [Amsterdam Airport Schiphol](https://www.schiphol.nl/en/) (IATA: AMS).
 It's a major hub, and should be easily accessible by most airlines.
+
 There's a railway station built right in to the airport; travel time to Utrecht by train is 30–45 minutes.
-See [here](https://www.ns.nl/en/journeyplanner/#/?vertrek=Schiphol%20Airport&vertrektype=treinstation&aankomst=Utrecht%20Centraal&aankomsttype=treinstation&firstMileModality=PUBLIC_TRANSPORT&lastMileModality=PUBLIC_TRANSPORT) for details, and refer to the material on travel below for more info.
+See [here](https://www.ns.nl/en/journeyplanner/#/?vertrek=Schiphol%20Airport&vertrektype=treinstation&aankomst=Utrecht%20Centraal&aankomsttype=treinstation&firstMileModality=PUBLIC_TRANSPORT&lastMileModality=PUBLIC_TRANSPORT) for a journey planner, and refer to the material on rail travel below for more info.
+Note that you can buy single-journey tickets online or at ticket machines in the airport, but you may prefer to get an “OV Chipkaart” if you plan to use public transport more often while you're in the Netherlands; see [below](#gettingaround) for details.
 
 #### Rail
 
@@ -41,6 +43,8 @@ See [here](https://www.ns.nl/en/journeyplanner/#/?vertrek=Schiphol%20Airport&ver
 
 Utrecht is easy to reach by car, but you'll probably find a car more of a hindrance than a help in the city centre: parking is likely to be expensive, and everything is easily reachable by public transport or on foot.
 If you can, come by train.
+
+<a name="gettingaround"/>
 
 ### Getting around in the city
 
