@@ -23,9 +23,24 @@
 
 ### Travel to Utrecht
 
-(LOC to fill in details here.)
+Utrecht is easily accessibly by air and by rail (and also by car, if that's your thing).
 
-Amsterdam Airport Schiphol (IATA: AMS), then...?
+#### Air
+
+If you are flying, head for [Amsterdam Airport Schiphol](https://www.schiphol.nl/en/) (IATA: AMS).
+It's a major hub, and should be easily accessible by most airlines.
+There's a railway station built right in to the airport; travel time to Utrecht by train is 30–45 minutes.
+See [here](https://www.ns.nl/en/journeyplanner/#/?vertrek=Schiphol%20Airport&vertrektype=treinstation&aankomst=Utrecht%20Centraal&aankomsttype=treinstation&firstMileModality=PUBLIC_TRANSPORT&lastMileModality=PUBLIC_TRANSPORT) for details, and refer to the material on travel below for more info.
+
+#### Rail
+
+[Utrecht Centraal](https://www.ns.nl/stationsinformatie/ut/utrecht-centraal), the biggest railway station in the Netherlands, is adjacent to the meeting venue.
+[NS](https://www.ns.nl/en) (“Nederland Spoorwegen”, the main railway operator) has a comprehensive website — available in English — with an excellent journey planner.
+
+#### Car
+
+Utrecht is easy to reach by car, but you'll probably find a car more of a hindrance than a help in the city centre: parking is likely to be expensive, and everything is easily reachable by public transport or on foot.
+If you can, come by train.
 
 ### Getting around in the city
 
