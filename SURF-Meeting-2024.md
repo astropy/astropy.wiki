@@ -39,6 +39,8 @@ Note that you can buy single-journey tickets online or at ticket machines in the
 [Utrecht Centraal](https://www.ns.nl/stationsinformatie/ut/utrecht-centraal), the biggest railway station in the Netherlands, is adjacent to the meeting venue.
 [NS](https://www.ns.nl/en) (“Nederland Spoorwegen”, the main railway operator) has a comprehensive website — available in English — with an excellent journey planner.
 
+From the station, SURF is a two minute walk through the adjacent shopping mall (“Hoog Catharijne”); see the [directions on their website](https://www.surf.nl/en/about-surf/contact-surf).
+
 #### Car
 
 Utrecht is easy to reach by car, but you'll probably find a car more of a hindrance than a help in the city centre: parking is likely to be expensive, and everything is easily reachable by public transport or on foot.
