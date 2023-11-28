@@ -43,7 +43,7 @@ From the station, SURF is a two minute walk through the adjacent shopping mall (
 
 #### Car
 
-Utrecht is easy to reach by car, but you'll probably find a car more of a hindrance than a help around the meeting venue and in the city centre: parking is likely to be expensive, and everything is easily reachable by public transport or on foot.
+Utrecht is easy to reach by road, but you'll probably find a car more of a hindrance than a help around the meeting venue and in the city centre: parking is likely to be expensive, and everything is easily reachable by public transport or on foot.
 If you can, come by train.
 
 <a name="gettingaround"/>
