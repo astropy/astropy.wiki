@@ -68,7 +68,7 @@ Given that the meeting venue is right in the heart of Utrecht, you have a few di
 - Public transport in Utrecht is pretty ([see above](#gettingaround)), so don't be afraid of booking something a bit further out from the centre if it fits your budget (or your desire for quiet surroundings) better. You could try:
   - [Hotel Ibis Utrecht](https://www.ibis-hotel-utrecht.nl/en/)
   - [Hotel Mitland](https://www.mitland.nl)
-  - [2L De Blend](https://www.2ldeblend.nl()
+  - [2L De Blend](https://www.2ldeblend.nl)
 
 Note that we not negotiated a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
 
