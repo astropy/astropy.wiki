@@ -46,6 +46,26 @@ From the station, SURF is a two minute walk through the adjacent shopping mall (
 Utrecht is easy to reach by road, but you'll probably find a car more of a hindrance than a help around the meeting venue and in the city centre: parking is likely to be expensive, and everything is [easily reachable](#gettingaround) by public transport or on foot.
 If you can, come by train.
 
+<a name="lodging"/>
+
+### Lodging
+
+Given that the meeting venue is right in the heart of Utrecht, you have a few different options for accommodation:
+
+- The [area around the station](https://www.google.com/maps/search/hotel+near+Utrecht+Centraal,+Utrecht/@52.0894449,5.1066037,16.37z?entry=ttu) has a range of business-focused hotels. These are modern, no more than a few minutes walk from the meeting venue, and within easy walking distance of the city centre and tourist areas. Options include:
+  - [Hampton by Hilton Utrecht Central Station](https://www.hilton.com/en/hotels/amsunhx-hampton-utrecht-central-station/)
+  - [Crowne Plaza Utrecht - Central Station](https://www.ihg.com/crowneplaza/hotels/us/en/utrecht/utcur/hoteldetail)
+  - [NH Utrecht](https://www.nh-hotels.com/en/hotel/nh-utrecht)
+  - [Leonardo Hotel Utrecht City Center](https://www.leonardo-hotels.nl/utrecht/leonardo-hotel-utrecht-city-center)
+- Also very close to the station is [BUNK](https://wearebunk.com/utrecht/), which provides smaller, cheaper rooms and sleeping “pods” in a converted church.
+- The [historic centre of Utrecht](https://www.google.com/maps/search/hotel+in+Utrecht/@52.0906155,5.1171469,15.73z/data=!4m7!2m6!3m5!2sUtrecht+Centraal!3s0x47c66f5d6556b979:0xb88d703d634c4d6e!4m2!1d5.1099143!2d52.0894278?entry=ttu) is an easy stroll away from the venue. It provides a wide range of accommodation options, from basic tourist hotels & hostels to super-luxury suites, right in the heart of the city's social and dining centre. Search Google or Booking.com and take your pick...
+- Public transport in Utrecht is pretty good ([see above](#gettingaround)), so don't be afraid of booking something a bit further out from the centre if it fits your budget (or your desire for quiet surroundings) better. You could try:
+  - [Hotel Ibis Utrecht](https://www.ibis-hotel-utrecht.nl/en/)
+  - [Hotel Mitland](https://www.mitland.nl)
+  - [2L De Blend](https://www.2ldeblend.nl)
+
+Note that we not negotiated a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
+
 <a name="gettingaround"/>
 
 ### Getting around in the city
@@ -67,34 +87,23 @@ As a visitor, you'll want the “anonymous OV-chipkaart”, which you can purcha
 
 For route planning and finding your way, both Google and Apple Maps provide information on public transport in the Netherlands; they work fine, but many folks prefer [9292](https://9292.nl/en/) which is maintained locally and may have more up-to-date information.
 
-<a name="lodging"/>
+<a name="childcare">
 
-### Lodging
+### Childcare
 
-Given that the meeting venue is right in the heart of Utrecht, you have a few different options for accommodation:
+We aren't able to provide childcare at the meeting venue.
+However, if you are bringing children with you, you may find the following useful:
 
-- The [area around the station](https://www.google.com/maps/search/hotel+near+Utrecht+Centraal,+Utrecht/@52.0894449,5.1066037,16.37z?entry=ttu) has a range of business-focused hotels. These are modern, no more than a few minutes walk from the meeting venue, and within easy walking distance of the city centre and tourist areas. Options include:
-  - [Hampton by Hilton Utrecht Central Station](https://www.hilton.com/en/hotels/amsunhx-hampton-utrecht-central-station/)
-  - [Crowne Plaza Utrecht - Central Station](https://www.ihg.com/crowneplaza/hotels/us/en/utrecht/utcur/hoteldetail)
-  - [NH Utrecht](https://www.nh-hotels.com/en/hotel/nh-utrecht)
-  - [Leonardo Hotel Utrecht City Center](https://www.leonardo-hotels.nl/utrecht/leonardo-hotel-utrecht-city-center)
-- Also very close to the station is [BUNK](https://wearebunk.com/utrecht/), which provides smaller, cheaper rooms and sleeping “pods” in a converted church.
-- The [historic centre of Utrecht](https://www.google.com/maps/search/hotel+in+Utrecht/@52.0906155,5.1171469,15.73z/data=!4m7!2m6!3m5!2sUtrecht+Centraal!3s0x47c66f5d6556b979:0xb88d703d634c4d6e!4m2!1d5.1099143!2d52.0894278?entry=ttu) is an easy stroll away from the venue. It provides a wide range of accommodation options, from basic tourist hotels & hostels to super-luxury suites, right in the heart of the city's social and dining centre. Search Google or Booking.com and take your pick...
-- Public transport in Utrecht is pretty good ([see above](#gettingaround)), so don't be afraid of booking something a bit further out from the centre if it fits your budget (or your desire for quiet surroundings) better. You could try:
-  - [Hotel Ibis Utrecht](https://www.ibis-hotel-utrecht.nl/en/)
-  - [Hotel Mitland](https://www.mitland.nl)
-  - [2L De Blend](https://www.2ldeblend.nl)
+- [24NANNIES](https://24nannies.nl/en/) can provide in-hotel childcare.
+- There's a list of expat-friendly daycare options provided by [I AM EXPAT](https://www.iamexpat.nl/expat-info/family-kids/day-care-childcare-netherlands/utrecht); one of them may be able to help.
 
-Note that we not negotiated a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
+Note that we can't provide personal experience or recommendations for any of these options.
 
 <a name="maillist"/>
 
 ### Mailing List
 
 No dedicated mailing list. If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
-
-
-
 
 <a name="meetingloc"/>
 
