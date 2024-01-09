@@ -258,7 +258,7 @@ While your LOC hasn't been able to try everything in the area, the following are
 - Indonesian food is very popular in the Netherlands.
   Try [Selamat Makan](https://selamat-makan.nl) or [Djakarta](https://djakarta.nl), and ask for the “[rijsttafel](https://en.wikipedia.org/wiki/Rijsttafel)”.
 - If you feel like splashing out, try [El Quatarine](https://elqatarijne.nl/en/) or venture a bit further out from the centre and check out [Badhuis](https://www.restaurantbadhuis.nl).
-
+- Also further from the centre — but worth the trip — is [Oproer Biercafe](https://www.oproerbrouwerij.nl/pages/oproer-biercafe-utrecht) with a great range of local beers and vegan food.
 
 [(Back to top)](#top)
 
