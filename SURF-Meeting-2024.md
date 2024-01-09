@@ -247,7 +247,17 @@ Community:
 
 ## Local Restaurants
 
-(LOC to fill this out.)
+The meeting venue is right in the heart of Utrecht; there are _many_ options for dining and socializing close by, so you are sure to find something that suits your taste and your budget.
+While your LOC hasn't been able to try everything in the area, the following are personal favourites:
+
+- [Tijm](https://tijmutrecht.nl) provides light meals and decent coffee right in the centre of town.
+- [Anjappar](https://anjappar.nl) is great for a curry, and is just a few minutes walk from the meeting venue.
+- [SONMAT](https://www.sonmat.nl) is a little further away, but serves exceptional Korean fried chicken.
+- [GGULMAT](https://ggulmat.nl) is the sister of SONMAT, focused on bibimbap.
+- Indonesian food is very popular in the Netherlands.
+  Try [Selamat Makan](https://selamat-makan.nl) or [Djakarta](https://djakarta.nl), and ask for the “[rijsttafel](https://en.wikipedia.org/wiki/Rijsttafel)”.
+- If you feel like splashing out, try [El Quatarine](https://elqatarijne.nl/en/) or venture a bit further out from the centre and check out [Badhuis](https://www.restaurantbadhuis.nl).
+
 
 [(Back to top)](#top)
 
