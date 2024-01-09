@@ -54,10 +54,18 @@ The meeting venue is right next to the central station, and a short walk from th
 You should easily be able to find everything you need without ever needing to use public transport.
 However, if you do want to go a bit further afield, the following may be helpful.
 
-Cycling is [ubiquitous](https://www.youtube.com/watch?v=39HccrR-ojI) throughout the Netherlands, and there is excellent bike infrastructure in Utrecht (including the [world's largest bike garage](https://www.atlasobscura.com/articles/worlds-biggest-bike-garage-utrecht)... which is almost directly underneath our meeting venue). If you aren't a confident cyclist, you may find it a bit intimidating, but if you're willing to give it a go there's a [bike rental place](https://www.google.com/maps/place/Bike2go.+Rent+a+Bike,+Bike+Sale,+Bike+Repair.+rentabikecompany.com+Bike+rental+Utrecht./@52.0921326,5.0931233,15z/data=!4m10!1m2!2m1!1sbike2go+utrecht!3m6!1s0x47c66f0019c9e3b1:0x5141bebc94eefa1c!8m2!3d52.0921333!4d5.110633!15sCg9iaWtlMmdvIHV0cmVjaHRaESIPYmlrZTJnbyB1dHJlY2h0kgENYmljeWNsZV9zdG9yZeABAA!16s%2Fg%2F11rfrv13k2?entry=ttu) very close to the meeting venue. Be aware that nobody here wears a helmet or special clothing when using a regular “city” bike to get around; the bike shop will probably rent you a helmet if you need one, but they might look at you funny. You do, however, need working lights if you are cycling after dark.
+Cycling is [ubiquitous](https://www.youtube.com/watch?v=39HccrR-ojI) throughout the Netherlands, and there is excellent bike infrastructure in Utrecht (including the [world's largest bike garage](https://www.atlasobscura.com/articles/worlds-biggest-bike-garage-utrecht), which is almost directly underneath our meeting venue).
+If you aren't a confident cyclist, you may find it a bit intimidating, but if you're willing to give it a go there's a [bike rental place](https://www.google.com/maps/place/Bike2go.+Rent+a+Bike,+Bike+Sale,+Bike+Repair.+rentabikecompany.com+Bike+rental+Utrecht./@52.0921326,5.0931233,15z/data=!4m10!1m2!2m1!1sbike2go+utrecht!3m6!1s0x47c66f0019c9e3b1:0x5141bebc94eefa1c!8m2!3d52.0921333!4d5.110633!15sCg9iaWtlMmdvIHV0cmVjaHRaESIPYmlrZTJnbyB1dHJlY2h0kgENYmljeWNsZV9zdG9yZeABAA!16s%2Fg%2F11rfrv13k2?entry=ttu) very close to the meeting venue.
+Be aware that nobody here wears a helmet or special clothing when using a regular “city” bike to get around; the bike shop will probably rent you a helmet if you need one, but they might look at you funny.
+You do, however, need working lights if you are cycling after dark.
 
 Otherwise, Utrecht has a good bus network, a few trams, and excellent connections to the main rail system.
+Local busses and trams are operated by [U-OV](https://www.u-ov.info/direct-naar/english), while [NS](https://www.ns.nl/en) operates most of the mainline rail services across the country. Both of them will sell you a range of different ticket types — see their sites for details — but if you plan to make a lot of use of public transport you may find it convenient to buy an OV-chipkaart (“public transport chip card”).
+This is a smartcard onto which you can load credit and then use it for travel across the entire Dutch public transport network, regardless of provider, by simply swiping in & out.
+NS provides [a nice summary of how it works](https://www.ns.nl/en/travel-information/traveling-with-the-ov-chipkaart).
+As a visitor, you'll want the “anonymous OV-chipkaart”, which you can purchase from ticket machines at any station for a one-off cost of €7.50.
 
+For route planning and finding your way, both Google and Apple Maps provide information on public transport in the Netherlands; they work fine, but many folks prefer [9292](https://9292.nl/en/) which is maintained locally and may have more up-to-date information.
 
 <a name="lodging"/>
 
