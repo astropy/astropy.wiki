@@ -254,6 +254,7 @@ While your LOC hasn't been able to try everything in the area, the following are
 - [Anjappar](https://anjappar.nl) is great for a curry, and is just a few minutes walk from the meeting venue.
 - [SONMAT](https://www.sonmat.nl) is a little further away, but serves exceptional Korean fried chicken.
 - [GGULMAT](https://ggulmat.nl) is the sister of SONMAT, focused on bibimbap.
+- [Miss Tajine](https://misstajine.com/en/) has an amazing range of Moroccan-style stews and soups.
 - Indonesian food is very popular in the Netherlands.
   Try [Selamat Makan](https://selamat-makan.nl) or [Djakarta](https://djakarta.nl), and ask for the “[rijsttafel](https://en.wikipedia.org/wiki/Rijsttafel)”.
 - If you feel like splashing out, try [El Quatarine](https://elqatarijne.nl/en/) or venture a bit further out from the centre and check out [Badhuis](https://www.restaurantbadhuis.nl).
