@@ -60,6 +60,7 @@ Given that the meeting venue is right in the heart of Utrecht, you have a few di
   - [NH Utrecht](https://www.nh-hotels.com/en/hotel/nh-utrecht)
   - [Leonardo Hotel Utrecht City Center](https://www.leonardo-hotels.nl/utrecht/leonardo-hotel-utrecht-city-center)
   - [Inntel Utrecht Centre](https://www.inntelhotelsutrechtcentre.nl/en/)
+  - [Park Plaza Utrecht](https://www.radissonhotels.com/en-us/hotels/park-plaza-utrecht)
 - Also very close to the station is [BUNK](https://wearebunk.com/utrecht/), which provides smaller, cheaper rooms and sleeping “pods” in a converted church.
 - The [historic centre of Utrecht](https://www.google.com/maps/search/hotel+in+Utrecht/@52.0906155,5.1171469,15.73z/data=!4m7!2m6!3m5!2sUtrecht+Centraal!3s0x47c66f5d6556b979:0xb88d703d634c4d6e!4m2!1d5.1099143!2d52.0894278?entry=ttu) is an easy stroll away from the venue. It provides a wide range of accommodation options, from basic tourist hotels & hostels to super-luxury suites, right in the heart of the city's social and dining centre. Search Google or Booking.com and take your pick...
 - Public transport in Utrecht is pretty good ([see above](#gettingaround)), so don't be afraid of booking something a bit further out from the centre if it fits your budget (or your desire for quiet surroundings) better. You could try:
