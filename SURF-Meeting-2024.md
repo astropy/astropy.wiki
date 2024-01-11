@@ -54,17 +54,19 @@ If you can, come by train.
 
 Given that the meeting venue is right in the heart of Utrecht, you have a few different options for accommodation:
 
-- The [area around the station](https://www.google.com/maps/search/hotel+near+Utrecht+Centraal,+Utrecht/@52.0894449,5.1066037,16.37z?entry=ttu) has a range of business-focused hotels. These are modern, no more than a few minutes walk from the meeting venue, and within easy walking distance of the city centre and tourist areas. Options include:
+- The [area around the station](https://www.google.com/maps/search/hotel+near+Utrecht+Centraal,+Utrecht/@52.0894449,5.1066037,16.37z?entry=ttu) has a range of business-focused hotels. These are modern, no more than a few minutes walk from the meeting venue, and within easy walking distance of the city centre and tourist areas. Options include (in no particular order):
   - [Hampton by Hilton Utrecht Central Station](https://www.hilton.com/en/hotels/amsunhx-hampton-utrecht-central-station/)
   - [Crowne Plaza Utrecht - Central Station](https://www.ihg.com/crowneplaza/hotels/us/en/utrecht/utcur/hoteldetail)
   - [NH Utrecht](https://www.nh-hotels.com/en/hotel/nh-utrecht)
   - [Leonardo Hotel Utrecht City Center](https://www.leonardo-hotels.nl/utrecht/leonardo-hotel-utrecht-city-center)
+  - [Inntel Utrecht Centre](https://www.inntelhotelsutrechtcentre.nl/en/)
 - Also very close to the station is [BUNK](https://wearebunk.com/utrecht/), which provides smaller, cheaper rooms and sleeping “pods” in a converted church.
 - The [historic centre of Utrecht](https://www.google.com/maps/search/hotel+in+Utrecht/@52.0906155,5.1171469,15.73z/data=!4m7!2m6!3m5!2sUtrecht+Centraal!3s0x47c66f5d6556b979:0xb88d703d634c4d6e!4m2!1d5.1099143!2d52.0894278?entry=ttu) is an easy stroll away from the venue. It provides a wide range of accommodation options, from basic tourist hotels & hostels to super-luxury suites, right in the heart of the city's social and dining centre. Search Google or Booking.com and take your pick...
 - Public transport in Utrecht is pretty good ([see above](#gettingaround)), so don't be afraid of booking something a bit further out from the centre if it fits your budget (or your desire for quiet surroundings) better. You could try:
   - [Hotel Ibis Utrecht](https://www.ibis-hotel-utrecht.nl/en/)
   - [Hotel Mitland](https://www.mitland.nl)
   - [2L De Blend](https://www.2ldeblend.nl)
+  - [Moxy Utrecht](https://www.marriott.com/en-us/hotels/amsou-moxy-utrecht/overview/)
 
 Note that we not negotiated a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
 
