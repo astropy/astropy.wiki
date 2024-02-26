@@ -8,7 +8,7 @@ The Astropy Project is a community effort to develop a single core package for A
 
 ## For developers
 
-* [[Release Calendar|(wiki/Release-Calendar]]
+* [[Release Calendar|Release-Calendar]]
 * [v6.0 RC Testing](wiki/v6.0-RC-Testing)
 * [Regular Telecon Schedule](wiki/Regular-telecon-schedule)
 * Astropy Proposals for Enhancements: [what is it?](wiki/Astropy-Proposals-for-Enhancements), [status](wiki/APE-Overview)
