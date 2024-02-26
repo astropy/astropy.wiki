@@ -2,6 +2,8 @@ Welcome to the Astropy wiki!
 
 The Astropy Project is a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages. More information about Astropy is available from our [homepage](https://www.astropy.org), and you can find the documentation at [https://docs.astropy.org/](https://docs.astropy.org/).
 
+Note: There are a lot of outdated pages in this wiki and not all of them are listed here. When in doubt, [please reach out to the Astropy Project](https://www.astropy.org/help.html) for clarification. Thanks!
+
 ## For users:
 
 * OUTDATED: [[Survey on spectral data processing and analysis needs and priorities|SpectralAnalysisRoadmap]]
@@ -11,9 +13,12 @@ The Astropy Project is a community effort to develop a single core package for A
 * [[Release Calendar|Release-Calendar]]
 * [Astropy Proposals for Enhancements](https://github.com/astropy/astropy-APEs)
 * [[Meetings | Meetings]]
+* Sub-package maintainers: [https://www.astropy.org/team](https://www.astropy.org/team)
+
+Might need updating:
+
 * [[Distribution|Distribution]]
 * [[Issue labeling conventions|Issue-labeling-convention]]
-* Sub-package maintainers: [https://www.astropy.org/team](https://www.astropy.org/team)
 
 ## RC testing
 
