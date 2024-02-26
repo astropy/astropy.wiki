@@ -15,6 +15,12 @@ The Astropy Project is a community effort to develop a single core package for A
 * [[Issue labeling conventions|Issue-labeling-convention]]
 * Sub-package maintainers: [https://www.astropy.org/team](https://www.astropy.org/team)
 
+## RC testing
+
+* [[v6.0 RC testing|v6.0-RC-Testing]]
+
+Or you can type "rc" in the wiki search box and scroll down.
+
 ## Google Summer of Code
 
 (Astropy is currently not participating in GSoC.)
