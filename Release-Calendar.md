@@ -4,7 +4,7 @@ Event                  | Scheduled Date | Actual Date / <br> Branching for FF
 ---------------------- | -------------- | -----------
 v6.1 Release           |                | 
 v6.1 Release Candidate | 2024-04-26     | 
-v6.1 Feature Freeze    | 2024-04-19     | 
+v6.1 Feature Freeze    | 2024-04-19     | 2024-04-04
 v6.0 Release           |                | 2023-11-27
 v6.0 Release Candidate | 2023-11-03     | 2023-11-09
 v6.0 Feature Freeze    | 2023-10-27     | 2023-10-28
