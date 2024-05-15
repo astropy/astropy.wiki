@@ -70,7 +70,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## LOC
 
-* Eric Jeschke (NAOJ)
-* Jennie Berghuis (NOIRLab)
+* Eric Jeschke (Subaru, NAOJ)
+* Jennie Berghuis (Gemini North, OIRLab)
 
 [(Back to top)](#top)
