@@ -1,6 +1,14 @@
 # Astropy Learning at Observatories of HAwaii (ALOHA)
 
-Add motivation and link to FR here.
+As per the [Out-of-cycle funding request: Astropy workshops at Hawaiian observatories](https://github.com/astropy/astropy-project/pull/352) funding request (between Cycles 3 and 4), Astropy will hold a series of one-day Astropy workshops/open consultation with major observatories in Hawaii (Subaru, Gemini, Keck, CFHT, SMA, etc.) over the course of one week, culminating in a day of open "office hours" by the Astropy Project team.
+
+The goal of the workshops is threefold:
+
+* Increase the adoption of Astropy (both core `astropy` and Astropy Affiliated packages) in the workflow of the Hawaiian observatories.
+* Encourage participation of observatory scientists and developers in the development of `astropy` and Astropy Affiliated packages.
+* Identify priority areas for Astropy development to facilitate adoption of `astropy` and Astropy Affiliated packages.
+
+Contents:
 
 * [Logistics](#logistics)
 * [Agenda](#agenda)
@@ -12,9 +20,9 @@ Add motivation and link to FR here.
 
 ## Logistics
 
-**Hosts:** NAOJ, NOIRLab, Keck Observatory\
+**Hosts:** Subaru and Keck\
 **Dates:** December 2–6, 2024\
-**Venue:** Hilo, HI, USA\
+**Venue:** Hilo/Waimea, HI, USA\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
 
 [(Back to top)](#top)
@@ -23,27 +31,35 @@ Add motivation and link to FR here.
 
 ## Agenda
 
-(SOC to add details and update as needed.)
+We will deliver two large workshops, one in Hilo at Subaru and one in Waimea at Keck, with a less formal training session and opportunities for one-on-one help the next day at each observatory.
+
+The rough outline of each workshop day will be:
+
+1. Brief overview of `astropy` and Astropy Affiliated packages (30 minutes)
+2. More detailed presentation on those areas that the observatories have indicated are of greatest interest to them (2 hours)
+3. Lunch (1 hour)
+4. Deeper dive into additional topics identified in the morning session (1 hour)
+5. Office hours/"code along" help with astronomers and developers to facilitate moving towards an Astropy-based workflow (2 hours)
 
 ### Day 1: December 2, 2024
 
-(Schedule here.)
+(Schedule and location here.)
 
 ### Day 2: December 3, 2024
 
-(Schedule here.)
+(Schedule and location here.)
 
 ### Day 3: December 4, 2024
 
-(Schedule here.)
+(Schedule and location here.)
 
 ### Day 4: December 5, 2024
 
-(Schedule here.)
+(Schedule and location here.)
 
 ### Day 5: December 6, 2024
 
-(Schedule here.)
+(Schedule and location here.)
 
 [(Back to top)](#top)
 
