@@ -12,7 +12,7 @@ Add motivation and link to FR here.
 
 ## Logistics
 
-**Hosts:** Subaru and Keck\
+**Hosts:** NAOJ and NOIRLab\
 **Dates:** December 2–6, 2024\
 **Venue:** Hilo, HI, USA\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)\
