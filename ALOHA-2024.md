@@ -12,7 +12,7 @@ Add motivation and link to FR here.
 
 ## Logistics
 
-**Hosts:** NAOJ and NOIRLab\
+**Hosts:** NAOJ, NOIRLab, Keck Observatory\
 **Dates:** December 2–6, 2024\
 **Venue:** Hilo, HI, USA\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
@@ -71,6 +71,6 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 ## LOC
 
 * Eric Jeschke (Subaru, NAOJ)
-* Jennie Berghuis (Gemini North, OIRLab)
+* Jennie Berghuis (Gemini North, NOIRLab)
 
 [(Back to top)](#top)
