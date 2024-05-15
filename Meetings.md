@@ -13,4 +13,4 @@
 
 # Other Meetings
 
-[[ALOHA, 2024 | ALOHA-2024]]
+* [[ALOHA, 2024 | ALOHA-2024]]
