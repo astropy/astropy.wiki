@@ -15,7 +15,7 @@ Add motivation and link to FR here.
 **Hosts:** NAOJ and NOIRLab\
 **Dates:** December 2–6, 2024\
 **Venue:** Hilo, HI, USA\
-**Timezone:** Hawaii-Aleutian Standard Time (GMT-10)\
+**Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
 
 [(Back to top)](#top)
 
