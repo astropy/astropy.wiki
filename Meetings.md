@@ -1,3 +1,5 @@
+# Astropy Coordination Meetings
+
 * [[SURF Meeting, 2024 | SURF-Meeting-2024]]
 * [[MIT Meeting, 2023 | MITMeeting2023]]
 * Virtual Meeting, 2022
@@ -8,3 +10,7 @@
 * [[Yale Meeting, 7-8 October 2013 | YaleMeeting2013]]
 * [[STScI Meeting, 9-10 October 2012 | STScIMeeting2012]] - [[Minutes | https://github.com/astropy/astropy/wiki/Minutes-for-AstroPy-Meeting-2012]]
 * [[CfA Meeting, 12-14 October 2011 | CfAMeeting2011]] - [[Agenda | https://github.com/astropy/astropy/wiki/CfAMeeting2011Agenda]] - [[Minutes | https://github.com/astropy/astropy/wiki/CfAMeeting2011Minutes]]
+
+# Other Meetings
+
+TBD
