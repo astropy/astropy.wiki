@@ -177,6 +177,7 @@ If you are not on this list, but plan to attend, please contact SOC. *Note: This
 
 * Tom Aldcroft
 * Larry Bradley (remote)
+* Clara Brasseur
 * Simon Conseil (remote)
 * Matt Craig (remote)
 * Kelle Cruz (remote)
@@ -189,10 +190,12 @@ If you are not on this list, but plan to attend, please contact SOC. *Note: This
 * Aarya Patil
 * Timothy Pickering
 * Robert Queenin (remote)
+* Clément Robert
 * Thomas Robitaille
 * Nathaniel Starkman (remote)
 * John Swinbank
 * Maggie Trimpin (remote)
+* Eero Vaher
 * Benjamin Alan Weaver
 
 [(Back to top)](#top)
