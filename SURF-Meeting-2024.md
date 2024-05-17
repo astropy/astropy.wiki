@@ -175,8 +175,25 @@ You can also join using `matrix` at ...? (SOC should troll Stuart Mumford about 
 
 If you are not on this list, but plan to attend, please contact SOC. *Note: This is the initial sign-up, not a record of actual participation.*
 
-* ???
-* ???
+* Tom Aldcroft
+* Larry Bradley (remote)
+* Simon Conseil (remote)
+* Matt Craig (remote)
+* Kelle Cruz (remote)
+* Nadia Dencheva
+* Sarvesh Gharat
+* Moritz Günther (remote)
+* Derek Homeier
+* Pey-Lian Lim
+* Brett Morris (remote)
+* Aarya Patil
+* Timothy Pickering
+* Robert Queenin (remote)
+* Thomas Robitaille
+* Nathaniel Starkman (remote)
+* John Swinbank
+* Maggie Trimpin (remote)
+* Benjamin Alan Weaver
 
 [(Back to top)](#top)
 
