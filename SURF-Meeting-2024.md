@@ -191,7 +191,7 @@ If you are not on this list, but plan to attend, please contact SOC. *Note: This
 * Timothy Pickering
 * Robert Queenin (remote)
 * Clément Robert
-* Thomas Robitaille
+* Thomas Robitaille (remote)
 * Nathaniel Starkman (remote)
 * John Swinbank
 * Maggie Trimpin (remote)
