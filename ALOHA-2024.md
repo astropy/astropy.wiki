@@ -43,23 +43,33 @@ The rough outline of each workshop day will be:
 
 ### Day 1: December 2, 2024
 
-(Schedule and location here.)
+Subaru workshop day 1 (tentative).
+
+(Schedule here.)
 
 ### Day 2: December 3, 2024
 
-(Schedule and location here.)
+Subaru workshop day 2 (follow-up activities, tentative).
+
+(Schedule here.)
 
 ### Day 3: December 4, 2024
 
-(Schedule and location here.)
+Keck workshop day 1 (tentative).
+
+(Schedule here.)
 
 ### Day 4: December 5, 2024
 
-(Schedule and location here.)
+Keck workshop day 2 (follow-up activities, tentative).
+
+(Schedule here.)
 
 ### Day 5: December 6, 2024
 
-(Schedule and location here.)
+Site tours (Q&A with staff, tentative).
+
+(Schedule here.)
 
 [(Back to top)](#top)
 
