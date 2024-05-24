@@ -226,7 +226,7 @@ Moderator: ???
 * 1:30 - 2:00: State of Astropy (Derek)
 * 2:00 - 2:30: Roadmap: Annual review (Clara)
 * 2:30 - 2:45: Coffee break
-* 2:45 - 5:30 4:30: Finance (Aarya will lead) (discussion can continue in a breakout session if not enough time)
+* 2:45 - 4:30: Finance (Aarya) (discussion can continue in a breakout session if not enough time)
 * 4:30: 5:00 Vote for break out session for Tuesday
 
 ### Day 2: June 11, 2024
