@@ -221,38 +221,38 @@ Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy
 
 Moderator: ???
 
-09:00 AM - 12:00 PM : general / break out session TBD
-12:00 PM - 01:30 PM: Lunch
-1:30 - 2:00: State of Astropy (Derek)
-2:00 - 2:30: Roadmap: Annual review (Clara)
-2:30 - 2:45: Coffee break
-2:45 - 5:30 4:30: Finance (Aarya will lead) (discussion can continue in a breakout session if not enough time)
-4:30: 5:00 Vote for break out session for Tuesday
+* 09:00 AM - 12:00 PM : general / break out session TBD
+* 12:00 PM - 01:30 PM: Lunch
+* 1:30 - 2:00: State of Astropy (Derek)
+* 2:00 - 2:30: Roadmap: Annual review (Clara)
+* 2:30 - 2:45: Coffee break
+* 2:45 - 5:30 4:30: Finance (Aarya will lead) (discussion can continue in a breakout session if not enough time)
+* 4:30: 5:00 Vote for break out session for Tuesday
 
 ### Day 2: June 11, 2024
 
 Moderator: ???
 
-9:00 - 12:30: breakout sessions
-12:30 - 2:00: lunch
-2:00 - 2:30: State of APEs
-2:30 - 3:00: Community engagement (DEI, and community report) (Erik T)
-3:00 - 3:30: Discussion on strategic planning role (Kelle)
-3:30 - 4:00 coffee and vote for breakout sessions for Wednesday
-4:00 - 4:30: infrastructure report (Pey-Lian)
-4:30 - 5:00: technical discussion: typing (Eero)
+* 9:00 - 12:30: breakout sessions
+* 12:30 - 2:00: lunch
+* 2:00 - 2:30: State of APEs
+* 2:30 - 3:00: Community engagement (DEI, and community report) (Erik T)
+* 3:00 - 3:30: Discussion on strategic planning role (Kelle)
+* 3:30 - 4:00 coffee and vote for breakout sessions for Wednesday
+* 4:00 - 4:30: infrastructure report (Pey-Lian)
+* 4:30 - 5:00: technical discussion: typing (Eero)
 
 ### Day 3: June 12, 2024
 
 Moderator: ???
 
-9:00 - 12:30: breakout sessions
-12:30 - 2:00: lunch
-2:00 - 2:30: Discussion: Are there big missing pieces in the astropy ecosystem?
-2:30 - 3:00: Status and plans for spectral work in astropy ()
-3:00 - 3:30: coffee break
-3:30 -4: technical discussion: array API (Marten)
-4- 5: Open at the moment (we can potentially expand the time for technical discussions)
+* 9:00 - 12:30: breakout sessions
+* 12:30 - 2:00: lunch
+* 2:00 - 2:30: Discussion: Are there big missing pieces in the astropy ecosystem?
+* 2:30 - 3:00: Status and plans for spectral work in astropy ()
+* 3:00 - 3:30: coffee break
+* 3:30 - 4: technical discussion: array API (Marten)
+* 4 - 5: Open at the moment (we can potentially expand the time for technical discussions)
 
 ### Day 4: June 13, 2024
 
