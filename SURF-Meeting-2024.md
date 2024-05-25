@@ -219,7 +219,7 @@ Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy
 
 ### Day 1: June 10, 2024
 
-Moderator: ???
+Moderator: Nadia
 
 * 09:00 AM - 12:00 PM : general / break out session TBD
 * 12:00 PM - 01:30 PM: Lunch
@@ -231,7 +231,7 @@ Moderator: ???
 
 ### Day 2: June 11, 2024
 
-Moderator: ???
+Moderator: Derek
 
 * 9:00 - 12:30: breakout sessions
 * 12:30 - 2:00: lunch
@@ -244,7 +244,7 @@ Moderator: ???
 
 ### Day 3: June 12, 2024
 
-Moderator: ???
+Moderator: Tim
 
 * 9:00 - 12:30: breakout sessions
 * 12:30 - 2:00: lunch
