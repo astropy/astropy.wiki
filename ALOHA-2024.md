@@ -25,6 +25,8 @@ Contents:
 **Venue:** Hilo/Waimea, HI, USA\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
 
+Subaru Telescope: 650 North Aohoku Place, Hilo, HI 96720
+
 [(Back to top)](#top)
 
 <a name="agenda"/>
