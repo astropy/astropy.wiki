@@ -297,6 +297,7 @@ The meeting venue is right in the heart of Utrecht; there are _many_ options for
 While your LOC hasn't been able to try everything in the area, the following are personal favourites:
 
 - [Tijm](https://tijmutrecht.nl) provides light meals and decent coffee right in the centre of town.
+- [Blackbird](https://www.blackbirdcoffee.nl) is probably the best local speciality coffee place.
 - [Anjappar](https://anjappar.nl) is great for a curry, and is just a few minutes walk from the meeting venue.
 - [SONMAT](https://www.sonmat.nl) is a little further away, but serves exceptional Korean fried chicken.
 - [GGULMAT](https://ggulmat.nl) is the sister of SONMAT, focused on bibimbap.
