@@ -22,10 +22,12 @@ Contents:
 
 **Hosts:** Subaru and Keck\
 **Dates:** December 2–6, 2024\
-**Venue:** Hilo/Waimea, HI, USA\
+**Venue:**\
+🔭 Subaru Telescope: 650 North Aohoku Place, Hilo, HI 96720\
+🔭 W. M. Keck Observatory Headquarters: 65-1120 Mamalahoa Hwy, Waimea, HI 96743\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
 
-Subaru Telescope: 650 North Aohoku Place, Hilo, HI 96720
+
 
 [(Back to top)](#top)
 
