@@ -185,7 +185,7 @@ If you are not on this list, but plan to attend, please contact SOC. *Note: This
 * Sarvesh Gharat
 * Moritz Günther (remote)
 * Derek Homeier
-* Jeff Jennings (remote)
+* Jeff Jennings
 * Marten van Kerkwijk
 * Pey-Lian Lim
 * Brett Morris (remote)
