@@ -185,11 +185,14 @@ If you are not on this list, but plan to attend, please contact SOC. *Note: This
 * Sarvesh Gharat
 * Moritz Günther (remote)
 * Derek Homeier
+* Jeff Jennings (remote)
 * Marten van Kerkwijk
 * Pey-Lian Lim
 * Brett Morris (remote)
+* Stuart Mumford
 * Aarya Patil
 * Timothy Pickering
+* Adrian Price-Whelan (remote)
 * Robert Queenin (remote)
 * Clément Robert
 * Thomas Robitaille (remote)
