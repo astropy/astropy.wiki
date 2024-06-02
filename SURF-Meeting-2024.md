@@ -238,7 +238,7 @@ Moderator: Derek
 
 * 9:00 - 12:30: breakout sessions
 * 12:30 - 2:00: lunch
-* 2:00 - 2:30: State of APEs
+* 2:00 - 2:30: State of APEs (Moritz, Tom R)
 * 2:30 - 3:00: Community engagement (DEI, and community report) (Erik T)
 * 3:00 - 3:30: Discussion on strategic planning role (Kelle)
 * 3:30 - 4:00 coffee and vote for breakout sessions for Wednesday
@@ -258,8 +258,6 @@ Moderator: Tim
 * 4 - 5: Open at the moment (we can potentially expand the time for technical discussions)
 
 ### Day 4: June 13, 2024
-
-Moderator: ???
 
 Trip/tutorials/Hack Day (TBD)
 
