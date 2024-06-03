@@ -91,7 +91,7 @@ As a visitor, you'll want the “anonymous OV-chipkaart”, which you can purcha
 
 For route planning and finding your way, both Google and Apple Maps provide information on public transport in the Netherlands; they work fine, but many folks prefer [9292](https://9292.nl/en/) which is maintained locally and may have more up-to-date information.
 
-<a name="childcare">
+<a name="childcare"/>
 
 ### Childcare
 
@@ -107,7 +107,8 @@ Note that we can't provide personal experience or recommendations for any of the
 
 ### Mailing List
 
-No dedicated mailing list. If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
+No dedicated mailing list is available.
+If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
 
 <a name="meetingloc"/>
 
@@ -170,8 +171,8 @@ Please note that Slack is not a place to keep permanent records; if important to
 
 ## Participants
 
-
-If you are not on this list, but plan to attend, please contact SOC. *Note: This is the initial sign-up, not a record of actual participation.*
+If you are not on this list, but plan to attend, please contact the SOC.
+*Note: This is the initial sign-up, not a record of actual participation.*
 
 * Tom Aldcroft
 * Larry Bradley (remote)
