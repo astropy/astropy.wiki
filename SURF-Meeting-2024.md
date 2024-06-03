@@ -247,10 +247,10 @@ Moderator: Derek
 
 * 9:00 - 12:30: breakout sessions
 * 12:30 - 2:00: lunch
-* 2:00 - 2:30: State of APEs
+* 2:00 - 3:00: State of APEs
   * Moritz: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
   * Tom Robitaille: [Guidelines for required and optional dependencies](https://github.com/astropy/astropy-APEs/pull/86)
-* 2:30 - 3:00: Community engagement (DEI, and community report) (Erik T)
+  * Tom Robitaille: [Public API](https://github.com/astropy/astropy-APEs/pull/85)
 * 3:00 - 3:30: Discussion on strategic planning role (Kelle)
 * 3:30 - 4:00 coffee and vote for breakout sessions for Wednesday
 * 4:00 - 4:30: infrastructure report (Pey-Lian)
@@ -265,8 +265,9 @@ Moderator: Tim
 * 2:00 - 2:30: Discussion: Are there big missing pieces in the astropy ecosystem?
 * 2:30 - 3:00: Status and plans for spectral work in astropy (Tim Pickering)
 * 3:00 - 3:30: coffee break
-* 3:30 - 4: technical discussion: array API (Marten)
-* 4 - 5: Open at the moment (we can potentially expand the time for technical discussions)
+* 3:30 - 4:00: technical discussion: array API (Marten)
+* 4:00 - 4:30: Community engagement (DEI, and community report) (Erik T)
+* 4:30 - 5:00: Plan for hack day
 
 ### Day 4: June 13, 2024
 
