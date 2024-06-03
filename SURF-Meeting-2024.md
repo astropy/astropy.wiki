@@ -115,7 +115,7 @@ Note that we can't provide personal experience or recommendations for any of the
 
 <a name="local"/>
 
-## Local Participation
+## Participating in Person
 
 ### Meeting Location
 
@@ -135,7 +135,7 @@ Details TBD.
 
 <a name="remote"/>
 
-## Connecting Remotely
+## Participating Remotely
 
 ### Joining Meeting Sessions
 
