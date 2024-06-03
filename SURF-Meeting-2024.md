@@ -2,7 +2,9 @@
 
 # 2024 Astropy Coordination Meeting
 
+* [Key Information](#summary)
 * [Logistics](#logistics)
+* [Local Participation](#local)
 * [Remote Participation](#remote)
 * [Attendees](#attendees)
 * [Agenda](#agenda)
@@ -11,16 +13,20 @@
 * [SOC](#soc)
 * [LOC](#loc)
 
+<a name="summary"/>
 
-<a name="logistics"/>
-
-## Logistics
+## Key Information
 
 **Hosts:** [SURF](https://www.surf.nl/) and [ASTRON](https://www.astron.nl/)\
 **Dates:** June 10–14, 2024\
 **Venue:** SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands\
 **Timezone:** Central European Summer Time (GMT+2)\
 **Map:** [Google](https://www.google.com/maps/d/u/0/edit?mid=1ImYqbyepItlW1_10VYR_EuFAZbHNxKE&usp=sharing) (showing venue, accommodation, restaurants, etc)
+
+
+<a name="logistics"/>
+
+## Logistics
 
 ### Travel to Utrecht
 
@@ -103,14 +109,10 @@ However, if you are bringing children with you, you may find the following usefu
 
 Note that we can't provide personal experience or recommendations for any of these options.
 
-<a name="maillist"/>
 
-### Mailing List
+<a name="local"/>
 
-No dedicated mailing list is available.
-If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
-
-<a name="meetingloc"/>
+## Local Participation
 
 ### Meeting Location
 
@@ -151,7 +153,6 @@ Details TBD.
 4. Host and co-host to help people with breakout rooms, as needed.
 5. On the days when this is applicable, moderator needs to remind everyone in breakout rooms to regroup at the end.
 
-
 <a name="slack"/>
 
 ### Slack
@@ -164,6 +165,14 @@ New meeting-specific channels can be created as required; please name them `#mee
 Other non-meeting specific channels are also available for use in the workspace.
 
 Please note that Slack is not a place to keep permanent records; if important topics are discussed, please ensure the outcomes are recorded somewhere more appropriate.
+
+
+### Mailing List
+
+No dedicated mailing list is available.
+If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
+
+<a name="meetingloc"/>
 
 [(Back to top)](#top)
 
