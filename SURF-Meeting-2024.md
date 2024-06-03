@@ -26,9 +26,13 @@
 
 <a name="logistics"/>
 
-## Logistics
+## Travel & Accommodation
 
-### Travel to Utrecht
+### Requests for Financial Assistance
+
+If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding).
+
+### Getting to Utrecht
 
 Utrecht is easily accessibly by air and by rail (and also by car, if that's your thing).
 
@@ -109,7 +113,6 @@ However, if you are bringing children with you, you may find the following usefu
 
 Note that we can't provide personal experience or recommendations for any of these options.
 
-
 <a name="local"/>
 
 ## Local Participation
@@ -124,10 +127,6 @@ You'll arrive at SURF reception; you'll need to register there, and they will di
 `eduroam` is available throughout the SURF building, and is the preferred option if you have an account.
 Failing that, please ask at reception, and they will create a guest account for you.
 
-### Requests for Financial Assistance
-
-If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding).
-
 ### Excursion
 
 Details TBD.
@@ -136,9 +135,11 @@ Details TBD.
 
 <a name="remote"/>
 
-## Remote Participation
+## Connecting Remotely
 
-(SOC to post dial-in info here.)
+### Joining Meeting Sessions
+
+A Zoom (or equivalent) connection will be provided; details will be posted here before the meeting starts.
 
 ☕ **Morning check list for moderators:**
 
