@@ -22,7 +22,6 @@
 **Timezone:** Central European Summer Time (GMT+2)\
 **Map:** [Google](https://www.google.com/maps/d/u/0/edit?mid=1ImYqbyepItlW1_10VYR_EuFAZbHNxKE&usp=sharing) (showing venue, accommodation, restaurants, etc)
 
-
 ### Travel to Utrecht
 
 Utrecht is easily accessibly by air and by rail (and also by car, if that's your thing).
@@ -114,20 +113,23 @@ No dedicated mailing list. If needed, use the astropy-dev mailing list but prepe
 
 ### Meeting Location
 
-(LOC to fill in details here too.)
+Follow the [directions on the SURF website](https://www.surf.nl/en/about-surf/contact-surf) in order to reach the meeting venue (look for “Route description Utrecht”).
+You'll arrive at SURF reception; you'll need to register there, and they will direct you to the meeting roo.
 
-Rooms: (Fill in what meeting rooms are available and AV options.)
+### Connectivity
 
-WiFi: (Fill in details if possible, even if just a "see the paper on the wall" note.)
+`eduroam` is available throughout the SURF building, and is the preferred option if you have an account.
+Failing that, please ask at reception, and they will create a guest account for you.
 
-Building access: (If special consideration is needed like badging, otherwise delete this.)
+### Requests for Financial Assistance
 
-[Request for financial assistance](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding) to attend in-person could be made to the Astropy Finance Committee.
+If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding).
 
-Excursion: (If ASTRON has no interest to give in-person participants a tour, then delete this.)
+### Excursion
+
+Details TBD.
 
 [(Back to top)](#top)
-
 
 <a name="remote"/>
 
@@ -166,12 +168,10 @@ You can also join using `matrix` at ...? (SOC should troll Stuart Mumford about 
 
 [(Back to top)](#top)
 
-
 <a name="attendees"/>
 
-## Attendees
+## Participants
 
-(SOC to fill this in based on sign-up responses, ordered by last name alphabetically.)
 
 If you are not on this list, but plan to attend, please contact SOC. *Note: This is the initial sign-up, not a record of actual participation.*
 
@@ -261,13 +261,13 @@ Moderator: Tim
 
 ### Day 4: June 13, 2024
 
-Trip/tutorials/Hack Day (TBD)
+* Trip (TBD)
 
 ### Day 5: June 14, 2024
 
 Moderator: ???
 
-Trip/tutorials/Hack Day (TBD)
+* Tutorials/Hack Day; details to be forthcoming.
 
 ### Possible breakout/hack/sprint topics
 
