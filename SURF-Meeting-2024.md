@@ -155,16 +155,14 @@ Details TBD.
 
 ### Slack
 
-(SOC to create channels and update this section as needed.)
+John the Astropy Slack workspace [here](http://joinslack.astropy.org/).
 
-To join Astropy Slack workspace: http://joinslack.astropy.org/
+Channels  `#meeting2024-general` and `#meeting2024-logistics` have been created for this meeting.
+New meeting-specific channels can be created as required; please name them `#meeting2024-...` for ease of discoverability.
 
-`#meeting2024-general` and `#meeting2024-logistics`
+Other non-meeting specific channels are also available for use in the workspace.
 
-Other non-meeting specific channels are also available for use in the workspace. New meeting specific channels can be created as needed; please name them `#meeting2024-...` for ease of discoverability.
-
-Slack is not a place to keep permanent records.
-You can also join using `matrix` at ...? (SOC should troll Stuart Mumford about this so he fills in the details here.)
+Please note that Slack is not a place to keep permanent records; if important topics are discussed, please ensure the outcomes are recorded somewhere more appropriate.
 
 [(Back to top)](#top)
 
