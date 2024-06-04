@@ -78,7 +78,7 @@ Given that the meeting venue is right in the heart of Utrecht, you have a few di
   - [2L De Blend](https://www.2ldeblend.nl)
   - [Moxy Utrecht](https://www.marriott.com/en-us/hotels/amsou-moxy-utrecht/overview/)
 
-Note that we not negotiated a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
+Note that we did not negotiate a special rate at any of these hotels, and the above list is by no means comprehensive — there are _lots_ of places you could stay in Utrecht.
 
 <a name="gettingaround"/>
 
