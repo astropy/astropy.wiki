@@ -124,7 +124,7 @@ You'll arrive at SURF reception; you'll need to register there, and they will di
 
 ### Connectivity
 
-`eduroam` is available throughout the SURF building, and is the preferred option if you have an account.
+[Eduroam](https://eduroam.org) is available throughout the SURF building, and is the preferred option if you have an account.
 Failing that, please ask at reception, and they will create a guest account for you.
 
 ### Excursion
