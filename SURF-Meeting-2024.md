@@ -19,7 +19,7 @@
 
 **Hosts:** [SURF](https://www.surf.nl/) and [ASTRON](https://www.astron.nl/)\
 **Dates:** June 10–14, 2024\
-**Venue:** (SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands)[https://www.surf.nl/en/about/contact-with-surf]\
+**Venue:** [SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands(https://www.surf.nl/en/about/contact-with-surf)\
 **Timezone:** Central European Summer Time (GMT+2)\
 **Map:** [Google](https://www.google.com/maps/d/u/0/edit?mid=1ImYqbyepItlW1_10VYR_EuFAZbHNxKE&usp=sharing) (showing venue, accommodation, restaurants, etc)
 
@@ -196,7 +196,7 @@ If you are not on this list, but plan to attend, please contact the SOC.
 * Derek Homeier
 * Jeff Jennings
 * Marten van Kerkwijk
-* Pey-Lian Lim
+* Pey Lian Lim
 * Brett Morris (remote)
 * Stuart Mumford
 * Aarya Patil
@@ -231,43 +231,43 @@ Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy
 
 ### Day 1: June 10, 2024
 
-Moderator: Nadia
+Moderator: Nadia Dencheva
 
-* 09:00 AM - 12:00 PM : general / break out session TBD
-* 12:00 PM - 01:30 PM: Lunch
-* 1:30 - 2:00: State of Astropy (Derek)
-* 2:00 - 2:30: Roadmap: Annual review (Clara)
-* 2:30 - 2:45: Coffee break
-* 2:45 - 4:30: Finance (Aarya) (discussion can continue in a breakout session if not enough time)
-* 4:30: 5:00 Vote for break out session for Tuesday
+* 09:00 AM - 12:00 PM: General / breakout session TBD
+* 12:00 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 02:00 PM: State of Astropy (Derek Homeier)
+* 02:00 PM - 02:30 PM: Roadmap: Annual review (Clara Brasseur)
+* 02:30 PM - 02:45 PM: Coffee break ☕
+* 02:45 PM - 04:30 PM: Finance (Aarya Patil) (discussion can continue in a breakout session if not enough time)
+* 04:30 PM - 05:00 PM: Vote for breakout session for Tuesday
 
 ### Day 2: June 11, 2024
 
-Moderator: Derek
+Moderator: Derek Homeier
 
-* 9:00 - 12:30: breakout sessions
-* 12:30 - 2:00: lunch
-* 2:00 - 3:00: State of APEs
-  * Moritz: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
+* 09:00 AM - 12:30 PM: Breakout sessions
+* 12:30 PM - 02:00 PM: Lunch 🥪
+* 02:00 PM - 03:00 PM: State of APEs
+  * Moritz Günther: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
   * Tom Robitaille: [Guidelines for required and optional dependencies](https://github.com/astropy/astropy-APEs/pull/86)
   * Tom Robitaille: [Public API](https://github.com/astropy/astropy-APEs/pull/85)
-* 3:00 - 3:30: Discussion on strategic planning role (Kelle)
-* 3:30 - 4:00 coffee and vote for breakout sessions for Wednesday
-* 4:00 - 4:30: infrastructure report (Pey-Lian)
-* 4:30 - 5:00: technical discussion: typing (Eero)
+* 03:00 PM - 03:30 PM: Discussion on strategic planning role (Kelle Cruz)
+* 03:30 PM - 04:00 PM: Coffee break ☕, vote for breakout sessions for Wednesday
+* 04:00 PM - 04:30 PM: Infrastructure report (Pey Lian Lim)
+* 04:30 PM - 05:00 PM: Technical discussion: typing (Eero Vaher)
 
 ### Day 3: June 12, 2024
 
-Moderator: Tim
+Moderator: Tim Pickering
 
-* 9:00 - 12:30: breakout sessions
-* 12:30 - 2:00: lunch
-* 2:00 - 2:30: Discussion: Are there big missing pieces in the astropy ecosystem?
-* 2:30 - 3:00: Status and plans for spectral work in astropy (Tim Pickering)
-* 3:00 - 3:30: coffee break
-* 3:30 - 4:00: technical discussion: array API (Marten)
-* 4:00 - 4:30: Community engagement (DEI, and community report) (Erik T)
-* 4:30 - 5:00: Plan for hack day
+* 09:00 AM - 12:30 PM: Breakout sessions
+* 12:30 PM - 02:00 PM: Lunch 🥪
+* 02:00 PM - 02:30 PM: Discussion: Are there big missing pieces in the Astropy ecosystem?
+* 02:30 PM - 03:00 PM: Status and plans for spectral work in Astropy (Tim Pickering)
+* 03:00 PM - 03:30 PM: Coffee break ☕
+* 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
+* 04:00 PM - 04:30 PM: Community engagement (DEI and community report) (Erik Tollerud)
+* 04:30 PM - 05:00 PM: Plan for hack day
 
 ### Day 4: June 13, 2024
 
