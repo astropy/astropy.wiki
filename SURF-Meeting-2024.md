@@ -158,7 +158,7 @@ A Zoom (or equivalent) connection will be provided; details will be posted here 
 
 ### Slack
 
-John the Astropy Slack workspace [here](http://joinslack.astropy.org/).
+Join the Astropy Slack workspace [here](http://joinslack.astropy.org/).
 
 Channels  `#meeting2024-general` and `#meeting2024-logistics` have been created for this meeting.
 New meeting-specific channels can be created as required; please name them `#meeting2024-...` for ease of discoverability.
