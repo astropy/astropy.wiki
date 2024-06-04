@@ -19,7 +19,7 @@
 
 **Hosts:** [SURF](https://www.surf.nl/) and [ASTRON](https://www.astron.nl/)\
 **Dates:** June 10–14, 2024\
-**Venue:** [SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands(https://www.surf.nl/en/about/contact-with-surf)\
+**Venue:** [SURF, Moreelsepark 48, 3511 EP Utrecht, Netherlands](https://www.surf.nl/en/about/contact-with-surf)\
 **Timezone:** Central European Summer Time (GMT+2)\
 **Map:** [Google](https://www.google.com/maps/d/u/0/edit?mid=1ImYqbyepItlW1_10VYR_EuFAZbHNxKE&usp=sharing) (showing venue, accommodation, restaurants, etc)
 
