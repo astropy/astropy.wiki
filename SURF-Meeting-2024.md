@@ -254,6 +254,7 @@ Moderator: Nadia Dencheva
 * 02:00 PM - 02:30 PM: Roadmap: Annual review and [community input](https://github.com/astropy/astropy-project/issues/424) (Clara Brasseur)
 * 02:30 PM - 02:45 PM: Coffee break ☕
 * 02:45 PM - 04:30 PM: Finance (Aarya Patil) (discussion can continue in a breakout session if not enough time)
+  * Report from funded projects?
 * 04:30 PM - 05:00 PM: Vote for breakout session for Tuesday
 
 ### Day 2: June 11, 2024
@@ -282,6 +283,7 @@ Moderator: Tim Pickering
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
 * 04:00 PM - 04:30 PM: Community engagement ([DEI](https://astropy-dei.orgmycology.com/) and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
+  * Future of community manager role (e.g., [astropy.github.com#524](https://github.com/astropy/astropy.github.com/pull/524)
 * 04:30 PM - 05:00 PM: Plan for hack day
 
 ### Day 4: June 13, 2024
@@ -296,15 +298,25 @@ Moderator: ???
 
 ### Possible breakout/hack/sprint topics
 
-(SOC to fill this out based on ideas collected.)
+Note: For after-hours unofficial hack sessions, see https://dutchreview.com/expat/places-to-work-or-study-utrecht/ for places with food and WiFi. The SOC and LOC are not responsible for the choices made in these sessions.
 
 Governance:
 
-* ???
+* Funding: Lessons learned and sustainability; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2051691392
+* Funding request review process; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2052614522 (and several comments above and one below)
+* Roadmap 2025
+* Team page clean-up; also see https://github.com/astropy/astropy.github.com/issues/519
 
 Core:
 
-* ???
+* Array API hack (no more breakout session after the talk on Wednesday); also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1658453056 for ideas.
+* [Quantity 2.0 APE](https://github.com/astropy/astropy-APEs/pull/91) if not already covered in Array API; also see https://github.com/astropy/astropy-APEs/pull/91
+* Changes in implementation or improvements throughout core; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2004836032 and https://github.com/astropy/astropy-project/issues/349#issuecomment-2012840301
+* Using mypy to enforce typing (after Eero's Tuesday talk on typing); also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1877387416
+* ruff [pro](https://github.com/astropy/astropy-project/issues/349#issuecomment-1944267950) and [con](https://github.com/astropy/astropy-project/issues/349#issuecomment-2049931206)
+* Package/code/build security; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2091177737
+* Packing for The Cloud; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1977217634
+* Nathaniel Starkman to demo Astronomy + Copilot; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1904552639
 
 Coordinated/Affiliated Packages:
 
@@ -312,7 +324,10 @@ Coordinated/Affiliated Packages:
 
 Community:
 
-* ???
+* Princess Bride screening; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1904546026
+* Celebrate the completion of Moore grant; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2051684879
+* Science platform; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1845718814
+* Friday tutorials prep, if necessary.
 
 [(Back to top)](#top)
 
