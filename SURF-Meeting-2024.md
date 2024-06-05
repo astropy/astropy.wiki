@@ -32,6 +32,21 @@
 
 If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding).
 
+### Communicating
+
+Effectively everybody you will meet in the [Randstad](https://en.wikipedia.org/wiki/Randstad) — the central, densely populated area of the Netherlands — speaks English at least as well as you do.
+It's usually best not to start a conversation by asking “do you speak English?” — of course they do, and suggesting otherwise implies they are perhaps a bit dim.
+If somebody starts speaking Dutch to you, it's fine to ask “do you mind if we speak English instead?”, or just reply in English.
+
+That said, of course it's nice to have a few Dutch words to hand:
+
+- _Goedemorgen_ / _Goedendag_ / _Goedenavond_ — good morning / day / evening.
+  These are used fairly ubiquitously; it's common to greet strangers this way in a shop, restaurant, etc.
+- _Hoi_ — informal greeting, used with people you know.
+- _Dank je wel_ / _dank u wel_ — thank you.
+  The “je” form is informal; the Dutch use the informal tone with everybody (including strangers) who isn't obviously senior or significantly older.
+- _Tot ziens_ — Goodbye.
+
 ### Getting to Utrecht
 
 Utrecht is easily accessibly by air and by rail (and also by car, if that's your thing).
