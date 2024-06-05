@@ -315,7 +315,7 @@ Core:
 * Using mypy to enforce typing (after Eero's Tuesday talk on typing); also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1877387416
 * ruff [pro](https://github.com/astropy/astropy-project/issues/349#issuecomment-1944267950) and [con](https://github.com/astropy/astropy-project/issues/349#issuecomment-2049931206)
 * Package/code/build security; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2091177737
-* Packing for The Cloud; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1977217634
+* Packaging for The Cloud; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1977217634
 * Nathaniel Starkman to demo Astronomy + Copilot; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1904552639
 
 Coordinated/Affiliated Packages:
