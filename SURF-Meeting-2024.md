@@ -310,7 +310,7 @@ Governance:
 Core:
 
 * Array API hack (no more breakout session after the talk on Wednesday); also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1658453056 for ideas.
-* [Quantity 2.0 APE](https://github.com/astropy/astropy-APEs/pull/91) if not already covered in Array API; also see https://github.com/astropy/astropy-APEs/pull/91
+* [Quantity 2.0 APE](https://github.com/astropy/astropy-APEs/pull/91) if not already covered in Array API; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1921739810
 * Changes in implementation or improvements throughout core; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2004836032 and https://github.com/astropy/astropy-project/issues/349#issuecomment-2012840301
 * Using mypy to enforce typing (after Eero's Tuesday talk on typing); also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1877387416
 * ruff [pro](https://github.com/astropy/astropy-project/issues/349#issuecomment-1944267950) and [con](https://github.com/astropy/astropy-project/issues/349#issuecomment-2049931206)
