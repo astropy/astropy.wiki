@@ -266,7 +266,7 @@ Moderator: Derek Homeier
   * Moritz Günther: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
   * Tom Robitaille: [Guidelines for required and optional dependencies](https://github.com/astropy/astropy-APEs/pull/86)
   * Tom Robitaille: [Public API](https://github.com/astropy/astropy-APEs/pull/85)
-* 03:00 PM - 03:30 PM: Discussion on strategic planning role (Kelle Cruz)
+* 03:00 PM - 03:30 PM: Discussion on [strategic planning role](https://github.com/astropy/astropy.github.com/pull/584) (Kelle Cruz)
 * 03:30 PM - 04:00 PM: Coffee break ☕, vote for breakout sessions for Wednesday
 * 04:00 PM - 04:30 PM: Infrastructure report (Pey Lian Lim)
 * 04:30 PM - 05:00 PM: Technical discussion: typing (Eero Vaher)
@@ -281,7 +281,7 @@ Moderator: Tim Pickering
 * 02:30 PM - 03:00 PM: Status and plans for spectral work in Astropy (Tim Pickering)
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
-* 04:00 PM - 04:30 PM: Community engagement (DEI and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
+* 04:00 PM - 04:30 PM: Community engagement ([DEI](https://astropy-dei.orgmycology.com/) and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
 * 04:30 PM - 05:00 PM: Plan for hack day
 
 ### Day 4: June 13, 2024
