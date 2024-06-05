@@ -283,7 +283,7 @@ Moderator: Tim Pickering
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
 * 04:00 PM - 04:30 PM: Community engagement ([DEI](https://astropy-dei.orgmycology.com/) and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
-  * Future of community manager role (e.g., [astropy.github.com#524](https://github.com/astropy/astropy.github.com/pull/524)
+  * Future of community manager role (e.g., [astropy.github.com#524](https://github.com/astropy/astropy.github.com/pull/524))
 * 04:30 PM - 05:00 PM: Plan for hack day
 
 ### Day 4: June 13, 2024
