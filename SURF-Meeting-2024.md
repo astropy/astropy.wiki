@@ -251,7 +251,7 @@ Moderator: Nadia Dencheva
 * 09:00 AM - 12:00 PM: General / breakout session TBD
 * 12:00 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:00 PM: State of Astropy (Derek Homeier)
-* 02:00 PM - 02:30 PM: Roadmap: Annual review (Clara Brasseur)
+* 02:00 PM - 02:30 PM: Roadmap: Annual review and [community input](https://github.com/astropy/astropy-project/issues/424) (Clara Brasseur)
 * 02:30 PM - 02:45 PM: Coffee break ☕
 * 02:45 PM - 04:30 PM: Finance (Aarya Patil) (discussion can continue in a breakout session if not enough time)
 * 04:30 PM - 05:00 PM: Vote for breakout session for Tuesday
@@ -281,7 +281,7 @@ Moderator: Tim Pickering
 * 02:30 PM - 03:00 PM: Status and plans for spectral work in Astropy (Tim Pickering)
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
-* 04:00 PM - 04:30 PM: Community engagement (DEI and community report) (Erik Tollerud)
+* 04:00 PM - 04:30 PM: Community engagement (DEI and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
 * 04:30 PM - 05:00 PM: Plan for hack day
 
 ### Day 4: June 13, 2024
