@@ -1,6 +1,6 @@
 # Location
 
-The meeting will take place at [https://www.surf.nl/](SURF)'s offices in Utrecht:
+The event will take place at [SURF](https://www.surf.nl/)'s offices in Utrecht:
 
 SURF
 Offices Hoog Overborch (Hoog Catharijne)
