@@ -1,11 +1,10 @@
 # Location
 
-The event will take place at [SURF](https://www.surf.nl/)'s offices in Utrecht:
+The event will take place at [SURF](https://www.surf.nl/)'s premises in Utrecht:
 
-SURF
-Offices Hoog Overborch (Hoog Catharijne)
+Offices Hoog Overborch (Hoog Catharijne)\
+Moreelsepark 48\
 3511 EP Utrecht
-Moreelsepark 48
 
 For directions, refer to [this page](https://www.surf.nl/en/about/contact-with-surf) and look for the section “Route description Utrecht”.
 
@@ -23,7 +22,7 @@ If you don't have access to Eduroam, please ask at reception and they can create
 | 09:30 | Doors Open   |
 | 10:00 | Introduction |
 | 10:15 | Tutorials & hacking |
-| 12:00 | Lunch        |
+| 12:00 | Lunch (provided) |
 | 13:00 | Tutorials & hacking |
 | 16:00 | Wind-up & borrel |
 | 17:00 | Close |
