@@ -17,6 +17,9 @@ If you don't have access to Eduroam, please ask at reception and they can create
 
 # Agenda
 
+A more detailed description of what we'll be covering in the tutorial sessions will be made available in advance of the event.
+For the hackathon, the Astropy team will have some suggestions of what you could work on, but please feel free to bring your own ideas.
+
 | Time  | Activity     |
 | ----- | ------------ |
 | 09:30 | Doors Open   |
