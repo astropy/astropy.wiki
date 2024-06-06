@@ -27,4 +27,7 @@ If you don't have access to Eduroam, please ask at reception and they can create
 | 16:00 | Wind-up & borrel |
 | 17:00 | Close |
 
+# Contact
+
+Please feel free to contact [John Swinbank](mailto:swinbank@astron.nl) with questions, comments, compliments, bribes, etc.
 
