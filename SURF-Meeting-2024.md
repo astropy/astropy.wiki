@@ -360,7 +360,7 @@ Depart LOFAR for Utrecht Central Station:<br/>
 <td><a href="https://maps.app.goo.gl/D1ma3LsTZtJ6JG4D9">Map</a></td>
 </tr>
 <tr>
-<td>07:30 PM</td>
+<td>07:30 PM (approx)</td>
 <td>Arrive Utrecht Central Station or Hertz</td>
 <td></td>
 </tr>
