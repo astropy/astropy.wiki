@@ -307,8 +307,7 @@ Oude Hoogeveensedijk 4, 7991 PD Dwingeloo
 <td>Lunch at ASTRON (provided)<br/>
 Tour of Dwingeloo Telescope (organized by Tammo Jan Dijkema)
 </td>
-<td>
-</td>
+<td></td>
 </tr>
 <tr>
 <td>01:45 PM</td>
@@ -323,36 +322,38 @@ Schattenberg 2, 9433 TA Zwiggelte<br/>
 </td>
 </tr>
 <tr>
-<td>
+<td>02:30 PM</td>
+<td>Tour of WSRT (provided by Albert-Jan Boonstra)</td>
+<td></td>
+</tr>
+<tr>
+<td>03:25 PM</td>
+<td>Depart WSRT for LOFAR Superterp:<br/>
+Beeksdijk, Buinen
 </td>
 <td>
-</td>
-<td>
+<a href="https://maps.app.goo.gl/BWJPL6oPFF9rxDiL8">Map</a>
+<a href="https://www.astron.nl/contact/visiting-astron/visit-lofar/">Instructions</a>
 </td>
 </tr>
 <tr>
-<td>
-</td>
-<td>
-</td>
-<td>
-</td>
+<td>04:00 PM</td>
+<td>Tour of LOFAR (provided by Michiel Brentjens)</td>
+<td></td>
 </tr>
 <tr>
+<td>05:00 PM</td>
 <td>
+Depart LOFAR for Utrecht Central Station:<br/>
+3511 CA Utrecht<br/>
+(Or Hertz)
 </td>
-<td>
-</td>
-<td>
-</td>
+<td><a href="https://maps.app.goo.gl/D1ma3LsTZtJ6JG4D9">Map</a></td>
 </tr>
 <tr>
-<td>
-</td>
-<td>
-</td>
-<td>
-</td>
+<td>07:30 PM</td>
+<td>Arrive Utrecht Central Station or Hertz</td>
+<td></td>
 </tr>
 </table>
 
