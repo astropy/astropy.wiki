@@ -242,7 +242,16 @@ Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy
 
 ### Day 0: June 9, 2024 (pre-meeting social)
 
-A table has been booked at [Oproer Biercafé](https://www.oproerbrouwerij.nl/pages/oproer-biercafe-utrecht) from 19:00 until we get bored. Everybody is welcome, including partners, families, children, etc. Note that despite the name (literally, "beer cafe"), Oproer is pretty family-friendly; there's even a children's play area. They also have a range of non-beer drinks (both alcoholic & otherwise) and nice (all vegetarian) food options.
+A table has been booked at [Oproer Biercafé](https://www.oproerbrouwerij.nl/pages/oproer-biercafe-utrecht) from 19:00 until we get bored.
+Everybody is welcome, including partners, families, children, etc.
+Feel free to come and go as you please — there's no expectation that everybody be there from 19:00.
+If you're late and wondering whether we're still there, check in on [Slack](#slack).
+
+Note that despite the name (literally, "beer cafe"), Oproer is pretty family-friendly; there's even a children's play area.
+They also have a range of non-beer drinks (both alcoholic & otherwise) and nice (all vegetarian) food options.
+
+Oproer is located at [Beyaertdreef 5, 3562 GL Utrecht](https://maps.app.goo.gl/BT6HVCNPr2PsGoL3A).
+That's a little out of the town centre, but [walkable](https://maps.app.goo.gl/BT6HVCNPr2PsGoL3A) from Utrecht Centraal Station, or easy to reach by bus, bike, etc.
 
 ### Day 1: June 10, 2024
 
