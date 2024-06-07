@@ -288,19 +288,72 @@ Moderator: Tim Pickering
 
 ### Day 4: June 13, 2024
 
-Field trip to radio telescopes!
+Field trip to radio telescopes! Volunteer drivers are responsible for car rentals and passengers are required to chip in for rental cost. This trip is not paid for by Astropy. However, ASTRON is kind enough to provide lunch at no cost to us.
 
 <table>
 <tr><th>Local time</th><th>Agenda</th><th>Notes</th></tr>
 <tr>
-<td>09:30</td>
-<td>Meet at Utrecht Central Station.<br/>
-Depart Utrecht Central Station for ASTRON:<br/>
+<td>09:30 AM</td>
+<td>Meet at Utrecht Central Station or Hertz.<br/>
+Depart for ASTRON:<br/>
 Oude Hoogeveensedijk 4, 7991 PD Dwingeloo
 </td>
 <td>
-<a href="https://www.astron.nl/contact/visiting-astron/visit-dwingeloo-hq/">Map instructions</a>
+<a href="https://maps.app.goo.gl/GgMitqR6hT356Rwk9">Map</a><br/>
+<a href="https://www.astron.nl/contact/visiting-astron/visit-dwingeloo-hq/">Instructions</a>
 </td>
+<tr>
+<td>12:00 PM</td>
+<td>Lunch at ASTRON (provided)<br/>
+Tour of Dwingeloo Telescope (organized by Tammo Jan Dijkema)
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>01:45 PM</td>
+<td>
+Depart ASTRON for Westerbork Synthesis Radio Telescope:<br/>
+Schattenberg 2, 9433 TA Zwiggelte<br/>
+<i>Note: WSRT is a radio-quiet zone; please turn your phone off.</i>
+</td>
+<td>
+<a href="https://maps.app.goo.gl/BDeiSrbEjoQfTAg29">Map</a><br/>
+<a href="https://www.astron.nl/wp-content/uploads/2021/12/Route-to-Westerbork-telescope-Aug-20131.pdf">Instructions</a>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
 </table>
 
 ### Day 5: June 14, 2024
