@@ -341,7 +341,7 @@ Schattenberg 2, 9433 TA Zwiggelte<br/>
 Beeksdijk, Buinen
 </td>
 <td>
-<a href="https://maps.app.goo.gl/BWJPL6oPFF9rxDiL8">Map</a>
+<a href="https://maps.app.goo.gl/BWJPL6oPFF9rxDiL8">Map</a><br />
 <a href="https://www.astron.nl/contact/visiting-astron/visit-lofar/">Instructions</a>
 </td>
 </tr>
