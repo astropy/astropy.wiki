@@ -242,7 +242,7 @@ Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy
 
 ### Day 0: June 9, 2024 (pre-meeting social)
 
-???
+A table has been booked at [Oproer Biercafé](https://www.oproerbrouwerij.nl/pages/oproer-biercafe-utrecht) from 19:00 until we get bored. Everybody is welcome, including partners, families, children, etc. Note that despite the name (literally, "beer cafe"), Oproer is pretty family-friendly; there's even a children's play area. They also have a range of non-beer drinks (both alcoholic & otherwise) and nice (all vegetarian) food options.
 
 ### Day 1: June 10, 2024
 
@@ -288,7 +288,20 @@ Moderator: Tim Pickering
 
 ### Day 4: June 13, 2024
 
-* Trip (TBD)
+Field trip to radio telescopes!
+
+<table>
+<tr><th>Local time</th><th>Agenda</th><th>Notes</th></tr>
+<tr>
+<td>09:30</td>
+<td>Meet at Utrecht Central Station.<br/>
+Depart Utrecht Central Station for ASTRON:<br/>
+Oude Hoogeveensedijk 4, 7991 PD Dwingeloo
+</td>
+<td>
+<a href="https://www.astron.nl/contact/visiting-astron/visit-dwingeloo-hq/">Map instructions</a>
+</td>
+</table>
 
 ### Day 5: June 14, 2024
 
