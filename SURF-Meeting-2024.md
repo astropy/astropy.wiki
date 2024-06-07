@@ -374,7 +374,8 @@ Moderator: ???
 
 ### Possible breakout/hack/sprint topics
 
-Note: For after-hours unofficial hack sessions, see https://dutchreview.com/expat/places-to-work-or-study-utrecht/ for places with food and WiFi. The SOC and LOC are not responsible for the choices made in these sessions.
+Note: For after-hours unofficial hack sessions, see [here](https://dutchreview.com/expat/places-to-work-or-study-utrecht/) suggestions of possible places with food and WiFi.
+The SOC and LOC are not responsible for the choices made in these sessions.
 
 Governance:
 
@@ -408,7 +409,6 @@ Community:
 
 [(Back to top)](#top)
 
-
 <a name="localrestaurants"/>
 
 ## Local Restaurants
@@ -429,7 +429,6 @@ While your LOC hasn't been able to try everything in the area, the following are
 - [Taplokaal Gist](https://www.taplokaalgist.nl) has a wide range of craft beers, some food options, and a great terrace on the waterfront. Pricey, though.
 
 [(Back to top)](#top)
-
 
 <a name="coc"/>
 
