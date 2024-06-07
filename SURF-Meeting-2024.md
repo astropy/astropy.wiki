@@ -144,7 +144,7 @@ Failing that, please ask at reception, and they will create a guest account for 
 
 ### Excursion
 
-Details TBD.
+See Day 4 schedule.
 
 [(Back to top)](#top)
 
