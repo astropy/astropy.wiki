@@ -251,7 +251,7 @@ Note that despite the name (literally, "beer cafe"), Oproer is pretty family-fri
 They also have a range of non-beer drinks (both alcoholic & otherwise) and nice (all vegetarian) food options.
 
 Oproer is located at [Beyaertdreef 5, 3562 GL Utrecht](https://maps.app.goo.gl/BT6HVCNPr2PsGoL3A).
-That's a little out of the town centre, but [walkable](https://maps.app.goo.gl/BT6HVCNPr2PsGoL3A) from Utrecht Centraal Station, or easy to reach by bus, bike, etc.
+That's a little out of the town centre, but [walkable](https://maps.app.goo.gl/iDmrAo2zce2dCFru9) from Utrecht Centraal Station, or easy to reach by bus, bike, etc.
 
 ### Day 1: June 10, 2024
 
