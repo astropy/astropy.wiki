@@ -273,9 +273,9 @@ Moderator: Derek Homeier
 * 09:00 AM - 12:30 PM: Breakout sessions
 * 12:30 PM - 02:00 PM: Lunch 🥪
 * 02:00 PM - 03:00 PM: State of APEs
+  * Tom Robitaille: [Guidelines for required and optional dependencies (23)](https://github.com/astropy/astropy-APEs/pull/86)
+  * Tom Robitaille: [Public API (22)](https://github.com/astropy/astropy-APEs/pull/85)
   * Moritz Günther: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
-  * Tom Robitaille: [Guidelines for required and optional dependencies](https://github.com/astropy/astropy-APEs/pull/86)
-  * Tom Robitaille: [Public API](https://github.com/astropy/astropy-APEs/pull/85)
 * 03:00 PM - 03:30 PM: Discussion on [strategic planning role](https://github.com/astropy/astropy.github.com/pull/584) (Kelle Cruz)
 * 03:30 PM - 04:00 PM: Coffee break ☕, vote for breakout sessions for Wednesday
 * 04:00 PM - 04:30 PM: Infrastructure report (Pey Lian Lim)
