@@ -395,6 +395,7 @@ Governance:
 
 * Funding: Lessons learned and sustainability; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2051691392
 * Funding request review process; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2052614522 (and several comments above and one below)
+* Roadmap discussions: Should it be concrete or high-level? How do we track the concrete issues tied to roadmap items?
 * Roadmap 2025
 * Coordination Meeting 2025
 * Team page clean-up; also see https://github.com/astropy/astropy.github.com/issues/519
@@ -420,6 +421,7 @@ Community:
 * Celebrate the completion of Moore grant; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-2051684879
 * Science platform; also see https://github.com/astropy/astropy-project/issues/349#issuecomment-1845718814
 * Friday tutorials prep, if necessary.
+* Commit metrics and/or paper authorship order.
 
 [(Back to top)](#top)
 
