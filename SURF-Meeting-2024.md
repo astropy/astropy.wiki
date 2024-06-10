@@ -388,7 +388,7 @@ Moderator: ???
 
 ### Possible breakout/hack/sprint topics
 
-Topics are collected here
+Topics are collected here now (the list below will no longer be updated):
 https://docs.google.com/document/d/1lN-7kYqEQ0YMurrRzhVMwQuFz2dqWb5xOMZup57lRg0/edit
 
 Note: For after-hours unofficial hack sessions, see [here](https://dutchreview.com/expat/places-to-work-or-study-utrecht/) suggestions of possible places with food and WiFi.
