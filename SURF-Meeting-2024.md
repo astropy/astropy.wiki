@@ -137,6 +137,15 @@ Note that we can't provide personal experience or recommendations for any of the
 Follow the [directions on the SURF website](https://www.surf.nl/en/about-surf/contact-surf) in order to reach the meeting venue (look for “Route description Utrecht”).
 You'll arrive at SURF reception; you'll need to register there, and they will direct you to the meeting roo.
 
+**Note** that there is currently construction happening around SURF.
+They have provided the following additional instructions:
+
+> The stairs between Moreelsepark and Hoog Catherijne are still closed.
+> Also, at the entrance from Hoog Catherijne to SURF (the door next Albert Heijn), there is some work being done.
+> It’s possible to walk past the orange fences, but not very clear.
+> Alternatively, the street entrance from Moreelsepark to SURF offices are accessible.
+> But that requires people to go all the way back towards central station, exit Hoog Catherijne and take the stairs between Hoog Catherijne and Central Station.
+
 ### Connectivity
 
 [Eduroam](https://eduroam.org) is available throughout the SURF building, and is the preferred option if you have an account.
