@@ -284,16 +284,18 @@ Moderator: Nadia Dencheva
 
 Moderator: Derek Homeier
 
-* 09:00 AM - 12:30 PM: Breakout sessions
-* 12:30 PM - 02:00 PM: Lunch 🥪
-* 02:00 PM - 03:00 PM: State of APEs
+* 09:30 AM - 1:00 PM: Breakout sessions
+  * 11:00 - 12:30 Roadmap 
+  * 12:30 - 1:00 Report on breakout sessions
+* 1:00 PM - 02:30 PM: Lunch 🥪
+* 2:30 PM - 03:30 PM: State of APEs
   * Tom Robitaille: [Guidelines for required and optional dependencies (23)](https://github.com/astropy/astropy-APEs/pull/86)
   * Tom Robitaille: [Public API (22)](https://github.com/astropy/astropy-APEs/pull/85)
   * Moritz Günther: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
-* 03:00 PM - 03:30 PM: Discussion on [strategic planning role](https://github.com/astropy/astropy.github.com/pull/584) (Kelle Cruz)
-* 03:30 PM - 04:00 PM: Group photo 📷, coffee break ☕, vote for breakout sessions for Wednesday
-* 04:00 PM - 04:30 PM: Infrastructure report (Pey Lian Lim)
-* 04:30 PM - 05:00 PM: Technical discussion: typing (Eero Vaher)
+* 03:30 PM - 04:00 PM: Discussion on [strategic planning role](https://github.com/astropy/astropy.github.com/pull/584) (Kelle Cruz)
+* 04:00 PM - 04:30 PM: Group photo 📷, coffee break ☕, vote for breakout sessions for Wednesday
+* 04:30 PM - 05:00 PM: Infrastructure report (Pey Lian Lim)
+* 05:00 PM - 05:30 PM: Technical discussion: typing (Eero Vaher)
 
 ### Day 3: June 12, 2024
 
