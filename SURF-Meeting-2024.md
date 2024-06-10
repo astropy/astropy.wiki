@@ -199,7 +199,7 @@ If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 20
 If you are not on this list, but plan to attend, please contact the SOC.
 *Note: This is the initial sign-up, not a record of actual participation.*
 
-* Tom Aldcroft
+* Tom Aldcroft (remote)
 * Larry Bradley (remote)
 * Clara Brasseur
 * Simon Conseil (remote)
@@ -209,7 +209,7 @@ If you are not on this list, but plan to attend, please contact the SOC.
 * Sarvesh Gharat
 * Moritz Günther (remote)
 * Derek Homeier
-* Jeff Jennings
+* Jeff Jennings (remote)
 * Marten van Kerkwijk
 * Pey Lian Lim
 * Brett Morris (remote)
