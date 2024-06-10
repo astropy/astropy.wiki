@@ -291,7 +291,7 @@ Moderator: Derek Homeier
   * Tom Robitaille: [Public API (22)](https://github.com/astropy/astropy-APEs/pull/85)
   * Moritz Günther: [APE 0 changes](https://github.com/astropy/astropy-APEs/pull/89)
 * 03:00 PM - 03:30 PM: Discussion on [strategic planning role](https://github.com/astropy/astropy.github.com/pull/584) (Kelle Cruz)
-* 03:30 PM - 04:00 PM: Coffee break ☕, vote for breakout sessions for Wednesday
+* 03:30 PM - 04:00 PM: Group photo 📷, coffee break ☕, vote for breakout sessions for Wednesday
 * 04:00 PM - 04:30 PM: Infrastructure report (Pey Lian Lim)
 * 04:30 PM - 05:00 PM: Technical discussion: typing (Eero Vaher)
 
