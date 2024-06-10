@@ -251,7 +251,7 @@ If you are not on this list, but plan to attend, please contact the SOC.
 
 Ideas were collected at [astropy-project#349](https://github.com/astropy/astropy-project/issues/349).
 
-*[Crowd-source meeting notes](https://docs.google.com/document/d/1XFtLOgbdJTBo8n2_5fUCP1UJdYuJV8KklK7oVUdmaVE/edit)* is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+*[Crowd-sourced meeting notes](https://docs.google.com/document/d/1XFtLOgbdJTBo8n2_5fUCP1UJdYuJV8KklK7oVUdmaVE/edit)* is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 ### Day 0: June 9, 2024 (pre-meeting social)
 
