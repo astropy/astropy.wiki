@@ -301,7 +301,7 @@ Moderator: Tim Pickering
 
 * 09:00 AM - 12:30 PM: Breakout sessions
 * 12:30 PM - 02:00 PM: Lunch 🥪
-* 02:00 PM - 02:30 PM: Discussion: Are there big missing pieces in the Astropy ecosystem? (Adrian)
+* 02:00 PM - 02:30 PM: Discussion: Are there big missing pieces in the Astropy ecosystem? ([doc](https://docs.google.com/document/d/1lOUQOXLVjZVDPImfUpumFos4Abw_aQQoI1-mDHS1wgU/edit?usp=sharing)) (Adrian Price-Whelan)
 * 02:30 PM - 03:00 PM: Status and plans for spectral work in Astropy (Tim Pickering)
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:00 PM: Technical discussion: Array API (Marten van Kerkwijk)
