@@ -263,6 +263,7 @@ Moderator: Nadia Dencheva
 * 02:00 PM - 02:30 PM: Roadmap: Annual review and [community input](https://github.com/astropy/astropy-project/issues/424) (Clara Brasseur)
 * 02:30 PM - 02:45 PM: Coffee break ☕
 * 02:45 PM - 04:30 PM: Finance (Aarya Patil) (discussion can continue in a breakout session if not enough time)
+  * Funding: Lessons learned
   * Report from funded projects?
 * 04:30 PM - 05:00 PM: Vote for breakout session for Tuesday
 
