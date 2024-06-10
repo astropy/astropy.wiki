@@ -163,7 +163,11 @@ See Day 4 schedule.
 
 ### Joining Meeting Sessions
 
-A Zoom (or equivalent) connection will be provided; details will be posted here before the meeting starts.
+Join remotely using Zoom:
+
+https://princeton.zoom.us/j/95625242240?pwd=2kJ3cgHYvXwa74bqnVIdHsb0thGm3Z.1 \
+Meeting ID: 956 2524 2240 \
+Passcode: 493891
 
 ☕ **Morning check list for moderators:**
 
