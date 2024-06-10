@@ -427,6 +427,7 @@ While your LOC hasn't been able to try everything in the area, the following are
 - If you feel like splashing out, try [El Quatarine](https://elqatarijne.nl/en/) or venture a bit further out from the centre and check out [Badhuis](https://www.restaurantbadhuis.nl).
 - Also further from the centre — but worth the trip — is [Oproer Biercafe](https://www.oproerbrouwerij.nl/pages/oproer-biercafe-utrecht), with a great range of local beers and vegan food.
 - [Taplokaal Gist](https://www.taplokaalgist.nl) has a wide range of craft beers, some food options, and a great terrace on the waterfront. Pricey, though.
+- [Cafe Olivier](https://www.cafe-olivier.be/en/) is a church of beer. Belgian beer primarily. It really is a church, and close to SURF.
 
 [(Back to top)](#top)
 
