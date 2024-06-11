@@ -1,3 +1,8 @@
+# Preparation
+
+*In advance of the hackathon*, please use [this document](https://docs.google.com/document/d/19U0Y40LwyngK_Z3eTChe19JIncwYiEtPNlmxrX3vSxw/edit) to give us an idea of your level of experience and to suggest any projects you'd like to hack on.
+This will help us tailor the event to best suit your needs.
+
 # Location
 
 The event will take place at [SURF](https://www.surf.nl/)'s premises in Utrecht:
