@@ -285,6 +285,8 @@ Moderator: Nadia Dencheva
 Moderator: Derek Homeier
 
 * 09:30 AM - 1:00 PM: Breakout sessions
+  * 10:00 - 11:15 APE 14
+  * 10:00 - 11:15 ruff
   * 11:30 - 12:30 Roadmap 
   * 12:30 - 1:00 Report on breakout sessions
 * 1:00 PM - 02:30 PM: Lunch 🥪
