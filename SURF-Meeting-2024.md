@@ -285,7 +285,7 @@ Moderator: Nadia Dencheva
 Moderator: Derek Homeier
 
 * 09:30 AM - 1:00 PM: Breakout sessions
-  * 11:00 - 12:30 Roadmap 
+  * 11:30 - 12:30 Roadmap 
   * 12:30 - 1:00 Report on breakout sessions
 * 1:00 PM - 02:30 PM: Lunch 🥪
 * 2:30 PM - 03:30 PM: State of APEs
