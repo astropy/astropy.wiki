@@ -14,7 +14,7 @@ Moreelsepark 48\
 *Please note* that finding SURF's entrance can be challenging — if you just punch the address into Google Maps or equivalent, you probably won't make it.
 Instead, refer to [this page](https://www.surf.nl/en/about/contact-with-surf) and look for the section “Route description Utrecht”. If you get lost, feel free to [get in touch](#contact) and ask for help; we'll do our best to find you.
 
-When you arrive at SURF, you _must_ check in at reception.
+When you arrive at SURF, you check in at reception and they'll tell you where to find us.
 
 # Connectivity
 
