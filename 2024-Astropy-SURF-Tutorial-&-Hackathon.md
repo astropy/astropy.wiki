@@ -17,18 +17,26 @@ If you don't have access to Eduroam, please ask at reception and they can create
 
 # Agenda
 
-A more detailed description of what we'll be covering in the tutorial sessions will be made available in advance of the event.
-For the hackathon, the Astropy team will have some suggestions of what you could work on, but please feel free to bring your own ideas.
+We'll have two rooms available at SURF.
+One will be available throughout the day for hacking, with members of the Astropy team on hand to provide advice and help out.
+In the other, we'll run a series of tutorial sessions, as described below (although the details may be subject to change).
+You're welcome to move between rooms, attending whichever tutorials are of interest to you, then moving back to the hack space to try out what you've learned.
 
-| Time  | Activity     |
-| ----- | ------------ |
-| 09:30 | Doors Open   |
-| 10:00 | Introduction |
-| 10:15 | Tutorials & hacking |
-| 12:00 | Lunch (provided) |
-| 13:00 | Tutorials & hacking |
-| 16:00 | Wind-up & borrel |
-| 17:00 | Close |
+| Time | Activity |
+| ---- | -------- |
+| 10:00 | Intro & organizing hacking |
+| 10:30 | Installation |
+| 11:00 | Intro to Python & FITS |
+| 11:30 | Units/Quantity |
+| 11:30 | Time |
+| 12:00 | *Lunch (provided)* |
+| 13:00 | Coordinates |
+| 13:30 | Tables |
+| 14:00 | Modeling |
+| 14:30 | Uncertainties |
+| 15:00 | specutils (TBC) | 
+| 15:30 | Hack projects report back |
+| 16:00 | *Borrel* |
 
 # Contact
 
