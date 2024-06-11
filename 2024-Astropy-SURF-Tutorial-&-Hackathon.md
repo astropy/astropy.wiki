@@ -40,7 +40,7 @@ You're welcome to move between rooms, attending whichever tutorials are of inter
 | 13:30 | Tables |
 | 14:00 | Modeling |
 | 14:30 | Uncertainties |
-| 15:00 | specutils (TBC) | 
+| 15:00 | Specutils (TBC) | 
 | 15:30 | Hack projects report back |
 | 16:00 | *Borrel* |
 
