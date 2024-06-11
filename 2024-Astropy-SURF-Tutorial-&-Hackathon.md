@@ -19,7 +19,7 @@ When you arrive at SURF, please check in at reception and they'll tell you where
 # Connectivity
 
 Wifi is available througout SURF using the [Eduroam](https://www.eduroam.org/) system.
-If you don't have access to Eduroam, please ask at reception and they can create a guest Wifi account for you.
+If you don't have access to Eduroam, please ask at reception and they can create a guest account for you.
 
 # Agenda
 
