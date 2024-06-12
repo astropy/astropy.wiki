@@ -311,7 +311,7 @@ Moderator: Tim Pickering
 * 02:30 PM - 03:00 PM: Discussion: Are there big missing pieces in the Astropy ecosystem? ([doc](https://docs.google.com/document/d/1lOUQOXLVjZVDPImfUpumFos4Abw_aQQoI1-mDHS1wgU/edit?usp=sharing)) (Adrian Price-Whelan)
 * 03:00 PM - 03:30 PM: Status and plans for spectral work in Astropy (Tim Pickering)
 * 03:30 PM - 04:00 PM: Coffee break ☕
-* 04:00 PM - 04:30 PM: Technical discussion: Array API (Marten van Kerkwijk)
+* 04:00 PM - 04:30 PM: Technical discussion: Array API (Marten van Kerkwijk) (see [Quantity 2.0](https://github.com/astropy/astropy-APEs/pull/91))
 * 04:30 PM - 05:00 PM: Community engagement ([DEI](https://astropy-dei.orgmycology.com/) and [community report](https://astropy-report.orgmycology.com/)) (Erik Tollerud)
   * Future of community manager role (e.g., [astropy.github.com#524](https://github.com/astropy/astropy.github.com/pull/524))
 * 05:00 PM - 05:30 PM: Plan for hack day
