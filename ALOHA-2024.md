@@ -45,31 +45,31 @@ The rough outline of each workshop day will be:
 4. Deeper dive into additional topics identified in the morning session (1 hour)
 5. Office hours/"code along" help with astronomers and developers to facilitate moving towards an Astropy-based workflow (2 hours)
 
-### Day 1: December 2, 2024
+### Day 1: Mon, December 2, 2024
 
 Subaru workshop day 1 (tentative).
 
 (Schedule here.)
 
-### Day 2: December 3, 2024
+### Day 2: Tue, December 3, 2024
 
 Subaru workshop day 2 (follow-up activities, tentative).
 
 (Schedule here.)
 
-### Day 3: December 4, 2024
+### Day 3: Wed, December 4, 2024
 
 Keck workshop day 1 (tentative).
 
 (Schedule here.)
 
-### Day 4: December 5, 2024
+### Day 4: Thu, December 5, 2024
 
 Keck workshop day 2 (follow-up activities, tentative).
 
 (Schedule here.)
 
-### Day 5: December 6, 2024
+### Day 5: Fri, December 6, 2024
 
 Site tours (Q&A with staff, tentative).
 
