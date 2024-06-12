@@ -304,6 +304,9 @@ Moderator: Derek Homeier
 Moderator: Tim Pickering
 
 * 09:30 AM - 01:00 PM: Breakout sessions
+  * 10:00 - 11:30 TBD
+  * 11:30 - 12:30 Quantity 2.0 and Array API 
+  * 12:30 - 1:00 Report on breakout sessions
 * 01:00 PM - 02:30 PM: Lunch 🥪
 * 02:30 PM - 03:00 PM: Discussion: Are there big missing pieces in the Astropy ecosystem? ([doc](https://docs.google.com/document/d/1lOUQOXLVjZVDPImfUpumFos4Abw_aQQoI1-mDHS1wgU/edit?usp=sharing)) (Adrian Price-Whelan)
 * 03:00 PM - 03:30 PM: Status and plans for spectral work in Astropy (Tim Pickering)
