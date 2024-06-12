@@ -304,7 +304,7 @@ Moderator: Derek Homeier
 Moderator: Tim Pickering
 
 * 09:30 AM - 01:00 PM: Breakout sessions
-  * 10:00 - 11:30 TBD
+  * 10:00 - 11:15 TBD
   * 11:30 - 12:30 Quantity 2.0 and Array API 
   * 12:30 - 1:00 Report on breakout sessions
 * 01:00 PM - 02:30 PM: Lunch 🥪
