@@ -397,13 +397,13 @@ Tutorials/Hack Day.
 <tr><td>10:30 AM - 11:00 AM</td><td>Hack Pitches</td><td>(See Hack Pitches)</td></tr>
 <tr><td>11:00 AM - 11:30 AM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/blob/main/14-WrapUp/Contributing.pdf">Contributing to Astropy</a> (<b>Aarya Patil</b>, Pey Lian Lim, Stuart Mumford, Clément Robert)<br/>OR<br/>
 Installation help session (John Swinbank, Erik Tollerud, Nadia Dencheva, Clara Brasseur, Eero Vaher)</td></tr>
-<tr><td>11:30 AM - 12:00 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>11:30 AM - 12:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/03-UnitsQuantities">Units/Quantity</a (<b>Clément Robert</b>, Eero Vaher, Stuart Mumford, Derek Homeier)</td></tr>
 <tr><td>12:00 PM - 01:00 PM</td><td colspan="2" align="center">Lunch</td></tr>
-<tr><td>01:00 PM - 01:30 PM</td><td>HACK!</td><td></td></tr>
-<tr><td>01:30 PM - 02:00 PM</td><td>HACK!</td><td></td></tr>
-<tr><td>02:00 PM - 02:30 PM</td><td>HACK!</td><td></td></tr>
-<tr><td>02:30 PM - 03:00 PM</td><td>HACK!</td><td></td></tr>
-<tr><td>03:00 PM - 03:30 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>01:00 PM - 01:30 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/05-FITS">Intro to FITS</a> (<b>Stuart Mumford</b>, Ben Weaver, Pey Lian Lim)</td></tr>
+<tr><td>01:30 PM - 02:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/04-Coordinates">Coordinates & Time</a> (<b>Marten van Kerkwijk</b>, Erik Tollerud, Eero Vaher, Aarya Patil)</td></tr>
+<tr><td>02:00 PM - 02:30 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/06-Tables">Tables</a> (<b>Ben Weaver</b>, Eero Vaher, Derek Homeier)</td></tr>
+<tr><td>02:30 PM - 03:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/07-Models">Modeling</a> (<b>Nadia Dencheva</b>, Derek Homeier, Erik Tollerud)</td></tr>
+<tr><td>03:00 PM - 03:30 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/13-Uncertainty">Uncertainties</a> (<b>Erik Tollerud</b>, Marten van Kerkwijk)</td></tr>
 <tr><td>03:30 PM - 04:00 PM</td><td colspan="2" align="center">Hack Summaries/Reporting out (Erik Tollerud)</td></tr>
 <tr><td>04:00 PM - 05:00 PM</td><td colspan="2" align="center">Borrel</td></tr>
 </table>
