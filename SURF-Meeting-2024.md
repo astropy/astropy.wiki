@@ -389,9 +389,24 @@ Depart LOFAR for Utrecht Central Station:<br/>
 
 ### Day 5: June 14, 2024
 
-Moderator: ???
+Tutorials/Hack Day.
 
-* Tutorials/Hack Day; details to be forthcoming.
+<table>
+<tr><th>Time</th><th>Hack Track<br/>Room 3.3</th><th>Tutorials Track<br/>Room 3.5</th></tr>
+<tr><td>10:00 AM - 10:30 AM</td><td colspan="2" align="center">Welcome & Icebreakers</td><tr>
+<tr><td>10:30 AM - 11:00 AM</td><td>Hack Pitches</td><td>(See Hack Pitches)</td></tr>
+<tr><td>11:00 AM - 11:30 AM</td><td>HACK!</td><td>[Contributing to Astropy](https://github.com/astropy/astropy-workshop/blob/main/14-WrapUp/Contributing.pdf) (<b>Aarya Patil</b>, Pey Lian Lim, Stuart Mumford, Clément Robert)<br/>OR<br/>
+Installation help session (John Swinbank, Erik Tollerud, Nadia Dencheva, Clara Brasseur, Eero Vaher)</td></tr>
+<tr><td>11:30 AM - 12:00 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>12:00 PM - 01:00 PM</td><td colspan="2" align="center">Lunch</td></tr>
+<tr><td>01:00 PM - 01:30 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>01:30 PM - 02:00 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>02:00 PM - 02:30 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>02:30 PM - 03:00 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>03:00 PM - 03:30 PM</td><td>HACK!</td><td></td></tr>
+<tr><td>03:30 PM - 04:00 PM</td><td colspan="2" align="center">Hack Summaries/Reporting out (Erik Tollerud)</td></tr>
+<tr><td>04:00 PM - 05:00 PM</td><td colspan="2" align="center">Borrel</td></tr>
+</table>
 
 ### Possible breakout/hack/sprint topics
 
