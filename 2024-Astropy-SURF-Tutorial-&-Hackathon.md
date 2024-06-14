@@ -39,7 +39,7 @@ You're welcome to move between rooms, attending whichever tutorials are of inter
  
 <tr><td>10:00</td><td colspan="2">Welcome & Icebreakers</td></tr>
 <tr><td>10:30</td><td colspan="2">Hack Pitches</td></tr>
-<tr><td>11:00</td><td>Hack!</td><td>Contributing to Astropy</td></tr>
+<tr><td>11:00</td><td>Hack!</td><td>Contributing to Astropy <br/> <em>or</em> Installation Help Session</td></tr>
 <tr><td>11:30</td><td>Hack!</td><td>Units / Quantity</td></tr>
 <tr><td>12:00</td><td colspan="2"><em>Lunch (provided)</em></td></tr>
 <tr><td>13:00</td><td>Hack</td><td>Intro to FITS</td></tr>
