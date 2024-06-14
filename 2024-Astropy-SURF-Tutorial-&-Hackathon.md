@@ -28,6 +28,8 @@ One will be available throughout the day for hacking, with members of the Astrop
 In the other, we'll run a series of tutorial sessions, as described below (although the details may be subject to change).
 You're welcome to move between rooms, attending whichever tutorials are of interest to you, then moving back to the hack space to try out what you've learned.
 
+Hack Slides: [bit.ly/utrecht-astropy-hackathon](bit.ly/utrecht-astropy-hackathon)
+
 <table>
   <thead>
      <tr>
