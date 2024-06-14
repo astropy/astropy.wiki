@@ -46,7 +46,7 @@ Hack Slides: https://bit.ly/utrecht-astropy-hackathon
 <tr><td>12:00</td><td colspan="2"><em>Lunch (provided)</em></td></tr>
 <tr><td>13:00</td><td>Hack</td><td>Intro to FITS</td></tr>
 <tr><td>13:30</td><td>Hack</td><td>Coordinates & Time</td></tr>
-<tr><td>14:00</td><td>Hack</td><td>Tables</td></tr>
+<tr><td>14:00</td><td>Hack</td><td>Tables <br/><a href="https://github.com/weaverba137/astropy-workshop/blob/update-tables/06-Tables/Tables.ipynb">Introductory notebook</a></td></tr>
 <tr><td>14:30</td><td>Hack</td><td>Modeling</td></tr>
 <tr><td>15:00</td><td>Hack</td><td>Uncertainties</td></tr>
 <tr><td>15:30</td><td colspan="2">Hack summaries and reporting out</td></tr>
