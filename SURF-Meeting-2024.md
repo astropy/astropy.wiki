@@ -397,7 +397,7 @@ Tutorials/Hack Day.
 <tr><td>10:30 AM - 11:00 AM</td><td>Hack Pitches</td><td>(See Hack Pitches)</td></tr>
 <tr><td>11:00 AM - 11:30 AM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/blob/main/14-WrapUp/Contributing.pdf">Contributing to Astropy</a> (<b>Aarya Patil</b>, Pey Lian Lim, Stuart Mumford, Clément Robert)<br/>OR<br/>
 Installation help session (John Swinbank, Erik Tollerud, Nadia Dencheva, Clara Brasseur, Eero Vaher)</td></tr>
-<tr><td>11:30 AM - 12:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/03-UnitsQuantities">Units/Quantity</a (<b>Clément Robert</b>, Eero Vaher, Stuart Mumford, Derek Homeier)</td></tr>
+<tr><td>11:30 AM - 12:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/03-UnitsQuantities">Units/Quantity</a> (<b>Clément Robert</b>, Eero Vaher, Stuart Mumford, Derek Homeier)</td></tr>
 <tr><td>12:00 PM - 01:00 PM</td><td colspan="2" align="center">Lunch</td></tr>
 <tr><td>01:00 PM - 01:30 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/05-FITS">Intro to FITS</a> (<b>Stuart Mumford</b>, Ben Weaver, Pey Lian Lim)</td></tr>
 <tr><td>01:30 PM - 02:00 PM</td><td>HACK!</td><td><a href="https://github.com/astropy/astropy-workshop/tree/main/04-Coordinates">Coordinates & Time</a> (<b>Marten van Kerkwijk</b>, Erik Tollerud, Eero Vaher, Aarya Patil)</td></tr>
