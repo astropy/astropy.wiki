@@ -28,21 +28,30 @@ One will be available throughout the day for hacking, with members of the Astrop
 In the other, we'll run a series of tutorial sessions, as described below (although the details may be subject to change).
 You're welcome to move between rooms, attending whichever tutorials are of interest to you, then moving back to the hack space to try out what you've learned.
 
-| Time | Activity |
-| ---- | -------- |
-| 10:00 | Intro & organizing hacking |
-| 10:30 | Installation |
-| 11:00 | Intro to Python & FITS |
-| 11:30 | Units/Quantity |
-| 11:30 | Time |
-| 12:00 | *Lunch (provided)* |
-| 13:00 | Coordinates |
-| 13:30 | Tables |
-| 14:00 | Modeling |
-| 14:30 | Uncertainties |
-| 15:00 | Specutils (TBC) | 
-| 15:30 | Hack projects report back |
-| 16:00 | *Borrel* |
+<table>
+  <thead>
+     <tr>
+       <td><b>Time</b></td>
+       <td><b>Hack Track</b><br/> Room 3.3</td>
+       <td><b>Tutorial Track</b><br/> Room 3.5</td>
+     </tr>
+  </thead>
+ 
+<tr><td>10:00</td><td colspan="2">Welcome & Icebreakers</td></tr>
+<tr><td>10:30</td><td colspan="2">Hack Pitches</td></tr>
+<tr><td>11:00</td><td>Hack!</td><td>Contributing to Astropy</td></tr>
+<tr><td>11:30</td><td>Hack!</td><td>Units / Quantity</td></tr>
+<tr><td>12:00</td><td colspan="2"><em>Lunch (provided)</em></td></tr>
+<tr><td>13:00</td><td>Hack</td><td>Intro to FITS</td></tr>
+<tr><td>13:30</td><td>Hack</td><td>Coordinates & Time</td></tr>
+<tr><td>14:00</td><td>Hack</td><td>Tables</td></tr>
+<tr><td>14:30</td><td>Hack</td><td>Modeling</td></tr>
+<tr><td>15:00</td><td>Hack</td><td>Uncertainties</td></tr>
+<tr><td>15:30</td><td colspan="2">Hack summaries and reporting out</td></tr>
+<tr><td>16:00</td><td colspan="2"><em>Borrel</em></td></tr>
+<tr><td>17:00</td><td colspan="2"><em>Close</em></td></tr>
+
+</table>
 
 <a name="contact"/>
 
