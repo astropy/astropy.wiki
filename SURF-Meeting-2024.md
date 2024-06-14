@@ -389,9 +389,7 @@ Depart LOFAR for Utrecht Central Station:<br/>
 
 ### Day 5: June 14, 2024
 
-Tutorials/Hack Day.
-
-Page for general participants: [[2024 Astropy SURF Tutorial & Hackathon|2024-Astropy-SURF-Tutorial-&-Hackathon]]https://github.com/astropy/astropy/wiki/
+Tutorials/Hack Day. Page for general participants: [[2024 Astropy SURF Tutorial & Hackathon|2024-Astropy-SURF-Tutorial-&-Hackathon]]
 
 <table>
 <tr><th>Time</th><th>Hack Track<br/>Room 3.3</th><th>Tutorials Track<br/>Room 3.5</th></tr>
