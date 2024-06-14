@@ -41,14 +41,14 @@ Hack Slides: https://bit.ly/utrecht-astropy-hackathon
  
 <tr><td>10:00</td><td colspan="2">Welcome & Icebreakers</td></tr>
 <tr><td>10:30</td><td colspan="2">Hack Pitches</td></tr>
-<tr><td>11:00</td><td>Hack!</td><td>Contributing to Astropy (<a href="https://github.com/astropy/astropy-workshop/blob/main/14-WrapUp/Contributing.pdf">Slides</a>) <br/> <em>or</em> <br />Installation Help Session</td></tr>
+<tr><td>11:00</td><td>Hack!</td><td>Contributing to Astropy (<a href="https://github.com/astropy/astropy-workshop/blob/main/14-WrapUp/Contributing.pdf">Slides</a>) <br/> <em>or</em> <br />Installation Help Session</td> (<a href="https://docs.astropy.org/en/stable/install.html">Documentation</a>)</tr>
 <tr><td>11:30</td><td>Hack!</td><td>Units / Quantity (<a href="https://github.com/astropy/astropy-workshop/tree/main/03-UnitsQuantities">Materials</a>)</td></tr>
 <tr><td>12:00</td><td colspan="2"><em>Lunch (provided)</em></td></tr>
-<tr><td>13:00</td><td>Hack</td><td>Intro to FITS (<a href="https://github.com/astropy/astropy-workshop/tree/main/05-FITS">Materials</a>)</td></tr>
-<tr><td>13:30</td><td>Hack</td><td>Coordinates & Time (<a href="https://github.com/astropy/astropy-workshop/tree/main/04-Coordinates">Materials</a>)</td></tr>
-<tr><td>14:00</td><td>Hack</td><td>Tables (<a href="https://github.com/astropy/astropy-workshop/tree/main/06-Tables">Materials</a>, <a href="https://github.com/weaverba137/astropy-workshop/blob/update-tables/06-Tables/Tables.ipynb">updated notebook</a>)</td></tr>
+<tr><td>13:00</td><td>Hack!</td><td>Intro to FITS (<a href="https://github.com/astropy/astropy-workshop/tree/main/05-FITS">Materials</a>)</td></tr>
+<tr><td>13:30</td><td>Hack!</td><td>Coordinates & Time (<a href="https://github.com/astropy/astropy-workshop/tree/main/04-Coordinates">Materials</a>)</td></tr>
+<tr><td>14:00</td><td>Hack!</td><td>Tables (<a href="https://github.com/astropy/astropy-workshop/tree/main/06-Tables">Materials</a>, <a href="https://github.com/weaverba137/astropy-workshop/blob/update-tables/06-Tables/Tables.ipynb">updated notebook</a>)</td></tr>
 <tr><td>14:30</td><td>Hack</td><td>Modeling (<a href="https://github.com/astropy/astropy-workshop/tree/main/07-Models">Materials</a>)</td></tr>
-<tr><td>15:00</td><td>Hack</td><td>Uncertainties (<a href="https://github.com/astropy/astropy-workshop/tree/main/13-Uncertainty">Materials</a>)</td></tr>
+<tr><td>15:00</td><td>Hack!</td><td>Uncertainties (<a href="https://github.com/astropy/astropy-workshop/tree/main/13-Uncertainty">Materials</a>)</td></tr>
 <tr><td>15:30</td><td colspan="2">Hack summaries and reporting out</td></tr>
 <tr><td>16:00</td><td colspan="2"><em>Borrel</em></td></tr>
 <tr><td>17:00</td><td colspan="2"><em>Close</em></td></tr>
