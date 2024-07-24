@@ -7,6 +7,7 @@
 * [Participating in Person](#local)
 * [Participating Remotely](#remote)
 * [Participants](#attendees)
+* [Agenda](#agenda)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
