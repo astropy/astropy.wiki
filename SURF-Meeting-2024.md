@@ -201,8 +201,6 @@ Please note that Slack is not a place to keep permanent records; if important to
 No dedicated mailing list is available.
 If needed, use the astropy-dev mailing list but prepend "Coordination Meeting 2024:" before the actual subject line text.
 
-<a name="meetingloc"/>
-
 [(Back to top)](#top)
 
 <a name="attendees"/>
