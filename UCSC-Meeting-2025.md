@@ -16,7 +16,7 @@
 
 ## Key Information
 
-**Hosts:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
+**Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
 **Dates:** TBD\
 **Venue:** TBD\
 **Timezone:** Pacific Daylight Time
