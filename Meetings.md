@@ -1,5 +1,6 @@
 # Astropy Coordination Meetings
 
+* [[UCSC Meeting, 2025 | UCSC-Meeting-2025]]
 * [[SURF Meeting, 2024 | SURF-Meeting-2024]]
 * [[MIT Meeting, 2023 | MITMeeting2023]]
 * Virtual Meeting, 2022
