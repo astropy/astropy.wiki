@@ -18,7 +18,7 @@
 ## Key Information
 
 **Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
-**Dates:** TBD\
+**Dates:** TBD (most likely some time Jun-Aug 2025)\
 **Venue:** TBD\
 **Timezone:** Pacific Daylight Time
 
