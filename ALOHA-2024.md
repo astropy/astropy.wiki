@@ -55,7 +55,7 @@ Subaru workshop day 1 (tentative).
 
 Subaru workshop day 2 (follow-up activities, tentative).
 
-(Schedule here. Observing observation.)
+(Schedule here. And observing observation.)
 
 ### Day 3: Wed, December 4, 2024
 
@@ -67,7 +67,7 @@ Keck workshop day 1 (tentative).
 
 Keck workshop day 2 (follow-up activities, tentative).
 
-(Schedule here.)
+(Schedule here. And Astronomy On Tap.)
 
 ### Day 5: Fri, December 6, 2024
 
