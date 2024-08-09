@@ -27,8 +27,6 @@ Contents:
 🔭 W. M. Keck Observatory Headquarters: 65-1120 Mamalahoa Hwy, Waimea, HI 96743\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
 
-
-
 [(Back to top)](#top)
 
 <a name="agenda"/>
@@ -47,27 +45,47 @@ The rough outline of each workshop day will be:
 
 ### Day 1: Mon, December 2, 2024
 
-Subaru workshop day 1 (tentative).
+Subaru workshop day 1:
 
-(Schedule here. And BBQ.)
+* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages
+* 10:30 AM - 11:15 AM: Talk 1
+* 11:15 AM - 12:00 PM: Talk 2
+* 12:00 PM - 01:30 PM: Lunch
+* 01:30 PM - 02:30 PM: Deeper dive
+* 02:30 PM - 04:30 PM: Office hours/"code along"
+* BBQ
 
 ### Day 2: Tue, December 3, 2024
 
-Subaru workshop day 2 (follow-up activities, tentative).
+Subaru workshop day 2:
 
-(Schedule here. And observing observation.)
+* 10:00 AM - 12:00 PM: Focused topics based on Day 1
+* 12:00 PM - 01:30 PM: Lunch
+* 01:30 PM - 02:30 PM: Deeper dive
+* 02:30 PM - 04:30 PM: Office hours/"code along"
+* Sunset
+* Observing observation
 
 ### Day 3: Wed, December 4, 2024
 
-Keck workshop day 1 (tentative).
+Keck workshop day 1:
 
-(Schedule here.)
+* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages (this is a repeat of Day 1 opening talk)
+* 10:30 AM - 11:15 AM: Talk 1
+* 11:15 AM - 12:00 PM: Talk 2
+* 12:00 PM - 01:30 PM: Lunch
+* 01:30 PM - 02:30 PM: Deeper dive
+* 02:30 PM - 04:30 PM: Office hours/"code along"
 
 ### Day 4: Thu, December 5, 2024
 
-Keck workshop day 2 (follow-up activities, tentative).
+Keck workshop day 2:
 
-(Schedule here. And Astronomy On Tap.)
+* 10:00 AM - 12:00 PM: Focused topics based on Day 1
+* 12:00 PM - 01:30 PM: Lunch
+* 01:30 PM - 02:30 PM: Deeper dive
+* 02:30 PM - 04:30 PM: Office hours/"code along"
+* Astronomy On Tap
 
 ### Day 5: Fri, December 6, 2024
 
