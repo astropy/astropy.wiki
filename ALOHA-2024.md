@@ -49,13 +49,13 @@ The rough outline of each workshop day will be:
 
 Subaru workshop day 1 (tentative).
 
-(Schedule here.)
+(Schedule here. And BBQ.)
 
 ### Day 2: Tue, December 3, 2024
 
 Subaru workshop day 2 (follow-up activities, tentative).
 
-(Schedule here.)
+(Schedule here. Observing observation.)
 
 ### Day 3: Wed, December 4, 2024
 
