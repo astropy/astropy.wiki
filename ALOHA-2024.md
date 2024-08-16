@@ -89,9 +89,7 @@ Keck workshop day 2:
 
 ### Day 5: Fri, December 6, 2024
 
-Site tours (Q&A with staff, tentative).
-
-(Schedule here.)
+Site tours (Q&A with staff): Subaru and tentatively Gemini.
 
 [(Back to top)](#top)
 
