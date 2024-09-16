@@ -186,9 +186,9 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## SOC
 
-* Jeff Jennings (CCA/Flatiron Institute)
 * Pey Lian Lim (STScI)
 * Kyle Westfall (UC Santa Cruz)
+* TBD
 
 [(Back to top)](#top)
 
