@@ -85,6 +85,7 @@ Keck workshop day 2:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
+* Group dinner
 * Astronomy On Tap
 
 ### Day 5: Fri, December 6, 2024
