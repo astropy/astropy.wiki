@@ -48,7 +48,7 @@ The rough outline of each workshop day will be:
 Subaru workshop day 1:
 
 * 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages
-* 10:30 AM - 11:15 AM: Talk 1 (topic based on pre-workshop survey response; science)
+* 10:30 AM - 11:15 AM: Science with Astropy (exact title TBD) by Matt Craig
 * 11:15 AM - 12:00 PM: Talk 2 (topic based on pre-workshop survey response; technical)
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
@@ -71,7 +71,7 @@ Subaru workshop day 2:
 Keck workshop day 1:
 
 * 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages (this is a repeat of Day 1 opening talk)
-* 10:30 AM - 11:15 AM: Talk 1 (topic based on pre-workshop survey response; science; may or may not be a repeat of Day 1)
+* 10:30 AM - 11:15 AM: Science with Astropy (exact title TBD) by Matt Craig (this is a repeat of Day 1)
 * 11:15 AM - 12:00 PM: Talk 2 (topic based on pre-workshop survey response; technical; may or may not be a repeat of Day 1)
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
