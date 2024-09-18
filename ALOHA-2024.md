@@ -63,7 +63,7 @@ Subaru workshop day 2:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
-* Sunset
+* Sunset/picnic
 * Observing observation
 
 ### Day 3: Wed, December 4, 2024
