@@ -20,7 +20,7 @@ Contents:
 
 ## Logistics
 
-**Hosts:** Subaru and Keck\
+**Hosts:** Subaru Telescope and Keck Observatory\
 **Dates:** December 2–6, 2024\
 **Venue:**\
 🔭 Subaru Telescope: 650 North Aohoku Place, Hilo, HI 96720\
