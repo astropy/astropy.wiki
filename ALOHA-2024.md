@@ -119,5 +119,6 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 * Eric Jeschke (Subaru, NAOJ)
 * Jennie Berghuis (Gemini North, NOIRLab)
+* Sherry Yeh (Keck Observatory)
 
 [(Back to top)](#top)
