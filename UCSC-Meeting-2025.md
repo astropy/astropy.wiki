@@ -187,8 +187,8 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 ## SOC
 
 * Pey Lian Lim (STScI)
+* Benjamin Weaver (NOIRLab)
 * Kyle Westfall (UC Santa Cruz)
-* TBD
 
 [(Back to top)](#top)
 
