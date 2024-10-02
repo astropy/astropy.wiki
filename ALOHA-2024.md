@@ -11,6 +11,7 @@ The goal of the workshops is threefold:
 Contents:
 
 * [Logistics](#logistics)
+* [Remote Participation](#remote)
 * [Agenda](#agenda)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
@@ -26,6 +27,14 @@ Contents:
 🔭 Subaru Telescope: 650 North Aohoku Place, Hilo, HI 96720\
 🔭 W. M. Keck Observatory Headquarters: 65-1120 Mamalahoa Hwy, Waimea, HI 96743\
 **Timezone:** Hawaii-Aleutian Standard Time (GMT-10)
+
+[(Back to top)](#top)
+
+<a name="remote"/>
+
+## Remote Participation
+
+Zoom link will be sent to attendees when available. Not all events on the schedule will be available remotely. Events available for remote participation will be marked with a 💻 icon in the [Agenda](#agenda) below.
 
 [(Back to top)](#top)
 
