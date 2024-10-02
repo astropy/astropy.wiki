@@ -76,6 +76,7 @@ Keck workshop day 1:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
+* Possible overnight
 
 ### Day 4: Thu, December 5, 2024
 
@@ -90,7 +91,7 @@ Keck workshop day 2:
 
 ### Day 5: Fri, December 6, 2024
 
-Site tours: Subaru and tentatively Gemini.
+Site tours: Subaru and tentatively Gemini and Keck.
 
 [(Back to top)](#top)
 
