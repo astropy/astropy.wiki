@@ -57,10 +57,11 @@ The rough outline of each workshop day will be:
 Subaru workshop day 1:
 
 * 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages
-* 10:30 AM - 11:15 AM: Science with Astropy (exact title TBD) by Matt Craig
-* 11:15 AM - 12:00 PM: Talk 2 (topic based on pre-workshop survey response; technical)
+* 10:30 AM - 11:00 AM: Science with Astropy (exact title TBD) by Matt Craig
+* 11:00 AM - 11:30 PM: TBD (topic based on pre-workshop survey response; 1st most popular by location)
+* 11:30 AM - 12:00 PM: TBD (topic based on pre-workshop survey response; 2nd most popular by location)
 * 12:00 PM - 01:30 PM: Lunch
-* 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
+* 01:30 PM - 02:30 PM: Deeper dive (a couple of topics based on participants interest by location)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
 * BBQ
 
@@ -68,9 +69,12 @@ Subaru workshop day 1:
 
 Subaru workshop day 2:
 
-* 10:00 AM - 12:00 PM: Focused topics based on Day 1 (topic based on participants interest)
+* 10:00 AM - 10:30 AM: TBD (topic based on pre-workshop survey response; 3rd most popular by location)
+* 10:30 AM - 11:00 AM: TBD (topic based on pre-workshop survey response; 4th most popular by location)
+* 11:00 AM - 11:30 PM: TBD (topic based on pre-workshop survey response; 5th most popular by location)
+* 11:30 AM - 12:00 PM: TBD (topic based on pre-workshop survey response; 6th most popular by location)
 * 12:00 PM - 01:30 PM: Lunch
-* 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
+* 01:30 PM - 02:30 PM: Deeper dive (a couple of topics based on participants interest by location)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
 * Sunset/picnic
 * Observing observation
