@@ -4,7 +4,7 @@ As per the [Out-of-cycle funding request: Astropy workshops at Hawaiian observat
 
 The goal of the workshops is threefold:
 
-* Increase the adoption of Astropy (both core `astropy` and Astropy Affiliated packages) in the workflow of the Hawaiian observatories.
+* Increase the adoption of Astropy (both core `astropy` and Astropy Affiliated packages) in the workflow of Hawaii Island Observatories.
 * Encourage participation of observatory scientists and developers in the development of `astropy` and Astropy Affiliated packages.
 * Identify priority areas for Astropy development to facilitate adoption of `astropy` and Astropy Affiliated packages.
 
