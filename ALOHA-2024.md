@@ -59,7 +59,7 @@ The rough outline of each workshop day will be:
 * 11:00 AM - 11:30 PM: Visualization options with astropy and Python by Erik Tollerud (tentative)
 * 11:30 AM - 12:00 PM: Visualization Q&A / needs assessment
 * 12:00 PM - 01:30 PM: Lunch
-* 01:30 PM - 02:30 PM: Photometry with Astropy by Matt Craig (tentative)
+* 01:30 PM - 02:30 PM: Photometry with Astropy by Pey Lian Lim (tentative)
 * 02:30 PM - 04:30 PM: Office hours / "code along"
 * BBQ (private event)
 
