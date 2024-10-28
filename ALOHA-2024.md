@@ -42,7 +42,7 @@ Zoom link will be sent to attendees when available. Not all events on the schedu
 
 ## Agenda
 
-We will deliver two large workshops, one in Hilo at Subaru and one in Waimea at Keck, with a less formal training session and opportunities for one-on-one help the next day at each observatory.
+We will deliver two large workshops, one in Hilo at Subaru Telescope Base Facility and one in Waimea at the Keck Observatory Base Facility, with a less formal training session and opportunities for one-on-one help the next day at each observatory.
 
 The rough outline of each workshop day will be:
 
