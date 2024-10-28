@@ -61,6 +61,7 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Photometry with Astropy
 * 02:30 PM - 04:30 PM: Office hours/"code along"
+* BBQ (private event)
 
 ### Day 2: Tue, December 3, 2024 Subaru workshop day 2:
 
@@ -71,8 +72,8 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (a couple of topics based on participants interest/needs)
 * 02:30 PM - 04:30 PM: Office hours/"code along"
-* Sunset/picnic
-* Observing observation
+* Sunset/picnic (private event)
+* Observing observation (private event)
 
 ### Day 3: Wed, December 4, 2024 Keck workshop day 1:
 
@@ -83,7 +84,7 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: DevOps Q&A/discussion
 * 02:30 PM - 04:30 PM: Office hours/"code along"
-* Possible overnight
+* Possible overnight (private event)
 
 ### Day 4: Thu, December 5, 2024 Keck workshop day 2:
 * 10:00 AM - 10:30 AM: Photometry with Astropy
