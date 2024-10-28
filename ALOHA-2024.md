@@ -54,52 +54,52 @@ The rough outline of each workshop day will be:
 
 ### Day 1: Mon, December 2, 2024 Subaru workshop day 1:
 
-* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages
+* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages by Pey Lian Lim (tentative)
 * 10:30 AM - 11:00 AM: Science with Astropy (exact title TBD) by Matt Craig
-* 11:00 AM - 11:30 PM: Visualization options with astropy and Python
+* 11:00 AM - 11:30 PM: Visualization options with astropy and Python by Erik Tollerud (tentative)
 * 11:30 AM - 12:00 PM: Visualization Q&A/needs assessment
 * 12:00 PM - 01:30 PM: Lunch
-* 01:30 PM - 02:30 PM: Photometry with Astropy
-* 02:30 PM - 04:30 PM: Office hours/"code along"
+* 01:30 PM - 02:30 PM: Photometry with Astropy by Matt Craig (tentative)
+* 02:30 PM - 04:30 PM: Office hours / "code along"
 * BBQ (private event)
 
 ### Day 2: Tue, December 3, 2024 Subaru workshop day 2:
 
-* 10:00 AM - 10:30 AM: Spectroscopy with Astropy
-* 10:30 AM - 11:00 AM: Spectroscopy continued/Q&A
-* 11:00 AM - 11:30 PM: DevOps Q&A
-* 11:30 AM - 12:00 PM: More astropy science use cases
+* 10:00 AM - 10:30 AM: Spectroscopy with Astropy by Erik Tollerud
+* 10:30 AM - 11:00 AM: Spectroscopy continued / Q&A
+* 11:00 AM - 11:30 PM: DevOps Q&A by Pey Lian Lim
+* 11:30 AM - 12:00 PM: More astropy science use cases by Matt Craig (tentative)
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (a couple of topics based on participants interest/needs)
-* 02:30 PM - 04:30 PM: Office hours/"code along"
+* 02:30 PM - 04:30 PM: Office hours / "code along"
 * Sunset/picnic (private event)
 * Observing observation (private event)
 
 ### Day 3: Wed, December 4, 2024 Keck workshop day 1:
 
-* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages (this is a repeat of Day 1 opening talk)
+* 10:00 AM - 10:30 AM: Brief overview of `astropy` and Astropy Affiliated packages by Pey Lian Lim (tentative) (this is a repeat of Day 1 opening talk)
 * 10:30 AM - 11:00 AM: Science with Astropy (exact title TBD) by Matt Craig (this is a repeat of Day 1)
-* 11:00 AM - 11:30 AM: Visualization options with astropy and Python
-* 11:30 AM - 12:00 PM: Visualization Q&A/needs assessment
+* 11:00 AM - 11:30 AM: Visualization options with astropy and Python by Erik Tollerud (tentative)
+* 11:30 AM - 12:00 PM: Visualization Q&A / needs assessment
 * 12:00 PM - 01:30 PM: Lunch
-* 01:30 PM - 02:30 PM: DevOps Q&A/discussion
-* 02:30 PM - 04:30 PM: Office hours/"code along"
+* 01:30 PM - 02:30 PM: DevOps Q&A by Pey Lian Lim / discussion
+* 02:30 PM - 04:30 PM: Office hours / "code along"
 * Possible overnight (private event)
 
 ### Day 4: Thu, December 5, 2024 Keck workshop day 2:
-* 10:00 AM - 10:30 AM: Photometry with Astropy
-* 10:30 AM - 11:00 AM: Photometry continued/Q&A
-* 11:00 AM - 11:30 AM: Spectroscopy with Astropy
-* 11:30 AM - 12:00 PM: More astropy science use cases
+* 10:00 AM - 10:30 AM: Photometry with Astropy by Pey Lian Lim (tentative)
+* 10:30 AM - 11:00 AM: Photometry continued / Q&A
+* 11:00 AM - 11:30 AM: Spectroscopy with Astropy by Erik Tollerud
+* 11:30 AM - 12:00 PM: More astropy science use cases by Matt Craig (tentative)
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
-* 02:30 PM - 04:30 PM: Office hours/"code along"
+* 02:30 PM - 04:30 PM: Office hours / "code along"
 * Group dinner
-* Astronomy On Tap
+* Astronomy On Tap by Matt Craig
 
 ### Day 5: Fri, December 6, 2024
 
-Site tours: Subaru and tentatively Gemini and Keck.
+Site tours: Subaru and, tentatively, Gemini and Keck (private event)
 
 [(Back to top)](#top)
 
