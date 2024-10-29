@@ -95,7 +95,7 @@ The rough outline of each workshop day will be:
 * 01:30 PM - 02:30 PM: Deeper dive (topic based on participants interest)
 * 02:30 PM - 04:30 PM: Office hours / "code along"
 * Group dinner
-* Astronomy On Tap by Matt Craig
+* 07:00 PM - 09:00 PM: Astronomy On Tap at Hilo Town Tavern in Hilo, by Matt Craig
 
 ### Day 5: Fri, December 6, 2024
 
