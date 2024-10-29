@@ -61,7 +61,7 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Photometry with Astropy by Pey Lian Lim (tentative)
 * 02:30 PM - 04:30 PM: Office hours / "code along"
-* BBQ (private event)
+* $\color{gray}{Organizers' \space BBQ \space (private \space event)}$
 
 ### Day 2: Tue, December 3, 2024 Subaru workshop day 2:
 
@@ -72,8 +72,7 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: Deeper dive (a couple of topics based on participants interest/needs)
 * 02:30 PM - 04:30 PM: Office hours / "code along"
-* Sunset/picnic (private event)
-* Observing observation (private event)
+* $\color{gray}{Organizers' \space picnic \space and \space observation \space shadowing \space (private \space event)}$
 
 ### Day 3: Wed, December 4, 2024 Keck workshop day 1:
 
@@ -84,7 +83,7 @@ The rough outline of each workshop day will be:
 * 12:00 PM - 01:30 PM: Lunch
 * 01:30 PM - 02:30 PM: DevOps Q&A by Pey Lian Lim / discussion
 * 02:30 PM - 04:30 PM: Office hours / "code along"
-* Possible overnight (private event)
+* $\color{gray}{Organizers' \space overnight \space stay \space (tentative, private \space event)}$
 
 ### Day 4: Thu, December 5, 2024 Keck workshop day 2:
 * 10:00 AM - 10:30 AM: Photometry with Astropy by Pey Lian Lim (tentative)
@@ -99,7 +98,7 @@ The rough outline of each workshop day will be:
 
 ### Day 5: Fri, December 6, 2024
 
-Site tours: Subaru and, tentatively, Gemini and Keck (private event)
+$\color{gray}{Organizers' \space Subaru/Gemini?/Keck? \space observatory \space tours \space (private \space event)}$
 
 [(Back to top)](#top)
 
