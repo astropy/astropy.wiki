@@ -6,7 +6,7 @@ v7.1 Release           |                |
 v7.1 Release Candidate | 2025-04-25     |
 v7.1 Feature Freeze    | 2025-04-18     |
 v7.0 Release           |                |
-v7.0 Release Candidate | 2024-11-01     |
+v7.0 Release Candidate | 2024-11-01     | 2024-11-06
 v7.0 Feature Freeze    | 2024-10-25     | 2024-10-26
 v6.1 Release           |                | 2024-05-05
 v6.1 Release Candidate | 2024-04-26     | 2024-04-04
