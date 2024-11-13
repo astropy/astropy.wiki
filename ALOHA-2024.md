@@ -103,7 +103,7 @@ The rough outline of each workshop day will be:
 
 ### Day 5: Fri, December 6, 2024
 
-$\color{gray}{Organizers' \space Subaru/Gemini?/Keck? \space observatory \space tours \space (private \space event)}$
+$\color{gray}{Organizers' \space Subaru/Gemini/Keck \space observatory \space tours \space (private \space event)}$
 
 [(Back to top)](#top)
 
