@@ -52,6 +52,18 @@ The rough outline of each workshop day will be:
 4. Deeper dive into additional topics identified in the morning session (1 hour)
 5. Office hours/"code along" help with astronomers and developers to facilitate moving towards an Astropy-based workflow (2 hours)
 
+### Workshop preparation
+
+While no preparation is required, we encourage you to set up a Python environment and download workshop materials in advance.
+
+#### Installation instructions
+
+Installation instructions are at https://github.com/astropy/astropy-workshop/tree/ALOHA-2024/00-Install_and_Setup
+
+#### Workshop materials
+
+The workshop will be delivered as a series of Jupyter notebooks. We anticipate making changes to the content through the weekend before the workshops. The materials are on the `ALOHA-2024` branch of the `astropy-workshop` repository. The direct link to that branch is: [https://github.com/astropy/astropy-workshop/tree/ALOHA-2024](https://github.com/astropy/astropy-workshop/tree/ALOHA-2024)
+
 ### Subaru, Dec 2-3, 2024
 
 #### Day 1: Mon, December 2, 2024 (Subaru workshop day 1)
