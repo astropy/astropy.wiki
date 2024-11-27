@@ -115,7 +115,7 @@ The workshop will be delivered as a series of Jupyter notebooks. We anticipate m
 
 ### Day 5: Fri, December 6, 2024
 
-$\color{gray}{Organizers' \space Subaru/Gemini/Keck \space observatory \space tours \space (private \space event)}$
+$\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tours \space (private \space event)}$
 
 [(Back to top)](#top)
 
