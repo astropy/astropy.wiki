@@ -138,6 +138,9 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * What does [quantity_support](https://docs.astropy.org/en/stable/visualization/matplotlib_integration.html#plotting-quantities)
   actually change? To see the actual implementation, given `astropy` is open-source, you could
   see the source code in [astropy/visualization/units.py](https://github.com/astropy/astropy/blob/main/astropy/visualization/units.py).
+* [DOC: Performance discussion on Time](https://github.com/astropy/astropy/issues/17492).
+* `SkyCoord` constructor API seems complicated but is being revisited in
+  [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
 
 [(Back to top)](#top)
 
