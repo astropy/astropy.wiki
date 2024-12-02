@@ -133,6 +133,8 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   * [Quantity 2.0 prototype](https://github.com/astropy/quantity-2.0)
 * How to make Astropy units more performant? Please see tips at
   [Performance Tips for units](https://docs.astropy.org/en/stable/units/index.html#performance-tips).
+* Why is Astropy Table necessary when there is `pandas`? Please see
+  [DOC: Why use astropy Table/QTable over pandas DataFrame](https://github.com/astropy/astropy/issues/17146).
 
 [(Back to top)](#top)
 
