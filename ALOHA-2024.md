@@ -131,6 +131,8 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   * [units and constants and NEP 42](https://github.com/astropy/astropy/issues/13460)
   * [Quantity 2.0 APE proposal](https://github.com/astropy/astropy-APEs/pull/91)
   * [Quantity 2.0 prototype](https://github.com/astropy/quantity-2.0)
+* How to make Astropy units more performant? Please see tips at
+  [Performance Tips for units](https://docs.astropy.org/en/stable/units/index.html#performance-tips)
 
 [(Back to top)](#top)
 
