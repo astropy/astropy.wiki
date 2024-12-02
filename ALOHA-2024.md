@@ -139,6 +139,7 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   actually change? To see the actual implementation, given `astropy` is open-source, you could
   see the source code in [astropy/visualization/units.py](https://github.com/astropy/astropy/blob/main/astropy/visualization/units.py).
 * [DOC: Performance discussion on Time](https://github.com/astropy/astropy/issues/17492).
+* [Does wcsaxes draw correct lines when WCS have distortion?](https://github.com/astropy/astropy/issues/17493)
 * `SkyCoord` constructor API seems complicated but is being revisited in
   [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
 
