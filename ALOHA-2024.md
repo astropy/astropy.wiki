@@ -34,7 +34,9 @@ Contents:
 
 ## Remote Participation
 
-Zoom link will be sent to attendees when available. Not all events on the schedule will be available remotely. Events available for remote participation will be marked with a 💻 icon in the [Agenda](#agenda) below.
+💻 [Zoom link](https://us02web.zoom.us/j/82605267557?pwd=4Sea6XoJ6jz1fXwoaySp17cetVEVAb.1)
+
+Not all events on the schedule will be available remotely. Events available for remote participation will be marked with a 💻 icon in the [Agenda](#agenda) below.
 
 [(Back to top)](#top)
 
@@ -65,8 +67,6 @@ Installation instructions are at https://github.com/astropy/astropy-workshop/tre
 The workshop will be delivered as a series of Jupyter notebooks. We anticipate making changes to the content through the weekend before the workshops. The materials are on the `ALOHA-2024` branch of the `astropy-workshop` repository. The direct link to that branch is: [https://github.com/astropy/astropy-workshop/tree/ALOHA-2024](https://github.com/astropy/astropy-workshop/tree/ALOHA-2024)
 
 ### Subaru, Dec 2-3, 2024
-
-💻 [Zoom link](https://us02web.zoom.us/j/82605267557?pwd=4Sea6XoJ6jz1fXwoaySp17cetVEVAb.1)
 
 #### Day 1: Mon, December 2, 2024 (Subaru workshop day 1)
 
