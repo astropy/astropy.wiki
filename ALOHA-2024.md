@@ -13,6 +13,7 @@ Contents:
 * [Logistics](#logistics)
 * [Remote Participation](#remote)
 * [Agenda](#agenda)
+* [Discussions/links](#discuss)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
 * [LOC](#loc)
@@ -118,6 +119,18 @@ The workshop will be delivered as a series of Jupyter notebooks. We anticipate m
 ### Day 5: Fri, December 6, 2024
 
 $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tours \space (private \space event)}$
+
+[(Back to top)](#top)
+
+<a name="discuss"/>
+
+## Discussions/links
+
+* What is the future of Astropy Quantity? Astropy is currently prototyping
+  Quantity 2.0. Related links:
+  * [units and constants and NEP 42](https://github.com/astropy/astropy/issues/13460)
+  * [Quantity 2.0 APE proposal](https://github.com/astropy/astropy-APEs/pull/91)
+  * [Quantity 2.0 prototype](https://github.com/astropy/quantity-2.0)
 
 [(Back to top)](#top)
 
