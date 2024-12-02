@@ -135,6 +135,9 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   [Performance Tips for units](https://docs.astropy.org/en/stable/units/index.html#performance-tips).
 * Why is Astropy Table necessary when there is `pandas`? Please see
   [DOC: Why use astropy Table/QTable over pandas DataFrame](https://github.com/astropy/astropy/issues/17146).
+* What does [quantity_support](https://docs.astropy.org/en/stable/visualization/matplotlib_integration.html#plotting-quantities)
+  actually change? To see the actual implementation, given `astropy` is open-source, you could
+  see the source code in [astropy/visualization/units.py](https://github.com/astropy/astropy/blob/main/astropy/visualization/units.py).
 
 [(Back to top)](#top)
 
