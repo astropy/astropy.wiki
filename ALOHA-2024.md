@@ -66,6 +66,8 @@ The workshop will be delivered as a series of Jupyter notebooks. We anticipate m
 
 ### Subaru, Dec 2-3, 2024
 
+💻 [Zoom link](https://us02web.zoom.us/j/82605267557?pwd=4Sea6XoJ6jz1fXwoaySp17cetVEVAb.1)
+
 #### Day 1: Mon, December 2, 2024 (Subaru workshop day 1)
 
 * 10:00 AM - 10:30 AM: 💻 Intro to astropy package and orientation to the Astropy ecosystem by Matt Craig
