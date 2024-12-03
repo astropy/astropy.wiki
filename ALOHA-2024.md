@@ -138,6 +138,11 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * What does [quantity_support](https://docs.astropy.org/en/stable/visualization/matplotlib_integration.html#plotting-quantities)
   actually change? To see the actual implementation, given `astropy` is open-source, you could
   see the source code in [astropy/visualization/units.py](https://github.com/astropy/astropy/blob/main/astropy/visualization/units.py).
+* How do you make custom stretch in `astropy.visualization`? You can subclass from
+  [BaseStretch](https://docs.astropy.org/en/stable/api/astropy.visualization.BaseStretch.html).
+  That said, there is an exhaustive list of the
+  [various stretches](https://docs.astropy.org/en/stable/visualization/ref_api.html#classes),
+  therefore the need to write a custom stretch from scratch is probably an edge case.
 * [DOC: Performance discussion on Time](https://github.com/astropy/astropy/issues/17492).
 * [Does wcsaxes draw correct lines when WCS have distortion?](https://github.com/astropy/astropy/issues/17493)
 * `SkyCoord` constructor API seems complicated but is being revisited in
