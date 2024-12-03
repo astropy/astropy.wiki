@@ -155,6 +155,10 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   [Writing New Equivalencies](https://docs.astropy.org/en/stable/units/equivalencies.html#writing-new-equivalencies).
 * Does uncertainty mean error? Yes, and there are multiple ways to define it, and users have
   to tell `specutils` what kind it is (from given choices) before passing it into `Spectrum1D`.
+* How did Subaru PFS loader get into `specutils`? It was added in 2019 via
+  [specutils Pull Request 431](https://github.com/astropy/specutils/pull/431)
+  by `@gpernot` from Marseille, and approved by `@SaOgaz` and `@eteq`.
+  Subaru staff should probably check it to make sure the loader is still correct now.
 
 [(Back to top)](#top)
 
