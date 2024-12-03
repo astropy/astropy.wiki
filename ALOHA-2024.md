@@ -162,6 +162,8 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * Does `specutils` have built-in line lists? No, but you could grab them from `astroquery`.
   Additionally, for visualization, you could also use the
   [Line Lists plugin in Specviz](https://jdaviz.readthedocs.io/en/stable/specviz/plugins.html#line-lists).
+* [APE 20: Formatting Code with Black](https://github.com/astropy/astropy-APEs/blob/main/APE20.rst)
+* [To what level should astropy be typed?](https://github.com/astropy/astropy/issues/15170) (open discussion)
 
 [(Back to top)](#top)
 
