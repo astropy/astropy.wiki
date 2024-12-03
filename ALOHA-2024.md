@@ -142,6 +142,8 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * [Does wcsaxes draw correct lines when WCS have distortion?](https://github.com/astropy/astropy/issues/17493)
 * `SkyCoord` constructor API seems complicated but is being revisited in
   [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
+* Is Astropy going to replace IRAF and Source Extractor? Yes and no; Astropy is aiming
+  to replace most general functionality but probably not the instrument specific stuff.
 
 [(Back to top)](#top)
 
