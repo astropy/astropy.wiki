@@ -149,6 +149,10 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
 * Is Astropy going to replace IRAF and Source Extractor? Yes and no; Astropy is aiming
   to replace most general functionality but probably not the instrument specific stuff.
+* Can you write your own unit conversion equivalancy? Yes, please see
+  [Writing New Equivalencies](https://docs.astropy.org/en/stable/units/equivalencies.html#writing-new-equivalencies).
+* Does uncertainty mean error? Yes, and there are multiple ways to define it, and users have
+  to tell `specutils` what kind it is (from given choices) before passing it into `Spectrum1D`.
 
 [(Back to top)](#top)
 
