@@ -35,7 +35,9 @@ Contents:
 
 ## Remote Participation
 
-💻 [Zoom link](https://us02web.zoom.us/j/82605267557?pwd=4Sea6XoJ6jz1fXwoaySp17cetVEVAb.1)
+💻 [Zoom link for Subaru](https://us02web.zoom.us/j/82605267557?pwd=4Sea6XoJ6jz1fXwoaySp17cetVEVAb.1)
+💻 [Zoom link for Keck (Day 1)](https://keckobservatory.zoom.us/j/91585353701)
+💻 [Zoom link for Keck (Day 2)](https://keckobservatory.zoom.us/j/97934405783)
 
 Not all events on the schedule will be available remotely. Events available for remote participation will be marked with a 💻 icon in the [Agenda](#agenda) below.
 
