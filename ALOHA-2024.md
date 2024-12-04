@@ -133,7 +133,10 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * `SkyCoord` constructor API seems complicated but is being revisited in
   [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
 * [Performance Tips](https://docs.astropy.org/en/stable/coordinates/index.html#performance-tips)
-  might help if you run into performance issues using `astropy.coordinates`.
+  might help if you run into performance issues using `astropy.coordinates`. Also see
+  [Fast In-Place Modification of Coordinates](https://docs.astropy.org/en/stable/coordinates/inplace.html),
+  [Usage Tips/Suggestions for Methods That Access Remote Resources](https://docs.astropy.org/en/stable/coordinates/remote_methods.html), and
+  [Solar System Ephemerides](https://docs.astropy.org/en/stable/coordinates/solarsystem.html).
 
 ### Astropy Table
 
