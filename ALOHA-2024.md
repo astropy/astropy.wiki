@@ -165,6 +165,8 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   [various stretches](https://docs.astropy.org/en/stable/visualization/ref_api.html#classes),
   therefore the need to write a custom stretch from scratch is probably an edge case.
 * [Does wcsaxes draw correct lines when WCS have distortion?](https://github.com/astropy/astropy/issues/17493)
+* When you have to see, say, where outliers in a color-magnitude diagram fall on the
+  image data, [Glue](https://glueviz.org/) is a good visualization tool to use.
 
 ### Spectroscopy
 
