@@ -185,6 +185,13 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   Additionally, for visualization, you could also use the
   [Line Lists plugin in Specviz](https://jdaviz.readthedocs.io/en/stable/specviz/plugins.html#line-lists).
 
+### Widgets
+
+* [Core ipywidgets package](https://github.com/jupyter-widgets/ipywidgets)
++ Several years of [Jupyter widget tutorials](https://github.com/jupyter-widgets/tutorial) are available as a repo and on the SciPy YouTube channel. This set starts with bare-bones widgets builds to more complex examples.
++ A [newer set of tutorials](https://github.com/Jupyter4Science/scipy2024-jupyter-widgets-tutorial/blob/main/README.md) covers widgets at a higher level. 
++ If you need to include some basic JavaScript in a widget then check out [anywidget](https://github.com/manzt/scipy-2024-anywidget).
+
 ### Miscellaneous
 
 * Is Astropy going to replace IRAF and Source Extractor? Yes and no; Astropy is aiming
@@ -192,6 +199,7 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * [APE 20: Formatting Code with Black](https://github.com/astropy/astropy-APEs/blob/main/APE20.rst)
 * [To what level should astropy be typed?](https://github.com/astropy/astropy/issues/15170) (open discussion)
 * Astropy IERS auto-downloading controls: https://docs.astropy.org/en/stable/utils/iers.html#configuration-parameters
+* The [Hertzsprung - Russell_diagram diagram](https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram) notebook that was demonstrated as a science use case at Subaru is [here](https://github.com/mwcraig/science-examples-aloha)
 
 [(Back to top)](#top)
 
