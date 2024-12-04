@@ -191,6 +191,7 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   to replace most general functionality but probably not the instrument specific stuff.
 * [APE 20: Formatting Code with Black](https://github.com/astropy/astropy-APEs/blob/main/APE20.rst)
 * [To what level should astropy be typed?](https://github.com/astropy/astropy/issues/15170) (open discussion)
+* Astropy IERS auto-downloading controls: https://docs.astropy.org/en/stable/utils/iers.html#configuration-parameters
 
 [(Back to top)](#top)
 
