@@ -128,6 +128,22 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 
 ## Discussions/links
 
+### Astropy Coordinates
+
+* `SkyCoord` constructor API seems complicated but is being revisited in
+  [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
+
+### Astropy Table
+
+* Why is Astropy Table necessary when there is `pandas`? Please see
+  [DOC: Why use astropy Table/QTable over pandas DataFrame](https://github.com/astropy/astropy/issues/17146).
+
+### Astropy Time
+
+* [DOC: Performance discussion on Time](https://github.com/astropy/astropy/issues/17492).
+
+### Astropy Units and Quantity
+
 * What is the future of Astropy Quantity? Astropy is currently prototyping
   Quantity 2.0. Related links:
   * [units and constants and NEP 42](https://github.com/astropy/astropy/issues/13460)
@@ -135,8 +151,11 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   * [Quantity 2.0 prototype](https://github.com/astropy/quantity-2.0)
 * How to make Astropy units more performant? Please see tips at
   [Performance Tips for units](https://docs.astropy.org/en/stable/units/index.html#performance-tips).
-* Why is Astropy Table necessary when there is `pandas`? Please see
-  [DOC: Why use astropy Table/QTable over pandas DataFrame](https://github.com/astropy/astropy/issues/17146).
+* Can you write your own unit conversion equivalancy? Yes, please see
+  [Writing New Equivalencies](https://docs.astropy.org/en/stable/units/equivalencies.html#writing-new-equivalencies).
+
+### Astropy Visualization
+
 * What does [quantity_support](https://docs.astropy.org/en/stable/visualization/matplotlib_integration.html#plotting-quantities)
   actually change? To see the actual implementation, given `astropy` is open-source, you could
   see the source code in [astropy/visualization/units.py](https://github.com/astropy/astropy/blob/main/astropy/visualization/units.py).
@@ -145,14 +164,10 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   That said, there is an exhaustive list of the
   [various stretches](https://docs.astropy.org/en/stable/visualization/ref_api.html#classes),
   therefore the need to write a custom stretch from scratch is probably an edge case.
-* [DOC: Performance discussion on Time](https://github.com/astropy/astropy/issues/17492).
 * [Does wcsaxes draw correct lines when WCS have distortion?](https://github.com/astropy/astropy/issues/17493)
-* `SkyCoord` constructor API seems complicated but is being revisited in
-  [APE26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112).
-* Is Astropy going to replace IRAF and Source Extractor? Yes and no; Astropy is aiming
-  to replace most general functionality but probably not the instrument specific stuff.
-* Can you write your own unit conversion equivalancy? Yes, please see
-  [Writing New Equivalencies](https://docs.astropy.org/en/stable/units/equivalencies.html#writing-new-equivalencies).
+
+### Spectroscopy
+
 * Does uncertainty mean error? Yes, and there are multiple ways to define it, and users have
   to tell `specutils` what kind it is (from given choices) before passing it into `Spectrum1D`.
 * How did Subaru PFS loader get into `specutils`? It was added in 2019 via
@@ -162,6 +177,11 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
 * Does `specutils` have built-in line lists? No, but you could grab them from `astroquery`.
   Additionally, for visualization, you could also use the
   [Line Lists plugin in Specviz](https://jdaviz.readthedocs.io/en/stable/specviz/plugins.html#line-lists).
+
+### Miscellaneous
+
+* Is Astropy going to replace IRAF and Source Extractor? Yes and no; Astropy is aiming
+  to replace most general functionality but probably not the instrument specific stuff.
 * [APE 20: Formatting Code with Black](https://github.com/astropy/astropy-APEs/blob/main/APE20.rst)
 * [To what level should astropy be typed?](https://github.com/astropy/astropy/issues/15170) (open discussion)
 
