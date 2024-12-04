@@ -138,6 +138,13 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   [Usage Tips/Suggestions for Methods That Access Remote Resources](https://docs.astropy.org/en/stable/coordinates/remote_methods.html), and
   [Solar System Ephemerides](https://docs.astropy.org/en/stable/coordinates/solarsystem.html).
 
+### Astropy CCDData
+
+* Why use [CCDData](https://docs.astropy.org/en/stable/nddata/ccddata.html)
+  over [NDData](https://docs.astropy.org/en/stable/nddata/index.html#nddata)?
+  CCDData propagates uncertainties properly during operations and provides
+  convenience functions assuming CCD properties.
+
 ### Astropy Table
 
 * Why is Astropy Table necessary when there is `pandas`? Please see
