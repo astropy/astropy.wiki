@@ -219,6 +219,9 @@ $\color{gray}{Organizers' \space Subaru/Keck/IRTF \space observatory \space tour
   to replace most general functionality but probably not the instrument specific stuff.
 * [APE 20: Formatting Code with Black](https://github.com/astropy/astropy-APEs/blob/main/APE20.rst)
 * [To what level should astropy be typed?](https://github.com/astropy/astropy/issues/15170) (open discussion)
+* [Astropy has 5 years of NASA funding!](https://groups.google.com/g/astropy-dev/c/ZEe1QulfnsI),
+  so if you have projects in mind to collaborate with Astropy that could benefit from this,
+  please reach out to us!
 * How do we keep in touch after the workshop? Please see Astropy communication channels
   at [Astropy Help page](https://www.astropy.org/help). Slack is probably the most active
   at the time of writing.
