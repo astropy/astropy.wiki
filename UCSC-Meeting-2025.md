@@ -42,6 +42,8 @@ If you need financial assistance to attend the meeting, please [submit a request
 
 (LOC to fill in details: any conference discounts or preferred hotels?)
 
+Mission Inn
+
 <a name="gettingaround"/>
 
 ### Getting around in the city
