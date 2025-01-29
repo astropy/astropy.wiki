@@ -34,11 +34,11 @@ If you need financial assistance to attend the meeting, please [submit a request
 
 ### Getting to Santa Cruz
 
-For general information, see https://www.ucsc.edu/campus/visit/
+For general information, see [Visit UCSC](https://www.ucsc.edu/campus/visit/)
 
 The best airport options are SFO or SJC.  SFO tends to have cheaper and more frequent connections.  SJC is closest and is particularly good for Southwest connections.  OAK is a more distant option.
 
-Travel to SC from the airport is at least 45 min by car. (Rome2Reo)[https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA]  Options include:
+Travel to SC from the airport is at least 45 min by car.  For a summary of options, see, e.g., [Rome2Reo](https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA).  These options include:
  - Public transit is complicated, combining BART, CalTrain, and Santa Cruz Metro. 
 
 <a name="lodging"/>
