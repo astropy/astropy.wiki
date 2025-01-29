@@ -18,9 +18,9 @@
 ## Key Information
 
 **Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
-**Dates:** TBD (most likely some time Jun-Aug 2025)\
+**Dates:** 23-27 June 2025 (tentative)\
 **Venue:** TBD\
-**Timezone:** Pacific Daylight Time
+**Timezone:** Pacific Daylight Time (UTC - 8)
 
 [(Back to top)](#top)
 
@@ -34,7 +34,12 @@ If you need financial assistance to attend the meeting, please [submit a request
 
 ### Getting to Santa Cruz
 
-(LOC to fill in details: airport, airport to hotel, etc.)
+For general information, see https://www.ucsc.edu/campus/visit/
+
+The best airport options are SFO or SJC.  SFO tends to have cheaper and more frequent connections.  SJC is closest and is particularly good for Southwest connections.  OAK is a more distant option.
+
+Travel to SC from the airport is at least 45 min by car. (Rome2Reo)[https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA]  Options include:
+ - Public transit is complicated, combining BART, CalTrain, and Santa Cruz Metro. 
 
 <a name="lodging"/>
 
