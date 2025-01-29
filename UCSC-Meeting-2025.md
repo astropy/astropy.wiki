@@ -38,28 +38,29 @@ For general information, see [Visit UCSC](https://www.ucsc.edu/campus/visit/)
 
 The best airport options are SFO or SJC.  SFO tends to have cheaper and more frequent connections.  SJC is closest and is particularly good for Southwest connections.  OAK is a more distant option.
 
-Travel to SC from the airport is at least 45 min by car.  For a summary of options, see, e.g., [Rome2Reo](https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA).  These options include:
- - Public transit is complicated, combining BART, CalTrain, and Santa Cruz Metro. 
+Travel to SC from the airport is at least 45 min by car.  For a summary of options, see, e.g., [Rome2Reo](https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA).  Some thoughts:
+ - Public transit is cheap but complicated, combining BART, CalTrain, and Santa Cruz Metro.
+ - I have used [Santa Cruz Shuttles](https://www.santacruzshuttles.com/) in the past, and they're reliable.  But an Uber/Lyft may be cheaper these days.
+ - If the rates are good, it may even be cheaper to rent a car at the airport and drop it off in Santa Cruz, particularly if you coordinate with other attendees.  Having a car will also make getting around Santa Cruz easier. 
 
 <a name="lodging"/>
 
 ### Lodging
 
-(LOC to fill in details: any conference discounts or preferred hotels?)
-
-Mission Inn
+Our go-to for, e.g., colloquium speakers is the [Mission Inn](https://www.missioninnsantacruz.com/).  I will be inquiring about a block of rooms; more details to come.
 
 <a name="gettingaround"/>
 
 ### Getting around in the city
 
-(LOC to fill in details: local transportation, gotchas, etc.)
+ - The easiest option for getting around town is the [Santa Cruz Metro](https://www.scmtd.com/en/).  Each ride is $2 that can be paid (in cash/coins) when you enter the bus.  You can also buy tickets online or via the [Customer Service Center](https://maps.app.goo.gl/6X7aQkfEwXuZUfD48); open M-F 8am-5pm.
+ - e-bikes from [Santa Cruz BCycle](https://santacruz.bcycle.com/) are popular on campus, but they can be more difficult to find in town.
 
 <a name="childcare"/>
 
 ### Childcare
 
-(LOC can fill in details or delete if this section is not applicable.)
+Unfortunately, there is no on-campus child care for visitors.
 
 [(Back to top)](#top)
 
@@ -73,7 +74,7 @@ Mission Inn
 
 ### Connectivity
 
-(LOC to fill in details: wifi but only public info, etc.)
+Perhaps the easiest option is if you have an eduroam account.  Otherwise, there is a [UCSC-Guest Network](https://its.ucsc.edu/wireless/guest.html).
 
 ### Excursion
 
