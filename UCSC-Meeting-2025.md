@@ -30,7 +30,7 @@
 
 ### Requests for Financial Assistance
 
-If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/new?assignees=&labels=finance+%3Amoneybag%3A%2Cfunding+%3Apray%3A%2Ctravel+%E2%9C%88%EF%B8%8F&projects=&template=request-funding-travel.yaml&title=Request+for+Travel+Funding).
+If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/458).
 
 ### Getting to Santa Cruz
 
