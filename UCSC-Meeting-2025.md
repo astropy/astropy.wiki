@@ -34,7 +34,7 @@ If you need financial assistance to attend the meeting, please [submit a request
 
 ### Getting to Santa Cruz
 
-For general information, see [Visit UCSC](https://www.ucsc.edu/campus/visit/)
+For general information, see [Visit UCSC](https://www.ucsc.edu/campus/visit/).
 
 The best airport options are SFO or SJC.  SFO tends to have cheaper and more frequent connections.  SJC is closest and is particularly good for Southwest connections.  OAK is a more distant option.
 
