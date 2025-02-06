@@ -19,7 +19,7 @@
 
 **Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
 **Dates:** 23-27 June 2025\
-**Venue:** TBD\
+**Venue:** Science Hill, UCSC campus, Santa Cruz, CA 95064\
 **Timezone:** Pacific Daylight Time (UTC - 8)
 
 [(Back to top)](#top)
