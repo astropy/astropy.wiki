@@ -18,7 +18,7 @@
 ## Key Information
 
 **Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
-**Dates:** 23-27 June 2025 (tentative)\
+**Dates:** 23-27 June 2025\
 **Venue:** TBD\
 **Timezone:** Pacific Daylight Time (UTC - 8)
 
