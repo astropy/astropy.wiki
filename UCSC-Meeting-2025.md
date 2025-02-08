@@ -145,6 +145,8 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
+TBD
+
 ### Day 1: Monday, June 23, 2025
 
 Moderator: TBD
