@@ -216,6 +216,8 @@ TBD: Hack day or tutorials, and maybe long-lunch lab tour
 
 TBD: Hack day, tutorials, or day-trip excursion
 
+Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) could use a science talk; doors typically open at 7 PM.
+
 ### Possible breakout/hack/sprint topics
 
 (SOC to fill in from ideas collected or maybe link to Google Doc)
