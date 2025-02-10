@@ -73,7 +73,7 @@ Unfortunately, there is no on-campus childcare for visitors.
 
 ### Meeting Locations
 
-The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  Current reservations are:
+The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  All rooms and buildings are open during normal business hours.  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
     - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
@@ -223,11 +223,13 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 ### Day 4: Thursday, June 26, 2025
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
+
 TBD: Hack day or tutorials, and maybe long-lunch lab tour
 
 ### Day 5: Friday, June 27, 2025
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
+
 TBD: Hack day, tutorials, or day-trip excursion
 
 Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) could use a science talk; doors typically open at 7 PM.
