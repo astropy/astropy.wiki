@@ -143,6 +143,24 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 *[Crowd-sourced meeting notes (SOC needs to create doc and insert link here)* is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
+### Rooms
+
+The meeting will be held in various buildings on "Science Hill."  Current reservations are:
+
+- Physical Science Building (PSB), Room 240
+    - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
+    - This is the room where we will gather every morning for the plenary presentations/discussions.
+
+- Interdisciplinary Sciences Building (ISB), Room 102
+    - Mon-Fri 9am-noon
+    - This is a (large) back-up room for side discussions, hack sessions, tutorials
+
+- Center for Adaptive Optics (CfAO), Conference Room
+    - Mon-Fri 1-5pm, except for Wed 2-3pm, Fri 1-2pm
+    - This is a (small) back-up room for side discussions, hack sessions, tutorials
+
+There is also the CfAO Atrium, an open space with a kitchen, round tables, and lounge areas for general use.  Other classroom space can be used, if free.
+
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
 TBD
