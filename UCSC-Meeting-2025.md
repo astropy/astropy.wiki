@@ -152,7 +152,7 @@ The meeting will be held in various buildings on "Science Hill."  Current reserv
     - This is the room where we will gather every morning for the plenary presentations/discussions.
 
 - Interdisciplinary Sciences Building (ISB), Room 102
-    - Mon-Fri 9am-noon
+    - Mon-Fri 9am-5pm, except for Fri noon-1pm
     - This is a (large) back-up room for side discussions, hack sessions, tutorials
 
 - Center for Adaptive Optics (CfAO), Conference Room
