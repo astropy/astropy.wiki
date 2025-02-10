@@ -156,7 +156,7 @@ The meeting will be held in various buildings on "Science Hill."  Current reserv
     - This is a (large) back-up room for side discussions, hack sessions, tutorials
 
 - Center for Adaptive Optics (CfAO), Conference Room
-    - Mon-Fri 1-5pm, except for Wed 2-3pm, Fri 1-2pm
+    - Mon-Fri 1-5pm, except for Mon 1-2pm, Wed 2-3pm, Fri 1-2pm
     - This is a (small) back-up room for side discussions, hack sessions, tutorials
 
 There is also the CfAO Atrium, an open space with a kitchen, round tables, and lounge areas for general use.  Other classroom space can be used, if free.
