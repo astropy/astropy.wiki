@@ -145,7 +145,7 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 ### Rooms
 
-The meeting will be held in various buildings on "Science Hill."  Current reservations are:
+The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
     - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
