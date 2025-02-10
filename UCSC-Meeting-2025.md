@@ -265,7 +265,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 * Pey Lian Lim (STScI)
 * Nathaniel Starkman (MIT)
 * Benjamin Weaver (NOIRLab)
-* Kyle Westfall (UC Santa Cruz)
+* Kyle Westfall (UC Observatories)
 
 [(Back to top)](#top)
 
@@ -273,6 +273,6 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 
 ## LOC
 
-* Kyle Westfall (UC Santa Cruz)
+* Kyle Westfall (UC Observatories)
 
 [(Back to top)](#top)
