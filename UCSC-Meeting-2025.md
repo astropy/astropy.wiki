@@ -159,8 +159,7 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 *[Crowd-sourced meeting notes (SOC needs to create doc and insert link here)* is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
-For more detail on the meeting rooms, see #agenda.
-
+[Meeting locations](#locations) are included in the agenda.
 
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
@@ -168,6 +167,7 @@ TBD
 
 ### Day 1: Monday, June 23, 2025
 
+Location: PSB 240
 Moderator: TBD
 
 * 09:00 AM - 09:30 AM: State of Astropy
@@ -175,6 +175,9 @@ Moderator: TBD
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Finance Committee updates, followed by reports from funded projects
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+
+Location: ISB 102 or CfAO Conference Room (TBD)
+
 * 12:00 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakout sessions 1
 * 02:30 PM - 03:00 PM: Coffee break ☕
@@ -183,12 +186,16 @@ Moderator: TBD
 
 ### Day 2: Tuesday, June 24, 2025
 
+Location: PSB 240
 Moderator: TBD
 
 * 09:00 AM - 10:30 AM: Topics TBD
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Topics TBD
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+
+Location: ISB 102 or CfAO Conference Room (TBD)
+
 * 12:00 PM - 01:30 PM: Group photo 📷, Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakout sessions 1
 * 02:30 PM - 03:00 PM: Coffee break ☕
@@ -197,12 +204,16 @@ Moderator: TBD
 
 ### Day 3: Wednesday, June 25, 2025
 
+Location: PSB 240
 Moderator: TBD
 
 * 09:00 AM - 10:30 AM: Topics TBD
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Topics TBD
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+
+Location: ISB 102 or CfAO Conference Room (TBD)
+
 * 12:00 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakout sessions 1
 * 02:30 PM - 03:00 PM: Coffee break ☕
@@ -211,10 +222,12 @@ Moderator: TBD
 
 ### Day 4: Thursday, June 26, 2025
 
+Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 TBD: Hack day or tutorials, and maybe long-lunch lab tour
 
 ### Day 5: Friday, June 27, 2025
 
+Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 TBD: Hack day, tutorials, or day-trip excursion
 
 Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) could use a science talk; doors typically open at 7 PM.
