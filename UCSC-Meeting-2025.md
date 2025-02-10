@@ -167,7 +167,7 @@ TBD
 
 ### Day 1: Monday, June 23, 2025
 
-Location: PSB 240
+Location: PSB 240\
 Moderator: TBD
 
 * 09:00 AM - 09:30 AM: State of Astropy
@@ -186,7 +186,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 2: Tuesday, June 24, 2025
 
-Location: PSB 240
+Location: PSB 240\
 Moderator: TBD
 
 * 09:00 AM - 10:30 AM: Topics TBD
@@ -204,7 +204,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 3: Wednesday, June 25, 2025
 
-Location: PSB 240
+Location: PSB 240\
 Moderator: TBD
 
 * 09:00 AM - 10:30 AM: Topics TBD
