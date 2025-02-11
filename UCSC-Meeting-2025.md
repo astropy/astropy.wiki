@@ -206,6 +206,8 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
 
+* 07:00 PM -         : Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8)
+
 ### Day 3: Wednesday, June 25, 2025
 
 Location: PSB 240\
@@ -248,7 +250,12 @@ Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.o
 
 ## Local Restaurants
 
-(LOC to fill in details or delete if not applicable.)
+For general information about **lunches** on campus, see [UCSC Dining](https://dining.ucsc.edu/eat/).  The options include:
+ - Perk Coffee Bar: basic pre-made sandwiches, wraps, and salads.
+ - Food Trucks and Tents: These serve sandwiches, burritos, tacos, rice bowls, and more.  [This website](https://financial.ucsc.edu/Pages/Food_Trucks.aspx) will help you figure out if any given truck is on campus that day.
+ - Iveta: [Cafe](https://iveta.com/pages/iveta-campus) near the university bookstore that has a varied menu and decent coffee.
+
+There are two main areas for restaurants in town, Pacific Ave and Mission St.  The LOC will add a few recommendations here.
 
 [(Back to top)](#top)
 
