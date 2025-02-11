@@ -95,7 +95,11 @@ Perhaps the easiest option is if you have an Eduroam account.  Otherwise, there 
 
 ### Excursion
 
-(LOC to fill in details or delete if not applicable.)
+- We will plan to have a tour of our instrumentation facilities during the week.
+- There are some very nice hikes through the woods in upper campus.  We can organize a group hike, but attendees are welcome to organize on their own, as well, but don't go by yourself!
+- If there is enough interest, we can also organize a trip to Lick Observatory on either Fri or Sat.
+
+Details to follow.
 
 [(Back to top)](#top)
 
