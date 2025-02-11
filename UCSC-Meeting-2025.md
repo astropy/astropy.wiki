@@ -205,7 +205,6 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 02:30 PM - 03:00 PM: Coffee break ☕
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
-
 * 07:00 PM -         : Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8)
 
 ### Day 3: Wednesday, June 25, 2025
