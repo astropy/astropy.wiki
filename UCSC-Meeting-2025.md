@@ -237,7 +237,7 @@ Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
 TBD: Hack day, tutorials, or day-trip excursion
 
-Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) could use a science talk; doors typically open at 7 PM.
+Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) is open to public; doors typically open at 7 PM.
 
 ### Possible breakout/hack/sprint topics
 
