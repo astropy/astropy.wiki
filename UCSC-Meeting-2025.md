@@ -42,13 +42,19 @@ Travel to SC from the airport is at least 45 min by car.  For a summary of optio
 
 * Public transit is cheap but complicated, combining BART, CalTrain, and Santa Cruz Metro.
 * LOC has used [Santa Cruz Shuttles](https://www.santacruzshuttles.com/) in the past, and they're reliable.  But an Uber/Lyft may be cheaper these days.
-* If the rates are good, it may even be cheaper to rent a car at the airport and drop it off in Santa Cruz, particularly if you coordinate with other attendees.  Having a car will also make getting around Santa Cruz easier. 
+* If the rates are good, it may even be cheaper to rent a car at the airport and drop it off in Santa Cruz, particularly if you coordinate with other attendees.  Access to a car throughout the week will not be necessary, but it is an option; see the [getting around section](#gettingaround). 
 
 <a name="lodging"/>
 
 ### Lodging
 
-UCSC's go-to for, e.g., colloquium speakers is the [Mission Inn](https://www.missioninnsantacruz.com/).  LOC will be inquiring about a block of rooms; more details to come.
+You're, of course, welcome to look for other options, but the LOC has reserved a block of 20 rooms at the [Mission Inn](https://www.missioninnsantacruz.com/) at the UCSC rate; this is UCSC's go-to for colloquium speakers.  Note that this is during the tourist season, so rates are generally high.  The detailed rates for the block of rooms are:
+
+ - Room with 1 queen bed: $179 / night (14 reserved)
+ - Room with 2 queen beds: $195 / night (6 reserved)
+ - Rooms with king beds may also be available ($186/night), but none of them are included in the reserve block.
+
+Rooms are reserved from **22-27 June**, but you don’t have to stay that full period.  If you stay longer, the rate will likely go up significantly (weekend days are more expensive), even at the UCSC rate.  **Remaining rooms in the block will be returned to the general pool on 23 May.**  To make reservations, call Mission Inn directly at [831-425-5455](tel:8314255455) and make sure to tell them you’re part of the “Astropy Coordination Meeting” event to get the UCSC rate.
 
 <a name="gettingaround"/>
 
