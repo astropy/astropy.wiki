@@ -48,7 +48,7 @@ Travel to SC from the airport is at least 45 min by car.  For a summary of optio
 
 ### Lodging
 
-You're, of course, welcome to look for other options, but the LOC has reserved a block of 20 rooms at the [Mission Inn](https://www.missioninnsantacruz.com/) at the UCSC rate; this is UCSC's go-to for colloquium speakers.  Note that this is during the tourist season, so rates are generally high.  The detailed rates for the block of rooms are:
+You're, of course, welcome to look for other options, but the LOC has reserved a block of 20 rooms at the [Mission Inn](https://www.missioninnsantacruz.com/) at the UCSC rate; this is UCSC's go-to for colloquium speakers.  Note that this is during the tourist season, so rates are generally high.  The detailed rates for the block of rooms are (*not including taxes and fees*):
 
  - Room with 1 queen bed: $179 / night (14 reserved)
  - Room with 2 queen beds: $195 / night (6 reserved)
