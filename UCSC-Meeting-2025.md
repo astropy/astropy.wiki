@@ -17,6 +17,8 @@
 
 ## Key Information
 
+This meeting directed especially to maintainers and active developers for Astropy core library, Coordinated and Affiliated packages, infrastructure, tutorials, workshops, and/or governance.
+
 **Host:** [University of California Santa Cruz (UCSC)](https://www.ucsc.edu/)\
 **Dates:** 23-27 June 2025\
 **Venue:** Science Hill, UCSC campus, Santa Cruz, CA 95064\
@@ -30,7 +32,7 @@
 
 ### Requests for Financial Assistance
 
-If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/458).
+If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/458). However, due to limited resources, we might not be able to accommodate all requests.
 
 ### Travel advice
 
