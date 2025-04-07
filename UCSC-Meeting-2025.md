@@ -63,7 +63,7 @@ You're, of course, welcome to look for other options, but the LOC has reserved a
  - Room with 2 queen beds: $195 / night (6 reserved)
  - Rooms with king beds may also be available ($186/night), but none of them are included in the reserve block.
 
-Rooms are reserved from **22-27 June**, but you don’t have to stay that full period.  If you stay longer, the rate will likely go up significantly (weekend days are more expensive), even at the UCSC rate.  **Remaining rooms in the block will be returned to the general pool on 23 May.**  To make reservations, call Mission Inn directly at **[831-425-5455](tel:8314255455)** and make sure to tell them you’re part of the “Astropy Coordination Meeting” event to get the UCSC rate.
+Rooms are reserved from **22-27 June**; checking in on Sunday, 22 June, and checking out on Friday, 27 June.  However, you shouldn't be required to reserve for that exact period.  Staying for a shorter period should be easy; but, if you stay longer, the rate will likely go up significantly (weekend days are more expensive), even at the UCSC rate.  **Remaining rooms in the block will be returned to the general pool on 23 May.**  To make reservations, call Mission Inn directly at **[831-425-5455](tel:8314255455)** and make sure to tell them you’re part of the “Astropy Coordination Meeting” event to get the UCSC rate.
 
 <a name="gettingaround"/>
 
