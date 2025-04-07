@@ -59,8 +59,8 @@ Travel to SC from the airport is at least 45 min by car.  For a summary of optio
 
 You're, of course, welcome to look for other optionn, e.g. on [Booking.com](https://www.booking.com/), but the LOC has reserved a block of 20 rooms at the [Mission Inn](https://www.missioninnsantacruz.com/) at the UCSC rate; this is UCSC's go-to for colloquium speakers.  Note that this is during the tourist season, so rates are generally high.  The detailed rates for the block of rooms are (*not including taxes and fees*):
 
- - Room with 1 queen bed: $179 / night (14 reserved), nights of 22-26 June; Fri night (27 June) is $234
- - Room with 2 queen beds: $195 / night (6 reserved), nights of 22-26 June; Fri night (27 June) is $244
+ - Room with 1 queen bed: $179 / night (14 reserved), nights of 22-26 June; **Fri night (27 June) is $234**
+ - Room with 2 queen beds: $195 / night (6 reserved), nights of 22-26 June; **Fri night (27 June) is $244**
  - Rooms with king beds may also be available ($186/night), but none of them are included in the reserve block.
 
 Rooms are reserved from **22-28 June**; checking in on Sunday, 22 June, and checking out on Saturday, 28 June.  However, you shouldn't be required to reserve for that exact period.  **In particular, note the price jump for staying Friday night.**  If you need to check out later than 28 June, you will likely need to make a separate reservation (apologies for the annoyance).  **Rooms in the block not reserved by 23 May will be returned to the general pool.**  To make reservations, call Mission Inn directly at **[831-425-5455](tel:8314255455)** and make sure to tell them you’re part of the “Astropy Coordination Meeting” event to get the UCSC rate.
