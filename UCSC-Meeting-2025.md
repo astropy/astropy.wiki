@@ -36,10 +36,11 @@ If you need financial assistance to attend the meeting, please [submit a request
 
 ### Travel advice
 
-As noted in Slack, there have been a few cases of people being turned back by customs.  Here are two recommendations for, in particular, international travelers:
+As noted in Slack, there have been a few cases of people being turned back by customs.  Here are three recommendations for, in particular, international travelers:
 
  - It is possible to [pre-clear customs](https://www.cbp.gov/travel/preclearance) before entering the US at certain airports.  In particular, there are airports in both Canada and Ireland that do this.  International travelers might consider looking for connections that go through these airports, if they’re worried.  The benefit is that you won’t have to clear customs once you enter the US, and you’ll be under the country of origin’s jurisdiction before going through customs (instead of being under US jurisdiction).
- - I recommend determining if your home institution has a legal counselor’s office.  If so, I recommend that you (both domestic and international travelers) make sure you have the relevant contact details on a sheet of paper on your person as you travel; i.e., not (just) on your phone, in case your phone is confiscated.
+ - Determine if your home institution has a legal counselor’s office.  If so, it is worth it for you (both domestic and international travelers) to have the relevant contact details on a sheet of paper on your person as you travel; i.e., not (just) in your phone, in case your phone is confiscated.
+ - Determine if your home country/country of citizenship has a consulate in the US and bringing its contact information (again preferably not just on your phone).
 
 ### Getting to Santa Cruz
 
