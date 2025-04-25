@@ -188,27 +188,30 @@ TBD
 
 ### Day 1: Monday, June 23, 2025
 
-Location: PSB 240\
 Moderator: TBD
 
+Location: PSB 240
+
 * 09:00 AM - 09:30 AM: State of Astropy
-* 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur)
+* 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Finance Committee updates, followed by reports from funded projects
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
-* 12:00 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:30 PM: Breakout sessions 1
-* 02:30 PM - 03:00 PM: Coffee break ☕
-* 03:00 PM - 04:00 PM: Breakout sessions 2
-* 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
+* 12:00 PM - 01:00 PM: Lunch 🥪
+* 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
+* 02:00 PM - 03:00 PM: Breakout sessions 1
+* 03:00 PM - 03:30 PM: Coffee break ☕
+* 03:30 PM - 04:30 PM: Breakout sessions 2
+* 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
 
 ### Day 2: Tuesday, June 24, 2025
 
-Location: PSB 240\
 Moderator: TBD
+
+Location: PSB 240
 
 * 09:00 AM - 10:30 AM: Topics TBD
 * 10:30 AM - 10:45 AM: Coffee break ☕
@@ -222,12 +225,13 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 02:30 PM - 03:00 PM: Coffee break ☕
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
-* 07:00 PM -         : Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8)
+* 07:00 PM: Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8)
 
 ### Day 3: Wednesday, June 25, 2025
 
-Location: PSB 240\
 Moderator: TBD
+
+Location: PSB 240
 
 * 09:00 AM - 10:30 AM: Topics TBD
 * 10:30 AM - 10:45 AM: Coffee break ☕
@@ -246,7 +250,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
-TBD: Hack day or tutorials, and maybe long-lunch lab tour
+TBD: Hack day or tutorials (Matt Craig can lead a 2-hour hybrid tutorial in the afternoon), and maybe long-lunch lab tour
 
 ### Day 5: Friday, June 27, 2025
 
