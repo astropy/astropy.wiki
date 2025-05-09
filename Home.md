@@ -22,6 +22,7 @@ Might need updating:
 
 ## RC testing
 
+* [[v7.1 RC testing|v7.1.0-RC-testing]]
 * [[v7.0 RC testing|v7.0.0-RC-testing]]
 * [[v6.1 RC testing|v6.1.0-RC-testing]] (this supports numpy 2.0)
 * [[v6.0 RC testing|v6.0-RC-Testing]]
