@@ -195,8 +195,17 @@ Location: PSB 240
 * 09:00 AM - 09:30 AM: State of Astropy
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Finance Committee updates, followed by reports from funded projects
+* 10:45 AM - 11:45 PM: Finance Committee updates
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+    * Possible breakout topics:
+        * Policy on removing roles
+        * Affiliated status process, pyOpenSci
+        * Expanded ecosystem partnerships
+        * Funding cycle priorities
+        * Funding sustainability
+        * Dealing with stalled development efforts
+        * Missing package components
+        * Project board (listing active developments and planned refactors)
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
@@ -213,10 +222,17 @@ Moderator: TBD
 
 Location: PSB 240
 
-* 09:00 AM - 10:30 AM: Topics TBD
-* 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Topics TBD
+* 09:00 AM - 10:15 AM: Array API
+* 10:15 AM - 10:45 AM: Coffee break ☕
+* 10:45 AM - 11:45 AM: Requirements for changes to APE 0
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+    * Possible breakout topics:
+        * Documentation, layout and API reference improvements
+        * Testing strategy
+        * Free-threading Python
+        * Build schem: Meson, GH Actions, parallelization
+        * Guidelines/Requirements for using unicode
+        * Guidelines/Requirements for using AI
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
@@ -233,10 +249,18 @@ Moderator: TBD
 
 Location: PSB 240
 
-* 09:00 AM - 10:30 AM: Topics TBD
+* 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
 * 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Topics TBD
+* 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
+* 11:15 AM - 11:45 AM: Summary of spectroscopy developments
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+    * Possible breakout topics:
+        * astropy.util.data
+        * APE 26 (Potentially elevate to plenary)
+        * Documentation in coordinated packages, how it connects to core
+        * Status of astroquery
+        * Long-term maintenance of affiliated packages; sunset policy
+        * Use of AI to refactor code
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
@@ -250,6 +274,15 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
+* 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
+* 10:30 AM - 11:00 AM: Coffee break ☕
+* 11:00 AM - 12:00 PM: OPEN SLOT (for important discussions that evolve during the week)
+
+Location: ISB 102 or CfAO Conference Room (TBD)
+
+* 12:00 PM - 01:00 PM: Lunch 🥪
+* 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO)
+
 TBD: Hack day or tutorials (Matt Craig can lead a 2-hour hybrid tutorial in the afternoon), and maybe long-lunch lab tour
 
 ### Day 5: Friday, June 27, 2025
@@ -258,11 +291,9 @@ Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
 TBD: Hack day, tutorials, or day-trip excursion
 
+* 01:00 PM: (Tentative) Lick Observatory trip group leaves campus
+
 Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) is open to public; doors typically open at 7 PM.
-
-### Possible breakout/hack/sprint topics
-
-(SOC to fill in from ideas collected or maybe link to Google Doc)
 
 [(Back to top)](#top)
 
