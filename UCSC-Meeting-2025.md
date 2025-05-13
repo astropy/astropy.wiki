@@ -279,7 +279,7 @@ Location: PSB 240
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
 * 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu + Ricky?)
-* 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+* 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.emhnhfdkynvh)
     * Possible breakout topics:
         * astropy.util.data
         * APE 26 (Potentially elevate to plenary)
