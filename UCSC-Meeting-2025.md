@@ -268,7 +268,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 02:30 PM - 03:00 PM: Coffee break ☕
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
-* 07:00 PM: Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8)
+* 07:00 PM: Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8) 🌮
 
 ### Day 3: Wednesday, June 25, 2025
 
@@ -310,20 +310,17 @@ Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 Location: ISB 102 or CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
-* 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO)
-* 02:15 PM - 05:00 PM: ???
+* 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
+* 02:15 PM - 05:00 PM: OPEN SLOT (for important discussions that evolve during the week)
 
 ### Day 5: Friday, June 27, 2025
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
-Self-organized discussions.
+* All day: Self-organized discussions/hacks.
+* 01:00 PM: (Tentative) Lick Observatory trip group leaves campus ⛰️
 
-TBD: Hack day, tutorials, or day-trip excursion
-
-* 01:00 PM: (Tentative) Lick Observatory trip group leaves campus
-
-Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) is open to public; doors typically open at 7 PM.
+Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) is open to public; doors typically open at 7 PM. Jeff Jennings is giving a public talk (sold out). ⭐
 
 [(Back to top)](#top)
 
