@@ -216,10 +216,10 @@ Moderator: Kyle Westfall
 
 Location: PSB 240
 
-* 09:00 AM - 09:30 AM: State of Astropy
+* 09:00 AM - 09:30 AM: State of Astropy (someone from CoCo)
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Finance Committee updates
+* 10:45 AM - 11:45 PM: Finance Committee updates (someone from Finance Committee, Kelle?)
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
     * Possible breakout topics:
         * Policy on removing roles
@@ -234,8 +234,8 @@ Location: PSB 240
 Location: ISB 102 or CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
-* 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
-* 02:00 PM - 03:00 PM: Breakout sessions 1
+* 01:00 PM - 03:00 PM: Imaging Tutorials (Matt Craig, +helpers)
+* 01:00 PM - 03:00 PM: Breakout sessions 1
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
@@ -246,9 +246,9 @@ Moderator: Benjamin Weaver
 
 Location: PSB 240
 
-* 09:00 AM - 10:15 AM: Array API
+* 09:00 AM - 10:15 AM: Array API (likely Nathaniel)
 * 10:15 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 AM: Requirements for changes to APE 0
+* 10:45 AM - 11:45 AM: Requirements for changes to APE 0 (likely someone from CoCo, Clara?)
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
     * Possible breakout topics:
         * Documentation, layout and API reference improvements
@@ -260,8 +260,9 @@ Location: PSB 240
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
-* 12:00 PM - 01:30 PM: Group photo 📷, Lunch 🥪
-* 01:30 PM - 02:30 PM: Breakout sessions 1
+* 12:00 PM - 01:00 PM: Group photo 📷, Lunch 🥪
+* 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
+* 02:00 PM - 02:30 PM: Breakout sessions 1
 * 02:30 PM - 03:00 PM: Coffee break ☕
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
@@ -276,7 +277,7 @@ Location: PSB 240
 * 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
-* 11:15 AM - 11:45 AM: Summary of spectroscopy developments
+* 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu + Ricky?)
 * 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
     * Possible breakout topics:
         * astropy.util.data
@@ -309,7 +310,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO)
 
-TBD: Hack day or tutorials (Matt Craig can lead a 2-hour hybrid tutorial in the afternoon), and maybe long-lunch lab tour
+
 
 ### Day 5: Friday, June 27, 2025
 
