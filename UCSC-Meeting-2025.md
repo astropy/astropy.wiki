@@ -8,6 +8,12 @@
 * [Participating Remotely](#remote)
 * [Participants](#attendees)
 * [Agenda](#agenda)
+  * [Day 0: Sunday, June 22, 2025 (pre-meeting social)](#day_0)
+  * [Day 1: Monday, June 23, 2025](#day_1)
+  * [Day 2: Monday, June 24, 2025](#day_2)
+  * [Day 3: Monday, June 25, 2025](#day_3)
+  * [Day 4: Monday, June 26, 2025](#day_4)
+  * [Day 5: Monday, June 27, 2025](#day_5)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
@@ -207,9 +213,15 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 [Meeting locations](#locations) are included in the agenda.
 
+<a name="day_0"/>
+
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
 TBD
+
+[(Back to top)](#top)
+
+<a name="day_1"/>
 
 ### Day 1: Monday, June 23, 2025
 
@@ -242,6 +254,10 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
 
+[(Back to top)](#top)
+
+<a name="day_2"/>
+
 ### Day 2: Tuesday, June 24, 2025
 
 Moderator: Benjamin Weaver
@@ -270,6 +286,10 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 04:00 PM - 05:00 PM: Breakout summaries and wrap-up
 * 07:00 PM: Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8) 🌮
 
+[(Back to top)](#top)
+
+<a name="day_3"/>
+
 ### Day 3: Wednesday, June 25, 2025
 
 Moderator: Pey Lian Lim
@@ -297,6 +317,10 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 03:00 PM - 04:00 PM: Breakout sessions 2
 * 04:00 PM - 05:00 PM: Breakout summaries, hack day planning, and wrap-up
 
+[(Back to top)](#top)
+
+<a name="day_4"/>
+
 ### Day 4: Thursday, June 26, 2025
 
 Moderator: Nathaniel Starkman
@@ -312,6 +336,10 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
 * 02:15 PM - 05:00 PM: OPEN SLOT (for important discussions that evolve during the week)
+
+[(Back to top)](#top)
+
+<a name="day_5"/>
 
 ### Day 5: Friday, June 27, 2025
 
