@@ -220,7 +220,7 @@ Location: PSB 240
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Finance Committee updates (someone from Finance Committee, Kelle?)
-* 11:45 AM - 12:00 PM: Vote for afternoon breakout sessions
+* 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
     * Possible breakout topics:
         * Policy on removing roles
         * Affiliated status process, pyOpenSci
@@ -234,8 +234,9 @@ Location: PSB 240
 Location: ISB 102 or CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
-* 01:00 PM - 03:00 PM: Imaging Tutorials (Matt Craig, +helpers)
-* 01:00 PM - 03:00 PM: Breakout sessions 1
+* 01:00 PM - 03:00 PM:
+  * Imaging Tutorials (Matt Craig + helpers)
+  * Breakout sessions 1
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
