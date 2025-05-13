@@ -189,6 +189,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Adrian Price-Whelan (remote)
 * Clément Robert (remote)
 * Nathaniel Starkman
+* Erik Tollerud
 * Cihan Tugrul Tezcan (remote)
 * Eero Vaher (remote)
 * Benjamin Weaver
@@ -310,8 +311,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO)
-
-
+* 02:15 PM - 05:00 PM: ???
 
 ### Day 5: Friday, June 27, 2025
 
