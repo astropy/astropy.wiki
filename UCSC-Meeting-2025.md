@@ -264,7 +264,9 @@ Moderator: Benjamin Weaver
 
 Location: PSB 240
 
-* 09:00 AM - 10:15 AM: Array API (likely Nathaniel, Marten?)
+* 09:00 AM - 10:15 AM: Array API
+    * ccdproc (Matt Craig)
+    * Quantity 2.0 (likely Nathaniel, Marten?)
 * 10:15 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 AM: Requirements for changes to APE 0 (likely someone from CoCo, Clara?)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.pd55d28m09qz)
