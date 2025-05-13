@@ -165,10 +165,34 @@ If needed, use the `astropy-dev` mailing list but prepend "Coordination Meeting 
 
 ## Participants
 
-If you are not on this list, but plan to attend, please contact the SOC.
+If you are not on this list, but plan to attend, please contact the SOC if necessary.
 *Note: This is the initial sign-up, not a record of actual participation.*
 
-* TBD
+* Tom Aldcroft
+* Larry Bradley (remote)
+* Clara Brasseur (remote)
+* Matt Craig
+* Kelle Cruz
+* Nadia Dencheva (remote)
+* Jashanpreet Singh Dingra
+* Adam Ginsburg
+* Perry Greenfield (remote)
+* Moritz Günther (remote)
+* Derek Homeier (remote)
+* William Jamieson (remote)
+* Jeff Jennings
+* Pey Lian Lim
+* Ricky O'Steen (remote)
+* Hannu Parviainen
+* Aarya Patil
+* Timothy Pickering
+* Adrian Price-Whelan (remote)
+* Clément Robert (remote)
+* Nathaniel Starkman
+* Cihan Tugrul Tezcan (remote)
+* Eero Vaher (remote)
+* Benjamin Weaver
+* Kyle Westfall
 
 [(Back to top)](#top)
 
