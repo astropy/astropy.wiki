@@ -178,7 +178,7 @@ If you are not on this list, but plan to attend, please contact the SOC.
 
 Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy-project/issues/430).
 
-*[Crowd-sourced meeting notes (SOC needs to create doc and insert link here)* is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
+[Crowd-sourced meeting notes](https://docs.google.com/document/d/17zwz_7g4XdUOGR3oEtUQAqNbdYTDnxEhrxfDKM0mt7Q/edit?tab=t.0#heading=h.fzh09ljtnam2) is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 [Meeting locations](#locations) are included in the agenda.
 
