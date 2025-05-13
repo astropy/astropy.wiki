@@ -232,7 +232,7 @@ Location: PSB 240
 * 09:00 AM - 09:30 AM: State of Astropy (someone from CoCo)
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Finance Committee updates (someone from Finance Committee, Kelle?)
+* 10:45 AM - 11:45 PM: Finance Committee updates (Kelle Cruz)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
     * Possible breakout topics:
         * Policy on removing roles
