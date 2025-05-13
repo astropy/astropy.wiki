@@ -212,7 +212,7 @@ TBD
 
 ### Day 1: Monday, June 23, 2025
 
-Moderator: TBD
+Moderator: Kyle Westfall
 
 Location: PSB 240
 
@@ -242,7 +242,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 2: Tuesday, June 24, 2025
 
-Moderator: TBD
+Moderator: Benjamin Weaver
 
 Location: PSB 240
 
@@ -269,7 +269,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 3: Wednesday, June 25, 2025
 
-Moderator: TBD
+Moderator: Pey Lian Lim
 
 Location: PSB 240
 
@@ -296,6 +296,8 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 4: Thursday, June 26, 2025
 
+Moderator: Nathaniel Starkman
+
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
 * 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
@@ -312,6 +314,8 @@ TBD: Hack day or tutorials (Matt Craig can lead a 2-hour hybrid tutorial in the 
 ### Day 5: Friday, June 27, 2025
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
+
+Self-organized discussions.
 
 TBD: Hack day, tutorials, or day-trip excursion
 
