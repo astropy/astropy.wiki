@@ -243,6 +243,7 @@ Location: PSB 240
         * Dealing with stalled development efforts
         * Missing package components
         * Project board (listing active developments and planned refactors)
+        * Roles survey revival/modification
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
