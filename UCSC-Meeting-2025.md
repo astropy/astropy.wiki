@@ -229,7 +229,7 @@ Moderator: Kyle Westfall
 
 Location: PSB 240
 
-* 09:00 AM - 09:30 AM: State of Astropy (someone from CoCo)
+* 09:00 AM - 09:30 AM: State of Astropy (Aarya Patil)
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Clara Brasseur or Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Finance Committee updates (Kelle Cruz)
