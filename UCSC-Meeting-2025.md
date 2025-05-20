@@ -177,6 +177,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Tom Aldcroft
 * Larry Bradley (remote)
 * Clara Brasseur (remote)
+* Mihai Cara (remote)
 * Matt Craig
 * Kelle Cruz
 * Nadia Dencheva (remote)
