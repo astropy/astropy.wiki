@@ -299,7 +299,8 @@ Moderator: Pey Lian Lim
 
 Location: PSB 240
 
-* 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
+* 09:00 AM - 09:45 AM: Learn Infrastructure Revival (Learn Team)
+* 09:45 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
 * 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu Parviainen, Ricky O'Steen)
