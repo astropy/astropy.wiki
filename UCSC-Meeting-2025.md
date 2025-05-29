@@ -332,7 +332,8 @@ Moderator: Nathaniel Starkman
 
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
-* 09:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
+* 09:00 AM - 09:45 AM: Free-threading Python (Clément Robert)
+* 09:45 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
 * 10:30 AM - 11:00 AM: Coffee break ☕
 * 11:00 AM - 12:00 PM: Roadmap wrap-up (Strategic Planning Committee)
 
