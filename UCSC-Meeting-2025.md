@@ -275,7 +275,6 @@ Location: PSB 240
     * Possible breakout topics:
         * Documentation, layout and API reference improvements
         * Testing strategy
-        * Free-threading Python
         * Build schem: Meson, GH Actions, parallelization
         * Guidelines/Requirements for using unicode
         * Guidelines/Requirements for using AI
