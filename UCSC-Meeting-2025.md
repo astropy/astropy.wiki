@@ -236,16 +236,6 @@ Location: PSB 240
 * 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 PM: Finance Committee updates (Kelle Cruz)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
-    * Possible breakout topics:
-        * Policy on removing roles
-        * Affiliated status process, pyOpenSci
-        * Expanded ecosystem partnerships
-        * Funding cycle priorities
-        * Funding sustainability
-        * Dealing with stalled development efforts
-        * Missing package components
-        * Project board (listing active developments and planned refactors)
-        * Roles survey revival/modification
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
@@ -273,12 +263,6 @@ Location: PSB 240
 * 10:15 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 AM: Requirements for changes to APE 0 (Clara Brasseur)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.pd55d28m09qz)
-    * Possible breakout topics:
-        * Documentation, layout and API reference improvements
-        * Testing strategy
-        * Build schem: Meson, GH Actions, parallelization
-        * Guidelines/Requirements for using unicode
-        * Guidelines/Requirements for using AI
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
@@ -306,13 +290,6 @@ Location: PSB 240
 * 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
 * 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu Parviainen, Ricky O'Steen)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.emhnhfdkynvh)
-    * Possible breakout topics:
-        * astropy.util.data
-        * APE 26 (Potentially elevate to plenary)
-        * Documentation in coordinated packages, how it connects to core
-        * Status of astroquery
-        * Long-term maintenance of affiliated packages; sunset policy
-        * Use of AI to refactor code
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
