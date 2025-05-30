@@ -231,6 +231,10 @@ Moderator: Kyle Westfall
 
 Location: PSB 240
 
+* 08:00 AM - 09:30 AM: Rubin first-look (tentative)
+
+(Move everything else below back by 30 mins? Or shorten Roadmap to 30 mins?)
+
 * 09:00 AM - 09:30 AM: State of Astropy (Aarya Patil)
 * 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
 * 10:30 AM - 10:45 AM: Coffee break ☕
