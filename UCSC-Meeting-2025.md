@@ -196,6 +196,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Adrian Price-Whelan (remote)
 * Clément Robert (remote)
 * Nathaniel Starkman
+* James Tocknell (remote)
 * Erik Tollerud
 * Cihan Tugrul Tezcan (remote)
 * Eero Vaher (remote)
