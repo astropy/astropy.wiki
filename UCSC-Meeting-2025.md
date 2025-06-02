@@ -318,10 +318,9 @@ Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
 * 09:00 AM - 09:30 AM: Free-threading Python (Clément Robert)
 * 09:30 AM - 09:45 AM: [APE 26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112) (Jeff Jennings)
-* 09:45 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
-* 10:30 AM - 11:00 AM: Coffee break ☕
-* 11:00 AM - 12:00 PM: Roadmap wrap-up (Strategic Planning Committee)
-* ??? - Meeting wrap-up, next year planning (2025 SOC/LOC)
+* 09:45 AM - 10:45 AM: Roadmap wrap-up (Strategic Planning Committee)
+* 10:45 AM - 11:00 AM: Coffee break ☕
+* 11:00 AM - 12:00 PM: Meeting wrap-up, next year planning (2025 SOC/LOC)
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
