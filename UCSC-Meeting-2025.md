@@ -273,8 +273,7 @@ Location: PSB 240
 Location: ISB 102 or CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Group photo 📷, Lunch 🥪
-* 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
-* 02:00 PM - 03:00 PM: Breakout sessions 1
+* 01:00 PM - 03:00 PM: Breakout sessions 1
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
@@ -300,8 +299,9 @@ Location: PSB 240
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
-* 12:00 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:30 PM: Breakout sessions 1
+* 12:00 PM - 01:00 PM: Lunch 🥪
+* 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
+* 02:00 PM - 03:00 PM: Breakout sessions 1
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries, hack day planning, and wrap-up
