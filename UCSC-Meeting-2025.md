@@ -197,6 +197,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Adrian Price-Whelan (remote)
 * Clément Robert (remote)
 * Thomas Robitaille (remote)
+* David Shupe (remote)
 * Nathaniel Starkman
 * James Tocknell (remote)
 * Erik Tollerud
