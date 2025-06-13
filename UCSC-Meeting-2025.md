@@ -10,10 +10,10 @@
 * [Agenda](#agenda)
   * [Day 0: Sunday, June 22, 2025 (pre-meeting social)](#day_0)
   * [Day 1: Monday, June 23, 2025](#day_1)
-  * [Day 2: Monday, June 24, 2025](#day_2)
-  * [Day 3: Monday, June 25, 2025](#day_3)
-  * [Day 4: Monday, June 26, 2025](#day_4)
-  * [Day 5: Monday, June 27, 2025](#day_5)
+  * [Day 2: Tuesday, June 24, 2025](#day_2)
+  * [Day 3: Wednesday, June 25, 2025](#day_3)
+  * [Day 4: Thursday, June 26, 2025](#day_4)
+  * [Day 5: Friday, June 27, 2025](#day_5)
 * [Local Restaurants](#localrestaurants)
 * [Code of Conduct](#coc)
 * [SOC](#soc)
@@ -57,7 +57,7 @@ The best airport options are SFO or SJC.  SFO tends to have cheaper and more fre
 Travel to SC from the airport is at least 45 min by car.  For a summary of options, see, e.g., [Rome2Reo](https://www.rome2rio.com/s/San-Francisco-Airport-SFO/Santa-Cruz-CA-USA).  Some thoughts:
 
 * Public transit is cheap but complicated, combining BART, CalTrain, and Santa Cruz Metro.
-* LOC has used [Santa Cruz Shuttles](https://www.santacruzshuttles.com/) in the past, and they're reliable.  But an Uber/Lyft may be cheaper these days.
+* LOC has used [Santa Cruz Shuttles](https://www.santacruzshuttles.com/) in the past, but an Uber/Lyft is likely cheaper (maybe significantly so).
 * If the rates are good, it may even be cheaper to rent a car at the airport and drop it off in Santa Cruz, particularly if you coordinate with other attendees.  Access to a car throughout the week will not be necessary, but it is an option; see the [getting around section](#gettingaround). 
 
 <a name="lodging"/>
