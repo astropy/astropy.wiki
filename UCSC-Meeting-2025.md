@@ -99,6 +99,7 @@ Unfortunately, there is no on-campus childcare for visitors.
 The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  All rooms and buildings are open during normal business hours.  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
+    - Unavailable on Monday (potentially all week, TBD)
     - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
     - This is the room where we will gather every morning for the plenary presentations/discussions.
 
@@ -120,7 +121,7 @@ Perhaps the easiest option is if you have an Eduroam account.  Otherwise, there 
 
 - We will plan to have a tour of our instrumentation facilities during the week.
 - There are some very nice hikes through the woods in upper campus.  We can organize a group hike, if there is sufficient interest.  Attendees are also welcome to organize on their own, but don't go by yourself!
-- If there is enough interest, we can also organize a trip to Lick Observatory on Friday.
+- Trip organized to visit Lick Observatory on Friday.
 
 Details to follow.
 
@@ -222,7 +223,7 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
-TBD
+For those in town, we will meet at West End (insert link) at 6pm.
 
 [(Back to top)](#top)
 
@@ -232,21 +233,21 @@ TBD
 
 Moderator: Kyle Westfall
 
-Location: PSB 240
+Location: CfAO Conference Room
 
 * 08:00 AM - 09:30 AM: Rubin first-look (tentative)
 
 (Move everything else below back by 30 mins? Or shorten Roadmap to 30 mins?)
 
-* 09:00 AM - 09:30 AM: State of Astropy (Aarya Patil)
-* 09:30 AM - 10:30 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
-* 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:45 PM: Finance Committee updates (Kelle Cruz)
-* 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
+* 09:30 AM - 10:00 AM: State of Astropy (Aarya Patil)
+* 10:00 AM - 11:00 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
+* 11:00 AM - 11:15 AM: Coffee break ☕
+* 11:15 AM - 12:15 PM: Finance Committee updates (Kelle Cruz)
+* 12:15 AM - 12:30 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
-* 12:00 PM - 01:00 PM: Lunch 🥪
+* 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:00 PM - 03:00 PM:
   * Imaging Tutorials (Matt Craig + helpers)
   * Breakout sessions 1
@@ -315,7 +316,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 Moderator: Nathaniel Starkman
 
-Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
+Location: PSB 240
 
 * 09:00 AM - 09:30 AM: Free-threading Python (Clément Robert)
 * 09:30 AM - 09:45 AM: [APE 26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112) (Jeff Jennings)
@@ -338,9 +339,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
 
 * All day: Self-organized discussions/hacks.
-* 01:00 PM: (Tentative) Lick Observatory trip group leaves campus ⛰️
-
-Note: [Evening with the Stars at Lick Observatory](https://www.lickobservatory.org/events/evening-with-the-stars/) is open to public; doors typically open at 7 PM. Jeff Jennings is giving a public talk (sold out). ⭐
+* 02:30 PM: Lick Observatory trip group leaves campus ⛰️.  Group will get a tour of the mountain and attend the [Evening with the Stars](https://www.lickobservatory.org/events/evening-with-the-stars/) event. ⭐
 
 [(Back to top)](#top)
 
