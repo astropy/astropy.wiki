@@ -99,7 +99,7 @@ Unfortunately, there is no on-campus childcare for visitors.
 The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  All rooms and buildings are open during normal business hours.  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
-    - Unavailable on Monday (potentially all week, TBD)
+    - *NOTE*: Unexpected maintenance work means this room may be unavailable.  LOC will provide updates.
     - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
     - This is the room where we will gather every morning for the plenary presentations/discussions.
 
