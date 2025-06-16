@@ -96,7 +96,7 @@ Unfortunately, there is no on-campus childcare for visitors.
 
 ### Meeting Locations
 
-The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/).  All rooms and buildings are open during normal business hours.  Current reservations are:
+The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/) and the annotated map below.  All rooms and buildings are open during normal business hours.  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
     - *NOTE*: Unexpected maintenance work means this room may be unavailable.  LOC will provide updates.
@@ -112,6 +112,8 @@ The meeting will be held in various buildings on Science Hill; see the [campus m
     - This is a (small) back-up room for side discussions, hack sessions, tutorials
 
 There is also the CfAO Atrium, an open space with a kitchen, round tables, and lounge areas for general use.  Other classroom space can be used, if free.
+
+![campus_map_annotated](https://github.com/user-attachments/assets/ca71356f-bd17-44d6-849f-52cd9a4ae787)
 
 ### Connectivity
 
