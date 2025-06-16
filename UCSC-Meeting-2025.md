@@ -119,11 +119,9 @@ Perhaps the easiest option is if you have an Eduroam account.  Otherwise, there 
 
 ### Excursion
 
-- We will plan to have a tour of our instrumentation facilities during the week.
-- There are some very nice hikes through the woods in upper campus.  We can organize a group hike, if there is sufficient interest.  Attendees are also welcome to organize on their own, but don't go by yourself!
-- Trip organized to visit Lick Observatory on Friday.
-
-Details to follow.
+- For occasional breaks or walking discussions, there are some very nice hikes through the woods in upper campus.  The trails are safe, but the LOC recommends you follow general hiking precautions (bring some water, don't travel alone or at least let someone know where you are).
+- There will be an organized tour of the Laboratory for Adaptive Optics (in the Thimann Building) and the UCO Instrument Shops on Thursday at 1pm.
+- Plans have been set for many of the in-person attendees to visit Lick Observatory on Mt. Hamilton on Friday afternoon/evening.
 
 [(Back to top)](#top)
 
@@ -133,7 +131,7 @@ Details to follow.
 
 ### Joining Meeting Sessions
 
-(LOC/SOC to fill in Zoom info when available.)
+The general Zoom room will be [here](https://ucsc.zoom.us/j/97577637588?pwd=aNvbx2dMgeY6XjpdKv1vGwGYWiw7zO.1).  Remote attendees should be able to join at any time.  We expect breakout rooms to be branched off of this main room. 
 
 ☕ **Morning check list for moderators:**
 
