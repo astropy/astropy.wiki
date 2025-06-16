@@ -236,7 +236,7 @@ Moderator: Kyle Westfall
 
 Location: CfAO Conference Room
 
-* 08:00 AM - 09:30 AM: [Rubin first-look](https://rubinobservatory.org/news/rubin-first-look/rubin-party) 🔭 
+* 08:00 AM - 09:30 AM: [Rubin first-look](https://rubinobservatory.org/news/rubin-first-look/rubin-party) on [YouTube live stream](https://www.youtube.com/live/Zv22_Amsreo) 🔭 
 * 09:30 AM - 10:00 AM: State of Astropy (Erik Tollerud or Pey Lian Lim)
 * 10:00 AM - 11:00 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
 * 11:00 AM - 11:15 AM: Coffee break ☕
