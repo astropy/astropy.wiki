@@ -77,7 +77,7 @@ Rooms are reserved from **22-28 June**; checking in on Sunday, 22 June, and chec
 ### Getting around in the city
 
 * If you have a car, there is street and garage parking in the city.  Visitor parking on campus is possible, but it can be difficult.  Let the LOC know if you plan to do this, and consult the [Visitor Parking](https://taps.ucsc.edu/parking/visitor-parking.html) website.
-* The easiest option for getting around town and to/from campus is the [Santa Cruz Metro](https://www.scmtd.com/en/).  Each ride is USD$2 that can be paid (in cash/coins) when you enter the bus.  You can also buy tickets online or via the [Customer Service Center](https://maps.app.goo.gl/6X7aQkfEwXuZUfD48); open M-F 8am-5pm.
+* The easiest option for getting around town and to/from campus is the [Santa Cruz Metro](https://www.scmtd.com/en/).  Each ride is USD$2 that can be paid (in cash/coins) when you enter the bus.  You can also buy tickets online or via the [Customer Service Center](https://maps.app.goo.gl/6X7aQkfEwXuZUfD48); open M-F 8am-5pm.  **If you would like Kyle to buy a pass for you ahead of time, please let him know by no later than Thursday, 19 June, at noon PDT.**
 * E-bikes from [Santa Cruz BCycle](https://santacruz.bcycle.com/) are popular on campus, but they can be more difficult to find in town.
 
 <a name="childcare"/>
@@ -99,7 +99,7 @@ Unfortunately, there is no on-campus childcare for visitors.
 The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/) and the annotated map below.  All rooms and buildings are open during normal business hours.  Current reservations are:
 
 - Physical Science Building (PSB), Room 240
-    - *NOTE*: Unexpected maintenance work means this room may be unavailable.  LOC will provide updates.
+    - **NOTE**: Unexpected maintenance work means this room may be unavailable.  LOC will provide updates.
     - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
     - This is the room where we will gather every morning for the plenary presentations/discussions.
 
@@ -224,7 +224,7 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
-For those in town, we will meet at [West End](https://maps.app.goo.gl/zkZcYBXmSvueJWZi7) at **6pm**.
+For those in town, we will meet at [West End](https://maps.app.goo.gl/zkZcYBXmSvueJWZi7) at **6pm**.  Please [sign up here](https://docs.google.com/spreadsheets/d/1A9QPW3dlXaXupV4o4vLAieQBglPdvBV48AO8Zbew1Xw/edit?usp=sharing) before the morning of Friday, 20 June, if you would like to be included in the reservation.
 
 [(Back to top)](#top)
 
