@@ -240,15 +240,12 @@ Location: CfAO Conference Room
 * 09:30 AM - 10:00 AM: State of Astropy (Erik Tollerud or Pey Lian Lim)
 * 10:00 AM - 11:00 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
 * 11:00 AM - 11:15 AM: Coffee break ☕
-* 11:15 AM - 12:15 PM: Finance Committee updates (Kelle Cruz)
-* 12:15 AM - 12:30 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
+* 11:15 AM - 12:00 PM: Finance Committee updates (Kelle Cruz)
+* 12:00 AM - 12:15 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
 
 Location: ISB 102 or CfAO Conference Room (TBD)
 
-* 12:30 PM - 01:30 PM: Lunch 🥪
-
-(TODO: Fix overlap with lunch above?)
-
+* 12:15 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 03:00 PM:
   * Imaging Tutorials (Matt Craig + helpers)
   * Breakout sessions 1
