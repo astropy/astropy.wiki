@@ -224,7 +224,7 @@ Ideas were collected at [astropy-project#430](https://github.com/astropy/astropy
 
 ### Day 0: Sunday, June 22, 2025 (pre-meeting social)
 
-For those in town, we will meet at West End (insert link) at 6pm.
+For those in town, we will meet at [West End](https://maps.app.goo.gl/zkZcYBXmSvueJWZi7) at **6pm**.
 
 [(Back to top)](#top)
 
