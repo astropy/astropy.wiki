@@ -236,7 +236,7 @@ Moderator: Kyle Westfall
 
 Location: CfAO Conference Room
 
-* 08:00 AM - 09:30 AM: Rubin first-look (tentative)
+* 08:00 AM - 09:30 AM: [Rubin first-look](https://rubinobservatory.org/news/rubin-first-look/rubin-party) (tentative)
 
 (Move everything else below back by 30 mins? Or shorten Roadmap to 30 mins?)
 
