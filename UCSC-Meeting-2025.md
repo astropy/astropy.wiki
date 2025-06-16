@@ -245,11 +245,9 @@ Location: ISB 102
 * 11:00 AM - 11:15 AM: Coffee break ☕
 * 11:15 AM - 12:00 PM: Finance Committee updates (Kelle Cruz)
 * 12:00 AM - 12:15 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.trwwzy1a0tg6)
-
 * 12:15 PM - 01:00 PM: Lunch 🥪
 
 Location: ISB 102, CfAO Conference Room (TBD)
-
 
 * 01:00 PM - 03:00 PM:
   * Imaging Tutorials in ISB 102 (Matt Craig + helpers)
