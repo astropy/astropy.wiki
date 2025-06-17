@@ -113,7 +113,7 @@ The meeting will be held in various buildings on Science Hill; see the [campus m
 
 There is also the CfAO Atrium, an open space with a kitchen, round tables, and lounge areas for general use.  Other classroom space can be used, if free.
 
-![campus_map_annotated](https://github.com/user-attachments/assets/ca71356f-bd17-44d6-849f-52cd9a4ae787)
+![campus_map_annotated](https://github.com/user-attachments/assets/87124408-a387-44c8-b1e5-1ace4bc30a65)
 
 ### Connectivity
 
