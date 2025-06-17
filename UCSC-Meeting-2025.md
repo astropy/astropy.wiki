@@ -96,16 +96,11 @@ Unfortunately, there is no on-campus childcare for visitors.
 
 ### Meeting Locations
 
-The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/) and the annotated map below.  All rooms and buildings are open during normal business hours.  Current reservations are:
-
-- Physical Science Building (PSB), Room 240
-    - **NOTE**: Unexpected maintenance work means this room may be unavailable.  LOC will provide updates.
-    - Mon-Wed 9am-noon, Thu-Fri 9am-5pm
-    - This is the room where we will gather every morning for the plenary presentations/discussions.
+The meeting will be held in various buildings on Science Hill; see the [campus map](https://maps.ucsc.edu/) and the annotated map below.  All buildings are open during normal business hours; the LOC will have keys for the rooms below.  Current reserved spaces are:
 
 - Interdisciplinary Sciences Building (ISB), Room 102
-    - Mon-Fri 9am-5pm, except for Fri noon-1pm
-    - This is a (large) back-up room for side discussions, hack sessions, tutorials
+    - This is the room where we will gather every morning for the plenary presentations/discussions.
+    - Mon-Thu 9am-5pm, Fri 9am-noon
 
 - Center for Adaptive Optics (CfAO), Conference Room
     - Mon-Fri 1-5pm, except for Mon 1-2pm, Wed 2-3pm, Fri 1-2pm
