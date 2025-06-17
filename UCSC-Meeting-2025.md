@@ -77,7 +77,7 @@ Rooms are reserved from **22-28 June**; checking in on Sunday, 22 June, and chec
 ### Getting around in the city
 
 * If you have a car, there is street and garage parking in the city.  Visitor parking on campus is possible, but it can be difficult.  Let the LOC know if you plan to do this, and consult the [Visitor Parking](https://taps.ucsc.edu/parking/visitor-parking.html) website.
-* The easiest option for getting around town and to/from campus is the [Santa Cruz Metro](https://www.scmtd.com/en/).  Each ride is USD$2 that can be paid (in cash/coins) when you enter the bus.  You can also buy tickets online or via the [Customer Service Center](https://maps.app.goo.gl/6X7aQkfEwXuZUfD48); open M-F 8am-5pm.  **If you would like Kyle to buy a pass for you ahead of time, please let him know by no later than Thursday, 19 June, at noon PDT.**
+* The easiest option for getting around town and to/from campus is the [Santa Cruz Metro](https://www.scmtd.com/en/).  Each ride is USD$2.  You can pay in cash when you enter the bus, or you can purchase rides through their app (see the top of [this page](https://www.scmtd.com/en/riders-guide/apps)).  You can also buy tickets online or via the [Customer Service Center](https://maps.app.goo.gl/6X7aQkfEwXuZUfD48); open M-F 8am-5pm.
 * E-bikes from [Santa Cruz BCycle](https://santacruz.bcycle.com/) are popular on campus, but they can be more difficult to find in town.
 
 <a name="childcare"/>
