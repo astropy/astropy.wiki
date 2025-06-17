@@ -246,7 +246,7 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 * 01:00 PM - 03:00 PM:
   * Imaging Tutorials in ISB 102 (Matt Craig + helpers)
-  * Breakout sessions 1 (CfAO Conference room or Atrium)
+  * Breakout sessions 1 (CfAO Conference room, Atrium)
 * 03:00 PM - 03:30 PM: Coffee break ☕
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
@@ -259,7 +259,7 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 Moderator: Benjamin Weaver
 
-Location: PSB 240
+Location: ISB 102
 
 * 09:00 AM - 10:15 AM: Array API
     * ccdproc (Matt Craig)
@@ -268,7 +268,7 @@ Location: PSB 240
 * 10:45 AM - 11:45 AM: Requirements for changes to APE 0 (Clara Brasseur)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.pd55d28m09qz)
 
-Location: ISB 102 or CfAO Conference Room (TBD)
+Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Group photo 📷, Lunch 🥪
 * 01:00 PM - 03:00 PM: Breakout sessions 1
@@ -285,7 +285,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 Moderator: Pey Lian Lim
 
-Location: PSB 240
+Location: ISB 102
 
 * 09:00 AM - 09:30 AM: The new structure and process for Astropy Learn (Learn Team)
 * 09:30 AM - 10:00 AM: Status and plans for astroquery (Brigitta Sipőcz)
@@ -295,7 +295,7 @@ Location: PSB 240
 * 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu Parviainen, Ricky O'Steen)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.emhnhfdkynvh)
 
-Location: ISB 102 or CfAO Conference Room (TBD)
+Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
@@ -312,7 +312,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 Moderator: Nathaniel Starkman
 
-Location: PSB 240
+Location: ISB 102
 
 * 09:00 AM - 09:30 AM: Free-threading Python (Clément Robert)
 * 09:30 AM - 09:45 AM: [APE 26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112) (Jeff Jennings)
@@ -320,7 +320,7 @@ Location: PSB 240
 * 10:45 AM - 11:00 AM: Coffee break ☕
 * 11:00 AM - 12:00 PM: Meeting wrap-up, next year planning (2025 SOC/LOC)
 
-Location: ISB 102 or CfAO Conference Room (TBD)
+Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
@@ -332,7 +332,7 @@ Location: ISB 102 or CfAO Conference Room (TBD)
 
 ### Day 5: Friday, June 27, 2025
 
-Location: PSB 240, ISB 102, CfAO Conference Room (TBD)
+Location: ISB 102, CfAO Conference Room (TBD)
 
 * All day: Self-organized discussions/hacks.
 * 02:30 PM: Lick Observatory trip group leaves campus ⛰️.  Group will get a tour of the mountain and attend the [Evening with the Stars](https://www.lickobservatory.org/events/evening-with-the-stars/) event. ⭐
