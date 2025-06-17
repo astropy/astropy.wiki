@@ -240,7 +240,7 @@ Location: CfAO Atrium
 
 Location: ISB 102
 
-* 09:30 AM - 10:00 AM: State of Astropy (Erik Tollerud or Pey Lian Lim)
+* 09:30 AM - 10:00 AM: State of Astropy (Pey Lian Lim)
 * 10:00 AM - 11:00 AM: Roadmap: Annual review and community input (Strategic Planning Committee)
 * 11:00 AM - 11:15 AM: Coffee break ☕
 * 11:15 AM - 12:00 PM: Finance Committee updates (Kelle Cruz)
