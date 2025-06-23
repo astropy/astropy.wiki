@@ -287,11 +287,11 @@ Moderator: Pey Lian Lim
 
 Location: ISB 102
 
-* 09:00 AM - 09:30 AM: The new structure and process for Astropy Learn (Learn Team)
+* 09:00 AM - 09:15 AM: Belated introductions
+* 09:15 AM - 09:30 AM: The new structure and process for Astropy Learn (Learn Team)
 * 09:30 AM - 10:00 AM: Status and plans for astroquery (Brigitta Sipőcz)
-* 10:00 AM - 10:30 AM: OPEN SLOT (for important discussions that evolve during the week)
-* 10:30 AM - 10:45 AM: Coffee break ☕
-* 10:45 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
+* 10:00 AM - 10:30 AM: Coffee break ☕
+* 10:30 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
 * 11:15 AM - 11:45 AM: Summary of spectroscopy developments (Hannu Parviainen, Ricky O'Steen)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.emhnhfdkynvh) (suggested focus: Coordinated/Affiliated, Learn, ecosystem)
 
