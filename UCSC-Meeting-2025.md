@@ -288,7 +288,7 @@ Moderator: Pey Lian Lim
 Location: ISB 102
 
 * 09:00 AM - 09:15 AM: Belated introductions
-* 09:15 AM - 09:30 AM: The new structure and process for Astropy Learn (Learn Team)
+* 09:15 AM - 09:30 AM: The new structure and process for Astropy Learn (Jeff Jennings)
 * 09:30 AM - 10:00 AM: Status and plans for astroquery (Brigitta Sipőcz)
 * 10:00 AM - 10:30 AM: Coffee break ☕
 * 10:30 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
