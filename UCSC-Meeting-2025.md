@@ -271,9 +271,10 @@ Location: ISB 102
 Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Group photo 📷, Lunch 🥪
-* 01:00 PM - 03:00 PM: Breakout sessions 1
-* 03:00 PM - 03:30 PM: Coffee break ☕
-* 03:30 PM - 04:30 PM: Breakout sessions 2
+* 01:00 PM - 02:00 PM: Breakout sessions 1
+* 02:00 PM - 02:30 PM: Coffee break ☕
+* 02:30 PM - 03:30 PM: Breakout sessions 2
+* 03:30 PM - 04:30 PM: Breakout sessions 3
 * 04:30 PM - 05:00 PM: Breakout summaries and wrap-up
 * 07:00 PM: Taco Tuesday at [Santa Cruz Mountain Brewing](https://maps.app.goo.gl/1QLRL95mmt5oe7sc8) 🌮
 
@@ -299,8 +300,8 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:00 PM: Meet & greet with UCSC 👋
-* 02:00 PM - 03:00 PM: Breakout sessions 1
-* 03:00 PM - 03:30 PM: Coffee break ☕
+* 02:00 PM - 02:30 PM: Coffee break ☕
+* 02:30 PM - 03:30 PM: Breakout sessions 1
 * 03:30 PM - 04:30 PM: Breakout sessions 2
 * 04:30 PM - 05:00 PM: Breakout summaries, hack day planning, and wrap-up
 
