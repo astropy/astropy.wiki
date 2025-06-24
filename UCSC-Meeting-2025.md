@@ -261,10 +261,11 @@ Moderator: Benjamin Weaver
 
 Location: ISB 102
 
-* 09:00 AM - 10:15 AM: Array API
+* 09:00 AM - 09:15 AM: Belated introductions
+* 09:15 AM - 10:30 AM: Array API
     * ccdproc (Matt Craig)
     * Quantity 2.0 (Nathaniel Starkman, Marten van Kerkwijk)
-* 10:15 AM - 10:45 AM: Coffee break ☕
+* 10:30 AM - 10:45 AM: Coffee break ☕
 * 10:45 AM - 11:45 AM: Requirements for changes to APE 0 (Clara Brasseur)
 * 11:45 AM - 12:00 PM: [Vote for afternoon breakout sessions](https://docs.google.com/document/d/13SyONPKOdlh3ySkWqCC1eQRoYRR3oxDKnKejhbxOvjI/edit?tab=t.0#bookmark=id.pd55d28m09qz) (suggested focus: core library, infrastructure, testing)
 
@@ -288,8 +289,7 @@ Moderator: Pey Lian Lim
 
 Location: ISB 102
 
-* 09:00 AM - 09:15 AM: Belated introductions
-* 09:15 AM - 09:30 AM: The new structure and process for Astropy Learn (Jeff Jennings)
+* 09:00 AM - 09:30 AM: The new structure and process for Astropy Learn (Jeff Jennings)
 * 09:30 AM - 10:00 AM: Status and plans for astroquery (Brigitta Sipőcz)
 * 10:00 AM - 10:30 AM: Coffee break ☕
 * 10:30 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
