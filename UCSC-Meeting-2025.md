@@ -271,7 +271,7 @@ Location: ISB 102
 
 Location: ISB 102, CfAO Conference Room (TBD)
 
-* 12:00 PM - 01:00 PM: Group photo 📷, Lunch 🥪
+* 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:00 PM: Breakout sessions 1
 * 02:00 PM - 02:30 PM: Coffee break ☕
 * 02:30 PM - 03:30 PM: Breakout sessions 2
@@ -289,7 +289,8 @@ Moderator: Pey Lian Lim
 
 Location: ISB 102
 
-* 09:00 AM - 09:30 AM: The new structure and process for Astropy Learn (Jeff Jennings)
+* 09:00 AM - 09:15 AM: Group photo! 📸 
+* 09:15 AM - 09:30 AM: The new structure and process for Astropy Learn (Jeff Jennings)
 * 09:30 AM - 10:00 AM: Status and plans for astroquery (Brigitta Sipőcz)
 * 10:00 AM - 10:30 AM: Coffee break ☕
 * 10:30 AM - 11:15 AM: Users Survey Results (Jeff Jennings)
