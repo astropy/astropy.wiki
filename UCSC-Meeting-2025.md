@@ -326,7 +326,8 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
-* 02:15 PM - 05:00 PM: Hack day!
+* 02:15 PM - 04:30 PM: Hack day!
+* 04:30 PM - 05:00 PM: Hack day summaries and wrap-up
 
 [(Back to top)](#top)
 
