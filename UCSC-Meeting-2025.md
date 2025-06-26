@@ -318,7 +318,7 @@ Location: ISB 102
 
 * 09:00 AM - 09:30 AM: Free-threading Python (Clément Robert)
 * 09:30 AM - 09:45 AM: [APE 26: Removing data storage (representations) from coordinate frames](https://github.com/astropy/astropy-APEs/pull/112) (Jeff Jennings)
-* 09:45 AM - 10:45 AM: Roadmap wrap-up (Strategic Planning Committee)
+* 09:45 AM - 10:45 AM: Roadmap wrap-up (Erik Tollerud)
 * 10:45 AM - 11:00 AM: Coffee break ☕
 * 11:00 AM - 12:00 PM: Meeting wrap-up, next year planning (2025 SOC/LOC)
 * If wrap-up ends early, we can do hack pitch before lunch.
