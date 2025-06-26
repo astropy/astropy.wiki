@@ -327,6 +327,7 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
+  * Meet at CfAO Atrium picnic tables
 * 02:15 PM - 04:30 PM: Meet back at main room; Hack day!
 * 04:30 PM - 05:00 PM: Hack day summaries and wrap-up
 
@@ -336,10 +337,11 @@ Location: ISB 102, CfAO Conference Room (TBD)
 
 ### Day 5: Friday, June 27, 2025
 
-Location: ISB 102, CfAO Conference Room (TBD)
+Location: Coffee shop of Adam's choice, probably Verve
 
-* All day: Self-organized discussions/hacks.
-* 02:30 PM: Lick Observatory trip group leaves campus ⛰️.  Group will get a tour of the mountain and attend the [Evening with the Stars](https://www.lickobservatory.org/events/evening-with-the-stars/) event. ⭐
+* 09:00 AM: Self-organized discussions/hacks.
+  * Remember to buy food from Safeway for the Lick trip.
+* 02:30 PM: Lick Observatory trip group leaves Mission Inn ⛰️.  Group will get a tour of the mountain and attend the [Evening with the Stars](https://www.lickobservatory.org/events/evening-with-the-stars/) event. ⭐
 
 [(Back to top)](#top)
 
