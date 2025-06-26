@@ -321,12 +321,13 @@ Location: ISB 102
 * 09:45 AM - 10:45 AM: Roadmap wrap-up (Strategic Planning Committee)
 * 10:45 AM - 11:00 AM: Coffee break ☕
 * 11:00 AM - 12:00 PM: Meeting wrap-up, next year planning (2025 SOC/LOC)
+* If wrap-up ends early, we can do hack pitch before lunch.
 
 Location: ISB 102, CfAO Conference Room (TBD)
 
 * 12:00 PM - 01:00 PM: Lunch 🥪
 * 01:00 PM - 02:15 PM: Tour of the UCO Shops and the Laboratory for Adaptive Optics (LAO) 🔭
-* 02:15 PM - 04:30 PM: Hack day!
+* 02:15 PM - 04:30 PM: Meet back at main room; Hack day!
 * 04:30 PM - 05:00 PM: Hack day summaries and wrap-up
 
 [(Back to top)](#top)
