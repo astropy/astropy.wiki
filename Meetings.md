@@ -1,6 +1,6 @@
 # Astropy Coordination Meetings
 
-* SKAO Meeting, 2026
+* [[SKAO Meeting, 2026 | SKAO-Meeting-2026]]
 * [[UCSC Meeting, 2025 | UCSC-Meeting-2025]]
 * [[SURF Meeting, 2024 | SURF-Meeting-2024]]
 * [[MIT Meeting, 2023 | MITMeeting2023]]
