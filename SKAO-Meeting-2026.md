@@ -30,6 +30,36 @@ This meeting is directed especially to maintainers and active developers for Ast
 
 ## Travel & Accommodation
 
+<a name="howtogethere"/>
+
+### GETTING TO SKAO
+
+The SKAO HQ is based on the Jodrell Bank Observatory grounds, but the SKAO entrance is different to the visitor centre, so ignore the brown “Jodrell Bank” signs.
+We are directly off the main A535, there are a signs quoting ‘SKA Staff Access’ which indicate the SKAO entrance, which is located within the 30mph Jodrell Bank zone.
+Proceed up the lane to the barrier. Press the buzzer, for assistance/access. Go diagonally through the ‘compound’, and through a white gate, and follow the road, in a clockwise direction, around the green. You will see the sign directing you into the SKAO GLOBAL HEADQUARTERS car park, located on your left hand side.
+Please ensure that you sign in and out with reception.
+Details can be found on map at [SKAO GHQ access map.pdf](https://github.com/user-attachments/files/26755182/SKAO.GHQ.access.map.pdf)
+
+<a name="visa"/>
+
+### VISA LETTERS TO VISIT SKAO HQ
+
+Please follow the link to complete the form so we can supply you with a letter of invitation in support of your visa request. Please note that the requested information in the form MUST be included;
+Please note that they are coming to you via Adobesign so please check your junk folders.
+Required visa information https://forms.gle/X5TrpEeSqXbAmszp9
+Please be aware of timeframes as some places are taking 12 weeks to process visa requests.
+
+<a name="parking"/>
+
+### PARKING
+
+* Parking is available on a first come-first serve basis.
+* There are several car parks situated around key points within the SKAO Building, the largest being upon entrance to the site in front of the SKAO building. The car park locations are indicated in grey on the map.
+* Disabled car parking spaces are available in front of the main Reception, the bays for which are clearly marked. Disabled parking permits must always be displayed when using these bays.
+* Overflow parking is available at the South end of site.
+
+<img width="449" height="364" alt="image2021-6-13_12-22-59" src="https://github.com/user-attachments/assets/71166af2-7f81-460b-8f28-8425847eafb0" />
+
 ### Requests for Financial Assistance
 
 TBC
@@ -38,15 +68,34 @@ TBC
 
 TBC
 
-### Getting to SKAO
-
-TBC
-
 <a name="lodging"/>
 
 ### Lodging
 
-TBC
+A range of Hotels are available in the area. Wilmslow and Alderley Edge are popular towns given the range of restaurants available in those areas.
+
+The preferred hotel for this meeting is the Wilmslow lodge, this will allow easier carpooling between participants. 
+
+Hotel | Location | Price Range(High/Medium/Low) | Website/Contact email
+-- | -- | -- | --
+Wilmslow Lodge | Wilmslow | Medium | https://www.thecoachandfour.co.uk/accommodation/
+
+Other accommodation options are available in the nearby area at: 
+
+Hotel | Location | Price Range(High/Medium/Low) | Website/Contact email
+-- | -- | -- | --
+Stanneylands | Wilmslow | Medium | https://www.stanneylands.co.uk/
+Pinewood Hotel | Wilmslow | Medium | pinewood.res@pinewood-hotel.co.uk
+Cottons Hotel | Knutsford | Medium | http://www.cottonshotel.co.uk
+Cranage Hall Hotel | Holmes Chapel | Medium | https://www.devere.co.uk/cranage-estate/?utm_source=google&utm_medium=local&utm_campaign=localSEO
+Alderley Edge Hotel | Alderley Edge | High | https://www.alderleyedgehotel.com/
+DeTrafford Arms | Alderley Edge | Medium | https://www.greenekinginns.co.uk/hotels/de-trafford-arms-hotel/
+The Merlin | Alderley Edge | High | https://www.innkeeperslodge.com/hotels/the-merlin-wilmslow-alderley-edge?utm_source=google&utm_medium=organic&utm_campaign=gmb
+Wilmslow Lodge | Wilmslow | Medium | https://www.thecoachandfour.co.uk/accommodation/
+Premier Inn | Wilmslow | Low | https://www.premierinn.com/gb/en/hotels/england/greater-manchester/manchester/manchester-wilmslow.html?cid=GLBC_MANBOD
+The Lion & Swan | Congleton | Medium | https://lionandswan.co.uk/
+The King William | Wilmslow | Medium | https://uk.hotels.com/search.do?f-hotel-id=590884&destination-id=552431&locale=en_GB&pos=HCOM_UK&rffrid=sem.hcom.UK.bing.003.00.05.s.kwrd%3Dc.82738491771167.1323812651692170.359072338.0.kwd-82738375412540%3Aloc-188.41473.40929.%20king%20%20william%20%20hotel%20%20wilmslow.msclkid%3D644614776ad01117e3fe76fa9cfd3b05&msclkid=644614776ad01117e3fe76fa9cfd3b05&gclid=644614776ad01117e3fe76fa9cfd3b05&gclsrc=3p.ds
+Mottram Hall | Wilmslow | High | https://www.champneys.com/hotels/mottram-hall/
 
 <a name="gettingaround"/>
 
@@ -182,5 +231,7 @@ Please report violations to any member of the SOC or [Ombudsperson](mailto:confi
 * Stuart Mumford (Aperio)
 * Tom Robitaille (Aperio)
 * Stuart Littlefair (Sheffield)
+* Rhian Beer (SKAO)
+* Marco Bartolini (SKAO)
 
 [(Back to top)](#top)
