@@ -160,7 +160,7 @@ TBC
 
 Join the Astropy Slack workspace [here](http://joinslack.astropy.org/).
 
-Te channels  `#meeting2026-main` has been created for this meeting.
+Te channels  `#meeting2026-main` has been created for this meeting. This is also reachable via a shared channel on the SKAO slack workspace at `#meet-astropy-2026-collaboration`.
 New meeting-specific channels can be created as required; please name them `#meeting2026-...` for ease of discoverability.
 
 Other non-meeting specific channels are also available for use in the workspace.
