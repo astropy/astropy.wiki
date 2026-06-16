@@ -66,9 +66,34 @@ Please be aware of timeframes as some places are taking 12 weeks to process visa
 
 TBC
 
+<a name="traveladvice"/>
+
 ### Travel advice
 
-TBC
+The SKAO Global Headquarters is located on the Jodrell Bank Observatory site in Cheshire (SK11 9FT). Because there are no direct public transport links to the site, visitors typically travel via nearby towns, with Macclesfield—on the West Coast Mainline—serving as the most convenient major transport hub.
+
+**By Car**
+
+* From Manchester (approx. 20-25 miles): Take the A5103 south, then follow the M56 and A535 directly to the site.
+* Parking: Enter via the A535 and follow the signs marked "SKA Staff Access" into the site.
+
+**By Train & Taxi (Public Transport)**
+
+* Nearest major station: Macclesfield Station is roughly 9 miles away (a 15–20 minute drive). It features a direct taxi rank right outside the main exit. 
+* Nearest local station: Goostrey Station is closer (approx. 2.5 miles) but requires a long walk along country lanes; you should pre-book a local taxi (such as Goostrey Taxis: 01477 535060). 
+
+**By Air**
+
+* Manchester Airport (MAN): This is the nearest international hub, located approximately 15 miles (30 minutes by taxi) from the headquarters.
+If you are travelling locally, the most convenient car hire companies are Enterprise Rent-A-Car, Europcar, and Arnold Clark, which all operate branches within a 20-to-30 minute drive of the site.
+
+Major suppliers servicing the wider North West region and nearby airports include:
+
+* Enterprise Rent-A-Car: Available in nearby Macclesfield and Crewe. They offer a free customer collection service from local stations. Compare fleets on the[ Enterprise Rent-A-Car](https://www.enterprise.co.uk/en/car-hire.html) website.
+* Europcar: Available in nearby Stoke-on-Trent and Manchester. Book or find a branch via[ Europcar UK](https://www.europcar.co.uk/en-gb/places/car-hire-united-kingdom/stoke-on-trent).
+* Arnold Clark: A widely used option with a branch in nearby Stafford.
+* Avis & Budget: Major operators with pick-up hubs at Manchester Airport (MAN), which is the most convenient international arrival point. 
+* You can compare daily rates and availability across all suppliers using the[ Skyscanner Staffordshire](https://www.skyscanner.net/car-hire/car-hire-in-region/staffordshire/44304367) portal.
 
 <a name="lodging"/>
 
@@ -98,6 +123,26 @@ Premier Inn | Wilmslow | Low | https://www.premierinn.com/gb/en/hotels/england/g
 The Lion & Swan | Congleton | Medium | https://lionandswan.co.uk/
 The King William | Wilmslow | Medium | https://uk.hotels.com/search.do?f-hotel-id=590884&destination-id=552431&locale=en_GB&pos=HCOM_UK&rffrid=sem.hcom.UK.bing.003.00.05.s.kwrd%3Dc.82738491771167.1323812651692170.359072338.0.kwd-82738375412540%3Aloc-188.41473.40929.%20king%20%20william%20%20hotel%20%20wilmslow.msclkid%3D644614776ad01117e3fe76fa9cfd3b05&msclkid=644614776ad01117e3fe76fa9cfd3b05&gclid=644614776ad01117e3fe76fa9cfd3b05&gclsrc=3p.ds
 Mottram Hall | Wilmslow | High | https://www.champneys.com/hotels/mottram-hall/
+
+<a name="localrestaurants"/>
+
+### Local restaurants
+
+Wilmslow offers a diverse, upscale dining scene ranging from Italian classics to contemporary British gastropubs. Top spots include Piccolino for high-end Italian on[ Tripadvisor](https://www.tripadvisor.co.uk/Restaurants-g580421-Wilmslow_Cheshire_England.html) and[ Piccolino Restaurants](https://piccolinorestaurants.com/our-restaurants/wilmslow/), Cibo for authentic Italian finesse[ Cibo Restaurant Wilmslow](https://ciborestaurants.co.uk/restaurant/cibo-restaurant-wilmslow/), and Browns Brasserie & Bar on[ Browns](https://www.browns-restaurants.co.uk/restaurants/northwest/wilmslow) for European classics. 
+The town features a wide variety of cuisines. The most popular local restaurants include:
+
+* Piccolino Grande (Swan St): Refurbished Italian restaurant with a winterized Tuscan terrace and a new 'Con Amici' small plates bar.
+* Jerk Junction (Water Ln): Popular for authentic Caribbean street food, including jerk chicken and curry goat.
+* Suburban Green (Hawthorn Ln): Urban retreat offering small plates, craft beers, and cocktails in a stylish setting.
+* Sip 'n' Spice (Water Ln): Features elevated Indian fine dining and brunch with unique twists.
+* Unico Lounge (Grove St): Relaxed café/bar with a large gluten-free and vegan menu, great for casual dining.
+* Cibo Gran Café (Grove Arcade): All-day Italian spot in an elegant arcade setting, offering pastries, coffee, and afternoon tea.
+* Hickory's Smokehouse (Racecourse Rd): Family-friendly American BBQ with 16-hour smoked meats, a garden, and a dedicated kids' cinema.
+* Coach & Four (Alderley Rd): Historic pub offering a traditional British menu with a beer garden. 
+* Fire Station Social Cucina (London Rd - former Gusto): A new 150-guest Italian restaurant specializing in Neapolitan pizzas and Sunday roasts.
+* Baby Barbakan (Moor Ln): A new bakery offering artisan loaves and deli items from the famous Chorlton bakery.
+
+<img width="1334" height="749" alt="image" src="https://github.com/user-attachments/assets/e1dd3a3e-5bc4-4b26-a7f3-95c327d99ea8" />
 
 <a name="gettingaround"/>
 
