@@ -126,7 +126,7 @@ Mottram Hall | Wilmslow | High | https://www.champneys.com/hotels/mottram-hall/
 
 <a name="localrestaurants"/>
 
-### Local restaurants
+### Local restaurants in Wilmslow
 
 Wilmslow offers a diverse, upscale dining scene ranging from Italian classics to contemporary British gastropubs. Top spots include Piccolino for high-end Italian on[ Tripadvisor](https://www.tripadvisor.co.uk/Restaurants-g580421-Wilmslow_Cheshire_England.html) and[ Piccolino Restaurants](https://piccolinorestaurants.com/our-restaurants/wilmslow/), Cibo for authentic Italian finesse[ Cibo Restaurant Wilmslow](https://ciborestaurants.co.uk/restaurant/cibo-restaurant-wilmslow/), and Browns Brasserie & Bar on[ Browns](https://www.browns-restaurants.co.uk/restaurants/northwest/wilmslow) for European classics. 
 The town features a wide variety of cuisines. The most popular local restaurants include:
@@ -142,7 +142,7 @@ The town features a wide variety of cuisines. The most popular local restaurants
 * Fire Station Social Cucina (London Rd - former Gusto): A new 150-guest Italian restaurant specializing in Neapolitan pizzas and Sunday roasts.
 * Baby Barbakan (Moor Ln): A new bakery offering artisan loaves and deli items from the famous Chorlton bakery.
 
-<img width="1334" height="749" alt="image" src="https://github.com/user-attachments/assets/e1dd3a3e-5bc4-4b26-a7f3-95c327d99ea8" />
+<img width="1024" height="648" alt="local restaurants in Wilmslow" src="https://github.com/user-attachments/assets/e1dd3a3e-5bc4-4b26-a7f3-95c327d99ea8" />
 
 <a name="gettingaround"/>
 
