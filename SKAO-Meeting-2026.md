@@ -34,6 +34,10 @@ This meeting is directed especially to maintainers and active developers for Ast
 
 <a name="howtogethere"/>
 
+### REQUESTS FOR FINANCIAL ASSISTANCE
+
+If you need financial assistance to attend the meeting, please [submit a request to the Finance Committee](https://github.com/astropy/astropy-project/issues/537). However, due to limited resources, we might not be able to accommodate all requests.
+
 ### GETTING TO SKAO
 
 The SKAO HQ is based on the Jodrell Bank Observatory grounds, but the SKAO entrance is different to the visitor centre, so ignore the brown “Jodrell Bank” signs.
