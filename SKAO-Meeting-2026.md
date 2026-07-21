@@ -228,11 +228,30 @@ If needed, use the `astropy-dev` mailing list but prepend "Coordination Meeting 
 ## Participants
 
 If you are not on this list, but plan to attend, please contact the SOC if necessary.
-*Note: This is the initial sign-up, not a record of actual participation.*
+*Note: These are registered participants, not a record of actual participation.*
 
-*
-*
-*
+* Julian Harbeck (remote or in person)
+* Stuart Mumford
+* Clément Robert
+* Moritz Günther (remote)
+* Kyle Westfell
+* Timothy Pickering
+* Marten van Kerkwijk (remote)
+* Brett Morris (remote)
+* Tom Aldcroft
+* Matt Craig 
+* Thomas Robitaille
+* Larry Bradley (remote)
+* Clara Brasseur
+* Hannu Parviainen
+* Brigitta Sipőcz
+* Stuart Littlefair
+* Benjamin Weaver (remote)
+* Adam Ginsburg (remote)
+* Dave Shupe (remote)
+* Kelle Cruz (remote)
+* Leo Singer (remote)
+* Adrian Price-Whelan
 
 [(Back to top)](#top)
 
