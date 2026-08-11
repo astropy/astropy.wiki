@@ -252,6 +252,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Kelle Cruz (remote)
 * Leo Singer (remote)
 * Adrian Price-Whelan
+* Derek Homeier
 
 [(Back to top)](#top)
 
