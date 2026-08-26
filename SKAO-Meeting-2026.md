@@ -234,7 +234,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Stuart Mumford
 * Clément Robert
 * Moritz Günther (remote)
-* Kyle Westfell
+* Kyle Westfall
 * Timothy Pickering
 * Marten van Kerkwijk (remote)
 * Brett Morris (remote)
