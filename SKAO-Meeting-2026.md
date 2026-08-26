@@ -253,6 +253,8 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Leo Singer (remote)
 * Adrian Price-Whelan
 * Derek Homeier
+* Erik Tollerud
+* Nathaniel Starkman (remote)
 
 [(Back to top)](#top)
 
