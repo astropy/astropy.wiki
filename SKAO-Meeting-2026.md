@@ -66,10 +66,6 @@ Please be aware of timeframes as some places are taking 12 weeks to process visa
 
 <img width="449" height="364" alt="image2021-6-13_12-22-59" src="https://github.com/user-attachments/assets/71166af2-7f81-460b-8f28-8425847eafb0" />
 
-### Requests for Financial Assistance
-
-TBC
-
 <a name="traveladvice"/>
 
 ### Travel advice
