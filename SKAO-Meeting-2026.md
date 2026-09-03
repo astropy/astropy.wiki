@@ -249,6 +249,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 * Derek Homeier
 * Erik Tollerud
 * Nathaniel Starkman (remote)
+* Simon Conseil (remote)
 
 [(Back to top)](#top)
 
