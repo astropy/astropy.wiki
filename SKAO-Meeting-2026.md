@@ -2,8 +2,6 @@
 
 # 2026 Astropy Coordination Meeting
 
-**2026-04-16 - Please do not edit this page for the next few days, as any edits maybe overwritten. (Stuart Mumford)**
-
 * [Key Information](#summary)
 * [Travel & Accommodation](#logistics)
 * [Participating in Person](#local)
