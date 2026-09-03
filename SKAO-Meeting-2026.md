@@ -224,32 +224,35 @@ If needed, use the `astropy-dev` mailing list but prepend "Coordination Meeting 
 If you are not on this list, but plan to attend, please contact the SOC if necessary.
 *Note: These are registered participants, not a record of actual participation.*
 
-* Julian Harbeck (remote or in person)
-* Stuart Mumford
-* Clément Robert
-* Moritz Günther (remote)
-* Kyle Westfall
-* Timothy Pickering
-* Marten van Kerkwijk (remote)
-* Brett Morris (remote)
-* Tom Aldcroft
-* Matt Craig 
-* Thomas Robitaille
-* Larry Bradley (remote)
-* Clara Brasseur
-* Hannu Parviainen
-* Brigitta Sipőcz
-* Stuart Littlefair
-* Benjamin Weaver (remote)
-* Adam Ginsburg (remote)
-* Dave Shupe (remote)
-* Kelle Cruz (remote)
-* Leo Singer (remote)
-* Adrian Price-Whelan
-* Derek Homeier
-* Erik Tollerud
-* Nathaniel Starkman (remote)
-* Simon Conseil (remote)
+| Name                | In person |
+| ------------------- | --------- |
+| Tom Aldcroft        | ✅         |
+| Larry Bradley       |           |
+| Clara Brasseur      | ✅         |
+| Simon Conseil       |           |
+| Matt Craig          | ✅         |
+| Kelle Cruz          |           |
+| Adam Ginsburg       |           |
+| Moritz Günther      |           |
+| Julian Harbeck      | ?         |
+| Derek Homeier       | ✅         |
+| Stuart Littlefair   | ✅         |
+| Brett Morris        |           |
+| Stuart Mumford      | ✅         |
+| Hannu Parviainen    | ✅         |
+| Timothy Pickering   | ✅         |
+| Adrian Price-Whelan | ✅         |
+| Clément Robert      | ✅         |
+| Thomas Robitaille   | ✅         |
+| Dave Shupe          |           |
+| Leo Singer          |           |
+| Brigitta Sipőcz     | ✅         |
+| Nathaniel Starkman  |           |
+| Erik Tollerud       | ✅         |
+| Marten van Kerkwijk |           |
+| Benjamin Weaver     |           |
+| Kyle Westfall       | ✅         |
+
 
 [(Back to top)](#top)
 
