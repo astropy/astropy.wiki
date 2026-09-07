@@ -160,6 +160,14 @@ TBC
 
 ## Participating in Person
 
+### Carpooling
+
+To coordinate carpooling between the meeting and local hotels, please provide information in the [carpooling sheet](https://docs.google.com/spreadsheets/d/1_Y185dwJS-tjPh9cRbB-K251_EuhtrSi4jVE0hAVgpw/edit?usp=sharing).
+
+Following that, use the Slack `#Meeting2026-main` channel for detailed coordination as needed.
+
+In general we expect to meet at the local hotels at 9:30am (9:15?) in the morning to drive to the meeting.
+
 <a name="locations"/>
 
 ### Meeting Locations
