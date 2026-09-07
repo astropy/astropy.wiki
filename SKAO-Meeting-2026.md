@@ -260,7 +260,143 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 
 ## Agenda
 
-TBC
+# Astropy Coordination Meeting 2026
+
+<a name="top"/>
+
+## Agenda
+
+Schedule source: [Google Sheet](https://docs.google.com/spreadsheets/d/1Zaz5c4ujTB5od7eJvXZBRlH-e2rDPTZXn_MA3kCZxJE/edit?usp=sharing).
+
+Some time slots have two parallel sessions; these are listed as nested bullets. Slots marked "Open" are still available for proposals.
+
+Day 0: Sunday, June 22, 2025 (pre-meeting social)
+For those in town, we will meet at TBD at 6pm. Please [sign up here](https://docs.google.com/spreadsheets/d/1A9QPW3dlXaXupV4o4vLAieQBglPdvBV48AO8Zbew1Xw/edit?usp=sharing) before the morning of Friday, 18 September, if you would like to be included in the reservation.
+
+<a name="day_1"/>
+
+### Day 1: Monday, September 21, 2026
+
+Moderator: TBD
+
+Location: TBD
+
+* 10:00 AM - 11:00 AM: Welcome, logistics, introductions, and priorities
+* 11:00 AM - 11:30 AM: Coffee break ☕
+* 11:30 AM - 12:30 PM: SPEC endorsements
+* 12:30 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 02:00 PM: State of Astropy (CoCo update)
+* 02:00 PM - 02:30 PM: Finance Committee update
+* 02:30 PM - 03:30 PM: Funded project updates
+* 03:30 PM - 04:00 PM: Coffee break ☕
+* 04:00 PM - 04:30 PM: Funded project updates (cont.)
+* 04:30 PM - 05:00 PM: Astropy Learn updates
+* 05:00 PM - 05:30 PM: SPOC intro to the new roadmap
+* 05:30 PM: End of the day
+
+[(Back to top)](#top)
+
+<a name="day_2"/>
+
+### Day 2: Tuesday, September 22, 2026
+
+Moderator: TBD
+
+Location: TBD
+
+* 10:00 AM - 11:00 AM:
+  * Backing up the astropy GitHub org
+  * uv toolchain
+* 11:00 AM - 11:30 AM: Coffee break ☕
+* 11:30 AM - 12:30 PM:
+  * Supporting astropy in pandas
+  * Open
+* 12:30 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 03:30 PM: AI session: effectiveness of the AI policy, use of AI by team members, short talks on members' experiences
+* 03:30 PM - 04:00 PM: Coffee break ☕
+* 04:00 PM - 05:00 PM: Roadmap discussion and prioritization
+* 05:00 PM - 05:30 PM: Review and summary of sessions
+* 05:30 PM: End of the day
+
+[(Back to top)](#top)
+
+<a name="day_3"/>
+
+### Day 3: Wednesday, September 23, 2026
+
+Moderator: TBD
+
+Location: TBD
+
+* 10:00 AM - 11:00 AM:
+  * Linting and type checking
+  * Open
+* 11:00 AM - 11:30 AM: Coffee break ☕
+* 11:30 AM - 12:30 PM:
+  * Open
+  * Open
+* 12:30 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 02:30 PM:
+  * Free-threaded Python
+  * Open
+* 02:30 PM - 03:30 PM:
+  * Multi-threading in astropy core
+  * Open
+* 03:30 PM - 04:00 PM: Coffee break ☕
+* 04:00 PM - 05:00 PM:
+  * Review and planning of spectroscopy development
+  * Open
+* 05:00 PM - 05:30 PM: Review and summary of sessions
+* 05:30 PM: End of the day
+
+[(Back to top)](#top)
+
+<a name="day_4"/>
+
+### Day 4: Thursday, September 24, 2026
+
+Moderator: TBD
+
+Location: TBD
+
+* 09:00 AM - 12:30 PM: SKA session
+* 12:30 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 02:30 PM:
+  * Immutable classes
+  * Open
+* 02:30 PM - 03:30 PM:
+  * Improving support for time-domain astronomy (including ASDF alerts)
+  * Open
+* 03:30 PM - 04:00 PM: Coffee break ☕
+* 04:00 PM - 04:30 PM:
+  * Loading of constants
+  * Future of HEALPix (04:00 PM - 05:00 PM)
+* 04:30 PM - 05:00 PM:
+  * Role and authority of dev telecons
+  * Future of HEALPix (cont.)
+* 05:00 PM - 05:30 PM: Review and summary of sessions
+* 05:30 PM: End of the day
+
+[(Back to top)](#top)
+
+<a name="day_5"/>
+
+### Day 5: Friday, September 25, 2026
+
+Moderator: TBD
+
+Location: TBD
+
+* 10:00 AM - 11:00 AM: Hands-on session
+* 11:00 AM - 11:30 AM: Coffee break ☕
+* 11:30 AM - 12:30 PM: Hands-on session
+* 12:30 PM - 01:30 PM: Lunch 🥪
+* 01:30 PM - 02:30 PM: Hands-on session
+* 02:30 PM - 03:30 PM: Hands-on session
+* 03:30 PM - 04:00 PM: Coffee break ☕
+
+[(Back to top)](#top)
+
 
 [(Back to top)](#top)
 
