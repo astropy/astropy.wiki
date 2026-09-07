@@ -270,8 +270,10 @@ Schedule source: [Google Sheet](https://docs.google.com/spreadsheets/d/1Zaz5c4uj
 
 Some time slots have two parallel sessions; these are listed as nested bullets. Slots marked "Open" are still available for proposals.
 
-Day 0: Sunday, June 22, 2025 (pre-meeting social)
-For those in town, we will meet at TBD at 6pm. Please [sign up here](https://docs.google.com/spreadsheets/d/1A9QPW3dlXaXupV4o4vLAieQBglPdvBV48AO8Zbew1Xw/edit?usp=sharing) before the morning of Friday, 18 September, if you would like to be included in the reservation.
+<a name="day_0"/>
+
+Day 0: Sunday, September 20, 2026 (pre-meeting social)
+For those in town, we will meet at TBD at 6pm. Please [sign up here](https://docs.google.com/spreadsheets/d/1_Y185dwJS-tjPh9cRbB-K251_EuhtrSi4jVE0hAVgpw/edit?usp=sharing) before the morning of Friday, 18 September, if you would like to be included in the reservation.
 
 <a name="day_1"/>
 
