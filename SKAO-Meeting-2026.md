@@ -22,7 +22,7 @@ This meeting is directed especially to maintainers and active developers for Ast
 **Host:** [SKA Observatory (SKAO) @ Jodrell Bank](https://www.skao.int/en/about-us/skao)\
 **Dates:** 21-25 September 2026 (exact start/end TBD)\
 **Venue:** SKA Observatory, Jodrell Bank, Lower Withington, Macclesfield, Cheshire, SK11 9FT, UK\
-**Timezone:** British Summer Time (BST, UTC + 1)
+**Timezone:** British Summer Time (BST, UTC + 1)\
 **Meeting notes:** [Notes](https://docs.google.com/document/d/1II6WfZaq7Ed7cEFdK1sowH0DpaoQBP8Dyv-2VAFb_C0/edit?usp=sharing)
 
 [(Back to top)](#top)
