@@ -23,6 +23,7 @@ This meeting is directed especially to maintainers and active developers for Ast
 **Dates:** 21-25 September 2026 (exact start/end TBD)\
 **Venue:** SKA Observatory, Jodrell Bank, Lower Withington, Macclesfield, Cheshire, SK11 9FT, UK\
 **Timezone:** British Summer Time (BST, UTC + 1)
+**Meeting notes:** [Notes](https://docs.google.com/document/d/1II6WfZaq7Ed7cEFdK1sowH0DpaoQBP8Dyv-2VAFb_C0/edit?usp=sharing)
 
 [(Back to top)](#top)
 
@@ -277,6 +278,8 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 Schedule source: [Google Sheet](https://docs.google.com/spreadsheets/d/1Zaz5c4ujTB5od7eJvXZBRlH-e2rDPTZXn_MA3kCZxJE/edit?usp=sharing).
 
 Some time slots have two parallel sessions; these are listed as nested bullets. Slots marked "Open" are still available for proposals.
+
+[Crowd-sourced meeting notes](https://docs.google.com/document/d/1II6WfZaq7Ed7cEFdK1sowH0DpaoQBP8Dyv-2VAFb_C0/edit?usp=sharing)is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
 <a name="day_0"/>
 
