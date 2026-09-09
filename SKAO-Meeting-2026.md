@@ -299,7 +299,7 @@ Location: TBD
 * 11:30 AM - 12:30 PM: SPEC endorsements
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:00 PM: State of Astropy (CoCo update)
-* 02:00 PM - 02:30 PM: Finance Committee update
+* 02:00 PM - 02:30 PM: Finance Committee update (Kelle C.)
 * 02:30 PM - 03:30 PM: Funded project updates
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Funded project updates (cont.)
