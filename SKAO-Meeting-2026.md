@@ -299,7 +299,7 @@ Location: TBD
 * 11:30 AM - 12:30 PM: SPEC endorsements
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:00 PM: State of Astropy (CoCo update)
-* 02:00 PM - 02:30 PM: Finance Committee update (Kelle C.)
+* 02:00 PM - 02:30 PM: Finance Committee update - Kelle C.
 * 02:30 PM - 03:30 PM: Funded project updates
   * Quantities with Array API support, masks & uncertainties - Marten v. K. - [#511](https://github.com/astropy/astropy-project/issues/511)
   * Specreduce development & project management - Hannu P. - [#513](https://github.com/astropy/astropy-project/issues/513)
@@ -319,7 +319,7 @@ Location: TBD
   * Core maintainer & affiliated-package editor - Derek H. - [#528](https://github.com/astropy/astropy-project/issues/528)
   * Astroquery & other maintenance - Adam G. - [#533](https://github.com/astropy/astropy-project/issues/533)
   * X-ray spectroscopy & io.ascii fixes - Moritz G. - [#534](https://github.com/astropy/astropy-project/issues/534)
-* 04:30 PM - 05:00 PM: Astropy Learn updates
+* 04:30 PM - 05:00 PM: Astropy Learn updates - Clara B.
 * 05:00 PM - 05:30 PM: SPOC intro to the new roadmap
 * 05:30 PM: End of the day
 
