@@ -402,7 +402,7 @@ Location: TBD
 * 10:20 AM - 10:40 AM: Demo: Beam plotting
 * 10:40 AM - 11:00 AM: Demo: OSO
 * 11:00 AM - 11:30 AM: Coffee break ☕
-* 11:30 PM - 12:00 PM: Breakouts 🧠 
+* 11:30 AM - 12:00 PM: Breakouts 🧠 
   * Solar imaging
   * Astropy affiliated packages for radio data
   * Comets hackathon
