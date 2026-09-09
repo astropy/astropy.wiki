@@ -301,24 +301,24 @@ Location: TBD
 * 01:30 PM - 02:00 PM: State of Astropy (CoCo update)
 * 02:00 PM - 02:30 PM: Finance Committee update (Kelle C.)
 * 02:30 PM - 03:30 PM: Funded project updates
-  * [Quantities with Array API support, masks & uncertainties](https://github.com/astropy/astropy-project/issues/511) - Marten v. K.
-  * [Specreduce development & project management](https://github.com/astropy/astropy-project/issues/513) - Hannu P.
-  * [Astropy as a platform of stability](https://github.com/astropy/astropy-project/issues/514) - Clément R.
-  * [Array API in ccdproc & NDData, astrowidgets](https://github.com/astropy/astropy-project/issues/515) - Matt C.
-  * [Astropy Finance Committee & SPOC](https://github.com/astropy/astropy-project/issues/516) - Kelle C.
-  * [Specreduce development & community engagement](https://github.com/astropy/astropy-project/issues/517) - Timothy P.
-  * [Core/coordinated package maintenance](https://github.com/astropy/astropy-project/issues/518) - Tom R. and Stuart M.
-  * [Improving astropy VO & VOTable capabilities](https://github.com/astropy/astropy-project/issues/520) - Brigitta S.
-  * [Performance benchmarking](https://github.com/astropy/astropy-project/issues/521) - Tom R. and Stuart M.
-  * [Documentation integration / unified Sphinx theme](https://github.com/astropy/astropy-project/issues/522) - Stuart M.
-  * [Release team & OpenAstronomy infrastructure](https://github.com/astropy/astropy-project/issues/523) - Thomas R. and Stuart M.
+  * Quantities with Array API support, masks & uncertainties - Marten v. K. - [#511](https://github.com/astropy/astropy-project/issues/511)
+  * Specreduce development & project management - Hannu P. - [#513](https://github.com/astropy/astropy-project/issues/513)
+  * Astropy as a platform of stability - Clément R. - [#514](https://github.com/astropy/astropy-project/issues/514)
+  * Array API in ccdproc & NDData, astrowidgets - Matt C. - [#515](https://github.com/astropy/astropy-project/issues/515)
+  * Astropy Finance Committee & SPOC - Kelle C. - [#516](https://github.com/astropy/astropy-project/issues/516)
+  * Specreduce development & community engagement - Timothy P. - [#517](https://github.com/astropy/astropy-project/issues/517)
+  * Core/coordinated package maintenance - Thomas R. and Stuart M. - [#518](https://github.com/astropy/astropy-project/issues/518)
+  * Improving astropy VO & VOTable capabilities - Brigitta S. - [#520](https://github.com/astropy/astropy-project/issues/520)
+  * Performance benchmarking - Thomas R. and Stuart M. - [#521](https://github.com/astropy/astropy-project/issues/521)
+  * Documentation integration / unified Sphinx theme - Stuart M. - [#522](https://github.com/astropy/astropy-project/issues/522)
+  * Release team & OpenAstronomy infrastructure - Thomas R. and Stuart M. - [#523](https://github.com/astropy/astropy-project/issues/523)
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Funded project updates (cont.)
-  * [SPOC leadership](https://github.com/astropy/astropy-project/issues/524) - Tom R.
-  * [Broadcasting workshops across space and time](https://github.com/astropy/astropy-project/issues/525) - Brett M.
-  * [Core maintainer & affiliated-package editor](https://github.com/astropy/astropy-project/issues/528) - Derek H.
-  * [Astroquery & other maintenance](https://github.com/astropy/astropy-project/issues/533) - Adam G.
-  * [X-ray spectroscopy & io.ascii fixes](https://github.com/astropy/astropy-project/issues/534) - Moritz G.
+  * SPOC leadership - Thomas R. - [#524](https://github.com/astropy/astropy-project/issues/524)
+  * Broadcasting workshops across space and time - Brett M. - [#525](https://github.com/astropy/astropy-project/issues/525)
+  * Core maintainer & affiliated-package editor - Derek H. - [#528](https://github.com/astropy/astropy-project/issues/528)
+  * Astroquery & other maintenance - Adam G. - [#533](https://github.com/astropy/astropy-project/issues/533)
+  * X-ray spectroscopy & io.ascii fixes - Moritz G. - [#534](https://github.com/astropy/astropy-project/issues/534)
 * 04:30 PM - 05:00 PM: Astropy Learn updates
 * 05:00 PM - 05:30 PM: SPOC intro to the new roadmap
 * 05:30 PM: End of the day
