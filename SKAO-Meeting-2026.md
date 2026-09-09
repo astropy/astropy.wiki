@@ -290,7 +290,8 @@ For those in town, we will meet at TBD at 6pm. Please [sign up here](https://doc
 
 ### Day 1: Monday, September 21, 2026
 
-Moderator: TBD
+Moderator: Tom R.
+Zoom watcher: Tom A.
 
 Location: TBD
 
@@ -329,15 +330,16 @@ Location: TBD
 
 ### Day 2: Tuesday, September 22, 2026
 
-Moderator: TBD
+Moderator: Kyle W.
+Zoom watcher: TBD
 
 Location: TBD
 
-* 10:00 AM - 11:00 AM:
+* 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Backing up the astropy GitHub org
   * uv toolchain
 * 11:00 AM - 11:30 AM: Coffee break ☕
-* 11:30 AM - 12:30 PM:
+* 11:30 AM - 12:30 PM: Breakouts 🧠 
   * Supporting astropy in pandas
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
@@ -353,26 +355,27 @@ Location: TBD
 
 ### Day 3: Wednesday, September 23, 2026
 
-Moderator: TBD
+Moderator: Stuart M.
+Zoom watcher: TBD
 
 Location: TBD
 
-* 10:00 AM - 11:00 AM:
+* 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Linting and type checking
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
-* 11:30 AM - 12:30 PM:
+* 11:30 AM - 12:30 PM: Breakouts 🧠 
   * Open
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:30 PM:
+* 01:30 PM - 02:30 PM: Breakouts 🧠 
   * Free-threaded Python
   * Open
-* 02:30 PM - 03:30 PM:
+* 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Multi-threading in astropy core
   * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
-* 04:00 PM - 05:00 PM:
+* 04:00 PM - 05:00 PM: Breakouts 🧠 
   * Review and planning of spectroscopy development
   * Open
 * 05:00 PM - 05:30 PM: Review and summary of sessions
@@ -384,23 +387,38 @@ Location: TBD
 
 ### Day 4: Thursday, September 24, 2026
 
-Moderator: TBD
+** Thursday morning is a joint Astropy/SKA mini-workshop **
+
+Morning Moderator: Gemma D. (SKA)
+Afternoon Moderator: Stuart L.
 
 Location: TBD
 
-* 09:00 AM - 12:30 PM: SKA session
+* 09:00 AM - 09:10 AM: Introduction/welcome
+* 09:10 AM - 09:20 AM: Introduction to SKAO
+* 09:20 AM - 09:30 AM: Overview of how SKAO uses Astropy
+* 09:30 AM - 10:00 AM: Astropy Roadmap - Tom R.
+* 10:00 AM - 10:20 AM: Demo: Katpoint
+* 10:20 AM - 10:40 AM: Demo: Beam plotting
+* 10:40 AM - 11:00 AM: Demo: OSO
+* 11:00 AM - 11:30 AM: Coffee break ☕
+* 11:30 PM - 12:00 PM: Breakouts 🧠 
+  * Solar imaging
+  * Astropy affiliated packages for radio data
+  * Comets hackathon
+* 12:00 PM - 12:30 PM: Open Q&A session
 * 12:30 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:30 PM:
+* 01:30 PM - 02:30 PM: Breakouts 🧠 
   * Immutable classes
   * Open
-* 02:30 PM - 03:30 PM:
+* 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Improving support for time-domain astronomy (including ASDF alerts)
   * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
-* 04:00 PM - 04:30 PM:
+* 04:00 PM - 04:30 PM: Breakouts 🧠 
   * Loading of constants
   * Future of HEALPix (04:00 PM - 05:00 PM)
-* 04:30 PM - 05:00 PM:
+* 04:30 PM - 05:00 PM: Breakouts 🧠 
   * Role and authority of dev telecons
   * Future of HEALPix (cont.)
 * 05:00 PM - 05:30 PM: Review and summary of sessions
