@@ -275,9 +275,7 @@ If you are not on this list, but plan to attend, please contact the SOC if neces
 
 ## Agenda
 
-Schedule source: [Google Sheet](https://docs.google.com/spreadsheets/d/1Zaz5c4ujTB5od7eJvXZBRlH-e2rDPTZXn_MA3kCZxJE/edit?usp=sharing).
-
-Some time slots have two parallel sessions; these are listed as nested bullets. Slots marked "Open" are still available for proposals.
+Some time slots have two or three parallel sessions; these are listed as nested bullets. Slots marked "Open" are still available for proposals.
 
 [Crowd-sourced meeting notes](https://docs.google.com/document/d/1II6WfZaq7Ed7cEFdK1sowH0DpaoQBP8Dyv-2VAFb_C0/edit?usp=sharing)is the main Google doc for writing down meeting discussions and breakout/sprint results. You may document a specific topic in much detail in a different Google doc, but please link that back in this main document and please make your doc group viewable and editable.
 
@@ -361,7 +359,7 @@ Zoom watcher: TBD
 Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
-  * Linting and type checking
+  * Linting and type checking - Clément R.
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
@@ -369,10 +367,10 @@ Location: TBD
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
-  * Free-threaded Python
+  * Free-threaded Python - Clément R.
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
-  * Multi-threading in astropy core
+  * Multi-threading in astropy core - Tom R.
   * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 05:00 PM: Breakouts 🧠 
@@ -409,18 +407,18 @@ Location: TBD
 * 12:00 PM - 12:30 PM: Open Q&A session
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
-  * Immutable classes
+  * Immutable classes - Tom A.
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Improving support for time-domain astronomy (including ASDF alerts)
   * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Breakouts 🧠 
-  * Loading of constants
-  * Future of HEALPix (04:00 PM - 05:00 PM)
+  * Loading of constants - Marten
+  * Future of HEALPix - Leo S.
 * 04:30 PM - 05:00 PM: Breakouts 🧠 
   * Role and authority of dev telecons
-  * Future of HEALPix (cont.)
+  * Open
 * 05:00 PM - 05:30 PM: Review and summary of sessions
 * 05:30 PM: End of the day
 
