@@ -337,10 +337,10 @@ Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Backing up the astropy GitHub org
-  * uv toolchain
+  * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
-  * Supporting astropy in pandas
+  * uv toolchain
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 03:30 PM: AI session: effectiveness of the AI policy, use of AI by team members, short talks on members' experiences
@@ -377,7 +377,7 @@ Location: TBD
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 05:00 PM: Breakouts 🧠 
   * Review and planning of spectroscopy development
-  * Open
+  * Supporting astropy in pandas - Julian H.
 * 05:00 PM - 05:30 PM: Review and summary of sessions
 * 05:30 PM: End of the day
 
