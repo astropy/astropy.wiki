@@ -219,7 +219,7 @@ If you are not on this list, but plan to attend, please contact the SOC.
 | Kelle Cruz          |           |
 | Adam Ginsburg       |           |
 | Moritz Günther      |           |
-| Julian Harbeck      | ?         |
+| Julian Harbeck      |          |
 | Derek Homeier       | ✅         |
 | Stuart Littlefair   | ✅         |
 | Brett Morris        |           |
