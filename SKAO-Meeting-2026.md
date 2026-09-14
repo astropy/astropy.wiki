@@ -268,7 +268,7 @@ Location: TBD
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: SPEC endorsements
 * 12:30 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:00 PM: State of Astropy (CoCo update)
+* 01:30 PM - 02:00 PM: State of Astropy (CoCo update) - Kyle W.
 * 02:00 PM - 02:30 PM: Finance Committee update - Kelle C.
 * 02:30 PM - 03:30 PM: Funded project updates
   * Quantities with Array API support, masks & uncertainties - Marten v. K. - [#511](https://github.com/astropy/astropy-project/issues/511)
@@ -290,7 +290,7 @@ Location: TBD
   * Astroquery & other maintenance - Adam G. - [#533](https://github.com/astropy/astropy-project/issues/533)
   * X-ray spectroscopy & io.ascii fixes - Moritz G. - [#534](https://github.com/astropy/astropy-project/issues/534)
 * 04:30 PM - 05:00 PM: Astropy Learn updates - Clara B.
-* 05:00 PM - 05:30 PM: SPOC intro to the new roadmap
+* 05:00 PM - 05:30 PM: SPOC intro to the new roadmap - Erik T.
 * 05:30 PM: End of the day
 
 [(Back to top)](#top)
@@ -312,10 +312,10 @@ Location: TBD
   * Training session around uv toolchain - Clément R.
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 02:30 PM: AI session I: Big picture perspectives on AI in general
-* 02:30 PM - 03:30 PM: AI session II: Technical risks and benefits of AI in Astropy development
+* 01:30 PM - 02:30 PM: AI session I: Big picture perspectives on AI in general - Moderated by Nathaniel S. (remote) and Erik T.
+* 02:30 PM - 03:30 PM: AI session II: Technical risks and benefits of AI in Astropy development - Moderated by Nathaniel S. (remote) and Erik T.
 * 03:30 PM - 04:00 PM: Coffee break ☕
-* 04:00 PM - 05:00 PM: Roadmap discussion and prioritization
+* 04:00 PM - 05:00 PM: Roadmap discussion and prioritization - Kelle C. (remote) and Adrian P.W.
 * 05:00 PM - 05:30 PM: Review and summary of sessions
 * 05:30 PM: End of the day
 
