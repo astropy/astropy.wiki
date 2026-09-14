@@ -312,7 +312,8 @@ Location: TBD
   * Training session around uv toolchain - Clément R.
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
-* 01:30 PM - 03:30 PM: AI session: effectiveness of the AI policy, use of AI by team members, short talks on members' experiences
+* 01:30 PM - 02:30 PM: AI session I: Big picture perspectives on AI in general
+* 02:30 PM - 03:30 PM: AI session II: Technical risks and benefits of AI in Astropy development
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 05:00 PM: Roadmap discussion and prioritization
 * 05:00 PM - 05:30 PM: Review and summary of sessions
@@ -334,7 +335,7 @@ Location: TBD
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
-  * Open
+  * Practical experience using AI in astropy development - Tom Aldcroft
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
