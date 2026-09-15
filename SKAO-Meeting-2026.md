@@ -149,11 +149,21 @@ In general we expect to meet at the local hotels at 9:15am in the morning to dri
 
 ### Meeting Locations
 
-TBC
+Three meeting rooms have been booked for this event in the SKA HQ building.
+The meeting rooms are available for the entire week, they are: 
+* Meet 57: 20 people room. This will be the plenary room.
+* Meet 74: 10 people room. Breakout room 1.
+* Meet 92: 10 people room. Breakout room 2. 
+
+You can find the room by looking at the map at [SKAO Floor plan.pdf](https://github.com/user-attachments/files/32229982/SKAO.Floor.plan.pdf)
+
+
 
 ### Connectivity
 
 Connectivity information will be provided at the start of the meeting. Please note that SKAO HQ is located in a radio-quiet zone, so mobile phones cannot be used on site — they should be switched off or set to flight mode.
+
+WiFi can be used connecting to the EduRoam network or connecting to the SKA guest network by using the QR code that you will find at reception. 
 
 ### Excursion
 
@@ -168,6 +178,8 @@ The group will be able to visit the Lovell Telescope control room and the [First
 ### Joining Meeting Sessions
 
 The connection link will be sent directly to participants by email. To make sure you receive it, please check that you are registered (see the [Participants](#attendees) list) and contact the SOC if you are not.
+
+For each physical meeting room, a zoom room will be enabled for the duration of the workshop.
 
 ☕ **Morning check list for moderators:**
 
