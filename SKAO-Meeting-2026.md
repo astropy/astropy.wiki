@@ -346,7 +346,7 @@ Zoom watcher: Stuart L.
 Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
-  * Linting and type checking - Clément R.
+  * Open
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
@@ -399,7 +399,7 @@ Location: TBD
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Improving support for time-domain astronomy (including ASDF alerts)
-  * Open
+  * Linting and type checking - Clément R.
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Breakouts 🧠 
   * Loading of constants - Marten v. K.
