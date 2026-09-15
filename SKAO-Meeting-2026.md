@@ -279,33 +279,33 @@ Zoom watcher: Tom A.
 
 Location: TBD
 
-* 10:00 AM - 11:00 AM: Welcome, logistics, introductions, and priorities
+* 10:00 AM - 11:00 AM: Welcome, logistics, introductions, and priorities - Tom R. and Marco B.
 * 11:00 AM - 11:30 AM: Coffee break ☕
-* 11:30 AM - 12:30 PM: SPEC endorsements
+* 11:30 AM - 12:30 PM: SPEC endorsements - Brigitta S.
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:00 PM: State of Astropy (CoCo update) - Kyle W.
 * 02:00 PM - 02:30 PM: Finance Committee update - Kelle C.
-* 02:30 PM - 03:30 PM: Funded project updates
+* 02:30 PM - 03:30 PM: Funded project updates - Tom R. (timekeeping)
   * Quantities with Array API support, masks & uncertainties - Marten v. K. - [#511](https://github.com/astropy/astropy-project/issues/511)
   * Specreduce development & project management - Hannu P. - [#513](https://github.com/astropy/astropy-project/issues/513)
   * Astropy as a platform of stability - Clément R. - [#514](https://github.com/astropy/astropy-project/issues/514)
   * Array API in ccdproc & NDData, astrowidgets - Matt C. - [#515](https://github.com/astropy/astropy-project/issues/515)
   * Astropy Finance Committee & SPOC - Kelle C. - [#516](https://github.com/astropy/astropy-project/issues/516)
   * Specreduce development & community engagement - Timothy P. - [#517](https://github.com/astropy/astropy-project/issues/517)
-  * Core/coordinated package maintenance - Thomas R. and Stuart M. - [#518](https://github.com/astropy/astropy-project/issues/518)
+  * Core/coordinated package maintenance - Tom R. and Stuart M. - [#518](https://github.com/astropy/astropy-project/issues/518)
   * Improving astropy VO & VOTable capabilities - Brigitta S. - [#520](https://github.com/astropy/astropy-project/issues/520)
-  * Performance benchmarking - Thomas R. and Stuart M. - [#521](https://github.com/astropy/astropy-project/issues/521)
+  * Performance benchmarking - Tom R. and Stuart M. - [#521](https://github.com/astropy/astropy-project/issues/521)
   * Documentation integration / unified Sphinx theme - Stuart M. - [#522](https://github.com/astropy/astropy-project/issues/522)
-  * Release team & OpenAstronomy infrastructure - Thomas R. and Stuart M. - [#523](https://github.com/astropy/astropy-project/issues/523)
+  * Release team & OpenAstronomy infrastructure - Tom R. and Stuart M. - [#523](https://github.com/astropy/astropy-project/issues/523)
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Funded project updates (cont.)
-  * SPOC leadership - Thomas R. - [#524](https://github.com/astropy/astropy-project/issues/524)
+  * SPOC leadership - Tom R. - [#524](https://github.com/astropy/astropy-project/issues/524)
   * Broadcasting workshops across space and time - Brett M. - [#525](https://github.com/astropy/astropy-project/issues/525)
   * Core maintainer & affiliated-package editor - Derek H. - [#528](https://github.com/astropy/astropy-project/issues/528)
   * Astroquery & other maintenance - Adam G. - [#533](https://github.com/astropy/astropy-project/issues/533)
   * X-ray spectroscopy & io.ascii fixes - Moritz G. - [#534](https://github.com/astropy/astropy-project/issues/534)
-* 04:30 PM - 05:00 PM: Astropy Learn updates - Clara B.
-* 05:00 PM - 05:30 PM: SPOC intro to the new roadmap - Erik T.
+* 04:30 PM - 04:45 PM: Astropy Learn updates - Clara B.
+* 04:45 PM - 05:30 PM: SPOC intro to the new roadmap - Erik T.
 * 05:30 PM: End of the day
 
 [(Back to top)](#top)
