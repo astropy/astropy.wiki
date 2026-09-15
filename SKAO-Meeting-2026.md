@@ -151,7 +151,7 @@ In general we expect to meet at the local hotels at 9:15am in the morning to dri
 
 Three meeting rooms have been booked for this event in the SKA HQ building.
 The meeting rooms are available for the entire week, they are: 
-* Meet 57: 20 people room. This will be the plenary room.
+* Meet 66: 20 people room. This will be the plenary room.
 * Meet 74: 10 people room. Breakout room 1.
 * Meet 92: 10 people room. Breakout room 2. 
 
