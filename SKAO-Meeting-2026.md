@@ -157,13 +157,16 @@ The meeting rooms are available for the entire week, they are:
 
 You can find the room by looking at the map at [SKAO Floor plan.pdf](https://github.com/user-attachments/files/32229982/SKAO.Floor.plan.pdf)
 
-
-
 ### Connectivity
 
 Connectivity information will be provided at the start of the meeting. Please note that SKAO HQ is located in a radio-quiet zone, so mobile phones cannot be used on site — they should be switched off or set to flight mode.
 
 WiFi can be used connecting to the EduRoam network or connecting to the SKA guest network by using the QR code that you will find at reception. 
+
+### Food and refreshments
+
+Tea and coffee will be available next to "the Hub" for the duration of the meeting. 
+Lunches will be provided, each participant should collect a token from reception every day, this must be used for ordering lunch by joining the regular queue at the canteen. The token entitles to a drink, a cake and a regular main. Vegan and vegetarian options are available every day. 
 
 ### Excursion
 
