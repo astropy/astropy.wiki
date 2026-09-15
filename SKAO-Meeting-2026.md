@@ -341,7 +341,7 @@ Location: TBD
 ### Day 3: Wednesday, September 23, 2026
 
 Moderator: Stuart M.
-Zoom watcher: TBD
+Zoom watcher: Stuart L.
 
 Location: TBD
 
