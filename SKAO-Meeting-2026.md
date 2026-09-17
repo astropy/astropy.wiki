@@ -398,15 +398,13 @@ Location: TBD
   * Immutable classes - Tom A.
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
-  * Improving support for time-domain astronomy (including ASDF alerts)
+  * Improving support for time-domain astronomy (including ASDF alerts) - Leo S.
   * Linting and type checking - Clément R.
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Breakouts 🧠 
   * Loading of constants - Marten v. K.
   * Future of HEALPix - Leo S.
-* 04:30 PM - 05:00 PM: Breakouts 🧠 
-  * Role and authority of dev telecons
-  * Open
+* 04:30 PM - 05:00 PM: Role and authority of dev telecons
 * 05:00 PM - 05:30 PM: Review and summary of sessions
 * 05:30 PM: End of the day
 
