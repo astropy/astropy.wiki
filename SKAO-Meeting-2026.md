@@ -361,8 +361,8 @@ Location: TBD
   * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 05:00 PM: Breakouts 🧠 
-  * Review and planning of spectroscopy development - Tim P. (TBC)
-  * Supporting astropy in pandas - Julian H. (TBC)
+  * Review and planning of spectroscopy development - Tim P.
+  * Supporting astropy in pandas - Julian H.
 * 05:00 PM - 05:30 PM: Review and summary of sessions
 * 05:30 PM: End of the day
 
