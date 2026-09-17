@@ -320,8 +320,8 @@ Zoom watcher: TBD
 Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
+  * Jodrell Bank Control Room Visit - Group 1
   * Backing up the astropy GitHub org - Tom R.
-  * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
   * Training session around uv toolchain - Clément R.
@@ -346,7 +346,7 @@ Zoom watcher: Stuart L.
 Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
-  * Open
+  * Jodrell Bank Control Room Visit - Group 2
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
