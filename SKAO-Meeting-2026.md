@@ -350,7 +350,7 @@ Location: TBD
   * Open
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
-  * Practical experience using AI in astropy development - Tom Aldcroft
+  * Practical experience using AI in astropy development - Tom A.
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
