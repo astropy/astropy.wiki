@@ -381,17 +381,16 @@ Zoom watcher: TBD
 Location: TBD
 
 * 09:00 AM - 09:10 AM: Introduction/welcome
-* 09:10 AM - 09:20 AM: Introduction to SKAO
+* 09:10 AM - 09:20 AM: Introduction to SKAO - Marco B.
 * 09:20 AM - 09:30 AM: Overview of how SKAO uses Astropy - Vincent M.
 * 09:30 AM - 10:00 AM: Astropy Roadmap - Tom R.
-* 10:00 AM - 10:20 AM: Demo: Katpoint - Ludwig S.
-* 10:20 AM - 10:40 AM: Demo: Beam plotting - Mattia M.
-* 10:40 AM - 11:00 AM: Breakouts 🧠
+* 10:00 AM - 10:30 AM: Demo: Katpoint - Ludwig S.
+* 10:30 AM - 11:00 AM: Breakouts 🧠
   * Solar imaging
   * Astropy affiliated packages for radio data
   * Comets hackathon
 * 11:00 AM - 11:30 AM: Coffee break ☕
-* 11:30 AM - 12:00 PM: Breakouts - as above, continued
+* 11:30 AM - 12:00 PM: Breakouts 🧠 - as above, continued
 * 12:00 PM - 12:30 PM: Open Q&A session
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
