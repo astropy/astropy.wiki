@@ -324,7 +324,7 @@ Location: TBD
   * Backing up the astropy GitHub org - Tom R.
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
-  * Linting and type annotations - Clément R.
+  * Type annotations - Clément R.
   * Open
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: AI session I: Big picture perspectives on AI in general - Moderated by Nathaniel S. (remote) and Erik T.
