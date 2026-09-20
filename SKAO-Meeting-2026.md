@@ -347,7 +347,7 @@ Location: TBD
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Jodrell Bank Control Room Visit - Group 2
-  * Open
+  * Physical Type specific NDCube API - Stuart M
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
   * Practical experience using AI in astropy development - Tom A.
