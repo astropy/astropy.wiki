@@ -277,7 +277,7 @@ For those in town, we will meet at TBD at 6pm. Please [sign up here](https://doc
 Moderator: Tom R.
 Zoom watcher: Tom A.
 
-Location: TBD
+Location: Meet 66
 
 * 10:00 AM - 11:00 AM: Welcome, logistics, introductions, and priorities - Tom R. and Marco B.
 * 11:00 AM - 11:30 AM: Coffee break ☕
@@ -317,7 +317,7 @@ Location: TBD
 Moderator: Kyle W.
 Zoom watcher: TBD
 
-Location: TBD
+Location: Meet 66
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Jodrell Bank Control Room Visit - Group 1
@@ -343,7 +343,7 @@ Location: TBD
 Moderator: Stuart M.
 Zoom watcher: Stuart L.
 
-Location: TBD
+Location: Meet 66
 
 * 10:00 AM - 11:00 AM: Breakouts 🧠 
   * Jodrell Bank Control Room Visit - Group 2
@@ -416,7 +416,7 @@ Location: TBD
 Moderator: TBD
 Zoom watcher: TBD
 
-Location: TBD
+Location: Meet 66
 
 * 10:00 AM - 11:00 AM: Hands-on session
 * 11:00 AM - 11:30 AM: Coffee break ☕
