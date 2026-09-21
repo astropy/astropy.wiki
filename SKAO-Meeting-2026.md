@@ -297,7 +297,7 @@ Location: Meet 66
   * Performance benchmarking - Tom R. and Stuart M. - [#521](https://github.com/astropy/astropy-project/issues/521)
   * Documentation integration / unified Sphinx theme - Stuart M. - [#522](https://github.com/astropy/astropy-project/issues/522)
   * Release team & OpenAstronomy infrastructure - Tom R. and Stuart M. - [#523](https://github.com/astropy/astropy-project/issues/523)
-* 03:30 PM - 04:00 PM: Coffee break ☕
+* 03:30 PM - 04:00 PM: Group Photo! and Coffee break ☕
 * 04:00 PM - 04:30 PM: Funded project updates (cont.)
   * SPOC leadership - Tom R. - [#524](https://github.com/astropy/astropy-project/issues/524)
   * Broadcasting workshops across space and time - Brett M. - [#525](https://github.com/astropy/astropy-project/issues/525)
