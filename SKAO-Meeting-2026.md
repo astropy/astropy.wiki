@@ -396,7 +396,7 @@ Location: Council Chamber
 * 12:00 PM - 12:30 PM: Open Q&A session
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
-  * Immutable classes - Tom A.
+  * Open
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Improving support for time-domain astronomy (including ASDF alerts) - Leo S.
