@@ -378,7 +378,7 @@ Morning Moderator: Gemma D. (SKA)
 Afternoon Moderator: Stuart L.
 Zoom watcher: TBD
 
-Location: TBD
+Location: Council Chamber
 
 * 09:30 AM - 09:40 AM: Introduction/welcome
 * 09:40 AM - 09:50 AM: Introduction to SKAO - Marco B.
