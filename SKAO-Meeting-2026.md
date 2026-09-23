@@ -399,8 +399,8 @@ Location: Council Chamber
   * Open
   * Open
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
-  * Improving support for time-domain astronomy (including ASDF alerts) - Leo S.
   * Training session around uv toolchain - Clément R.
+  * Open
 * 03:30 PM - 04:00 PM: Coffee break ☕
 * 04:00 PM - 04:30 PM: Breakouts 🧠 
   * Loading of constants - Marten v. K.
