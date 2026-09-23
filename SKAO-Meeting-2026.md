@@ -351,11 +351,11 @@ Location: Meet 66
 * 11:00 AM - 11:30 AM: Coffee break ☕
 * 11:30 AM - 12:30 PM: Breakouts 🧠 
   * Practical experience using AI in astropy development - Tom A.
-  * Open
+  * Experiment with vetting procedure for contributors
 * 12:30 PM - 01:30 PM: Lunch 🥪
 * 01:30 PM - 02:30 PM: Breakouts 🧠 
   * Free-threaded Python - Clément R.
-  * Open
+  * Run another user survey
 * 02:30 PM - 03:30 PM: Breakouts 🧠 
   * Multi-threading in astropy core - Tom R.
   * Open
