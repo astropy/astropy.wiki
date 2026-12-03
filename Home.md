@@ -22,6 +22,7 @@ Might need updating:
 
 ## RC testing
 
+* [[v8.1 RC testing|v8.1.0-RC-testing]]
 * [[v8.0 RC testing|v8.0.0-RC-testing]]
 * [[v7.2 RC testing|v7.2.0-RC-testing]]
 * [[v7.1 RC testing|v7.1.0-RC-testing]]
