@@ -15,7 +15,6 @@ Note: There are a lot of outdated pages in this wiki and not all of them are lis
 ## For developers and maintainers
 
 * [[Release Calendar|Release-Calendar]]
-* [[v8.1 RC testing|v8.1.0-RC-testing]] (current release candidate; older RC pages are listed [below](#rc-testing-archive))
 * [Astropy Proposals for Enhancements (APEs)](https://github.com/astropy/astropy-APEs)
 * [[Regular developer telecons|Regular-telecon-schedule]]
 * [Developer documentation](https://docs.astropy.org/en/latest/index_dev.html), including the [release procedure](https://docs.astropy.org/en/latest/development/maintainers/releasing.html)
@@ -23,12 +22,9 @@ Note: There are a lot of outdated pages in this wiki and not all of them are lis
 * [Astropy Project governance and policies](https://github.com/astropy/astropy-project)
 * [[Issue labeling conventions|Issue-labeling-convention]] (might need updating) or see https://www.astropy.org/contribute.html#contribute-code-or-docs
 
-## Archive
+## RC testing
 
-The pages below are kept for historical reference and are mostly outdated.
-
-### RC testing archive
-
+* [[v8.1 RC testing|v8.1.0-RC-testing]] (current)
 * [[v8.0 RC testing|v8.0.0-RC-testing]]
 * [[v7.2 RC testing|v7.2.0-RC-testing]]
 * [[v7.1 RC testing|v7.1.0-RC-testing]]
@@ -38,7 +34,11 @@ The pages below are kept for historical reference and are mostly outdated.
 
 Or you can type "rc" in the wiki search box and scroll down.
 
-### Other outdated pages
+## Archive
+
+The pages below are kept for historical reference and are mostly outdated.
+
+### Outdated pages
 
 * [[Survey on spectral data processing and analysis needs and priorities|SpectralAnalysisRoadmap]]
 * [[Distribution|Distribution]]
