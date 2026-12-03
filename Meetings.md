@@ -1,5 +1,6 @@
 # Astropy Coordination Meetings
 
+* [[2027 Coordination Meeting (in planning) | 2027-Astropy-Coordination-Meeting]]
 * [[SKAO Meeting, 2026 | SKAO-Meeting-2026]]
 * [[UCSC Meeting, 2025 | UCSC-Meeting-2025]]
 * [[SURF Meeting, 2024 | SURF-Meeting-2024]]
@@ -16,3 +17,5 @@
 # Other Meetings
 
 * [[ALOHA, 2024 | ALOHA-2024]]
+* [[Astropy SURF Tutorial & Hackathon, 2024 | 2024-Astropy-SURF-Tutorial-&-Hackathon]]
+* [[Meeting template for coordination meetings | Meeting-template-for-Astropy-Coordination-Meeting]]
